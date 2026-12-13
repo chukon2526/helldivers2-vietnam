@@ -23,6 +23,7 @@ for (const it of items) {
   tr.entries[it.key] = { en: it.en, vi: it.vi.trim() };
   n++;
 }
+if (!n) { console.log("Không có bản dịch hợp lệ nào để gộp."); process.exit(0); }
 tr.updated = new Date().toISOString();
 
 // Sắp xếp khoá cho file gọn, dễ xem thay đổi
