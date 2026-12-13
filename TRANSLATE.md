@@ -54,7 +54,7 @@ Ví dụ:
 | Managed Democracy | Dân Chủ Có Quản Lý |
 | Liberty / Freedom / Democracy | Tự Do / Tự Do / Dân Chủ |
 | High Command | Bộ Tư Lệnh Tối Cao |
-| Ministry of Truth / Defense / Science / Humanity | Bộ Sự Thật / Bộ Quốc Phòng / Bộ Khoa Học / Bộ Nhân Đạo |
+| Ministry of Truth / Defense / Science / Humanity | Bộ Chân Lý / Bộ Quốc Phòng / Bộ Khoa Học / Bộ Nhân Đạo |
 | Federation | Liên Bang |
 | SEAF | giữ nguyên SEAF |
 | citizen(s) | công dân |
