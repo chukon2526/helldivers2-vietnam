@@ -48,6 +48,11 @@
     [/plain|highland|moor|grass|steppe/i, ["#4f5d48", "#b4b88e"], ["#3c4a30", "#222c1a"], "Đồng bằng"],
     [/black hole|fracture|void|haunt/i, ["#141022", "#4a2a6a"], ["#1a1430", "#0a0814"], "Dị thường"],
   ];
+  // Ảnh phong cảnh theo kiểu môi trường (assets/biomes/<slug>.jpg). Kiểu chưa có ảnh thì dùng hình vẽ ở trên.
+  const BIOME_PHOTOS = new Set(["acidic-badlands", "basic-swamp", "boneyard", "deadlands", "desert-cliffs", "desert-dunes",
+    "ethereal-jungle", "haunted-swamp", "hive-world", "icy-glaciers", "ionic-crimson", "ionic-jungle", "moon", "plains",
+    "rocky-canyons", "scorched-moor", "supercolony", "tundra", "volcanic-jungle",
+    "deciduous-forest", "autumn-forest", "desert-oasis", "void-forest"]);
 
   const EMBLEM = {
     Humans: '<svg class="emblem" viewBox="0 0 40 40"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M20 9l3.2 7.6 8.1.6-6.2 5.3 1.9 8L20 26.2l-7 4.3 1.9-8-6.2-5.3 8.1-.6z" fill="currentColor"/></svg>',
@@ -257,7 +262,9 @@
     const name = p.biome?.name || "";
     const b = BIOMES.find(([re]) => re.test(name));
     const [sky, ground, label] = b ? [b[1], b[2], b[3]] : [["#2a3440", "#6a7a8a"], ["#26303a", "#141a20"], "Không rõ"];
-    return { css: `--sky:linear-gradient(180deg,${sky[0]},${sky[1]});--ground:${ground[0]};--ground2:${ground[1]}`, label: name ? name : label };
+    const slug = name.toLowerCase().trim().replace(/\s+/g, "-");
+    const photo = BIOME_PHOTOS.has(slug) ? `assets/biomes/${slug}.jpg` : null;
+    return { css: `--sky:linear-gradient(180deg,${sky[0]},${sky[1]});--ground:${ground[0]};--ground2:${ground[1]}`, label: name ? name : label, photo };
   }
   function hazardChips(p) {
     const wrap = el("div", "hazards");
@@ -305,6 +312,7 @@
     const b = biomeStyle(p);
     const scene = el("div", "scene");
     scene.style.cssText = b.css;
+    if (b.photo) { scene.classList.add("photo"); scene.style.backgroundImage = `url("${b.photo}")`; }
     scene.append(el("div", "fog"), el("span", "biome", b.label));
     if (info.kind === "defense") scene.append(el("span", "alert", "★ Phát hiện xâm nhập ★"));
     scene.append(hazardChips(p));
