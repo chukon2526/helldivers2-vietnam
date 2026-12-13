@@ -537,23 +537,20 @@
       card.append(head, body);
       box.append(card);
     }
-    box.append(moFeed());
   }
-  // Tin mới nhất (lấp chỗ trống dưới khung Mệnh Lệnh trên màn rộng)
-  function moFeed() {
-    const wrap = el("section", "mo-feed");
-    wrap.append(el("h2", "panel-title", "Tin mới nhất"));
-    const list = el("div", "mo-feed-list");
-    [...(state.dispatches || [])].sort((a, b) => new Date(b.published) - new Date(a.published)).slice(0, 6).forEach((d) => {
-      const n = newsParts(d);
-      const a = el("a", "mo-feed-item " + n.cls); a.href = "#ban-tin";
-      const top = el("div", "mfi-top"); top.append(el("span", "mfi-kind", n.label), el("span", "mfi-when", ago(d.published)));
-      a.append(top, el("div", "mfi-title", n.title), el("div", "mfi-text", stripTags(n.paras[0] || "")));
-      list.append(a);
-    });
-    if (!list.children.length) list.append(el("div", "muted small", "Đang tải bản tin…"));
-    wrap.append(list);
-    return wrap;
+  // Nút Strohmann News: logo + tin mới nhất, bấm để sang trang Bản Tin
+  const SN_LOGO = '<svg class="sn-logo" viewBox="0 0 44 40" aria-hidden="true"><path d="M2 3h21a17 17 0 0 1 17 17v17H2z" fill="#93286f"/><circle cx="20" cy="21" r="12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-dasharray="17 3"/><circle cx="20" cy="21" r="9" fill="#f45ccb"/><circle cx="20" cy="21" r="3.4" fill="#fff"/></svg>';
+  function renderSnBanner() {
+    const a = $("#sn-banner");
+    if (!a) return;
+    a.innerHTML = SN_LOGO + '<span class="sn-word"><span class="sn-small">STROHMANN</span><span class="sn-big">NEWS</span></span>';
+    const info = el("span", "sn-info");
+    const top = [...(state.dispatches || [])].sort((x, y) => new Date(y.published) - new Date(x.published))[0];
+    if (top) {
+      const n = newsParts(top);
+      info.append(el("span", "sn-kicker", "Tin mới nhất · " + ago(top.published)), el("span", "sn-title", n.title));
+    } else info.append(el("span", "sn-kicker", "Bản tin từ Siêu Trái Đất"));
+    a.append(info, el("span", "sn-go", "Xem bản tin ›"));
   }
 
   // ---------- Chiến dịch (Episode) lấy từ API chính thức của game ----------
@@ -791,6 +788,7 @@
   function renderAll() {
     renderMO();
     renderCampaign();
+    renderSnBanner();
     renderOverview();
     renderFronts();
     renderNews();
@@ -894,7 +892,7 @@
       boot.done();
       if (slow) {
         const d = await pD;
-        if (d.v) { state.dispatches = d.v; renderNews(); renderTicker(); renderCampaign(); renderMO(); }
+        if (d.v) { state.dispatches = d.v; renderNews(); renderTicker(); renderCampaign(); renderSnBanner(); }
         const w = await pW;
         if (w.v) { state.war = w.v; renderOverview(); }
         const p = await pP;
