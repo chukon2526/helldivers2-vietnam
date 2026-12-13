@@ -537,6 +537,23 @@
       card.append(head, body);
       box.append(card);
     }
+    box.append(moFeed());
+  }
+  // Tin mới nhất (lấp chỗ trống dưới khung Mệnh Lệnh trên màn rộng)
+  function moFeed() {
+    const wrap = el("section", "mo-feed");
+    wrap.append(el("h2", "panel-title", "Tin mới nhất"));
+    const list = el("div", "mo-feed-list");
+    [...(state.dispatches || [])].sort((a, b) => new Date(b.published) - new Date(a.published)).slice(0, 6).forEach((d) => {
+      const n = newsParts(d);
+      const a = el("a", "mo-feed-item " + n.cls); a.href = "#ban-tin";
+      const top = el("div", "mfi-top"); top.append(el("span", "mfi-kind", n.label), el("span", "mfi-when", ago(d.published)));
+      a.append(top, el("div", "mfi-title", n.title), el("div", "mfi-text", stripTags(n.paras[0] || "")));
+      list.append(a);
+    });
+    if (!list.children.length) list.append(el("div", "muted small", "Đang tải bản tin…"));
+    wrap.append(list);
+    return wrap;
   }
 
   // ---------- Chiến dịch (Episode) lấy từ API chính thức của game ----------
@@ -618,7 +635,7 @@
     }
     if (other) {
       const r = el("div", "fac-row"); r.style.setProperty("--fc", "#6b7580");
-      r.append(el("span"), el("span", "name", "Trên tàu, chưa xuất kích"), el("span", "n", fmt(other)), el("span", "p", nf1.format(other / total * 100) + "%"));
+      r.append(el("span"), el("span", "name", "Chưa xuất kích"), el("span", "n", fmt(other)), el("span", "p", nf1.format(other / total * 100) + "%"));
       rows.append(r);
       slices.push([other, "#3a424c"]);
     }
@@ -634,22 +651,22 @@
       const kills = s.terminidKills + s.automatonKills + s.illuminateKills;
       const stats = [
         ["Nhiệm vụ"],
-        ["Thành công", big(s.missionsWon), "tỉ lệ " + pc(s.missionsWon, done)],
-        ["Thất bại", big(s.missionsLost)],
+        ["Thành công", big(s.missionsWon), "tỉ lệ " + pc(s.missionsWon, done), "c-good"],
+        ["Thất bại", big(s.missionsLost), null, "c-bad"],
         ["Thời gian tác chiến", fmt(yrs) + " năm"],
         ["Địch đã tiêu diệt"],
-        ["Terminid", big(s.terminidKills)],
-        ["Automaton", big(s.automatonKills)],
-        ["Illuminate", big(s.illuminateKills)],
+        ["Terminid", big(s.terminidKills), null, "c-ter"],
+        ["Automaton", big(s.automatonKills), null, "c-aut"],
+        ["Illuminate", big(s.illuminateKills), null, "c-ill"],
         ["Số đạn đã bắn", big(s.bulletsFired)],
         ["Tổn thất"],
-        ["Helldiver hy sinh", big(s.deaths)],
-        ["Do đồng đội bắn nhầm", big(s.friendlies), pc(s.friendlies, s.deaths) + " số ca hy sinh"],
-        ["Mỗi lần hy sinh đổi được", nf.format(Math.round(kills / s.deaths)) + " địch"],
+        ["Helldiver hy sinh", big(s.deaths), null, "c-bad"],
+        ["Đồng đội bắn nhầm", big(s.friendlies), pc(s.friendlies, s.deaths) + " số ca hy sinh", "c-bad"],
+        ["Diệt / mỗi lần hy sinh", nf.format(Math.round(kills / s.deaths)) + " địch"],
       ];
-      for (const [k, v, note] of stats) {
+      for (const [k, v, note, cls] of stats) {
         if (v == null) { dl.append(el("div", "stat-group", k)); continue; }
-        const dd = el("dd", null, v);
+        const dd = el("dd", cls || null, v);
         if (note) dd.append(el("small", null, note));
         dl.append(el("dt", null, k), dd);
       }
@@ -877,7 +894,7 @@
       boot.done();
       if (slow) {
         const d = await pD;
-        if (d.v) { state.dispatches = d.v; renderNews(); renderTicker(); renderCampaign(); }
+        if (d.v) { state.dispatches = d.v; renderNews(); renderTicker(); renderCampaign(); renderMO(); }
         const w = await pW;
         if (w.v) { state.war = w.v; renderOverview(); }
         const p = await pP;
