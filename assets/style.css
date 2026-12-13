@@ -512,3 +512,5 @@ body.fit main.wrap { padding-top: 12px; padding-bottom: 12px; }
 .sn-word { gap: 2px; }
 .sn-small { font: 500 13px "Montserrat", sans-serif; letter-spacing: .14em; background: linear-gradient(90deg, #c9a24a, #f3dc8b 50%, #c49a3f); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .sn-big { font: 800 44px/0.9 "Montserrat", sans-serif; letter-spacing: .01em; color: #fff; }
+
+.boot-mark.ico { display: block; width: 84px; height: 84px; margin: 0 auto; background: var(--accent); }
