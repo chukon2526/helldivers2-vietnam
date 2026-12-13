@@ -139,6 +139,10 @@ main { padding-top: 22px; min-height: 60vh; }
 .ov-right .reward-box .lbl { font-size: 12px; }
 .ov-right .reward-box .amt { font-size: 17px; padding: 4px 12px; }
 .stats dt { color: var(--accent); font-weight: 600; }
+.stats .stat-group { grid-column: 1 / -1; margin: 8px 0 2px; padding-bottom: 3px; border-bottom: 1px solid var(--line); font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.stats .stat-group:first-child { margin-top: 0; }
+.stats dt { color: var(--text) !important; font-weight: 500 !important; }
+.stats dd small { display: block; font: 500 10px "Be Vietnam Pro", sans-serif; color: var(--muted); }
 .stats dd { margin: 0; text-align: right; font-family: "Chakra Petch", sans-serif; font-variant-numeric: tabular-nums; }
 
 /* ---------- Major Order ---------- */

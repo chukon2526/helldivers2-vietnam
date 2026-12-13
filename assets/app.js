@@ -76,6 +76,9 @@
   const nf3 = new Intl.NumberFormat("vi-VN", { minimumFractionDigits: 3, maximumFractionDigits: 3 });
   const fmt = (n) => nf.format(Math.round(n || 0));
   const pct2 = (n) => nf2.format(n) + "%";
+  const nf1 = new Intl.NumberFormat("vi-VN", { maximumFractionDigits: 1 });
+  // Số lớn đọc cho dễ: 2,1 nghìn tỷ · 241,4 tỷ · 9,4 tỷ · 107,6 triệu
+  const big = (n) => n >= 1e12 ? nf1.format(n / 1e12) + " nghìn tỷ" : n >= 1e9 ? nf1.format(n / 1e9) + " tỷ" : n >= 1e6 ? nf1.format(n / 1e6) + " triệu" : fmt(n);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function loadJSON(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }
@@ -297,7 +300,7 @@
     const vic = el("span", "vic");
     if (info.kind !== "safe") {
       const late = info.kind === "defense" && o.eta != null && o.eta > (new Date(info.end) - Date.now()) / 3600000;
-      const lab = el("span"); lab.append("Thắng sau: ", el("b", null, late ? "không kịp" : o.eta != null ? shortDur(o.eta) : "—"));
+      const lab = el("span"); lab.append("Dự kiến xong: ", el("b", null, late ? "không kịp" : o.eta != null ? shortDur(o.eta) : "—"));
       vic.append(lab);
     }
     if (info.kind === "defense") {
@@ -319,7 +322,7 @@
     scene.style.cssText = b.css;
     if (b.photo) { scene.classList.add("photo"); scene.style.backgroundImage = `url("${b.photo}")`; }
     scene.append(el("div", "fog"), el("span", "biome", b.label));
-    if (info.kind === "defense") scene.append(el("span", "alert", "★ Phát hiện xâm nhập ★"));
+    if (info.kind === "defense") scene.append(el("span", "alert", "★ Địch đang đổ bộ ★"));
     scene.append(hazardChips(p));
 
     // Thanh tiến độ
@@ -338,12 +341,12 @@
     if (total) pl.append(el("span", "k", "(" + nf2.format(info.players / total * 100) + "%)"));
     foot.append(pl);
     if (info.kind === "liberation") {
-      const r = el("span", "regen"); r.append(el("span", "k", "Kháng cự"), document.createTextNode(nf2.format(info.regen) + "%/g"));
+      const r = el("span", "regen"); r.append(el("span", "k", "Địch hồi phục"), document.createTextNode(nf2.format(info.regen) + "%/g"));
       r.title = "Tốc độ phe địch hồi phục mỗi giờ. Phải giải phóng nhanh hơn con số này mới tiến được.";
       foot.append(r);
     }
     if (info.kind === "defense") {
-      const r = el("span"); r.append(el("span", "k", "Cần"), document.createTextNode(isFinite(o.need) ? nf3.format(o.need) + "%/g" : "—"));
+      const r = el("span"); r.append(el("span", "k", "Cần đạt"), document.createTextNode(isFinite(o.need) ? nf3.format(o.need) + "%/g" : "—"));
       r.title = "Tốc độ tối thiểu để bảo vệ kịp trước khi hết giờ.";
       foot.append(r);
     }
@@ -424,7 +427,7 @@
       h.append(el("span", null, MO_TITLE_VI[t] || textFor("mo:" + a.id + ":title", a.title).text));
       const cd = el("div", "countdown");
       const v = el("span", "value"); v.dataset.until = a.expiration;
-      cd.append(el("span", "label", "Kết thúc sau"), v);
+      cd.append(el("span", "label", "Còn lại"), v);
       head.append(h, cd);
 
       const body = el("div", "mo-body");
@@ -435,7 +438,7 @@
         body.append(el("p", "briefing", stripTags(tx.text)), langRow(key, tx.hasVi, tx.showEn));
       }
 
-      body.append(el("div", "sub-title", "★ Tổng quan mệnh lệnh"));
+      body.append(el("div", "sub-title", "★ Các mục tiêu"));
       const tasks = el("div", "tasks");
       (a.tasks || []).forEach((task, i) => {
         const d = describeTask(task, (a.progress || [])[i] || 0);
@@ -456,14 +459,14 @@
             ln.append(el("span", null, pct2(o.info.pct)), rateEl(o));
             mini.append(ln);
             const est = el("div", "task-est");
-            const left = el("span"); left.append("Hoàn thành sau: ", el("b", null, o.eta != null ? shortDur(o.eta) : "—"));
+            const left = el("span"); left.append("Dự kiến xong sau: ", el("b", null, o.eta != null ? shortDur(o.eta) : "—"));
             const right = el("span", o.winning == null ? "" : o.winning ? "good" : "bad",
-              o.winning == null ? "" : o.winning ? "Có khả năng thành công" : "Có nguy cơ thất bại");
+              o.winning == null ? "" : o.winning ? "Nhiều khả năng thắng" : "Nguy cơ thất bại");
             est.append(left, right);
             mini.append(est);
             main.append(mini);
           } else {
-            main.append(el("div", "task-est", "Đang được Siêu Trái Đất kiểm soát"));
+            main.append(el("div", "task-est", "Đã thuộc về Siêu Trái Đất"));
           }
         }
         if (d.goal && d.goal[1]) {
@@ -509,13 +512,13 @@
     for (const f of FACTIONS) {
       const r = el("div", "fac-row f-" + f);
       const ic = document.createElement("span"); ic.innerHTML = EMBLEM[f];
-      r.append(ic.firstChild, el("span", "name", FACTION_VI[f]), el("span", "n", fmt(by[f])), el("span", "p", total ? nf3.format(by[f] / total * 100) + "%" : "–"));
+      r.append(ic.firstChild, el("span", "name", FACTION_VI[f]), el("span", "n", fmt(by[f])), el("span", "p", total ? nf1.format(by[f] / total * 100) + "%" : "–"));
       rows.append(r);
       slices.push([by[f], `var(--${f.toLowerCase()})`]);
     }
     if (other) {
       const r = el("div", "fac-row"); r.style.setProperty("--fc", "#6b7580");
-      r.append(el("span"), el("span", "name", "Trên tàu / nơi khác"), el("span", "n", fmt(other)), el("span", "p", nf3.format(other / total * 100) + "%"));
+      r.append(el("span"), el("span", "name", "Trên tàu, chưa xuất kích"), el("span", "n", fmt(other)), el("span", "p", nf1.format(other / total * 100) + "%"));
       rows.append(r);
       slices.push([other, "#3a424c"]);
     }
@@ -527,19 +530,29 @@
     if (s) {
       const done = s.missionsWon + s.missionsLost;
       const yrs = s.missionTime / (365 * 86400);
+      const pc = (a, b) => nf.format(Math.round(a / b * 1000) / 10) + "%";
+      const kills = s.terminidKills + s.automatonKills + s.illuminateKills;
       const stats = [
-        ["Nhiệm vụ hoàn thành", fmt(s.missionsWon) + " (" + nf.format(Math.round(s.missionsWon / done * 1000) / 10) + "%)"],
-        ["Nhiệm vụ thất bại", fmt(s.missionsLost)],
-        ["Tổng thời gian chiến đấu", fmt(yrs) + " năm"],
-        ["Đạn đã bắn", fmt(s.bulletsFired)],
-        ["Terminid bị diệt", fmt(s.terminidKills)],
-        ["Automaton bị diệt", fmt(s.automatonKills)],
-        ["Illuminate bị diệt", fmt(s.illuminateKills)],
-        ["Tỉ lệ diệt / hy sinh", nf2.format((s.terminidKills + s.automatonKills + s.illuminateKills) / s.deaths) + " : 1"],
-        ["Helldivers hy sinh", fmt(s.deaths)],
-        ["Sự cố đồng đội", fmt(s.friendlies) + " (" + nf.format(Math.round(s.friendlies / s.deaths * 1000) / 10) + "%)"],
+        ["Nhiệm vụ"],
+        ["Thành công", big(s.missionsWon), "tỉ lệ " + pc(s.missionsWon, done)],
+        ["Thất bại", big(s.missionsLost)],
+        ["Thời gian tác chiến", fmt(yrs) + " năm"],
+        ["Địch đã tiêu diệt"],
+        ["Terminid", big(s.terminidKills)],
+        ["Automaton", big(s.automatonKills)],
+        ["Illuminate", big(s.illuminateKills)],
+        ["Số đạn đã bắn", big(s.bulletsFired)],
+        ["Tổn thất"],
+        ["Helldiver hy sinh", big(s.deaths)],
+        ["Do đồng đội bắn nhầm", big(s.friendlies), pc(s.friendlies, s.deaths) + " số ca hy sinh"],
+        ["Mỗi lần hy sinh đổi được", nf.format(Math.round(kills / s.deaths)) + " địch"],
       ];
-      for (const [k, v] of stats) dl.append(el("dt", null, k), el("dd", null, v));
+      for (const [k, v, note] of stats) {
+        if (v == null) { dl.append(el("div", "stat-group", k)); continue; }
+        const dd = el("dd", null, v);
+        if (note) dd.append(el("small", null, note));
+        dl.append(el("dt", null, k), dd);
+      }
     } else dl.append(el("dd", "muted", "Đang tải…"));
 
     // Mặt trận nóng nhất
@@ -690,7 +703,7 @@
       dot.className = "live-dot err";
       $("#status-text").textContent = "Mất kết nối, đang thử lại…";
       banner.hidden = false;
-      banner.textContent = "Trạm chỉ huy (API cộng đồng) đang không phản hồi. " +
+      banner.textContent = "Không kết nối được nguồn dữ liệu game. " +
         (state.stale ? "Đang hiện dữ liệu đã lưu lần trước. " : "") + "Trang sẽ tự thử lại mỗi phút." + (err ? " [" + err.message + "]" : "");
     }
   }
