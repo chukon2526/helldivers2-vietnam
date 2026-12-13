@@ -9,9 +9,28 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const keep = Number(process.argv[2]) || 2;
 const URL = "https://api.live.prod.thehelldiversgame.com/api/Episode/801";
 
-const res = await fetch(URL, { headers: { "Accept-Language": "en-US", "User-Agent": "helldivers2-vietnam-fansite" } });
-if (!res.ok) { console.error("Episode API HTTP " + res.status); process.exit(1); }
-const data = await res.json();
+// Máy chủ game trả nội dung theo ngôn ngữ, đôi khi bộ nhớ đệm trả nhầm bản khác (vd tiếng Tây Ban Nha).
+// Thêm tham số chống bộ nhớ đệm và chỉ nhận bản tiếng Anh.
+const looksEnglish = (eps) => {
+  const text = eps.map((e) => e.description || "").join(" ").toLowerCase();
+  const hits = (text.match(/\b(the|and|of|to|helldivers are)\b/g) || []).length;
+  const words = text.split(/\s+/).length || 1;
+  return hits / words > 0.06;
+};
+let data = null;
+for (let i = 0; i < 4 && !data; i++) {
+  const res = await fetch(`${URL}?lang=en-US&t=${Date.now()}`, {
+    headers: { "Accept-Language": "en-US,en;q=0.9", "User-Agent": "helldivers2-vietnam-fansite", "Cache-Control": "no-cache" },
+  });
+  if (!res.ok) { console.error("Episode API HTTP " + res.status); }
+  else {
+    const j = await res.json();
+    if (looksEnglish(j.episodes || [])) data = j;
+    else console.log("Máy chủ trả về bản không phải tiếng Anh, thử lại…");
+  }
+  if (!data) await new Promise((r) => setTimeout(r, 5000));
+}
+if (!data) { console.log("Không lấy được bản tiếng Anh, giữ nguyên dữ liệu cũ."); process.exit(0); }
 const all = (data.episodes || []).slice().sort((a, b) => a.startWarTime - b.startWarTime);
 
 const clean = (s) => String(s || "").replace(/\r/g, "").trim();
