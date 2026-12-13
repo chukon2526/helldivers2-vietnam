@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 66 340 434">
+  <!-- Phóng viên Bản Tin Siêu Trái Đất · vẽ tay bằng vector, phong cách poster in lụa vài màu -->
+  <defs>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <circle cx="3" cy="3" r="1.4" fill="#0e0e12" opacity=".55"/>
+    </pattern>
+    <pattern id="dotsLight" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <circle cx="2.5" cy="2.5" r="1" fill="#0e0e12" opacity=".3"/>
+    </pattern>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .18 0" result="grain"/>
+      <feComposite in="grain" in2="SourceGraphic" operator="in" result="g2"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="g2"/></feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#paper)" stroke="#121214" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Tóc phía sau -->
+    <path d="M150 206 C130 156 144 84 206 76 C266 70 292 114 280 172 C277 190 270 204 262 212 L256 150 L160 160 Z" fill="#17130f"/>
+
+    <!-- Cổ -->
+    <path d="M186 248 L186 322 L216 322 L216 248 Z" fill="#d79f78"/>
+    <path d="M186 256 C196 272 208 274 216 262 L216 292 C204 298 194 294 186 288 Z" fill="#a8704f" stroke="none"/>
+
+    <!-- Áo vest -->
+    <path d="M40 500 C48 425 78 370 138 348 C162 339 176 330 186 318 L216 318 C226 330 240 339 264 348 C324 370 354 425 362 500 Z" fill="#1d2b45"/>
+    <path d="M264 348 C324 370 354 425 362 500 L292 500 C298 444 290 396 256 356 Z" fill="url(#dots)" stroke="none"/>
+    <!-- Áo sơ mi -->
+    <path d="M186 318 L201 392 L216 318 Z" fill="#efe6d2"/>
+    <path d="M186 318 L172 338 L196 362 Z M216 318 L230 338 L206 362 Z" fill="#efe6d2"/>
+    <!-- Ve áo viền vàng -->
+    <path d="M172 338 L140 354 L170 440 L201 392 L196 362 Z" fill="#16213a"/>
+    <path d="M230 338 L262 354 L232 440 L201 392 L206 362 Z" fill="#16213a"/>
+    <path d="M172 338 L140 354 L170 440" fill="none" stroke="#e8b52a" stroke-width="5"/>
+    <path d="M230 338 L262 354 L232 440" fill="none" stroke="#e8b52a" stroke-width="5"/>
+    <!-- Cầu vai -->
+    <path d="M96 368 L146 348" fill="none" stroke="#e8b52a" stroke-width="6"/>
+    <path d="M306 368 L256 348" fill="none" stroke="#e8b52a" stroke-width="6"/>
+    <!-- Huy hiệu sao -->
+    <path d="M247 374 l4.4 9 9.9 1.4 -7.2 7 1.7 9.8 -8.8 -4.6 -8.8 4.6 1.7 -9.8 -7.2 -7 9.9 -1.4z" fill="#e8b52a" stroke-width="2.5"/>
+    <!-- Hàng nút -->
+    <circle cx="201" cy="452" r="6" fill="#e8b52a" stroke-width="2.5"/>
+    <circle cx="201" cy="482" r="6" fill="#e8b52a" stroke-width="2.5"/>
+
+    <!-- Tai + khuyên tai -->
+    <path d="M156 178 C142 174 140 198 146 210 C150 218 156 220 160 216 Z" fill="#d79f78"/>
+    <circle cx="150" cy="224" r="4.5" fill="#e8b52a" stroke-width="2.5"/>
+
+    <!-- Mặt -->
+    <path d="M158 166 C156 120 180 96 208 96 C240 96 262 122 260 166 C259 202 252 230 238 250 C226 266 212 274 202 274 C190 274 177 266 167 250 C158 234 159 202 158 166 Z" fill="#e4b08a"/>
+    <path d="M240 124 C254 138 261 150 260 166 C259 202 252 230 238 250 C226 266 212 274 202 274 C216 262 230 240 236 212 C241 184 244 152 240 124 Z" fill="#c9906a" stroke="none"/>
+    <path d="M240 124 C254 138 261 150 260 166 C259 202 252 230 238 250 C230 260 222 267 214 271 C228 252 238 230 241 202 C244 174 244 150 240 124 Z" fill="url(#dotsLight)" stroke="none"/>
+    <!-- Má hồng -->
+    <ellipse cx="177" cy="218" rx="11" ry="6" fill="#e07a6a" opacity=".45" stroke="none"/>
+    <ellipse cx="238" cy="216" rx="9" ry="5" fill="#e07a6a" opacity=".35" stroke="none"/>
+
+    <!-- Tóc mái tém, vuốt chéo -->
+    <path d="M154 154 C158 108 196 90 234 100 C256 106 266 126 264 154 C250 134 228 128 208 134 C190 140 176 154 168 176 C164 166 160 160 154 154 Z" fill="#17130f"/>
+    <path d="M150 178 C148 192 150 204 156 212 L160 184 Z" fill="#17130f"/>
+    <path d="M186 106 C204 98 224 98 240 106" fill="none" stroke="#5a4a3a" stroke-width="4"/>
+    <path d="M176 122 C188 114 202 111 214 112" fill="none" stroke="#5a4a3a" stroke-width="3"/>
+
+    <!-- Lông mày -->
+    <path d="M168 172 C176 165 188 164 197 168" fill="none" stroke-width="4"/>
+    <path d="M216 168 C226 163 238 164 246 171" fill="none" stroke-width="4"/>
+    <!-- Mắt kẻ đuôi -->
+    <path d="M166 190 C174 180 190 180 198 189 C190 197 176 198 166 190 Z" fill="#efe6d2" stroke-width="2.5"/>
+    <path d="M216 189 C224 180 240 180 248 190 C238 198 224 197 216 189 Z" fill="#efe6d2" stroke-width="2.5"/>
+    <circle cx="183" cy="189" r="5.6" fill="#3a2418" stroke="none"/>
+    <circle cx="232" cy="189" r="5.6" fill="#3a2418" stroke="none"/>
+    <circle cx="185" cy="187" r="1.6" fill="#efe6d2" stroke="none"/>
+    <circle cx="234" cy="187" r="1.6" fill="#efe6d2" stroke="none"/>
+    <path d="M198 188 C190 179 174 179 165 189 L158 183" fill="none" stroke-width="4.5"/>
+    <path d="M216 188 C224 179 240 179 249 189 L256 183" fill="none" stroke-width="4.5"/>
+
+    <!-- Mũi -->
+    <path d="M207 202 C210 211 213 217 208 221 C205 223 201 222 199 219" fill="none" stroke-width="2.8"/>
+    <!-- Môi -->
+    <path d="M186 240 C192 235 198 235 202 238 C206 235 213 235 219 240 C212 244 192 244 186 240 Z" fill="#b8402f" stroke-width="2.5"/>
+    <path d="M188 241 C194 252 212 252 218 241 C210 244 194 244 188 241 Z" fill="#cf5442" stroke-width="2.5"/>
+    <path d="M219 240 C222 239 224 237 225 234" fill="none" stroke-width="2.5"/>
+
+    <!-- Micro -->
+    <path d="M92 492 L128 352" fill="none" stroke="#121214" stroke-width="22"/>
+    <path d="M92 492 L128 352" fill="none" stroke="#2a2b30" stroke-width="15"/>
+    <path d="M118 392 L132 340 L156 346 L142 398 Z" fill="#e8b52a"/>
+    <text x="137" y="372" transform="rotate(14 137 372)" font-family="Arial Black, Arial, sans-serif" font-size="11" font-weight="900" fill="#121214" stroke="none" text-anchor="middle">SE</text>
+    <circle cx="146" cy="318" r="27" fill="#2a2b30"/>
+    <path d="M128 304 L164 332 M124 318 L160 344 M134 296 L168 322 M146 292 L170 310" fill="none" stroke="#55565e" stroke-width="2.5"/>
+    <circle cx="146" cy="318" r="27" fill="none"/>
+
+    <!-- Bàn tay nắm micro -->
+    <path d="M96 420 C90 404 98 394 110 394 L140 400 C150 402 152 414 144 418 L148 424 C156 428 154 440 146 442 L148 448 C154 454 150 464 142 464 L116 462 C104 460 98 446 96 420 Z" fill="#e4b08a"/>
+    <path d="M144 418 L116 414 M146 442 L118 438" fill="none" stroke-width="2.5"/>
+    <!-- Cổ tay áo -->
+    <path d="M84 500 L92 452 L124 460 L120 500 Z" fill="#1d2b45"/>
+    <path d="M92 452 L124 460" fill="none" stroke="#e8b52a" stroke-width="5"/>
+  </g>
+</svg>

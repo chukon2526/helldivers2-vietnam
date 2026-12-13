@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helldivers 2 Vietnam · Major Order &amp; cốt truyện tiếng Việt (trang fan)</title>
+  <meta name="description" content="Trang fan tiếng Việt theo dõi Mệnh Lệnh Tối Cao (Major Order), mặt trận và bản tin cốt truyện Helldivers 2 theo thời gian thực. Không chính thức.">
+  <meta name="theme-color" content="#0a0c0f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#tong-quan">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="currentColor"/><path d="M20 9l3.2 7.6 8.1.6-6.2 5.3 1.9 8L20 26.2l-7 4.3 1.9-8-6.2-5.3 8.1-.6z" fill="#0a0c0f"/></svg>
+        <span>
+          <span class="brand-name">HELLDIVERS 2 VIETNAM</span>
+          <span class="brand-sub">Trang fan · không chính thức</span>
+        </span>
+      </a>
+      <div class="status">
+        <div class="status-row"><span class="live-dot" id="live-dot"></span><span id="status-text">Đang kết nối…</span></div>
+        <div class="status-row sest" id="sest">SEST --:--:--</div>
+      </div>
+    </div>
+    <div class="ticker" aria-label="Tin nhanh"><div class="ticker-track" id="ticker"></div></div>
+    <nav class="wrap tabs" aria-label="Trang">
+      <a href="#tong-quan" data-view="tong-quan">Tổng Quan</a>
+      <a href="#mat-tran" data-view="mat-tran">Mặt Trận</a>
+      <a href="#ban-tin" data-view="ban-tin">Bản Tin</a>
+    </nav>
+  </header>
+
+  <div class="wrap" id="banner" hidden></div>
+
+  <main class="wrap">
+    <!-- ============ TỔNG QUAN ============ -->
+    <section id="tong-quan" class="view">
+      <div class="overview">
+        <div class="ov-left">
+          <div class="panel">
+            <h2 class="panel-title">Quân Số</h2>
+            <div class="count-row">
+              <div class="donut-wrap"><svg id="ov-donut" viewBox="0 0 200 200" role="img" aria-label="Phân bố người chơi theo phe"></svg></div>
+              <div>
+                <div class="big-count" id="ov-players">–</div>
+                <div class="muted small">Helldivers đang chiến đấu</div>
+              </div>
+            </div>
+            <div id="ov-factions" class="fac-rows"></div>
+          </div>
+          <div class="panel">
+            <h2 class="panel-title">Thống Kê Chiến Tranh</h2>
+            <dl id="ov-stats" class="stats"></dl>
+          </div>
+        </div>
+        <div class="ov-mid">
+          <div class="panel">
+            <h2 class="panel-title">Mặt Trận Nóng Nhất</h2>
+            <div id="ov-hot" class="front-grid compact"></div>
+            <a class="btn" href="#mat-tran">Xem tất cả mặt trận</a>
+          </div>
+        </div>
+        <div class="ov-right">
+          <div id="mo-list"><div class="skeleton"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MẶT TRẬN ============ -->
+    <section id="mat-tran" class="view" hidden>
+      <h2 class="section-title"><span>Mặt Trận</span><small>Các chiến dịch đang diễn ra</small></h2>
+      <div class="toolbar">
+        <div id="front-filter" class="chips" role="group" aria-label="Lọc phe"></div>
+        <label class="toggle"><input type="checkbox" id="hide-idle" checked> Ẩn hành tinh không có ai</label>
+      </div>
+      <p class="hint">Tốc độ giải phóng (%/giờ) được đo khi trang đang mở, cần khoảng 2–3 phút để có số đầu tiên.</p>
+      <div id="front-list" class="front-grid"><div class="skeleton"></div></div>
+    </section>
+
+    <!-- ============ BẢN TIN ============ -->
+    <section id="ban-tin" class="view" hidden>
+      <div class="news-banner">Bản Tin Từ Siêu Trái Đất</div>
+      <div id="news-featured"></div>
+      <div id="news-list" class="news-grid"></div>
+      <button id="news-more" class="btn" hidden>Xem tin cũ hơn</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>Trang do fan làm, không chính thức.</strong> Không liên kết với Arrowhead Game Studios hay Sony Interactive Entertainment. Helldivers là thương hiệu của chủ sở hữu tương ứng.</p>
+      <p>Dữ liệu trực tiếp lấy từ API cộng đồng <a href="https://github.com/helldivers-2/api" target="_blank" rel="noopener">helldivers-2/api</a>. Bản dịch tiếng Việt được cập nhật định kỳ, có thể chậm hơn trong game một chút.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

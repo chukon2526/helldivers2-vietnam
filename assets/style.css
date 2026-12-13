@@ -1,0 +1,272 @@
+:root {
+  --bg: #0a0c0f;
+  --panel: #14181d;
+  --panel-2: #1b2027;
+  --line: #2b323b;
+  --text: #e9ecef;
+  --muted: #8d97a3;
+  --accent: #ffe100;
+  --accent-dim: #7a6c00;
+  --humans: #3fb6ff;
+  --terminids: #ffb02e;
+  --automaton: #ff5b5b;
+  --illuminate: #b07cff;
+  --good: #44d67f;
+  --bad: #ff5c5c;
+  --radius: 3px;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 600px at 70% -10%, rgba(63,182,255,.08), transparent 60%),
+    linear-gradient(rgba(255,255,255,.022) 1px, transparent 1px) 0 0 / 100% 28px,
+    linear-gradient(90deg, rgba(255,255,255,.022) 1px, transparent 1px) 0 0 / 28px 100%,
+    var(--bg);
+  color: var(--text);
+  font: 15px/1.6 "Be Vietnam Pro", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); }
+.wrap { max-width: 1440px; margin: 0 auto; padding: 0 18px; }
+.muted { color: var(--muted); }
+.small { font-size: 12px; }
+.center { text-align: center; }
+.mono { font-family: "Chakra Petch", sans-serif; font-variant-numeric: tabular-nums; }
+
+/* ---------- Top bar ---------- */
+.topbar { position: sticky; top: 0; z-index: 20; background: rgba(10,12,15,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.topbar-inner { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding-top: 10px; padding-bottom: 8px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; }
+.brand-mark { width: 36px; height: 36px; color: var(--accent); flex: none; }
+.brand-name { display: block; font: 700 19px/1.1 "Chakra Petch", sans-serif; letter-spacing: .07em; color: var(--accent); }
+.brand-sub { display: block; font-size: 11px; color: var(--muted); letter-spacing: .04em; }
+.status { text-align: right; font-size: 12px; flex: none; }
+.status-row { display: flex; align-items: center; gap: 8px; justify-content: flex-end; }
+.sest { font: 600 13px "Chakra Petch", sans-serif; color: var(--muted); letter-spacing: .05em; font-variant-numeric: tabular-nums; }
+.live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
+.live-dot.ok { background: var(--good); animation: pulse 2s infinite; }
+.live-dot.err { background: var(--bad); }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(68,214,127,.6); } 70% { box-shadow: 0 0 0 8px rgba(68,214,127,0); } 100% { box-shadow: 0 0 0 0 rgba(68,214,127,0); } }
+
+.ticker { overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #07090b; height: 26px; }
+.ticker-track { display: inline-flex; gap: 48px; white-space: nowrap; padding-left: 100%; animation: ticker 70s linear infinite; font: 600 12px/26px "Chakra Petch", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #c9ced4; }
+.ticker-track span::before { content: "■"; color: var(--accent); margin-right: 10px; font-size: 9px; vertical-align: 1px; }
+.ticker:hover .ticker-track { animation-play-state: paused; }
+@keyframes ticker { to { transform: translateX(-100%); } }
+
+.tabs { display: flex; gap: 2px; }
+.tabs a { color: var(--muted); text-decoration: none; font: 700 13px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; padding: 9px 16px; border-bottom: 2px solid transparent; }
+.tabs a:hover { color: var(--text); }
+.tabs a.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+#banner { margin-top: 14px; padding: 10px 14px; border: 1px solid var(--bad); background: rgba(255,92,92,.08); color: #ffd0d0; border-radius: var(--radius); font-size: 14px; }
+main { padding-top: 22px; min-height: 60vh; }
+
+/* ---------- Panels ---------- */
+.panel { background: rgba(20,24,29,.92); border: 1px solid var(--line); padding: 16px 18px; margin-bottom: 16px; }
+.panel-title { margin: -16px -18px 14px; padding: 8px 14px; font: 700 14px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; text-align: center; color: var(--text);
+  background: repeating-linear-gradient(-45deg, #1d232a 0 8px, #181d23 8px 16px); border-bottom: 1px solid var(--line); }
+.section-title { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 0 0 14px; font: 700 24px/1.2 "Chakra Petch", sans-serif; letter-spacing: .05em; text-transform: uppercase; }
+.section-title::before { content: ""; width: 6px; align-self: stretch; background: var(--accent); }
+.section-title small { font: 500 13px "Be Vietnam Pro", sans-serif; color: var(--muted); text-transform: none; letter-spacing: 0; }
+.hint { color: var(--muted); font-size: 12px; margin: 0 0 12px; }
+
+/* ---------- Overview ---------- */
+.overview { display: grid; grid-template-columns: 270px minmax(0, 1fr) 400px; grid-template-areas: "left mid right"; gap: 14px; align-items: start; }
+.ov-left { grid-area: left; } .ov-mid { grid-area: mid; } .ov-right { grid-area: right; }
+.overview .panel { padding: 12px 14px; margin-bottom: 14px; }
+.overview .panel-title { margin: -12px -14px 12px; font-size: 13px; padding: 6px 12px; }
+.count-row { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.big-count { font: 700 30px/1 "Chakra Petch", sans-serif; color: var(--accent); font-variant-numeric: tabular-nums; }
+.donut-wrap { width: 78px; flex: none; }
+.fac-rows { display: grid; gap: 4px; }
+.fac-row { display: grid; grid-template-columns: 20px 1fr auto auto; gap: 8px; align-items: center; padding: 4px 8px; border-left: 3px solid var(--fc); background: color-mix(in srgb, var(--fc) 8%, transparent); font: 700 13px "Chakra Petch", sans-serif; font-variant-numeric: tabular-nums; }
+.fac-row .emblem, .fac-row svg { width: 20px; height: 20px; color: var(--fc); }
+.fac-row .name { font: 500 12px "Be Vietnam Pro", sans-serif; color: var(--text); }
+.fac-row .n { color: var(--fc); }
+.fac-row .p { color: var(--muted); min-width: 46px; text-align: right; font-size: 12px; }
+.stats { display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; margin: 0; font-size: 12px; }
+/* Mặt trận nóng: thẻ gọn hơn */
+.ov-mid .front-grid.compact { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.ov-mid .scene { height: 78px; }
+.ov-mid .pc-name { font-size: 16px; }
+.ov-mid .emblem { width: 28px; height: 28px; }
+.ov-mid .btn { margin-top: 12px; padding: 7px 16px; }
+/* Mệnh lệnh: gọn hơn ở cột phải */
+.ov-right .mo-head { padding: 10px 12px; }
+.ov-right .mo-title { font-size: 17px; }
+.ov-right .mo-title svg { width: 24px; height: 24px; }
+.ov-right .countdown .label { font-size: 11px; }
+.ov-right .countdown .value { font-size: 14px; }
+.ov-right .mo-body { padding: 10px 12px 14px; }
+.ov-right .briefing { font-size: 14px; line-height: 1.55; }
+.ov-right .sub-title { margin: 12px 0 6px; font-size: 12px; }
+.ov-right .task-main { padding: 8px 10px; }
+.ov-right .task-text { font-size: 14px; }
+.ov-right .reward-box { margin-top: 12px; padding: 8px; }
+.ov-right .reward-box .lbl { font-size: 12px; }
+.ov-right .reward-box .amt { font-size: 17px; padding: 4px 12px; }
+.stats dt { color: var(--accent); font-weight: 600; }
+.stats dd { margin: 0; text-align: right; font-family: "Chakra Petch", sans-serif; font-variant-numeric: tabular-nums; }
+
+/* ---------- Major Order ---------- */
+.mo { background: linear-gradient(180deg, #16263a, #121a24); border: 1px solid #2c4560; margin-bottom: 16px; }
+.mo + .mo { margin-top: 0; }
+.mo-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; background: linear-gradient(90deg, #22476b, #18324d 60%, transparent); flex-wrap: wrap; }
+.mo-title { margin: 0; display: flex; align-items: center; gap: 10px; font: 700 22px/1.1 "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.mo-title svg { width: 30px; height: 30px; color: var(--text); }
+.countdown { display: flex; align-items: center; gap: 8px; }
+.countdown .label { font: 600 13px "Chakra Petch", sans-serif; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+.countdown .value { background: var(--accent); color: #111; font: 700 16px "Chakra Petch", sans-serif; padding: 2px 10px; font-variant-numeric: tabular-nums; }
+.countdown.urgent .value { background: var(--bad); color: #fff; }
+.mo-body { padding: 14px 16px 18px; }
+.briefing { font-size: 16px; line-height: 1.65; margin: 0 0 4px; }
+.sub-title { margin: 16px 0 8px; font: 700 14px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--bad); display: flex; gap: 8px; align-items: center; }
+.tasks { display: grid; gap: 8px; }
+.task { background: rgba(0,0,0,.22); border: 1px solid #2c4560; }
+.task-label { padding: 3px 10px; font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .1em; color: var(--humans); background: rgba(63,182,255,.08); border-bottom: 1px solid #2c4560; text-transform: uppercase; }
+.task-main { padding: 10px 12px; }
+.task-head { display: flex; gap: 10px; align-items: center; }
+.task-check { width: 18px; height: 18px; flex: none; border: 2px solid var(--muted); display: grid; place-items: center; font-size: 12px; font-weight: 700; color: #0a0c0f; }
+.task.done .task-check { background: var(--good); border-color: var(--good); }
+.task-text { font-weight: 600; }
+.task-text .pl { color: var(--humans); text-decoration: underline; text-underline-offset: 3px; }
+.task-est { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; margin-top: 4px; color: var(--muted); }
+.task-est .good { color: var(--good); } .task-est .bad { color: var(--bad); }
+.reward-box { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 16px; padding: 12px; border: 1px solid #2c4560; background: repeating-linear-gradient(-45deg, rgba(255,255,255,.02) 0 8px, transparent 8px 16px); }
+.reward-box .lbl { font: 700 14px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; text-align: right; line-height: 1.25; }
+.reward-box .amt { border: 1px solid var(--line); background: #0d1116; padding: 6px 14px; text-align: center; font: 700 20px "Chakra Petch", sans-serif; color: var(--accent); }
+.empty { color: var(--muted); padding: 24px; text-align: center; }
+
+/* ---------- Bars ---------- */
+.bar { position: relative; height: 18px; background: var(--fc, var(--bad)); border: 2px solid #0a0c0f; outline: 1px solid color-mix(in srgb, var(--fc, var(--bad)) 70%, #000); overflow: hidden; }
+.bar-fill { position: absolute; inset: 0 auto 0 0; width: 0; transition: width .8s ease;
+  background: repeating-linear-gradient(90deg, #47c2ff 0 10px, #2aa5ea 10px 14px); clip-path: polygon(0 0, calc(100% - 6px) 0, 100% 50%, calc(100% - 6px) 100%, 0 100%); }
+.bar.def { background: #1a1f26; }
+.bar.def .bar-fill { background: repeating-linear-gradient(90deg, #47c2ff 0 10px, #2aa5ea 10px 14px); }
+.bar .bar-time { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--accent); box-shadow: 0 0 6px var(--accent); }
+.bar.thin { height: 10px; }
+.bar.goal .bar-fill { background: repeating-linear-gradient(90deg, #ffe100 0 10px, #d9be00 10px 14px); }
+.bar.goal { background: #1a1f26; }
+
+/* ---------- Planet cards ---------- */
+.toolbar { display: flex; gap: 12px; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip { background: var(--panel); color: var(--muted); border: 1px solid var(--line); padding: 5px 12px; font: 600 13px "Be Vietnam Pro", sans-serif; cursor: pointer; }
+.chip.active { color: #0a0c0f; background: var(--accent); border-color: var(--accent); }
+.toggle { font-size: 13px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+.toggle input { accent-color: var(--accent); }
+
+.front-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.front-grid.compact { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.pcard { background: #0e1115; border: 2px solid var(--accent); display: flex; flex-direction: column; }
+.pcard.defense { border-color: var(--accent); }
+.pc-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 4px 8px; background: #20252c; font: 700 12px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.pc-top .kind { display: flex; align-items: center; gap: 6px; }
+.pc-top .vic { color: var(--muted); font-size: 11px; display: flex; align-items: center; gap: 8px; }
+.pc-top .vic b { color: var(--text); }
+.pc-top .timer { background: var(--accent); color: #111; padding: 0 6px; font-size: 12px; }
+.pc-head { display: flex; gap: 10px; align-items: center; padding: 8px 10px; background: #000; border-bottom: 1px solid var(--line); }
+.emblem { width: 34px; height: 34px; color: var(--fc); flex: none; }
+.pc-name { font: 700 19px/1.05 "Chakra Petch", sans-serif; letter-spacing: .03em; color: var(--fc); text-transform: uppercase; }
+.pc-sector { font: 600 11px "Chakra Petch", sans-serif; letter-spacing: .1em; color: color-mix(in srgb, var(--fc) 70%, #fff); text-transform: uppercase; }
+.scene { position: relative; height: 112px; overflow: hidden; background: var(--sky); }
+.scene::before { content: ""; position: absolute; inset: auto 0 0 0; height: 62%; background: var(--ground);
+  clip-path: polygon(0 55%, 9% 38%, 18% 50%, 30% 22%, 41% 44%, 52% 30%, 63% 52%, 74% 26%, 86% 46%, 100% 34%, 100% 100%, 0 100%); opacity: .9; }
+.scene::after { content: ""; position: absolute; inset: auto 0 0 0; height: 40%; background: var(--ground2);
+  clip-path: polygon(0 40%, 14% 60%, 27% 35%, 45% 58%, 60% 38%, 78% 62%, 92% 40%, 100% 55%, 100% 100%, 0 100%); }
+.scene .fog { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, rgba(0,0,0,.35)); z-index: 1; }
+.scene .biome { position: absolute; left: 8px; top: 6px; z-index: 2; font: 600 11px "Chakra Petch", sans-serif; letter-spacing: .06em; text-transform: uppercase; background: rgba(0,0,0,.55); padding: 1px 6px; color: #dfe4e9; }
+.scene .alert { position: absolute; left: 50%; top: 8px; transform: translateX(-50%); z-index: 2; white-space: nowrap; border: 1px solid var(--bad); background: rgba(80,0,0,.6); color: #ffb3b3; font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .1em; padding: 2px 10px; text-transform: uppercase; }
+.hazards { position: absolute; left: 0; right: 0; bottom: 6px; z-index: 2; display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; padding: 0 6px; }
+.hz { display: inline-flex; align-items: center; gap: 4px; background: rgba(0,0,0,.65); border: 1px solid rgba(255,255,255,.25); border-radius: 999px; padding: 1px 8px 1px 5px; font-size: 11px; color: #eef1f4; }
+.hz i { font-style: normal; font-size: 13px; }
+.pc-bar { padding: 8px 10px 4px; background: #000; }
+.pc-line { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 10px; background: #000; font: 600 14px "Chakra Petch", sans-serif; font-variant-numeric: tabular-nums; }
+.rate.up { color: var(--good); } .rate.down { color: var(--bad); } .rate.wait { color: var(--muted); font-size: 12px; }
+.pc-foot { display: flex; flex-wrap: wrap; gap: 4px 14px; justify-content: space-between; padding: 6px 10px; background: #15191e; border-top: 1px solid var(--line); font: 600 12px "Chakra Petch", sans-serif; font-variant-numeric: tabular-nums; }
+.pc-foot span { display: inline-flex; gap: 4px; align-items: center; }
+.pc-foot .k { color: var(--muted); font-weight: 500; }
+.pc-foot .players { color: var(--accent); }
+.pc-foot .regen { color: var(--fc); }
+.mini-planet { margin-top: 8px; }
+.mini-planet .pc-line { background: none; padding: 4px 0 0; font-size: 13px; }
+
+.f-Humans { --fc: var(--humans); }
+.f-Terminids { --fc: var(--terminids); }
+.f-Automaton { --fc: var(--automaton); }
+.f-Illuminate { --fc: var(--illuminate); }
+
+/* ---------- News ---------- */
+.news-banner { margin: 0 auto 16px; max-width: 720px; text-align: center; padding: 8px; border: 2px solid #2c4560; background: #142236; color: #8ccfff; font: 700 17px "Chakra Petch", sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+.featured { max-width: 760px; margin: 0 auto 22px; background: #16191e; border: 1px solid var(--line); }
+.anchor { position: relative; height: 300px; overflow: hidden; background:
+  radial-gradient(400px 220px at 70% 30%, rgba(255,140,40,.45), transparent 70%),
+  linear-gradient(180deg, #6b1d0e, #2a0b07 70%, #120504); }
+.anchor .skyline { position: absolute; inset: auto 0 0 0; height: 45%; background: #1a0705;
+  clip-path: polygon(0 60%, 6% 60%, 6% 30%, 12% 30%, 12% 55%, 20% 55%, 20% 15%, 26% 15%, 26% 50%, 35% 50%, 35% 35%, 44% 35%, 44% 62%, 55% 62%, 55% 22%, 60% 22%, 60% 48%, 70% 48%, 70% 30%, 78% 30%, 78% 58%, 88% 58%, 88% 25%, 94% 25%, 94% 55%, 100% 55%, 100% 100%, 0 100%); }
+.anchor .screen { position: absolute; left: 6%; top: 10%; width: 44%; aspect-ratio: 16/10; background: linear-gradient(135deg, #e9e2d6, #9e968a); display: grid; place-items: center; box-shadow: 0 6px 20px rgba(0,0,0,.5); z-index: 1; }
+.anchor .screen span { font: 700 clamp(18px, 4vw, 34px) "Chakra Petch", sans-serif; letter-spacing: .08em; color: #2a3036; text-transform: uppercase; text-align: center; padding: 0 8px; }
+.anchor img.reporter { position: absolute; right: 4%; bottom: 0; height: 96%; max-width: 50%; object-fit: contain; object-position: bottom; z-index: 2; }
+.anchor .when { position: absolute; left: 0; bottom: 0; z-index: 3; background: var(--accent); color: #111; font: 700 13px "Chakra Petch", sans-serif; padding: 3px 18px 3px 14px; clip-path: polygon(0 0, 92% 0, 100% 100%, 0 100%); text-transform: uppercase; }
+.anchor .stamp { position: absolute; right: 8px; top: 8px; z-index: 3; font: 600 11px "Chakra Petch", sans-serif; color: #fff; background: rgba(0,0,0,.5); padding: 2px 6px; }
+.news-head { padding: 8px 14px; font: 700 clamp(17px, 2.6vw, 24px) "Chakra Petch", sans-serif; letter-spacing: .06em; text-transform: uppercase; text-align: center; color: #fff; background: var(--nc, #2b5b8a); }
+.n-advisory { --nc: #7b2fa3; } .n-new { --nc: #1f5a92; } .n-won { --nc: #1d7a2e; } .n-failed { --nc: #9a2323; } .n-info { --nc: #5a5a20; }
+.news-body { padding: 14px 18px 12px; }
+.news-meta { display: flex; justify-content: space-between; gap: 10px; font: 600 11px "Chakra Petch", sans-serif; color: var(--muted); padding: 6px 18px 10px; letter-spacing: .05em; }
+.news-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 760px; margin: 0 auto; align-items: start; }
+.ncard { background: #16191e; border: 1px solid var(--line); }
+.ncard .thumb { position: relative; height: 90px; background: linear-gradient(135deg, color-mix(in srgb, var(--nc) 70%, #000), #0b0d10); overflow: hidden; }
+.ncard .thumb .big { position: absolute; inset: 0; display: grid; place-items: center; font: 700 26px "Chakra Petch", sans-serif; letter-spacing: .1em; color: rgba(255,255,255,.18); text-transform: uppercase; text-align: center; }
+.ncard .thumb .when { position: absolute; left: 0; bottom: 0; background: var(--accent); color: #111; font: 700 12px "Chakra Petch", sans-serif; padding: 2px 14px 2px 10px; clip-path: polygon(0 0, 90% 0, 100% 100%, 0 100%); text-transform: uppercase; }
+.ncard .news-head { font-size: 16px; padding: 6px 10px; }
+.ncard .news-body { padding: 10px 12px; font-size: 14px; }
+.ncard .news-meta { padding: 4px 12px 8px; }
+.msg p { margin: 0 0 10px; }
+.msg p:last-child { margin-bottom: 0; }
+.msg .h1 { color: var(--accent); font-weight: 600; }
+.msg .h2 { color: var(--humans); font-weight: 600; }
+.msg .h3 { color: var(--accent); font-weight: 700; }
+
+.lang-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+.badge { font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; background: rgba(255,225,0,.12); color: var(--accent); }
+.badge.pending { background: rgba(141,151,163,.15); color: var(--muted); }
+.linkbtn { background: none; border: 0; color: var(--muted); font: inherit; font-size: 12px; text-decoration: underline; cursor: pointer; padding: 0; }
+.linkbtn:hover { color: var(--text); }
+
+.btn { display: block; width: fit-content; margin: 16px auto 0; cursor: pointer; text-decoration: none; background: transparent; color: var(--accent); border: 1px solid var(--accent); font: 700 13px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; padding: 9px 20px; }
+.btn:hover { background: var(--accent); color: #0a0c0f; }
+
+.skeleton { height: 140px; background: linear-gradient(90deg, var(--panel) 0%, var(--panel-2) 50%, var(--panel) 100%) 0 0 / 200% 100%; animation: shimmer 1.4s infinite linear; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+.footer { margin-top: 40px; padding: 26px 0 36px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+.footer p { margin: 0 0 8px; max-width: 90ch; }
+
+@media (max-width: 1180px) {
+  .overview { grid-template-columns: 260px minmax(0, 1fr); grid-template-areas: "left right" "mid mid"; }
+}
+@media (max-width: 760px) {
+  .overview { grid-template-columns: minmax(0, 1fr); grid-template-areas: "right" "mid" "left"; }
+}
+@media (max-width: 640px) {
+  .wrap { padding: 0 12px; }
+  .topbar-inner { gap: 8px; }
+  .brand-name { font-size: 15px; white-space: nowrap; }
+  .brand-sub { display: none; }
+  .brand-mark { width: 30px; height: 30px; }
+  .status { font-size: 11px; }
+  .tabs a { padding: 8px 10px; font-size: 12px; flex: 1; text-align: center; }
+  .news-grid { grid-template-columns: 1fr; }
+  .anchor { height: 220px; }
+  .front-grid { grid-template-columns: 1fr; }
+  .mo-title { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  .ticker-track { padding-left: 12px; }
+}
