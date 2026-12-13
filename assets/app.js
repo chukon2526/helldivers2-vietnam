@@ -539,7 +539,7 @@
     }
   }
   // Nút Strohmann News: logo + tin mới nhất, bấm để sang trang Bản Tin
-  const SN_LOGO = '<svg class="sn-logo" viewBox="0 0 44 40" aria-hidden="true"><path d="M2 3h21a17 17 0 0 1 17 17v17H2z" fill="#93286f"/><circle cx="20" cy="21" r="12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-dasharray="17 3"/><circle cx="20" cy="21" r="9" fill="#f45ccb"/><circle cx="20" cy="21" r="3.4" fill="#fff"/></svg>';
+  const SN_LOGO = '<svg class="sn-logo" viewBox="0 0 240 240" aria-hidden="true"><path d="M0 0H150A90 90 0 0 1 240 90V240H90A90 90 0 0 1 0 150Z" fill="#8f2470"/><circle cx="120" cy="122" r="96" fill="none" stroke="#fff" stroke-width="13" stroke-dasharray="271.5 30" transform="rotate(-36 120 122)"/><circle cx="120" cy="122" r="78" fill="#ee5fc5"/><circle cx="120" cy="122" r="27" fill="#fff"/></svg>';
   function renderSnBanner() {
     const a = $("#sn-banner");
     if (!a) return;

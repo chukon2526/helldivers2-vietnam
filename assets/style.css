@@ -502,3 +502,13 @@ body.fit .ov-mid .btn { flex: none; margin-top: 10px; align-self: center; }
 .pc-top .kind { flex: none; }
 .pc-top .vic { min-width: 0; overflow: hidden; }
 .scene .alert { left: auto; right: 8px; top: 6px; transform: none; padding: 1px 8px; font-size: 10.5px; letter-spacing: .08em; }
+
+/* Khoảng cách giữa thanh tab và nội dung ở mọi trang */
+main.wrap { padding-top: 22px; padding-bottom: 32px; }
+body.fit main.wrap { padding-top: 12px; padding-bottom: 12px; }
+
+/* Logo Strohmann News theo mẫu */
+.sn-logo { width: 64px; height: 64px; }
+.sn-word { gap: 2px; }
+.sn-small { font: 500 13px "Montserrat", sans-serif; letter-spacing: .14em; background: linear-gradient(90deg, #c9a24a, #f3dc8b 50%, #c49a3f); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sn-big { font: 800 44px/0.9 "Montserrat", sans-serif; letter-spacing: .01em; color: #fff; }
