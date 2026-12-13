@@ -167,7 +167,24 @@
     if (/MAJOR ORDER (FAILED|LOST)|FAILED|DEFEAT/.test(t.slice(0, 80))) return ["n-failed", "Thất bại"];
     if (/MAJOR ORDER (WON|COMPLETE)|VICTORY|WON/.test(t.slice(0, 80))) return ["n-won", "Chiến thắng"];
     if (/NEW MAJOR ORDER|MAJOR ORDER/.test(t.slice(0, 80))) return ["n-new", "Lệnh mới"];
+    if (/SYSTEM|OUTAGE|MAINTENANCE|SERVICE|DSS|ERROR/.test(t.slice(0, 80))) return ["n-system", "Hệ thống"];
     return ["n-info", "Bản tin"];
+  }
+  // Ảnh minh họa cho bản tin (assets/news/*.jpg), chọn theo loại tin và nội dung.
+  function newsImage(d, cls) {
+    const t = stripTags(d.message || "").toLowerCase();
+    const ministry = /science|scientist|research|experiment|prototype/.test(t) ? "khoa-hoc"
+      : /truth|propaganda|morale|wellness|mental|dissident/.test(t) ? "chan-ly" : "quoc-phong";
+    const file = {
+      "n-new": "lenh-moi",
+      "n-won": "chien-thang-" + ministry,
+      "n-failed": "that-bai-" + ministry,
+      "n-system": "he-thong",
+    }[cls] || "khuyen-cao-" + ((Number(d.id) || 0) % 2 + 1);
+    const img = document.createElement("img");
+    img.src = "assets/news/" + file + ".jpg";
+    img.alt = ""; img.loading = "lazy"; img.decoding = "async";
+    return img;
   }
 
   // ---------- Time ----------
@@ -634,13 +651,10 @@
     const top = list[0];
     const n = newsParts(top);
     const f = el("article", "featured " + n.cls);
-    const anchor = el("div", "anchor");
-    const screen = el("div", "screen"); screen.append(el("span", null, n.label));
-    const img = document.createElement("img");
-    img.className = "reporter"; img.alt = "Phóng viên Bản Tin Siêu Trái Đất";
-    img.src = "assets/reporter.svg";
-    anchor.append(el("div", "skyline"), screen, img, el("span", "when", ago(top.published)), el("span", "stamp", sestDate(top.published)));
-    f.append(anchor, el("div", "news-head", n.title));
+    const art = el("div", "news-art");
+    const big = newsImage(top, n.cls); big.loading = "eager";
+    art.append(big, el("span", "when", ago(top.published)), el("span", "stamp", sestDate(top.published)));
+    f.append(art, el("div", "news-head", n.title));
     const body = el("div", "news-body"); body.append(renderParas(n.paras), langRow(n.key, n.tx.hasVi, n.tx.showEn));
     f.append(body, el("div", "news-meta", "#" + top.id));
     feat.append(f);
@@ -649,7 +663,7 @@
     for (const d of list.slice(1, state.shownNews + 1)) {
       const x = newsParts(d);
       const c = el("article", "ncard " + x.cls);
-      const th = el("div", "thumb"); th.append(el("span", "big", x.label), el("span", "when", ago(d.published)));
+      const th = el("div", "thumb"); th.append(newsImage(d, x.cls), el("span", "when", ago(d.published)));
       const b = el("div", "news-body"); b.append(renderParas(x.paras), langRow(x.key, x.tx.hasVi, x.tx.showEn));
       const meta = el("div", "news-meta"); meta.append(el("span", null, "#" + d.id), el("span", null, sestDate(d.published)));
       c.append(th, el("div", "news-head", x.title), b, meta);
