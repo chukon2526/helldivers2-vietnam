@@ -19,21 +19,21 @@
   const REWARD_VI = { 1: "Huân Chương" };
 
   const HAZARDS = {
-    "meteor storms": ["☄️", "Mưa thiên thạch"],
-    "ion storms": ["⚡", "Bão ion"],
-    "electromagnetic storms": ["⚡", "Bão điện từ"],
-    "fire tornadoes": ["🌪️", "Lốc xoáy lửa"],
-    "blizzards": ["❄️", "Bão tuyết"],
-    "sandstorms": ["🌬️", "Bão cát"],
-    "sand storms": ["🌬️", "Bão cát"],
-    "acid storms": ["🧪", "Mưa axit"],
-    "volcanic activity": ["🌋", "Núi lửa hoạt động"],
-    "intense heat": ["🔥", "Nóng gay gắt"],
-    "extreme cold": ["🧊", "Lạnh cực độ"],
-    "rainstorms": ["🌧️", "Mưa bão"],
-    "tremors": ["〰️", "Địa chấn"],
-    "thick fog": ["🌫️", "Sương mù dày"],
-    "spore clouds": ["🍄", "Mây bào tử"],
+    "meteor storms": ["meteor-storms", "Mưa thiên thạch"],
+    "ion storms": ["ion-storms", "Bão ion"],
+    "electromagnetic storms": ["ion-storms", "Bão điện từ"],
+    "fire tornadoes": ["fire-tornadoes", "Lốc xoáy lửa"],
+    "blizzards": ["blizzards", "Bão tuyết"],
+    "sandstorms": ["sandstorms", "Bão cát"],
+    "sand storms": ["sandstorms", "Bão cát"],
+    "acid storms": ["acid-storms", "Mưa axit"],
+    "volcanic activity": ["volcanic-activity", "Núi lửa hoạt động"],
+    "intense heat": ["intense-heat", "Nóng gay gắt"],
+    "extreme cold": ["extreme-cold", "Lạnh cực độ"],
+    "rainstorms": ["rainstorms", "Mưa bão"],
+    "tremors": ["tremors", "Địa chấn"],
+    "thick fog": ["thick-fog", "Sương mù dày"],
+    "spore clouds": ["thick-fog", "Mây bào tử"],
   };
 
   const BIOMES = [
@@ -54,13 +54,6 @@
     "rocky-canyons", "scorched-moor", "supercolony", "tundra", "volcanic-jungle",
     "deciduous-forest", "autumn-forest", "desert-oasis", "void-forest"]);
 
-  const EMBLEM = {
-    Humans: '<svg class="emblem" viewBox="0 0 40 40"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M20 9l3.2 7.6 8.1.6-6.2 5.3 1.9 8L20 26.2l-7 4.3 1.9-8-6.2-5.3 8.1-.6z" fill="currentColor"/></svg>',
-    Terminids: '<svg class="emblem" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><ellipse cx="20" cy="22" rx="7" ry="10" fill="currentColor"/><circle cx="20" cy="9" r="4" fill="currentColor"/><path d="M13 16 4 10M13 22H3M13 28l-8 7M27 16l9-6M27 22h10M27 28l8 7M17 6l-4-4M23 6l4-4"/></svg>',
-    Automaton: '<svg class="emblem" viewBox="0 0 40 40"><path d="M8 6h24l5 10-5 18H8L3 16z" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="10" y="15" width="20" height="5" fill="currentColor"/><path d="M14 26h12M16 30h8" stroke="currentColor" stroke-width="2.5"/></svg>',
-    Illuminate: '<svg class="emblem" viewBox="0 0 40 40"><path d="M20 3 37 35H3z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><ellipse cx="20" cy="24" rx="8" ry="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="20" cy="24" r="2.6" fill="currentColor"/></svg>',
-  };
-  const MO_ICON = '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 16c0-5 3.6-8 8-8s8 3 8 8c0 3-1.4 5-3 6v4h-10v-4c-1.6-1-3-3-3-6z" fill="currentColor"/><circle cx="16.5" cy="17" r="2" fill="#16263a"/><circle cx="23.5" cy="17" r="2" fill="#16263a"/><path d="M15 29h10v3H15z" fill="currentColor"/></svg>';
 
   const state = {
     assignments: null, dispatches: null, campaigns: null, war: null,
@@ -81,6 +74,14 @@
   const big = (n) => n >= 1e12 ? nf1.format(n / 1e12) + " nghìn tỷ" : n >= 1e9 ? nf1.format(n / 1e9) + " tỷ" : n >= 1e6 ? nf1.format(n / 1e6) + " triệu" : fmt(n);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  // Icon game (assets/icons/<name>.svg), tô màu bằng currentColor qua CSS mask.
+  function ico(name, cls) {
+    const s = el("span", "ico" + (cls ? " " + cls : ""));
+    // Đường dẫn tính theo assets/style.css (nơi dùng biến --ico), nên là "icons/…".
+    s.style.setProperty("--ico", `url("icons/${name}.svg")`);
+    s.setAttribute("aria-hidden", "true");
+    return s;
+  }
   function loadJSON(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }
   function saveJSON(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* đầy bộ nhớ: bỏ qua */ } }
 
@@ -281,8 +282,9 @@
       const m = HAZARDS[h.name.toLowerCase()];
       const chip = el("span", "hz");
       chip.title = h.description || "";
-      const i = el("i", null, m ? m[0] : "⚠️");
-      chip.append(i, document.createTextNode(m ? m[1] : h.name));
+      let icon = el("i", null, "⚠");
+      if (m) { icon = document.createElement("img"); icon.className = "hz-ico"; icon.src = "assets/icons/hz-" + m[0] + ".svg"; icon.alt = ""; }
+      chip.append(icon, document.createTextNode(m ? m[1] : h.name));
       wrap.append(chip);
     }
     return wrap;
@@ -296,7 +298,10 @@
 
     // Dải trên: loại chiến dịch + dự báo
     const top = el("div", "pc-top");
-    const kind = el("span", "kind", info.kind === "defense" ? "🛡 Phòng thủ" : info.kind === "liberation" ? "⌖ Giải phóng" : "✓ An toàn");
+    const kind = el("span", "kind");
+    if (info.kind === "defense") kind.append(ico("defense"), "Phòng thủ");
+    else if (info.kind === "liberation") kind.append(ico("liberation"), "Giải phóng");
+    else kind.append(ico("faction-humans"), "An toàn");
     const vic = el("span", "vic");
     if (info.kind !== "safe") {
       const late = info.kind === "defense" && o.eta != null && o.eta > (new Date(info.end) - Date.now()) / 3600000;
@@ -311,10 +316,10 @@
 
     // Tên + biểu tượng phe
     const head = el("div", "pc-head");
-    const emb = document.createElement("span"); emb.innerHTML = EMBLEM[faction] || ""; // SVG nội bộ, không chứa dữ liệu ngoài
+    const emb = ico("faction-" + faction.toLowerCase(), "emblem");
     const names = el("div");
     names.append(el("div", "pc-name", p.name), el("div", "pc-sector", "Khu vực " + (p.sector || "?")));
-    head.append(emb.firstChild || el("span"), names);
+    head.append(emb, names);
 
     // Cảnh môi trường
     const b = biomeStyle(p);
@@ -337,7 +342,7 @@
     // Chân thẻ
     const foot = el("div", "pc-foot");
     const total = totalPlayers();
-    const pl = el("span", "players"); pl.append("👥 " + fmt(info.players));
+    const pl = el("span", "players"); pl.append(ico("helldiver"), fmt(info.players));
     if (total) pl.append(el("span", "k", "(" + nf2.format(info.players / total * 100) + "%)"));
     foot.append(pl);
     if (info.kind === "liberation") {
@@ -423,7 +428,7 @@
       const head = el("div", "mo-head");
       const h = el("h2", "mo-title");
       const t = (a.title || "MAJOR ORDER").trim().toUpperCase();
-      h.innerHTML = MO_ICON;
+      h.append(ico("faction-humans", "mo-ico"));
       h.append(el("span", null, MO_TITLE_VI[t] || textFor("mo:" + a.id + ":title", a.title).text));
       const cd = el("div", "countdown");
       const v = el("span", "value"); v.dataset.until = a.expiration;
@@ -483,7 +488,7 @@
 
       for (const r of a.rewards || (a.reward ? [a.reward] : [])) {
         const rb = el("div", "reward-box");
-        rb.append(el("div", "lbl", "Phần thưởng · " + (REWARD_VI[r.type] || "Vật phẩm")), el("div", "amt", "★ " + fmt(r.amount)));
+        rb.append(el("div", "lbl", "Phần thưởng · " + (REWARD_VI[r.type] || "Vật phẩm")), (() => { const a = el("div", "amt"); a.append(ico("medal"), fmt(r.amount)); return a; })());
         body.append(rb);
       }
       card.append(head, body);
@@ -511,7 +516,7 @@
     const slices = [];
     for (const f of FACTIONS) {
       const r = el("div", "fac-row f-" + f);
-      const ic = document.createElement("span"); ic.innerHTML = EMBLEM[f];
+      const ic = { firstChild: ico("faction-" + f.toLowerCase(), "emblem") };
       r.append(ic.firstChild, el("span", "name", FACTION_VI[f]), el("span", "n", fmt(by[f])), el("span", "p", total ? nf1.format(by[f] / total * 100) + "%" : "–"));
       rows.append(r);
       slices.push([by[f], `var(--${f.toLowerCase()})`]);

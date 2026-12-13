@@ -37,6 +37,18 @@ a { color: var(--accent); }
 .center { text-align: center; }
 .mono { font-family: "Chakra Petch", sans-serif; font-variant-numeric: tabular-nums; }
 
+/* ---------- Icon game ---------- */
+.ico { display: inline-block; width: 1.1em; height: 1.1em; flex: none; vertical-align: -.18em; background: currentColor;
+  -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat; }
+.ico.emblem { background: var(--fc); }
+.mo-title .ico { width: 30px; height: 30px; color: var(--accent); }
+.ov-right .mo-title .ico { width: 24px; height: 24px; }
+.pc-top .kind .ico { width: 14px; height: 14px; }
+.pc-foot .players .ico { width: 14px; height: 14px; margin-right: 2px; }
+.hz .hz-ico { width: 16px; height: 16px; display: block; }
+.reward-box .amt { display: inline-flex; align-items: center; gap: 8px; }
+.reward-box .amt .ico { width: 20px; height: 20px; }
+
 /* ---------- Màn hình chờ ---------- */
 #boot { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; --boot: 6%;
   background:
