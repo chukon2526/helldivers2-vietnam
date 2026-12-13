@@ -1,0 +1,8 @@
+// Cấu hình cho Cloudflare Workers: chỉ phục vụ web tĩnh trong thư mục này.
+{
+  "name": "helldivers2-vietnam",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  }
+}
