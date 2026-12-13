@@ -113,8 +113,8 @@
     } catch { /* giữ bản cũ */ }
     if (!state.tr.entries) state.tr.entries = {};
     try {
-      const res = await fetch("data/campaign.json?t=" + Date.now(), { cache: "no-store" });
-      if (res.ok) state.campaign = await res.json();
+      const res = await fetch("data/episodes.json?t=" + Date.now(), { cache: "no-store" });
+      if (res.ok) state.episodes = (await res.json()).episodes || [];
     } catch { /* không có thì bỏ qua khung chiến dịch */ }
   }
   const norm = (s) => String(s || "").replace(/\s+/g, " ").trim();
@@ -539,44 +539,51 @@
     }
   }
 
-  // ---------- Chiến dịch đang diễn ra (mạch truyện nhiều giai đoạn) ----------
-  // Mỗi "Mệnh Lệnh Tối Cao mới" là một giai đoạn; bản tin Hoàn thành/Thất bại sau đó là kết quả.
-  // Tên chiến dịch, tóm tắt, tên giai đoạn: data/campaign.json (tự viết, sửa tay khi mạch truyện đổi).
+  // ---------- Chiến dịch (Episode) lấy từ API chính thức của game ----------
+  // data/episodes.json do scripts/episodes.mjs cập nhật (GitHub Actions); chữ dịch nằm trong translations.json.
+  const EP_STATUS = { 0: ["now", "Đang diễn ra"], 1: ["now", "Đang diễn ra"], 2: ["won", "Thành công"], 3: ["lost", "Thất bại"] };
+  const EP_IMAGE = { 2: "assets/biomes/hive-world.jpg", 3: "assets/biomes/scorched-moor.jpg", 4: "assets/biomes/ethereal-jungle.jpg" };
+  function epText(key, en) { return en ? textFor(key, en) : { text: "", hasVi: false, showEn: true }; }
   function renderCampaign() {
     const box = $("#campaign");
     if (!box) return;
     box.replaceChildren();
-    const cfg = state.campaign;
-    if (!cfg || !state.dispatches) return;
-    const from = Number(cfg.fromDispatch) || 0;
-    const list = [...state.dispatches].filter((d) => d.id >= from).sort((a, b) => a.id - b.id);
-    const phases = [];
-    for (const d of list) {
-      const k = newsKind(d.message)[0];
-      if (k === "n-new") phases.push({ start: d, result: null });
-      else if ((k === "n-won" || k === "n-failed") && phases.length && !phases[phases.length - 1].result) phases[phases.length - 1].result = { d, won: k === "n-won" };
-    }
-    if (!phases.length) return;
+    const list = state.episodes || [];
+    if (!list.length) return;
+    const ep = list.find((e) => e.status === 0 || e.status === 1) || list[list.length - 1];
+    const active = ep.status === 0 || ep.status === 1;
+    const name = epText("ep:" + ep.id + ":title", ep.title);
 
     const card = el("article", "campaign");
     const hero = el("div", "cp-hero");
-    if (cfg.image) hero.style.backgroundImage = `url("${cfg.image}")`;
-    hero.append(el("div", "cp-kicker", "Chiến dịch đang diễn ra"), el("h3", "cp-name", cfg.name || "Chiến dịch"));
+    hero.style.backgroundImage = `url("${EP_IMAGE[ep.race] || "assets/biomes/plains.jpg"}")`;
+    hero.append(el("div", "cp-kicker", active ? "Chiến dịch đang diễn ra" : "Chiến dịch gần nhất"),
+      el("h3", "cp-name", name.text));
+    if (name.hasVi && !name.showEn) hero.append(el("div", "cp-en", ep.title));
     card.append(hero);
-    if (cfg.summary) card.append(el("p", "cp-summary", cfg.summary));
 
-    phases.forEach((p, i) => {
-      const cur = !p.result && i === phases.length - 1;
-      const ph = el("div", "cp-phase" + (cur ? " current" : ""));
-      const top = el("div", "cp-phase-top");
-      top.append(el("span", "cp-phase-no", (cfg.name || "Chiến dịch") + " · Giai đoạn " + (i + 1)),
-        el("span", "cp-status " + (cur ? "now" : p.result ? (p.result.won ? "won" : "lost") : "lost"),
-          cur ? "Đang diễn ra" : p.result ? (p.result.won ? "Thành công" : "Thất bại") : "Đã kết thúc"));
-      ph.append(top, el("div", "cp-phase-name", (cfg.phases && cfg.phases[p.start.id]) || "Giai đoạn " + (i + 1)));
-      if (cur) {
-        const n = newsParts(p.start);
+    const desc = epText("ep:" + ep.id + ":desc", ep.description);
+    if (desc.text) card.append(el("p", "cp-summary", stripTags(desc.text)));
+
+    ep.phases.forEach((p, i) => {
+      const [cls, label] = EP_STATUS[p.status] || ["lost", "Đã kết thúc"];
+      const cur = cls === "now";
+      const title = epText("ph:" + p.id + ":title", p.title);
+      const ph = el(cur ? "div" : "details", "cp-phase" + (cur ? " current" : ""));
+      const top = el(cur ? "div" : "summary", "cp-phase-head");
+      const meta = el("div", "cp-phase-top");
+      meta.append(el("span", "cp-phase-no", name.text + " · Giai đoạn " + (i + 1)), el("span", "cp-status " + cls, label));
+      top.append(meta, el("div", "cp-phase-name", title.text));
+      ph.append(top);
+
+      // Giai đoạn đang chạy: hiện tóm tắt nhiệm vụ. Giai đoạn đã xong: bấm để xem diễn biến và kết quả.
+      const parts = cur ? [["intro", "Tóm tắt nhiệm vụ"]] : [["intro", "Tóm tắt nhiệm vụ"], ["outro", "Kết quả"]];
+      for (const [field, lbl] of parts) {
+        if (!p[field]) continue;
+        const key = "ph:" + p.id + ":" + field;
+        const tx = textFor(key, p[field]);
         const brief = el("div", "cp-brief");
-        brief.append(el("div", "cp-brief-label", "Tóm tắt nhiệm vụ"), renderParas(n.paras), langRow(n.key, n.tx.hasVi, n.tx.showEn));
+        brief.append(el("div", "cp-brief-label", lbl), renderParas(splitMessage(tx.text).paras), langRow(key, tx.hasVi, tx.showEn));
         ph.append(brief);
       }
       card.append(ph);

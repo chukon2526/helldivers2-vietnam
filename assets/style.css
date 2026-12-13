@@ -397,3 +397,12 @@ body.fit .ov-left .panel:last-child, body.fit .ov-right > :last-child > :last-ch
   .mo-title { font-size: 17px; }
   .cp-name { font-size: 20px; }
 }
+
+/* Chiến dịch: tên gốc tiếng Anh, giai đoạn bấm mở */
+.cp-en { position: relative; font: 600 11px "Chakra Petch", sans-serif; letter-spacing: .12em; color: #d6b3b3; opacity: .85; }
+details.cp-phase > summary { list-style: none; cursor: pointer; }
+details.cp-phase > summary::-webkit-details-marker { display: none; }
+details.cp-phase > summary .cp-phase-name::after { content: " ▸"; font-size: 12px; color: #8d97a3; }
+details.cp-phase[open] > summary .cp-phase-name::after { content: " ▾"; }
+details.cp-phase[open] { background: #151c26; }
+.cp-brief .msg p { margin: 0 0 8px; line-height: 1.55; }

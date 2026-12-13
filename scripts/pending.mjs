@@ -35,6 +35,20 @@ dispatches
   .slice(0, limit)
   .forEach((d) => want.push({ key: `dispatch:${d.id}`, en: d.message, published: d.published }));
 
+// Chiến dịch (Episode) đã lấy sẵn bởi scripts/episodes.mjs
+try {
+  const ep = JSON.parse(await readFile(join(root, "data/episodes.json"), "utf8"));
+  for (const e of ep.episodes || []) {
+    if (e.title) want.push({ key: `ep:${e.id}:title`, en: e.title });
+    if (e.description) want.push({ key: `ep:${e.id}:desc`, en: e.description });
+    for (const p of e.phases || []) {
+      if (p.title) want.push({ key: `ph:${p.id}:title`, en: p.title });
+      if (p.intro) want.push({ key: `ph:${p.id}:intro`, en: p.intro });
+      if (p.outro) want.push({ key: `ph:${p.id}:outro`, en: p.outro });
+    }
+  }
+} catch { /* chưa có data/episodes.json */ }
+
 const pending = want.filter((w) => {
   const t = tr.entries[w.key];
   return !t || !t.vi || norm(t.en) !== norm(w.en);

@@ -25,6 +25,10 @@ jobs:
         with:
           node-version: 22
 
+      - name: Lấy dữ liệu chiến dịch (Episode) từ game
+        continue-on-error: true
+        run: node scripts/episodes.mjs
+
       - name: Tìm đoạn chưa dịch
         id: pending
         run: node scripts/pending.mjs 20
@@ -37,16 +41,15 @@ jobs:
         run: node scripts/translate-gemini.mjs
 
       - name: Gộp bản dịch và đẩy lên
-        if: steps.pending.outputs.count != '0'
         run: |
-          node scripts/merge.mjs
-          if git diff --quiet -- data/translations.json; then
-            echo "Không có bản dịch mới để lưu."
+          if [ "${{ steps.pending.outputs.count }}" != "0" ]; then node scripts/merge.mjs; fi
+          if git diff --quiet -- data/translations.json data/episodes.json; then
+            echo "Không có gì mới để lưu."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/translations.json
-          git commit -m "Dịch tự động: ${{ steps.pending.outputs.count }} đoạn mới"
+          git add data/translations.json data/episodes.json
+          git commit -m "Cập nhật tự động: chiến dịch / ${{ steps.pending.outputs.count }} đoạn dịch"
           git pull --rebase
           git push
