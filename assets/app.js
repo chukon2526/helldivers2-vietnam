@@ -918,7 +918,8 @@
   $("#hide-idle").onchange = (e) => { state.hideIdle = e.target.checked; renderFronts(); };
 
   boot.step("link");
-  if (restoreCache()) { renderAll(); boot.done(true); }
+  // Có dữ liệu lần trước: nạp bản dịch (file nhỏ, nhanh) rồi mới hiện, để không chớp tiếng Anh.
+  if (restoreCache()) loadTranslations().then(() => { boot.step("tr"); renderAll(); boot.done(true); });
   setInterval(tick, 1000);
   refresh(true);
   setInterval(() => { round++; refresh(round % SLOW_EVERY === 0); }, FAST_MS);
