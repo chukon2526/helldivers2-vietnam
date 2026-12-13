@@ -1,6 +1,6 @@
-# Hướng dẫn dịch: Chiến Báo Thiên Hà
+# Hướng dẫn dịch: Helldivers 2 Vietnam
 
-File này dành cho người (hoặc Claude) cập nhật bản dịch định kỳ.
+File này là hướng dẫn cho người hoặc AI cập nhật bản dịch. Bản dịch tự động chạy bằng GitHub Actions (`.github/workflows/translate.yml`) gọi Gemini qua `scripts/translate-gemini.mjs`, dùng đúng file này làm chỉ dẫn.
 
 ## Quy trình mỗi lượt
 
@@ -21,6 +21,24 @@ File này dành cho người (hoặc Claude) cập nhật bản dịch định k
 ## Giọng văn
 
 Đây là tuyên truyền châm biếm của một chính quyền quân phiệt "yêu tự do" quá đà. Dịch **trang trọng, hùng hồn, hơi lố**, giữ nguyên những câu mỉa mai ngầm (ví dụ "tinh thần vẫn xuất sắc vì không ai báo cáo được than phiền"). Không giải thích, không thêm bình luận, không làm nhẹ ý châm biếm.
+
+## Viết như người Việt viết (quan trọng)
+
+Mục tiêu là đọc lên nghe như một bản tin tiếng Việt viết sẵn, **không lộ dấu vết dịch từng chữ**. Được phép đổi trật tự câu, gộp hoặc tách câu, miễn giữ đủ ý và giữ giọng châm biếm.
+
+- Bỏ chữ thừa kiểu dịch máy: "việc + động từ" ở đầu câu, "của chúng ta", "của mình", "một cách + tính từ", "được thực hiện", "tiến hành".
+- Dùng từ quân sự tự nhiên: enemy forces → **quân địch** (không viết "lực lượng kẻ thù"); attack → **tấn công / đánh**; immediately → **lập tức**.
+- Câu ngắn, dứt khoát như lệnh quân sự. Tránh chuỗi "các… các… của…".
+- "should" trong mệnh lệnh → **cần / phải**, không phải "nên".
+- Không dịch lặp cụm dài: lần hai trở đi rút gọn (hành tinh xuất phát → "hành tinh đó").
+
+Ví dụ:
+
+| Dịch thô (tránh) | Viết tự nhiên (nên) |
+|---|---|
+| Lực lượng kẻ thù phát động các đợt tấn công vào các hành tinh của chúng ta từ một hành tinh xuất phát điểm. | Quân địch luôn tấn công các hành tinh của ta từ một hành tinh xuất phát. |
+| Việc giải phóng VERNEN WELLS sẽ chấm dứt các đợt tấn công hiện tại của Automaton nhắm vào cả AESIR PASS lẫn TARSH. | Giải phóng VERNEN WELLS sẽ chặn đứng cả hai đợt tấn công của Automaton vào AESIR PASS và TARSH. |
+| Mọi Helldiver nên đưa khuyến cáo sau vào quá trình ra quyết định chiến lược của mình. | Mọi Helldiver cần ghi nhớ khuyến cáo sau khi đưa ra quyết định chiến lược. |
 
 ## Bảng thuật ngữ
 
