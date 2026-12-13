@@ -83,11 +83,16 @@
 
   // ---------- Network ----------
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  let lastCall = 0;
+  // API giới hạn 5 lượt / 10 giây: cho gọi dồn tối đa 5 lượt, lượt thứ 6 mới phải chờ.
+  const calls = [];
   async function api(path, tries = 2) {
-    const wait = lastCall + 2100 - Date.now(); // API giới hạn ~5 lượt / 10 giây
-    if (wait > 0) await sleep(wait);
-    lastCall = Date.now();
+    for (;;) {
+      const now = Date.now();
+      while (calls.length && now - calls[0] > 10500) calls.shift();
+      if (calls.length < 5) break;
+      await sleep(10500 - (now - calls[0]) + 50);
+    }
+    calls.push(Date.now());
     const res = await fetch(API + path, { headers: API_HEADERS });
     if ((res.status === 429 || res.status >= 500) && tries > 0) {
       await sleep((Number(res.headers.get("Retry-After")) || 8) * 1000);
@@ -698,38 +703,86 @@
   }
   function restoreCache() {
     const c = loadJSON(CACHE_KEY);
-    if (!c) return;
+    if (!c || !c.assignments) return false;
     state.assignments = c.assignments; state.dispatches = c.dispatches; state.war = c.war;
     state.planets = new Map((c.planets || []).map((p) => [p.index, p]));
     state.campaigns = (c.campaigns || []).map((x) => ({ planet: state.planets.get(x.planet.index) || x.planet })).filter((x) => x.planet.name);
     state.stale = true;
+    return true;
   }
+
+  // ---------- Màn hình chờ ----------
+  const boot = (() => {
+    const box = document.getElementById("boot");
+    const t0 = Date.now();
+    let finished = false;
+    setTimeout(() => api_boot_done(), 12000); // mạng quá chậm thì vẫn mở trang
+    function api_boot_done() { self.done(); }
+    const self = {
+      step(id) {
+        const li = box && box.querySelector(`[data-step="${id}"]`);
+        if (li && !li.classList.contains("ok")) {
+          li.classList.add("ok");
+          const n = box.querySelectorAll("[data-step].ok").length, all = box.querySelectorAll("[data-step]").length;
+          box.style.setProperty("--boot", (n / all * 100).toFixed(0) + "%");
+        }
+      },
+      done(quick) {
+        if (finished || !box) return;
+        finished = true;
+        box.querySelectorAll("[data-step]").forEach((li) => li.classList.add("ok"));
+        box.style.setProperty("--boot", "100%");
+        const wait = quick ? 150 : Math.max(0, 700 - (Date.now() - t0)); // đủ lâu để thấy hoạt ảnh, không bắt chờ thêm
+        setTimeout(() => { box.classList.add("out"); setTimeout(() => box.remove(), 450); }, wait);
+      },
+    };
+    return self;
+  })();
 
   // ---------- Refresh ----------
   let busy = false, round = 0;
   async function refresh(slow) {
     if (busy) return;
     busy = true;
+    // Gọi song song; phần nào về trước thì hiện trước.
+    const safe = (p) => p.then((v) => ({ v }), (e) => ({ e }));
+    const pA = safe(api("/assignments")), pC = safe(api("/campaigns"));
+    const pD = slow ? safe(api("/dispatches")) : null;
+    const pW = slow ? safe(api("/war")) : null;
+    // Danh sách đủ ~300 hành tinh ít gấp nhất: gọi sau một chút để không tranh lượt với phần quan trọng.
+    const pP = slow ? safe(sleep(2500).then(() => api("/planets"))) : null;
     try {
-      if (slow) {
-        const [planets] = await Promise.all([api("/planets"), loadTranslations()]);
-        state.planets = new Map(planets.map((p) => [p.index, p]));
-      }
-      state.assignments = await api("/assignments");
-      state.campaigns = await api("/campaigns");
-      state.campaigns.forEach((c) => state.planets.set(c.planet.index, c.planet));
+      if (slow) { await loadTranslations(); boot.step("tr"); }
+      const a = await pA, c = await pC;
+      if (a.e) throw a.e;
+      if (c.e) throw c.e;
+      state.assignments = a.v; boot.step("mo");
+      state.campaigns = c.v;
+      state.campaigns.forEach((x) => state.planets.set(x.planet.index, x.planet));
+      boot.step("front");
       recordSamples();
       setStatus(true);
       renderAll();
+      boot.done();
       if (slow) {
-        state.dispatches = await api("/dispatches");
-        state.war = await api("/war");
-        renderAll();
+        const d = await pD;
+        if (d.v) { state.dispatches = d.v; renderNews(); renderTicker(); }
+        const w = await pW;
+        if (w.v) { state.war = w.v; renderOverview(); }
+        const p = await pP;
+        if (p.v) {
+          state.planets = new Map(p.v.map((x) => [x.index, x]));
+          state.campaigns.forEach((x) => state.planets.set(x.planet.index, x.planet));
+          renderAll();
+        }
+        const bad = p.e || d.e || w.e;
+        if (bad) console.warn(bad);
       }
       saveCache();
     } catch (err) {
       console.error(err);
       setStatus(false, err);
+      boot.done();
     } finally {
       busy = false;
     }
@@ -750,8 +803,8 @@
   $("#news-more").onclick = () => { state.shownNews += NEWS_PAGE; renderNews(); };
   $("#hide-idle").onchange = (e) => { state.hideIdle = e.target.checked; renderFronts(); };
 
-  restoreCache();
-  loadTranslations().then(renderAll);
+  boot.step("link");
+  if (restoreCache()) { renderAll(); boot.done(true); }
   setInterval(tick, 1000);
   refresh(true);
   setInterval(() => { round++; refresh(round % SLOW_EVERY === 0); }, FAST_MS);

@@ -37,6 +37,34 @@ a { color: var(--accent); }
 .center { text-align: center; }
 .mono { font-family: "Chakra Petch", sans-serif; font-variant-numeric: tabular-nums; }
 
+/* ---------- Màn hình chờ ---------- */
+#boot { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; --boot: 6%;
+  background:
+    repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0 1px, transparent 1px 3px),
+    radial-gradient(700px 420px at 50% 40%, rgba(255,225,0,.07), transparent 70%), #07090b;
+  transition: opacity .4s ease, visibility .4s; }
+#boot.out { opacity: 0; visibility: hidden; }
+#boot::after { content: ""; position: absolute; left: 0; right: 0; height: 120px; top: -120px; pointer-events: none;
+  background: linear-gradient(180deg, transparent, rgba(255,225,0,.06), transparent); animation: scan 2.4s linear infinite; }
+@keyframes scan { to { top: 100%; } }
+.boot-box { width: min(420px, 86vw); text-align: center; }
+.boot-mark { width: 74px; height: 74px; color: var(--accent); animation: bootpulse 1.6s ease-in-out infinite; filter: drop-shadow(0 0 12px rgba(255,225,0,.35)); }
+@keyframes bootpulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(.92); opacity: .75; } }
+.boot-title { margin-top: 14px; font: 700 24px/1.1 "Chakra Petch", sans-serif; letter-spacing: .14em; color: var(--accent); }
+.boot-sub { margin-top: 4px; font: 600 11px "Chakra Petch", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.boot-steps { list-style: none; margin: 22px 0 14px; padding: 0; text-align: left; font: 600 13px/1.9 "Chakra Petch", sans-serif; letter-spacing: .04em; color: #6c7682; }
+.boot-steps li::before { content: "›"; display: inline-block; width: 20px; color: var(--accent); animation: blink 1s steps(2) infinite; }
+.boot-steps li::after { content: " …"; }
+.boot-steps li.ok { color: var(--text); }
+.boot-steps li.ok::before { content: "✓"; color: var(--good); animation: none; }
+.boot-steps li.ok::after { content: ""; }
+@keyframes blink { 50% { opacity: 0; } }
+.boot-bar { height: 12px; border: 1px solid var(--accent-dim); padding: 2px; }
+.boot-bar i { display: block; height: 100%; width: var(--boot); transition: width .35s ease;
+  background: repeating-linear-gradient(-45deg, var(--accent) 0 8px, #c9b000 8px 16px); background-size: 22.6px 100%; animation: stripes .6s linear infinite; }
+@keyframes stripes { to { background-position: 22.6px 0; } }
+.boot-foot { margin-top: 12px; font: 600 11px "Chakra Petch", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+
 /* ---------- Top bar ---------- */
 .topbar { position: sticky; top: 0; z-index: 20; background: rgba(10,12,15,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .topbar-inner { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding-top: 10px; padding-bottom: 8px; }
