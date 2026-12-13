@@ -167,7 +167,7 @@
   }
   function newsKind(en) {
     const t = stripTags(en).toUpperCase();
-    if (/ADVISORY/.test(t)) return ["n-advisory", "Khuyến cáo"];
+    if (/ADVISORY/.test(t)) return ["n-advisory", "Tư vấn chiến thuật"];
     if (/MAJOR ORDER (FAILED|LOST)|FAILED|DEFEAT/.test(t.slice(0, 80))) return ["n-failed", "Thất bại"];
     if (/MAJOR ORDER (WON|COMPLETE)|VICTORY|WON/.test(t.slice(0, 80))) return ["n-won", "Chiến thắng"];
     if (/NEW MAJOR ORDER|MAJOR ORDER/.test(t.slice(0, 80))) return ["n-new", "Lệnh mới"];
