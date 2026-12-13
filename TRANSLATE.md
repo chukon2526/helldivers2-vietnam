@@ -39,6 +39,13 @@ Ví dụ:
 | Lực lượng kẻ thù phát động các đợt tấn công vào các hành tinh của chúng ta từ một hành tinh xuất phát điểm. | Quân địch luôn tấn công các hành tinh của ta từ một hành tinh xuất phát. |
 | Việc giải phóng VERNEN WELLS sẽ chấm dứt các đợt tấn công hiện tại của Automaton nhắm vào cả AESIR PASS lẫn TARSH. | Giải phóng VERNEN WELLS sẽ chặn đứng cả hai đợt tấn công của Automaton vào AESIR PASS và TARSH. |
 | Mọi Helldiver nên đưa khuyến cáo sau vào quá trình ra quyết định chiến lược của mình. | Mọi Helldiver cần ghi nhớ khuyến cáo sau khi đưa ra quyết định chiến lược. |
+| Trong một cuộc tổng tấn công quy mô lớn gây chấn động, các hạm đội Automaton đang tiến sâu về không gian trung tâm của Liên Bang. | Automaton bất ngờ tổng tấn công trên diện rộng, các hạm đội của chúng đang thọc sâu vào không gian trung tâm Liên Bang. |
+| Tình báo vừa giải mật đã phơi bày mục tiêu thật sự của kẻ thù | Tin tình báo vừa giải mật cho thấy mục tiêu thật của địch |
+| Việc mất hai hành tinh còn lại một cách bi thảm và bất hợp pháp là điều phải chấp nhận. | Hai hành tinh còn lại sẽ mất, một tổn thất bi thảm và bất hợp pháp mà ta buộc phải chấp nhận. |
+| Helldivers được lệnh tham chiến ngay lập tức, hỗ trợ SEAF giải phóng… | Helldivers lập tức tham chiến, yểm trợ SEAF giải phóng… |
+| Báo cáo ban đầu từ các chương trình sức khỏe tinh thần rất khả quan | Các chương trình chăm sóc tinh thần bước đầu cho kết quả khả quan |
+
+Tên chiến dịch, tên giai đoạn: dịch thành cụm ngắn, có lực, như tên một chiến dịch quân sự thật (2–4 chữ), không dịch từng chữ. Ví dụ: RESOLUTE SHIELD → LÁ CHẮN THÉP, STEEL SIEGE → VÒNG VÂY THÉP, ACQUISITION DENIAL → CHẶN ĐƯỜNG CƯỚP ĐOẠT, PLANETFALL → ĐỔ BỘ HÀNH TINH.
 
 ## Bảng thuật ngữ
 
