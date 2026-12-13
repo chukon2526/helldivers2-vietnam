@@ -112,6 +112,10 @@
       if (res.ok) state.tr = await res.json();
     } catch { /* giữ bản cũ */ }
     if (!state.tr.entries) state.tr.entries = {};
+    try {
+      const res = await fetch("data/campaign.json?t=" + Date.now(), { cache: "no-store" });
+      if (res.ok) state.campaign = await res.json();
+    } catch { /* không có thì bỏ qua khung chiến dịch */ }
   }
   const norm = (s) => String(s || "").replace(/\s+/g, " ").trim();
   function textFor(key, en) {
@@ -431,6 +435,21 @@
     return d;
   }
 
+  // Giờ kiểu "41g 19p" (tổng số giờ), dùng cho đồng hồ Mệnh Lệnh và dự báo.
+  function hmDur(hours) {
+    if (!isFinite(hours) || hours < 0) return "—";
+    if (hours >= 24 * 60) return "rất lâu";
+    const h = Math.floor(hours), m = Math.floor((hours - h) * 60);
+    return h >= 100 ? Math.floor(h / 24) + "n " + (h % 24) + "g" : h + "g " + String(m).padStart(2, "0") + "p";
+  }
+  function moBar(pct, cls, fc) {
+    const bar = el("div", "mo-bar " + cls);
+    if (fc) bar.style.setProperty("--fc", fc);
+    const f = el("div", "bar-fill"); f.style.width = clamp(pct).toFixed(2) + "%";
+    bar.append(f, el("span", "bar-pct", pct2(pct)));
+    return bar;
+  }
+
   function renderMO() {
     const box = $("#mo-list");
     box.replaceChildren();
@@ -441,16 +460,16 @@
       box.append(c); return;
     }
     for (const a of list) {
+      const moHoursLeft = (new Date(a.expiration) - Date.now()) / 3600000;
+      const ends = el("div", "mo-ends");
+      const v = el("span", "value"); v.dataset.until = a.expiration; v.dataset.fmt = "hm";
+      ends.append(el("span", "label", "Còn lại:"), v);
+
       const card = el("article", "mo");
       const head = el("div", "mo-head");
-      const h = el("h2", "mo-title");
       const t = (a.title || "MAJOR ORDER").trim().toUpperCase();
-      h.append(ico("faction-humans", "mo-ico"));
-      h.append(el("span", null, MO_TITLE_VI[t] || textFor("mo:" + a.id + ":title", a.title).text));
-      const cd = el("div", "countdown");
-      const v = el("span", "value"); v.dataset.until = a.expiration;
-      cd.append(el("span", "label", "Còn lại"), v);
-      head.append(h, cd);
+      const badge = el("span", "mo-badge"); badge.append(ico("helldiver"));
+      head.append(badge, el("h2", "mo-title", MO_TITLE_VI[t] || textFor("mo:" + a.id + ":title", a.title).text));
 
       const body = el("div", "mo-body");
       for (const field of ["briefing", "description"]) {
@@ -460,7 +479,7 @@
         body.append(el("p", "briefing", stripTags(tx.text)), langRow(key, tx.hasVi, tx.showEn));
       }
 
-      body.append(el("div", "sub-title", "★ Các mục tiêu"));
+      const sub = el("div", "sub-title"); sub.append(el("span", "star", "★"), "Tổng quan mệnh lệnh");
       const tasks = el("div", "tasks");
       (a.tasks || []).forEach((task, i) => {
         const d = describeTask(task, (a.progress || [])[i] || 0);
@@ -472,45 +491,97 @@
         d.parts.forEach((p) => txt.append(typeof p === "string" ? document.createTextNode(p) : el("span", "pl", p.pl)));
         hd.append(el("span", "task-check", d.done ? "✓" : ""), txt);
         main.append(hd);
+
         if (d.planet) {
           const o = outlook(d.planet);
-          if (o.info.kind !== "safe") {
-            const mini = el("div", "mini-planet f-" + o.info.enemy);
-            mini.append(progressBar(o.info, "thin"));
-            const ln = el("div", "pc-line");
-            ln.append(el("span", null, pct2(o.info.pct)), rateEl(o));
-            mini.append(ln);
+          const info = o.info;
+          if (info.kind !== "safe") {
+            main.append(moBar(info.pct, info.kind === "defense" ? "def" : "lib", `var(--${String(info.enemy).toLowerCase()})`));
             const est = el("div", "task-est");
-            const left = el("span"); left.append("Dự kiến xong sau: ", el("b", null, o.eta != null ? shortDur(o.eta) : "—"));
-            const right = el("span", o.winning == null ? "" : o.winning ? "good" : "bad",
-              o.winning == null ? "" : o.winning ? "Nhiều khả năng thắng" : "Nguy cơ thất bại");
+            const left = el("span"), right = el("span");
+            if (info.kind === "defense") {
+              const hoursLeft = (new Date(info.end) - Date.now()) / 3600000;
+              const late = o.eta == null || o.eta > hoursLeft;
+              left.append("Thắng sau: ", el("b", late ? "bad" : "good", o.eta != null ? hmDur(o.eta) : "—"));
+              right.append("Hết hạn sau: ", el("b", null, hmDur(hoursLeft)));
+            } else {
+              if (o.rate != null) {
+                const proj = info.pct + o.rate * Math.max(0, moHoursLeft);
+                left.append("Kết quả dự kiến: ", el("b", proj >= 100 ? "good" : "bad", nf2.format(Math.max(0, proj)) + "%"));
+              } else left.append(el("span", "muted", "Đang đo tốc độ…"));
+              right.append("Xong sau: ", el("b", null, o.eta != null ? hmDur(o.eta) : "—"));
+            }
             est.append(left, right);
-            mini.append(est);
-            main.append(mini);
+            main.append(est);
           } else {
             main.append(el("div", "task-est", "Đã thuộc về Siêu Trái Đất"));
           }
         }
         if (d.goal && d.goal[1]) {
-          const pc = clamp(d.goal[0] / d.goal[1] * 100);
-          const bar = el("div", "bar thin goal"); bar.style.marginTop = "8px";
-          const f = el("div", "bar-fill"); f.style.width = pc.toFixed(2) + "%"; bar.append(f);
-          const est = el("div", "task-est"); est.append(el("span", null, pct2(pc)), el("span", null, fmt(d.goal[0]) + " / " + fmt(d.goal[1])));
-          main.append(bar, est);
+          main.append(moBar(d.goal[0] / d.goal[1] * 100, "goal"));
+          const est = el("div", "task-est"); est.append(el("span"), el("span", null, fmt(d.goal[0]) + " / " + fmt(d.goal[1])));
+          main.append(est);
         }
         tEl.append(main);
         tasks.append(tEl);
       });
-      body.append(tasks);
+      body.append(sub, tasks);
 
       for (const r of a.rewards || (a.reward ? [a.reward] : [])) {
         const rb = el("div", "reward-box");
-        rb.append(el("div", "lbl", "Phần thưởng · " + (REWARD_VI[r.type] || "Vật phẩm")), (() => { const a = el("div", "amt"); a.append(ico("medal"), fmt(r.amount)); return a; })());
+        const lbl = el("div", "lbl"); lbl.append(el("span", null, "Phần thưởng"), el("span", null, REWARD_VI[r.type] || "Vật phẩm"));
+        const amt = el("div", "amt"); amt.append(ico("medal"), el("span", null, fmt(r.amount)));
+        rb.append(lbl, amt);
         body.append(rb);
       }
       card.append(head, body);
-      box.append(card);
+      box.append(ends, card);
     }
+  }
+
+  // ---------- Chiến dịch đang diễn ra (mạch truyện nhiều giai đoạn) ----------
+  // Mỗi "Mệnh Lệnh Tối Cao mới" là một giai đoạn; bản tin Hoàn thành/Thất bại sau đó là kết quả.
+  // Tên chiến dịch, tóm tắt, tên giai đoạn: data/campaign.json (tự viết, sửa tay khi mạch truyện đổi).
+  function renderCampaign() {
+    const box = $("#campaign");
+    if (!box) return;
+    box.replaceChildren();
+    const cfg = state.campaign;
+    if (!cfg || !state.dispatches) return;
+    const from = Number(cfg.fromDispatch) || 0;
+    const list = [...state.dispatches].filter((d) => d.id >= from).sort((a, b) => a.id - b.id);
+    const phases = [];
+    for (const d of list) {
+      const k = newsKind(d.message)[0];
+      if (k === "n-new") phases.push({ start: d, result: null });
+      else if ((k === "n-won" || k === "n-failed") && phases.length && !phases[phases.length - 1].result) phases[phases.length - 1].result = { d, won: k === "n-won" };
+    }
+    if (!phases.length) return;
+
+    const card = el("article", "campaign");
+    const hero = el("div", "cp-hero");
+    if (cfg.image) hero.style.backgroundImage = `url("${cfg.image}")`;
+    hero.append(el("div", "cp-kicker", "Chiến dịch đang diễn ra"), el("h3", "cp-name", cfg.name || "Chiến dịch"));
+    card.append(hero);
+    if (cfg.summary) card.append(el("p", "cp-summary", cfg.summary));
+
+    phases.forEach((p, i) => {
+      const cur = !p.result && i === phases.length - 1;
+      const ph = el("div", "cp-phase" + (cur ? " current" : ""));
+      const top = el("div", "cp-phase-top");
+      top.append(el("span", "cp-phase-no", (cfg.name || "Chiến dịch") + " · Giai đoạn " + (i + 1)),
+        el("span", "cp-status " + (cur ? "now" : p.result ? (p.result.won ? "won" : "lost") : "lost"),
+          cur ? "Đang diễn ra" : p.result ? (p.result.won ? "Thành công" : "Thất bại") : "Đã kết thúc"));
+      ph.append(top, el("div", "cp-phase-name", (cfg.phases && cfg.phases[p.start.id]) || "Giai đoạn " + (i + 1)));
+      if (cur) {
+        const n = newsParts(p.start);
+        const brief = el("div", "cp-brief");
+        brief.append(el("div", "cp-brief-label", "Tóm tắt nhiệm vụ"), renderParas(n.paras), langRow(n.key, n.tx.hasVi, n.tx.showEn));
+        ph.append(brief);
+      }
+      card.append(ph);
+    });
+    box.append(card);
   }
 
   // ---------- Overview ----------
@@ -579,7 +650,7 @@
 
     // Mặt trận nóng nhất
     const hot = $("#ov-hot"); hot.replaceChildren();
-    frontItems().sort((a, b) => planetInfo(b).players - planetInfo(a).players).slice(0, 6).forEach((p) => hot.append(planetCard(p)));
+    frontItems().sort((a, b) => planetInfo(b).players - planetInfo(a).players).slice(0, 8).forEach((p) => hot.append(planetCard(p)));
     if (!hot.children.length) hot.append(el("div", "skeleton"));
   }
 
@@ -695,6 +766,7 @@
 
   function renderAll() {
     renderMO();
+    renderCampaign();
     renderOverview();
     renderFronts();
     renderNews();
@@ -705,7 +777,7 @@
   function tick() {
     document.querySelectorAll("[data-until]").forEach((e) => {
       const ms = new Date(e.dataset.until) - Date.now();
-      e.textContent = e.dataset.short ? shortDur(ms / 3600000) : countdownText(ms);
+      e.textContent = e.dataset.fmt === "hm" ? hmDur(ms / 3600000) : e.dataset.short ? shortDur(ms / 3600000) : countdownText(ms);
       e.parentElement.classList.toggle("urgent", ms < 6 * 3600 * 1000);
     });
     $("#sest").textContent = "SEST " + sest(new Date());
@@ -798,7 +870,7 @@
       boot.done();
       if (slow) {
         const d = await pD;
-        if (d.v) { state.dispatches = d.v; renderNews(); renderTicker(); }
+        if (d.v) { state.dispatches = d.v; renderNews(); renderTicker(); renderCampaign(); }
         const w = await pW;
         if (w.v) { state.war = w.v; renderOverview(); }
         const p = await pP;
@@ -827,9 +899,19 @@
     const target = document.getElementById(id) && document.getElementById(id).classList.contains("view") ? id : "tong-quan";
     views.forEach((v) => { v.hidden = v.id !== target; });
     document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("active", a.dataset.view === target));
+    // Máy tính đủ rộng: Tổng Quan vừa khít một màn hình, từng cột tự cuộn bên trong.
+    document.body.classList.toggle("fit", target === "tong-quan" && FIT_MQ.matches);
     window.scrollTo({ top: 0 });
   }
+  const FIT_MQ = window.matchMedia("(min-width: 1181px) and (min-height: 620px)");
+  FIT_MQ.addEventListener?.("change", route);
   window.addEventListener("hashchange", route);
+
+  // Hộp "Giới thiệu & nguồn"
+  const about = $("#about");
+  $("#about-btn").onclick = () => about.showModal ? about.showModal() : about.setAttribute("open", "");
+  $("#about-close").onclick = () => about.close ? about.close() : about.removeAttribute("open");
+  about.addEventListener("click", (e) => { if (e.target === about) about.close(); });
   route();
 
   $("#news-more").onclick = () => { state.shownNews += NEWS_PAGE; renderNews(); };

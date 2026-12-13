@@ -40,6 +40,7 @@
         <div class="status-row"><span class="live-dot" id="live-dot"></span><span id="status-text">Đang kết nối…</span></div>
         <div class="status-row sest" id="sest">SEST --:--:--</div>
       </div>
+      <button id="about-btn" class="info-btn" aria-label="Giới thiệu và nguồn dữ liệu" title="Giới thiệu & nguồn">i</button>
     </div>
     <div class="ticker" aria-label="Tin nhanh"><div class="ticker-track" id="ticker"></div></div>
     <nav class="wrap tabs" aria-label="Trang">
@@ -81,6 +82,7 @@
         </div>
         <div class="ov-right">
           <div id="mo-list"><div class="skeleton"></div></div>
+          <div id="campaign"></div>
         </div>
       </div>
     </section>
@@ -105,15 +107,16 @@
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="wrap">
+  <dialog id="about" class="about" aria-labelledby="about-title">
+    <div class="about-head"><h2 id="about-title">Giới thiệu &amp; nguồn</h2><button id="about-close" class="about-x" aria-label="Đóng">✕</button></div>
+    <div class="about-body">
       <p><strong>Trang do fan làm, không chính thức.</strong> Không liên kết với Arrowhead Game Studios hay Sony Interactive Entertainment. Helldivers là thương hiệu của chủ sở hữu tương ứng.</p>
       <p>Dữ liệu trực tiếp lấy từ API cộng đồng <a href="https://github.com/helldivers-2/api" target="_blank" rel="noopener">helldivers-2/api</a>. Bản dịch tiếng Việt được cập nhật định kỳ, có thể chậm hơn trong game một chút.</p>
       <p>Icon phe, hiểm họa môi trường, chiến dịch và Huân Chương: đồ họa của Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, bản vẽ lại từ <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki (wiki.gg)</a>.</p>
       <p>Ảnh minh họa bản tin do nhóm Helldivers 2 Vietnam thiết kế, có dùng hình ảnh từ Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment.</p>
       <p>Ảnh phong cảnh hành tinh: ảnh chụp từ Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, lấy từ <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki (wiki.gg)</a>, dùng cho mục đích fan, phi thương mại.</p>
     </div>
-  </footer>
+  </dialog>
 
   <script src="assets/app.js"></script>
 </body>

@@ -41,13 +41,9 @@ a { color: var(--accent); }
 .ico { display: inline-block; width: 1.1em; height: 1.1em; flex: none; vertical-align: -.18em; background: currentColor;
   -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat; }
 .ico.emblem { background: var(--fc); }
-.mo-title .ico { width: 30px; height: 30px; color: var(--accent); }
-.ov-right .mo-title .ico { width: 24px; height: 24px; }
 .pc-top .kind .ico { width: 14px; height: 14px; }
 .pc-foot .players .ico { width: 14px; height: 14px; margin-right: 2px; }
 .hz .hz-ico { width: 16px; height: 16px; display: block; }
-.reward-box .amt { display: inline-flex; align-items: center; gap: 8px; }
-.reward-box .amt .ico { width: 20px; height: 20px; }
 
 /* ---------- Màn hình chờ ---------- */
 #boot { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; --boot: 6%;
@@ -137,19 +133,6 @@ main { padding-top: 22px; min-height: 60vh; }
 .ov-mid .emblem { width: 28px; height: 28px; }
 .ov-mid .btn { margin-top: 12px; padding: 7px 16px; }
 /* Mệnh lệnh: gọn hơn ở cột phải */
-.ov-right .mo-head { padding: 10px 12px; }
-.ov-right .mo-title { font-size: 17px; }
-.ov-right .mo-title svg { width: 24px; height: 24px; }
-.ov-right .countdown .label { font-size: 11px; }
-.ov-right .countdown .value { font-size: 14px; }
-.ov-right .mo-body { padding: 10px 12px 14px; }
-.ov-right .briefing { font-size: 14px; line-height: 1.55; }
-.ov-right .sub-title { margin: 12px 0 6px; font-size: 12px; }
-.ov-right .task-main { padding: 8px 10px; }
-.ov-right .task-text { font-size: 14px; }
-.ov-right .reward-box { margin-top: 12px; padding: 8px; }
-.ov-right .reward-box .lbl { font-size: 12px; }
-.ov-right .reward-box .amt { font-size: 17px; padding: 4px 12px; }
 .stats dt { color: var(--accent); font-weight: 600; }
 .stats .stat-group { grid-column: 1 / -1; margin: 8px 0 2px; padding-bottom: 3px; border-bottom: 1px solid var(--line); font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .stats .stat-group:first-child { margin-top: 0; }
@@ -183,7 +166,6 @@ main { padding-top: 22px; min-height: 60vh; }
 .task-est .good { color: var(--good); } .task-est .bad { color: var(--bad); }
 .reward-box { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 16px; padding: 12px; border: 1px solid #2c4560; background: repeating-linear-gradient(-45deg, rgba(255,255,255,.02) 0 8px, transparent 8px 16px); }
 .reward-box .lbl { font: 700 14px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; text-align: right; line-height: 1.25; }
-.reward-box .amt { border: 1px solid var(--line); background: #0d1116; padding: 6px 14px; text-align: center; font: 700 20px "Chakra Petch", sans-serif; color: var(--accent); }
 .empty { color: var(--muted); padding: 24px; text-align: center; }
 
 /* ---------- Bars ---------- */
@@ -295,8 +277,6 @@ main { padding-top: 22px; min-height: 60vh; }
 .skeleton { height: 140px; background: linear-gradient(90deg, var(--panel) 0%, var(--panel-2) 50%, var(--panel) 100%) 0 0 / 200% 100%; animation: shimmer 1.4s infinite linear; }
 @keyframes shimmer { to { background-position: -200% 0; } }
 
-.footer { margin-top: 40px; padding: 26px 0 36px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
-.footer p { margin: 0 0 8px; max-width: 90ch; }
 
 @media (max-width: 1180px) {
   .overview { grid-template-columns: 260px minmax(0, 1fr); grid-template-areas: "left right" "mid mid"; }
@@ -320,4 +300,100 @@ main { padding-top: 22px; min-height: 60vh; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
   .ticker-track { padding-left: 12px; }
+}
+
+/* =====================================================================
+   Khung Mệnh Lệnh kiểu trong game
+   ===================================================================== */
+.mo-ends { display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin-bottom: 6px; font: 700 15px "Chakra Petch", sans-serif; color: var(--accent); letter-spacing: .04em; }
+.mo-ends .value { background: var(--accent); color: #111; padding: 1px 10px; font-size: 16px; font-variant-numeric: tabular-nums; }
+.mo-ends.urgent .value { background: var(--bad); color: #fff; }
+.mo { background: #14283f; border: 1px solid #2c4a6b; margin-bottom: 14px; }
+.mo-head { display: flex; align-items: center; gap: 12px; padding: 10px 14px; position: relative; overflow: hidden;
+  background:
+    radial-gradient(circle at 92% 60%, rgba(160,210,255,.35) 0 18%, rgba(120,170,230,.12) 30%, transparent 46%),
+    repeating-radial-gradient(circle at 92% 60%, transparent 0 9px, rgba(255,255,255,.06) 9px 10px),
+    linear-gradient(90deg, #1b3e63, #23548a); }
+.mo-badge { width: 40px; height: 40px; flex: none; border-radius: 50%; background: #0b1724; border: 2px solid #e9ecef; display: grid; place-items: center; color: #e9ecef; }
+.mo-badge .ico { width: 24px; height: 24px; }
+.mo-title { margin: 0; font: 700 21px/1.1 "Chakra Petch", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #fff; }
+.mo-body { padding: 12px 14px 14px; }
+.mo .briefing { font-size: 14.5px; line-height: 1.6; margin: 0 0 4px; }
+.mo .sub-title { margin: 12px -14px 0; padding: 6px 14px; background: rgba(0,0,0,.25); font: 700 14px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #ff6b6b; display: flex; gap: 8px; align-items: center; }
+.mo .sub-title .star { font-size: 18px; line-height: 1; }
+.mo .tasks { display: grid; gap: 0; margin: 0 -14px; }
+.mo .task { background: transparent; border: 0; border-top: 1px solid #2c4a6b; }
+.mo .task-label { padding: 3px 14px; font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .1em; color: #9fd0ff; background: rgba(63,182,255,.10); border: 0; }
+.mo .task-main { padding: 8px 14px 10px; }
+.mo .task-head { gap: 10px; }
+.mo .task-check { width: 18px; height: 18px; border: 2px solid #8d97a3; background: #2a2f36; }
+.mo .task.done .task-check { background: var(--good); border-color: var(--good); }
+.mo .task-text { font-weight: 600; font-size: 15px; }
+.mo .task-text .pl { color: #ff8a8a; text-decoration: underline; text-underline-offset: 3px; }
+.mo-bar { position: relative; height: 20px; margin-top: 8px; background: var(--fc, #ff6b6b); border: 2px solid #0a0c0f; outline: 1px solid rgba(255,255,255,.12); overflow: hidden; }
+.mo-bar .bar-fill { position: absolute; inset: 0 auto 0 0; background: linear-gradient(180deg, #4fc3ff, #2a8fd6); transition: width .8s ease; }
+.mo-bar.def, .mo-bar.goal { background: #23272d; }
+.mo-bar.goal .bar-fill { background: linear-gradient(180deg, #ffe100, #d2b400); }
+.mo-bar .bar-pct { position: absolute; left: 6px; top: 50%; transform: translateY(-50%); font: 700 12px "Chakra Petch", sans-serif; color: #fff; text-shadow: 0 1px 2px #000, 0 0 3px #000; font-variant-numeric: tabular-nums; }
+.mo .task-est { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; margin-top: 4px; color: #aab3bd; }
+.mo .task-est b { font-weight: 700; color: var(--text); }
+.mo .task-est .good { color: var(--good); } .mo .task-est .bad { color: var(--bad); }
+.mo .reward-box { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 14px 0 0; padding: 14px; border: 1px solid #2c3540;
+  background: repeating-linear-gradient(-45deg, #1a1f25 0 7px, #14181d 7px 14px); }
+.mo .reward-box .lbl { display: flex; flex-direction: column; font: 700 14px/1.25 "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; text-align: right; }
+.mo .reward-box .amt { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 62px; padding: 6px 10px; background: #0d1116; border: 1px solid #3a434e; font: 700 18px "Chakra Petch", sans-serif; color: #fff; }
+.mo .reward-box .amt .ico { width: 30px; height: 30px; color: var(--accent); }
+
+/* =====================================================================
+   Khung Chiến dịch đang diễn ra
+   ===================================================================== */
+.campaign { background: #121820; border: 1px solid #2c3540; margin-bottom: 14px; }
+.cp-hero { position: relative; height: 96px; padding: 10px 14px; display: flex; flex-direction: column; justify-content: flex-end;
+  background: #2a1414 center / cover no-repeat; }
+.cp-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,12,15,.15), rgba(10,12,15,.85)); }
+.cp-kicker, .cp-name { position: relative; }
+.cp-kicker { font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #cfd5db; }
+.cp-name { margin: 0; font: 700 24px/1.05 "Chakra Petch", sans-serif; letter-spacing: .04em; text-transform: uppercase; color: #ff8f8f; text-shadow: 0 2px 6px rgba(0,0,0,.6); }
+.cp-summary { margin: 0; padding: 10px 14px; font-size: 13.5px; line-height: 1.55; color: #d9dee3; }
+.cp-phase { border-top: 1px solid #2c3540; padding: 6px 14px 8px; background: rgba(255,255,255,.02); }
+.cp-phase.current { background: #172a40; }
+.cp-phase-top { display: flex; justify-content: space-between; gap: 8px; font: 700 10.5px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #8d97a3; }
+.cp-status.won { color: var(--good); } .cp-status.lost { color: var(--bad); } .cp-status.now { color: var(--accent); }
+.cp-phase-name { font: 700 19px/1.15 "Chakra Petch", sans-serif; letter-spacing: .04em; text-transform: uppercase; color: #ff8f8f; }
+.cp-phase:not(.current) .cp-phase-name { color: #b06a6a; font-size: 16px; }
+.cp-brief { margin-top: 8px; font-size: 13.5px; }
+.cp-brief-label { font: 700 12px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #8ccfff; margin-bottom: 4px; }
+
+/* =====================================================================
+   Nút ⓘ và hộp Giới thiệu & nguồn
+   ===================================================================== */
+.info-btn { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); color: var(--muted); cursor: pointer; font: italic 700 15px Georgia, serif; }
+.info-btn:hover { color: var(--accent); border-color: var(--accent); }
+.about { max-width: 640px; width: calc(100% - 32px); padding: 0; border: 1px solid var(--line); background: var(--panel); color: var(--text); }
+.about::backdrop { background: rgba(0,0,0,.7); }
+.about-head { display: flex; justify-content: space-between; align-items: center; padding: 10px 16px; background: repeating-linear-gradient(-45deg, #1d232a 0 8px, #181d23 8px 16px); border-bottom: 1px solid var(--line); }
+.about-head h2 { margin: 0; font: 700 15px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.about-x { background: none; border: 0; color: var(--muted); font-size: 18px; cursor: pointer; }
+.about-x:hover { color: var(--text); }
+.about-body { padding: 14px 16px 6px; font-size: 13px; color: #c7cdd4; }
+.about-body p { margin: 0 0 10px; }
+
+/* =====================================================================
+   Tổng Quan vừa một màn hình (máy tính): từng cột tự cuộn
+   ===================================================================== */
+body.fit { height: 100vh; height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+body.fit .topbar { position: relative; flex: none; }
+body.fit #banner { flex: none; }
+body.fit main { flex: 1; min-height: 0; width: 100%; padding-top: 12px; padding-bottom: 12px; }
+body.fit #tong-quan { height: 100%; }
+body.fit .overview { height: 100%; align-items: stretch; }
+body.fit .ov-left, body.fit .ov-mid, body.fit .ov-right { min-height: 0; overflow-y: auto; padding-right: 4px; scrollbar-width: thin; scrollbar-color: #3a434e transparent; }
+body.fit .ov-mid .panel { min-height: calc(100% - 2px); margin-bottom: 0; }
+body.fit .ov-left .panel:last-child, body.fit .ov-right > :last-child > :last-child { margin-bottom: 0; }
+.ov-left::-webkit-scrollbar, .ov-mid::-webkit-scrollbar, .ov-right::-webkit-scrollbar { width: 6px; }
+.ov-left::-webkit-scrollbar-thumb, .ov-mid::-webkit-scrollbar-thumb, .ov-right::-webkit-scrollbar-thumb { background: #3a434e; }
+@media (max-width: 640px) {
+  .info-btn { width: 24px; height: 24px; font-size: 12px; }
+  .mo-title { font-size: 17px; }
+  .cp-name { font-size: 20px; }
 }

@@ -1,0 +1,11 @@
+{
+  "_ghi_chu": "Khung 'Chiến dịch đang diễn ra' trên Tổng Quan. fromDispatch = số hiệu bản tin 'Mệnh Lệnh Tối Cao mới' mở đầu mạch truyện; mỗi lệnh mới sau đó là một giai đoạn. phases: đặt tên riêng cho từng giai đoạn theo số hiệu bản tin mở đầu giai đoạn đó.",
+  "name": "Phòng Tuyến Emeria",
+  "summary": "Các hạm đội Automaton mở cuộc tổng tấn công quy mô lớn, tiến sâu về phía không gian trung tâm của Liên Bang. Helldivers phải giữ vững các khu vực then chốt, cứu công dân khỏi bị biến thành bộ phận Cyborg và chặn đứng mục tiêu cuối cùng của Automaton.",
+  "image": "assets/biomes/scorched-moor.jpg",
+  "fromDispatch": 4013,
+  "phases": {
+    "4013": "Ba Thế Giới Bị Vây",
+    "4015": "Chặn Đường Tới Emeria"
+  }
+}
