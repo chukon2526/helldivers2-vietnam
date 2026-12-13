@@ -1,6 +1,6 @@
 // Dịch tmp/pending.json bằng Gemini API (gói miễn phí của Google AI Studio).
 // Cần biến môi trường GEMINI_API_KEY. Tùy chọn GEMINI_MODEL để ép một model cụ thể;
-// bỏ trống thì thử model "pro" mới nhất trước (dịch mượt hơn), bị giới hạn thì lùi về "flash".
+// bỏ trống thì dùng model "flash" mới nhất (có hạn mức miễn phí).
 // Dùng: node scripts/translate-gemini.mjs   (sau đó chạy scripts/merge.mjs)
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
@@ -40,7 +40,8 @@ async function modelCandidates() {
     const vers = names.filter((n) => new RegExp(`^gemini-[\\d.]+-${kind}$`).test(n)).sort((a, b) => ver(b) - ver(a));
     return [...(names.includes(latest) ? [latest] : []), ...vers.slice(0, 1)];
   };
-  const list = [...pick("pro"), ...pick("flash")];
+  // Gói miễn phí hiện không có hạn mức cho "pro" (luôn báo 429), nên dùng "flash".
+  const list = [...pick("flash")];
   if (!list.length) throw new Error("Không tìm thấy model Gemini nào dùng được với chìa khóa này.");
   return [...new Set(list)];
 }
