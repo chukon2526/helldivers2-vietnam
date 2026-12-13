@@ -408,7 +408,7 @@ details.cp-phase[open] { background: #151c26; }
 .cp-brief .msg p { margin: 0 0 8px; line-height: 1.55; }
 
 /* Màn hình rộng: dùng hết bề ngang, Mệnh Lệnh và Chiến dịch đứng cạnh nhau, mỗi cột tự cuộn */
-body.fit .wrap { max-width: 1960px; }
+.wrap { max-width: 1960px; }
 @media (min-width: 1560px) {
   body.fit .overview { grid-template-columns: 270px minmax(0, 1fr) minmax(0, 820px); }
   body.fit .ov-right { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; overflow: hidden; padding-right: 0; align-content: stretch; }
@@ -435,3 +435,13 @@ body.fit .ov-mid .btn { flex: none; margin-top: 10px; align-self: center; }
   body.fit #campaign .campaign { flex: 1; min-height: 0; overflow-y: auto; margin: 0; scrollbar-width: thin; scrollbar-color: #3a434e transparent; }
 }
 @media (max-width: 1559px) { .ov-right .mo-title { font-size: 16px; white-space: nowrap; } .ov-right .mo-badge { width: 34px; height: 34px; } }
+
+/* Bản Tin ở màn rộng: tin nổi bật bên trái (đứng yên), các tin khác bên phải */
+@media (min-width: 1400px) {
+  #ban-tin:not([hidden]) { display: grid; grid-template-columns: minmax(0, 820px) minmax(0, 1fr); grid-template-areas: "banner banner" "feat list" "feat more"; gap: 0 20px; align-items: start; }
+  #ban-tin .news-banner { grid-area: banner; max-width: none; width: 100%; }
+  #news-featured { grid-area: feat; position: sticky; top: 140px; }
+  #news-featured .featured { max-width: none; margin: 0; }
+  #news-list { grid-area: list; max-width: none; margin: 0; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+  #news-more { grid-area: more; justify-self: center; }
+}
