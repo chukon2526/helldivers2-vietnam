@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-13T13:54:27.154Z",
+  "updated": "2026-12-13T16:41:58.507Z",
   "entries": {
     "mo:1718331013:briefing": {
       "en": "Hold one of two designated planets in order to impede the Automaton Armada’s route to Emeria, or liberate a recently-fallen world in order to save innocent citizens from biomass harvesting.",
       "vi": "Giữ vững một trong hai hành tinh được chỉ định để cản bước Hạm Đội Automaton tiến về Emeria, hoặc giải phóng một thế giới vừa thất thủ để cứu những công dân vô tội khỏi bị thu hoạch sinh khối."
+    },
+    "dispatch:4016": {
+      "en": "<i=3>STRATEGIC ADVISORY</i>\n\nAll Helldivers should factor the following advisory into their strategic decision-making:\n\nEnemy forces stage their attacks on our planets from an originating planet. Liberating the originating planet will end the enemy attack immediately.\n\nIn the current operational context, liberating <i=1>VERNEN WELLS</i> would end the current Automaton attacks upon both <i=1>AESIR PASS</i> and <i=1>TARSH</i>.",
+      "vi": "<i=3>KHUYẾN CÁO CHIẾN LƯỢC</i>\n\nMọi Helldiver nên đưa khuyến cáo sau vào quá trình ra quyết định chiến lược của mình:\n\nLực lượng kẻ thù phát động các đợt tấn công vào các hành tinh của chúng ta từ một hành tinh xuất phát điểm. Giải phóng hành tinh xuất phát điểm sẽ chấm dứt ngay lập tức đợt tấn công của kẻ thù.\n\nTrong bối cảnh chiến dịch hiện tại, việc giải phóng <i=1>VERNEN WELLS</i> sẽ chấm dứt các đợt tấn công hiện tại của Automaton nhắm vào cả <i=1>AESIR PASS</i> lẫn <i=1>TARSH</i>."
     },
     "dispatch:4015": {
       "en": "<i=1>NEW MAJOR ORDER</i>\n\nAutomaton fleets are advancing toward Emeria, seeking to dismantle its Maximum Security City, New Aspiration.\n\nHelldivers are ordered to either <i=1>hold DUMA TYR or TARSH</i> to impede the Automatons’ path to Emeria and secure the <i=1>Eagle Napalm Airstrike Stratagem</i> for 48 hours, or <i=1>liberate VERNEN WELLS</i> to save surviving citizens from being processed into Cyborg appendages, granting the <i=1>Hot Dog Stratagem</i> for 48 hours.",
