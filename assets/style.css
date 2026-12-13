@@ -496,3 +496,9 @@ body.fit .ov-mid .btn { flex: none; margin-top: 10px; align-self: center; }
   body.fit #mo-list > .mo { flex: 1 1 auto; }
   body.fit #campaign { contain: size; }
 }
+
+/* Thẻ hành tinh: đầu thẻ không xuống dòng, nhãn "Địch đang đổ bộ" sang góc phải */
+.pc-top .kind, .pc-top .vic, .pc-top .vic > span, .pc-top .timer { white-space: nowrap; }
+.pc-top .kind { flex: none; }
+.pc-top .vic { min-width: 0; overflow: hidden; }
+.scene .alert { left: auto; right: 8px; top: 6px; transform: none; padding: 1px 8px; font-size: 10.5px; letter-spacing: .08em; }

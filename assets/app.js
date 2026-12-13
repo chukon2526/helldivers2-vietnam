@@ -324,14 +324,14 @@
     else if (info.kind === "liberation") kind.append(ico("liberation"), "Giải phóng");
     else kind.append(ico("faction-humans"), "An toàn");
     const vic = el("span", "vic");
-    if (info.kind !== "safe") {
-      const late = info.kind === "defense" && o.eta != null && o.eta > (new Date(info.end) - Date.now()) / 3600000;
-      const lab = el("span"); lab.append("Dự kiến xong: ", el("b", null, late ? "không kịp" : o.eta != null ? shortDur(o.eta) : "—"));
+    if (info.kind === "liberation") {
+      const lab = el("span"); lab.append("Dự kiến xong: ", el("b", null, o.eta != null ? shortDur(o.eta) : "—"));
       vic.append(lab);
     }
     if (info.kind === "defense") {
+      // Phòng thủ: chỉ cần thời gian còn lại (thắng/thua đã ghi ở dòng tốc độ bên dưới)
       const t = el("span", "timer"); t.dataset.until = info.end; t.dataset.short = "1";
-      vic.append(t);
+      vic.append(el("span", null, "Còn"), t);
     }
     top.append(kind, vic);
 
