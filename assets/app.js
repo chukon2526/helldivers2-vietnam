@@ -469,7 +469,7 @@
       const head = el("div", "mo-head");
       const t = (a.title || "MAJOR ORDER").trim().toUpperCase();
       const badge = el("span", "mo-badge"); badge.append(ico("helldiver"));
-      head.append(badge, el("h2", "mo-title", MO_TITLE_VI[t] || textFor("mo:" + a.id + ":title", a.title).text));
+      head.append(badge, el("h2", "mo-title", MO_TITLE_VI[t] || textFor("mo:" + a.id + ":title", a.title).text), ends);
 
       const body = el("div", "mo-body");
       for (const field of ["briefing", "description"]) {
@@ -535,7 +535,7 @@
         body.append(rb);
       }
       card.append(head, body);
-      box.append(ends, card);
+      box.append(card);
     }
   }
 
