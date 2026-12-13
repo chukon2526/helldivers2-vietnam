@@ -43,3 +43,8 @@ const pending = want.filter((w) => {
 await mkdir(join(root, "tmp"), { recursive: true });
 await writeFile(join(root, "tmp/pending.json"), JSON.stringify(pending, null, 2) + "\n", "utf8");
 console.log(pending.length ? `Có ${pending.length} đoạn cần dịch → tmp/pending.json` : "Không có gì mới cần dịch.");
+// Báo số đoạn cần dịch cho GitHub Actions (bước dịch chỉ chạy khi > 0).
+if (process.env.GITHUB_OUTPUT) {
+  const { appendFile } = await import("node:fs/promises");
+  await appendFile(process.env.GITHUB_OUTPUT, `count=${pending.length}\n`);
+}
