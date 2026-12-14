@@ -763,3 +763,34 @@ button.qt-foe.on .qt-foe-name { color: var(--accent); }
 .qt-foe-open { grid-column: 1 / -1; margin: 6px 0 10px; animation: itemIn .35s cubic-bezier(.2,.8,.2,1) both; }
 .qt-foe-open .wk-detail-body { min-width: 0; }
 .qt-foe-open .qt-weak-fig { max-width: 300px; }
+
+/* ---------- Tab Điểm Yếu ---------- */
+.qt-fac .dy-n { font: 600 12px "Be Vietnam Pro", sans-serif; letter-spacing: 0; color: var(--muted); background: rgba(255,255,255,.06); padding: 1px 7px; border-radius: 10px; }
+.dy-bar { margin: 4px 0 4px; }
+.dy-bar .wk-count { margin: 0; }
+.dy-sec { margin-top: 8px; }
+.dy-tier { position: sticky; top: var(--hdr-h, 120px); z-index: 6; margin: 0 0 10px; padding: 9px 12px; background: rgba(10,12,15,.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+.dy-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(460px, 1fr)); gap: 12px; margin-bottom: 18px; }
+.dy-card { grid-template-columns: minmax(150px, 210px) 1fr; padding: 12px; gap: 14px; scroll-margin-top: calc(var(--hdr-h, 120px) + 50px); }
+.dy-card .wk-detail-body { min-width: 0; }
+.dy-card .qt-weak-name { font-size: 19px; }
+.dy-card .qt-weak-notes li span { font-size: 13px; }
+.dy-card .qt-weak-fig { align-self: start; }
+.dy-fac { font: 600 11.5px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--fc); opacity: .8; }
+.view.enter .dy-card { animation: itemIn .45s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(.05s + var(--i, 0) * .03s); }
+@media (max-width: 640px) {
+  .dy-grid { grid-template-columns: 1fr; }
+  .dy-card { grid-template-columns: 1fr; }
+  .dy-card .qt-weak-fig { max-width: 300px; width: 100%; margin: 0 auto; }
+  .dy-tier small { display: block; }
+  #dy-factions { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #dy-factions .dy-n { display: none; }
+}
+
+/* Quân Trang: nút dẫn sang tab Điểm Yếu */
+.qt-to-weak { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; padding: 12px 16px; background: color-mix(in srgb, var(--fc) 8%, var(--panel)); border: 1px solid color-mix(in srgb, var(--fc) 45%, var(--line)); color: var(--text); text-decoration: none; transition: background .2s, border-color .2s; }
+.qt-to-weak:hover { background: color-mix(in srgb, var(--fc) 15%, var(--panel)); border-color: var(--fc); }
+.qt-to-weak .ico { width: 30px; height: 30px; flex: none; background: var(--fc); }
+.qt-to-weak b { display: block; font: 700 16px "Chakra Petch", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--fc); }
+.qt-to-weak small { color: var(--muted); font-size: 13px; }
+.qt-to-weak-arrow { margin-left: auto; font-size: 28px; color: var(--fc); line-height: 1; }

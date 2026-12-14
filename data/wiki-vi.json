@@ -410,6 +410,2012 @@
     "Trackpod Latches (4)": "Khóa cụm xích",
     "Tracks (4)": "Xích xe"
    }
+  },
+  "Fleet Carrier": {
+   "manual": true,
+   "summary": "Tàu mẹ lơ lửng trên thành phố, không có điểm yếu. Chỉ hạ được bằng Planetary Defense Cannon trong nhiệm vụ, bắn trúng chỗ nào cũng như nhau.",
+   "weak": [
+    {
+     "part": "Hull",
+     "label": "Thân tàu",
+     "how": "Chỉ Planetary Defense Cannon gây được sát thương. Mỗi lần bị bắn nó gọi Dropship thả quân xuống, nên dọn bãi trước khi bắn."
+    }
+   ],
+   "parts": {}
+  },
+  "Factory Strider": {
+   "manual": true,
+   "summary": "Bắn rụng 2 khẩu gatling dưới bụng trước, sau đó dùng chống tăng nhắm vào mắt hoặc ném Eagle 500kg Bomb. EAT-411 Leveller và MS-11 Solo Silo trúng chỗ nào cũng hạ được.",
+   "weak": [
+    {
+     "part": "Fusion Gatling Guns (2)",
+     "label": "Súng gatling",
+     "how": "Chỉ 300 máu, bắn bằng Autocannon, Anti-Materiel Rifle hay Laser Cannon. Bắn rụng thì đứng gần đỡ chết hơn nhiều."
+    },
+    {
+     "part": "Head Body",
+     "label": "Mắt (đầu)",
+     "how": "Phá là chết, cần chống tăng bắn thẳng vào. Mục tiêu nhỏ nên dọn gatling trước cho dễ ngắm."
+    },
+    {
+     "part": "Belly Panels (2)",
+     "label": "Tấm bụng",
+     "how": "Giáp mỏng hơn hẳn, phá là chết. Chui xuống gầm bắn bằng súng xuyên giáp nặng hoặc chống tăng."
+    },
+    {
+     "part": "Rear Engine Weakspot",
+     "label": "Động cơ sau",
+     "how": "Giáp mỏng nhất trên lưng, sát thương truyền thẳng vào thân."
+    }
+   ],
+   "parts": {
+    "Stratagem Scrambler": "Máy gây nhiễu stratagem",
+    "Cannon Turret": "Tháp pháo",
+    "Fusion Gatling Guns (2)": "Súng gatling (2)",
+    "Head Armor": "Giáp đầu",
+    "Head Body": "Mắt (đầu)",
+    "Neck Armor": "Giáp cổ",
+    "Neck": "Cổ",
+    "Front Top Armor": "Giáp trên phía trước",
+    "Front Engine Weakspot": "Điểm yếu động cơ trước",
+    "Front Armor": "Giáp trước",
+    "Side Armor (2)": "Giáp hông (2)",
+    "Rear Engine Armor": "Giáp động cơ sau",
+    "Rear Engine Weakspot": "Điểm yếu động cơ sau",
+    "Rear Armor": "Giáp sau",
+    "Knee Armor (4)": "Giáp gối (4)",
+    "Leg Assembly (4)": "Khung chân (4)",
+    "Belly Panels (2)": "Tấm bụng (2)",
+    "Head Body (Broken Head Armor)": "Mắt (đầu) (giáp đã vỡ)",
+    "Circuits Front (Broken Front Armor)": "Mạch phía trước (giáp đã vỡ)",
+    "Side Circuits (2) (Broken Side Armor)": "Mạch bên hông (2) (giáp đã vỡ)",
+    "Rear Circuits (Broken Rear Armor)": "Mạch phía sau (giáp đã vỡ)",
+    "Leg Assembly (4) (Broken Leg Armor)": "Khung chân (4) (giáp đã vỡ)"
+   }
+  },
+  "Annihilator Tank": {
+   "manual": true,
+   "summary": "Đừng đứng trước mũi pháo. Vòng ra sau, bắn tản nhiệt tháp pháo bằng Autocannon hoặc Anti-Materiel Rifle, hoặc một phát Spear, Recoilless vào thân.",
+   "weak": [
+    {
+     "part": "Turret Heatsink",
+     "label": "Tản nhiệt tháp pháo",
+     "how": "Giáp mỏng, nhận gấp đôi sát thương vào thân, phá là chết. Tháp quay chậm nên dễ vòng ra sau."
+    },
+    {
+     "part": "Engine Bay",
+     "label": "Khoang động cơ",
+     "how": "Nằm ở đuôi xe, nhận 150% sát thương, phá là chết."
+    },
+    {
+     "part": "Tracks (2)",
+     "label": "Bánh xích",
+     "how": "Bắn đứt xích để xe đứng im, dễ đánh tiếp."
+    }
+   ],
+   "parts": {
+    "Turret Main": "Tháp pháo (máu riêng)",
+    "Turret Front": "Mặt trước tháp pháo",
+    "Hull Main": "Thân xe (máu riêng)",
+    "Hull Front": "Mặt trước thân xe",
+    "Hull Sides (2)": "Hông xe (2)"
+   }
+  },
+  "Shredder Tank": {
+   "manual": true,
+   "summary": "Tháp pháo quay rất nhanh, bắn liên tục, đừng trèo lên xe. Bắn tản nhiệt tháp pháo bằng vũ khí xuyên giáp nặng, hoặc một phát Spear vào thân.",
+   "weak": [
+    {
+     "part": "Turret Heatsink",
+     "label": "Tản nhiệt tháp pháo",
+     "how": "Nhận gấp đôi sát thương, phá là chết. EAT hay Quasar trúng sát chỗ này từ bên hông là một phát xong."
+    },
+    {
+     "part": "Engine Bay",
+     "label": "Khoang động cơ",
+     "how": "Đuôi xe, nhận 150% sát thương, Autocannon hay Eruptor bắn vào là hạ."
+    },
+    {
+     "part": "Tracks (2)",
+     "label": "Bánh xích",
+     "how": "Bắn đứt xích để xe không chạy được."
+    }
+   ],
+   "parts": {
+    "Turret Main": "Tháp pháo (máu riêng)",
+    "Turret Front and Sides": "Mặt trước và hông tháp pháo",
+    "Hull Main": "Thân xe (máu riêng)",
+    "Hull Front": "Mặt trước thân xe",
+    "Hull Side (2)": "Hông xe (2)"
+   }
+  },
+  "Barrager Tank": {
+   "manual": true,
+   "summary": "Pháo binh di động, phải diệt sớm vì nó khiến chỗ nấp vô dụng. Bắn nổ ống phóng trên tháp pháo là xong.",
+   "weak": [
+    {
+     "part": "Launch Tubes",
+     "label": "Ống phóng tên lửa",
+     "how": "1500 máu, giáp mỏng, phá là chết. Eruptor 2 phát, Epoch nạp đầy 1 phát, Eagle Strafing Run quét 1 lần là hạ."
+    },
+    {
+     "part": "Engine Bay",
+     "label": "Khoang động cơ",
+     "how": "Phía sau thân, nhận 150% sát thương, phá là chết."
+    },
+    {
+     "part": "Tracks (2)",
+     "label": "Bánh xích",
+     "how": "Bắn đứt xích để nó đứng im một chỗ."
+    }
+   ],
+   "parts": {
+    "Turret Main": "Tháp pháo (máu riêng)",
+    "Hull Main": "Thân xe (máu riêng)",
+    "Hull Front": "Mặt trước thân xe",
+    "Hull Sides (2)": "Hông xe (2)"
+   }
+  },
+  "Dropship": {
+   "manual": true,
+   "summary": "Bắn rụng 1 trong 4 động cơ là tàu rơi, thường đè chết luôn đám quân nó chở. Phải bắn trước khi nó thả quân xuống.",
+   "weak": [
+    {
+     "part": "Thruster (4)",
+     "label": "Động cơ đẩy",
+     "how": "Phá 1 cái là tàu rơi. Cần chống tăng như Quasar, Recoilless, EAT."
+    },
+    {
+     "part": "Fuselage",
+     "label": "Thân tàu",
+     "how": "Leveller, Spear, Solo Silo bắn trúng thân là tàu nổ, giết sạch quân trên đó."
+    }
+   ],
+   "parts": {}
+  },
+  "War Strider": {
+   "manual": true,
+   "summary": "Spear hoặc Ultimatum một phát là hạ, trúng chỗ nào cũng được. Không có chống tăng thì bắn mắt bằng Railgun hoặc Anti-Materiel Rifle, hay khớp hông bằng súng máy.",
+   "weak": [
+    {
+     "part": "Eyes (2)",
+     "label": "Mắt",
+     "how": "Phá là chết, máu thấp nhất trong các điểm chí mạng. Railgun chế độ unsafe 1 phát, Anti-Materiel Rifle 3 phát."
+    },
+    {
+     "part": "Hip Joints (2)",
+     "label": "Khớp hông",
+     "how": "Giáp mỏng hơn thân, MG-43 Machine Gun cũng bắn thủng, phá là chết."
+    },
+    {
+     "part": "Heatsink",
+     "label": "Tản nhiệt sau lưng",
+     "how": "Điểm yếu chí mạng thứ hai, vòng ra sau mà bắn."
+    },
+    {
+     "part": "Crotch",
+     "label": "Hông dưới",
+     "how": "Nhiều máu, hợp cho EAT, Quasar, Recoilless: một phát là chết."
+    }
+   ],
+   "parts": {
+    "Fusion Cannons (2)": "Pháo nhiệt hạch (2)",
+    "Grenade Launchers (2)": "Súng phóng lựu (2)",
+    "Crotch": "Hông dưới",
+    "Greaves (2)": "Giáp ống chân (2)"
+   }
+  },
+  "Hulk Bruiser": {
+   "manual": true,
+   "summary": "Bắn vào mắt bằng Railgun, Anti-Materiel Rifle hoặc Speargun là chết ngay. Hoặc vòng ra sau bắn tản nhiệt bằng súng gì cũng được.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Mắt (đầu)",
+     "how": "Chỉ 250 máu, phá là chết. Railgun, Anti-Materiel Rifle bắn 1 phát."
+    },
+    {
+     "part": "Heatsink",
+     "label": "Tản nhiệt sau lưng",
+     "how": "Giáp mỏng, súng nào cũng bắn được nhưng khá trâu. Phá xong Hulk mất máu dần rồi chết."
+    },
+    {
+     "part": "Arms (2)",
+     "label": "Tay",
+     "how": "Bắn rụng tay cầm súng để nó hết đường bắn."
+    }
+   ],
+   "parts": {}
+  },
+  "Hulk Scorcher": {
+   "manual": true,
+   "summary": "Lửa của nó tầm xa và chết nhanh, dính lửa thì nằm xuống lăn cho tắt. Bắn rụng một chân cho nó chậm lại rồi nhắm mắt hoặc tản nhiệt.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Mắt (đầu)",
+     "how": "250 máu, phá là chết. Railgun hoặc Anti-Materiel Rifle một phát."
+    },
+    {
+     "part": "Heatsink",
+     "label": "Tản nhiệt sau lưng",
+     "how": "Giáp mỏng, súng thường bắn được. Phá xong nó chảy máu dần mà chết."
+    },
+    {
+     "part": "Legs (2)",
+     "label": "Chân",
+     "how": "Bắn hỏng một chân là nó đi chậm hẳn, không đuổi kịp mình."
+    }
+   ],
+   "parts": {}
+  },
+  "Hulk Obliterator": {
+   "manual": true,
+   "summary": "Hulk mang tên lửa, nguy hiểm ở tầm xa. Đi chậm nên ăn trọn EAT, Quasar, Recoilless hoặc Eagle. Không có chống tăng thì bắn mắt.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Mắt (đầu)",
+     "how": "250 máu, phá là chết. Railgun, Anti-Materiel Rifle, Speargun một phát."
+    },
+    {
+     "part": "Heatsink",
+     "label": "Tản nhiệt sau lưng",
+     "how": "Giáp mỏng, súng nào cũng bắn được, phá xong nó chảy máu dần mà chết."
+    },
+    {
+     "part": "Arms (2)",
+     "label": "Tay",
+     "how": "Bắn rụng tay mang tên lửa để nó hết bắn xa."
+    }
+   ],
+   "parts": {}
+  },
+  "Hulk Firebomber": {
+   "manual": true,
+   "summary": "Đạn lửa của nó trúng thẳng là chết. Thấy nó bắn thì đổi hướng chạy. Lại gần thì nó chỉ dùng súng phun lửa, lúc đó dễ dính Thermite hơn.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Mắt (đầu)",
+     "how": "250 máu, phá là chết. Railgun, Anti-Materiel Rifle một phát."
+    },
+    {
+     "part": "Heatsink",
+     "label": "Tản nhiệt sau lưng",
+     "how": "Giáp mỏng, súng nào cũng bắn được, phá xong nó chảy máu dần mà chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Jet Brigade Hulk Bruiser": {
+   "manual": true,
+   "summary": "Ba lô phản lực che mất tản nhiệt, nhưng chính ba lô là điểm yếu: bắn nổ là Hulk chết ngay và nổ lây cả đám bot xung quanh.",
+   "weak": [
+    {
+     "part": "Jetpack",
+     "label": "Ba lô phản lực",
+     "how": "Phá là chết, nổ lan sang bot đứng gần. Chất nổ hoặc súng xuyên giáp vừa trở lên bắn được, kể cả từ phía trước."
+    },
+    {
+     "part": "Head",
+     "label": "Mắt (đầu)",
+     "how": "250 máu, phá là chết. Railgun, Anti-Materiel Rifle một phát."
+    }
+   ],
+   "parts": {}
+  },
+  "Jet Brigade Hulk Scorcher": {
+   "manual": true,
+   "summary": "Giống Hulk Scorcher nhưng có ba lô phản lực. Bắn nổ ba lô là chết ngay và kéo theo cả đám bot quanh nó.",
+   "weak": [
+    {
+     "part": "Jetpack",
+     "label": "Ba lô phản lực",
+     "how": "Phá là chết. Ống xả nhô lên trên vai, súng xuyên giáp vừa trở lên bắn từ phía trước cũng trúng."
+    },
+    {
+     "part": "Head",
+     "label": "Mắt (đầu)",
+     "how": "250 máu, phá là chết. Railgun, Anti-Materiel Rifle một phát."
+    },
+    {
+     "part": "Legs (2)",
+     "label": "Chân",
+     "how": "Bắn hỏng chân cho nó chậm lại, đỡ bị lửa đuổi."
+    }
+   ],
+   "parts": {}
+  },
+  "Autonomous Strafer": {
+   "manual": true,
+   "summary": "Nghe tiếng còi là nó sắp lao xuống. Bắn lúc nó đang bổ nhào hoặc lúc quay đầu sau khi bắn xong, vì lúc đó nó bay chậm và dễ trúng.",
+   "weak": [
+    {
+     "part": "Wings(2)",
+     "label": "Cánh",
+     "how": "Chỉ 300 máu, phá là rơi. Súng xuyên giáp vừa như Heavy Machine Gun, Autocannon, Anti-Materiel Rifle bắn được."
+    },
+    {
+     "part": "Fuselage",
+     "label": "Thân",
+     "how": "To, dễ trúng. Bắn thẳng mặt, đừng bắn sượt nóc kẻo đạn nảy."
+    },
+    {
+     "part": "Tail",
+     "label": "Đuôi",
+     "how": "Phá là rơi, dễ nhắm lúc nó quay đầu."
+    }
+   ],
+   "parts": {}
+  },
+  "Gunship": {
+   "manual": true,
+   "summary": "Phá bất kỳ bộ phận nào là tàu rơi, nên dồn đạn vào một chỗ. Động cơ đẩy là chỗ ít máu nhất.",
+   "weak": [
+    {
+     "part": "Rear Thrusters (2)",
+     "label": "Động cơ sau",
+     "how": "400 máu, phá là rơi. Autocannon, Anti-Materiel Rifle, Heavy Machine Gun hạ nhanh."
+    },
+    {
+     "part": "Front Thrusters (2)",
+     "label": "Động cơ trước",
+     "how": "Cũng 400 máu, dễ nhắm hơn khi nó quay mặt về phía mình."
+    },
+    {
+     "part": "Fuselage",
+     "label": "Thân tàu",
+     "how": "Nhiều máu hơn, hợp cho chống tăng như Quasar, Recoilless bắn một phát."
+    }
+   ],
+   "parts": {
+    "Front Thrusters (2)": "Động cơ trước (2)",
+    "Rear Thrusters (2)": "Động cơ sau (2)"
+   }
+  },
+  "Devastator": {
+   "manual": true,
+   "summary": "Bắn đầu là nhanh nhất, nhiều súng một phát là chết. Trượt đầu thì đạn nảy khỏi giáp ngực, nên ai bắn chưa chuẩn thì nhắm bụng cho chắc.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Chỉ 110 máu, phá là chết. Verdict, Diligence một phát."
+    },
+    {
+     "part": "Stomach",
+     "label": "Bụng",
+     "how": "Giáp mỏng, to dễ trúng, bắn đủ đạn là chết."
+    },
+    {
+     "part": "Arms (2)",
+     "label": "Tay",
+     "how": "Bắn rụng tay phải cầm súng thì nó vô hại."
+    }
+   ],
+   "parts": {}
+  },
+  "Berserker": {
+   "manual": true,
+   "summary": "Hay đi thành đám 3 con trở lên, cầm cưa máy chém đau. Bắn bụng hoặc chân, đừng phí đạn vào ngực vì đó là chỗ cứng nhất.",
+   "weak": [
+    {
+     "part": "Stomach",
+     "label": "Bụng",
+     "how": "Giáp mỏng, phá là chết."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "110 máu, phá là chết nhưng nhỏ và nó lắc lư khó trúng."
+    },
+    {
+     "part": "Leg (2)",
+     "label": "Chân",
+     "how": "Bắn chân cho nó chậm lại, phá là chết."
+    },
+    {
+     "part": "Pelvis",
+     "label": "Hông",
+     "how": "Giáp mỏng, phá là chết."
+    }
+   ],
+   "parts": {
+    "Chest": "Ngực"
+   }
+  },
+  "Rocket Devastator": {
+   "manual": true,
+   "summary": "Bắn chính xác từ xa, tên lửa hất văng người. Ưu tiên diệt sớm. Bắn rụng ống tên lửa trên vai là nó chỉ còn như Devastator thường.",
+   "weak": [
+    {
+     "part": "Rocket Pods",
+     "label": "Ống tên lửa",
+     "how": "Súng nào cũng bắn rụng được, hết tên lửa là bớt nguy hiểm hẳn."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "110 máu, phá là chết. Verdict, Diligence một phát."
+    },
+    {
+     "part": "Stomach",
+     "label": "Bụng",
+     "how": "Giáp mỏng, dễ trúng, phá là chết."
+    },
+    {
+     "part": "Pelvis",
+     "label": "Hông",
+     "how": "Giáp mỏng, phá là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Heavy Devastator": {
+   "manual": true,
+   "summary": "Cầm khiên, bắn liên thanh từ xa. Vòng sang bên hoặc ra sau, hoặc dùng chất nổ cho nó choáng hạ khiên xuống. Bắn khiên bằng đạn thường là phí.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "110 máu, phá là chết. Nhắm lúc nó hạ khiên."
+    },
+    {
+     "part": "Backpack",
+     "label": "Ba lô",
+     "how": "Súng nào cũng bắn được, phá là chết. Một người dụ, một người vòng ra sau."
+    },
+    {
+     "part": "Stomach",
+     "label": "Bụng",
+     "how": "Giáp mỏng, phá là chết."
+    },
+    {
+     "part": "Shield",
+     "label": "Khiên",
+     "how": "Bắn bằng chất nổ cho nó choáng và để lộ người."
+    }
+   ],
+   "parts": {}
+  },
+  "Incendiary MG Devastator": {
+   "manual": true,
+   "summary": "Súng máy đạn lửa, dính một viên là cháy, phải nằm xuống ngay. Vòng sang bên hoặc dùng chất nổ cho nó choáng rồi bắn đầu.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "110 máu, phá là chết."
+    },
+    {
+     "part": "Stomach",
+     "label": "Bụng",
+     "how": "Giáp mỏng, phá là chết."
+    },
+    {
+     "part": "Shield",
+     "label": "Khiên",
+     "how": "Đạn thường không làm gì được. Bắn chất nổ để nó choáng, vung khiên ra."
+    }
+   ],
+   "parts": {}
+  },
+  "Conflagration Devastator": {
+   "manual": true,
+   "summary": "Shotgun lửa bắn cực đau ở tầm gần, đừng để nó lại gần. Không có ba lô để bắn, phải dùng chất nổ cho nó hạ khiên rồi bắn đầu hoặc bụng.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "110 máu, phá là chết."
+    },
+    {
+     "part": "Stomach",
+     "label": "Bụng",
+     "how": "Giáp mỏng, phá là chết."
+    },
+    {
+     "part": "Shield",
+     "label": "Khiên",
+     "how": "Cứng, đạn thường vô dụng. Chất nổ làm nó choáng và mở khiên."
+    }
+   ],
+   "parts": {}
+  },
+  "Jet Brigade Devastator": {
+   "manual": true,
+   "summary": "Bay thẳng tới áp sát. Bắn nổ ba lô phản lực từ xa là nó cháy theo, nhưng đừng đứng gần lúc nổ.",
+   "weak": [
+    {
+     "part": "Jetpack",
+     "label": "Ba lô phản lực",
+     "how": "Bắn nổ bằng Purifier, Punisher Plasma, Eruptor. Nổ xong nó hết bay và thường chết luôn."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "110 máu, phá là chết."
+    },
+    {
+     "part": "Stomach",
+     "label": "Bụng",
+     "how": "Giáp mỏng, phá là chết. Bắn đủ thì ba lô cũng nổ theo."
+    }
+   ],
+   "parts": {}
+  },
+  "Radical": {
+   "manual": true,
+   "summary": "Lao vào đánh võ cận chiến và ném lựu đạn khói. Thấy khói bay tới là biết nó sắp đến. Bắn đầu, hoặc dùng Arc Thrower cho nó choáng.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết. Anti-Materiel Rifle, Diligence, Dominator một phát."
+    },
+    {
+     "part": "Torso Circuits",
+     "label": "Mạch thân",
+     "how": "Nhiều máu, phá là chết, hợp với chất nổ."
+    },
+    {
+     "part": "Pelvis and Left Leg",
+     "label": "Hông và chân trái",
+     "how": "To, dễ trúng, phá là chết."
+    }
+   ],
+   "parts": {
+    "Torso Circuits": "Mạch thân",
+    "Pelvis and Left Leg": "Hông và chân trái",
+    "Right Leg": "Chân phải"
+   }
+  },
+  "Agitator": {
+   "manual": true,
+   "summary": "Chỉ huy làm bot quanh nó mạnh hơn. Diệt nó thì cả đám bot đứng khựng vài giây. Lột giáp trước rồi mới bắn vào thịt được.",
+   "weak": [
+    {
+     "part": "Helmet",
+     "label": "Mũ giáp",
+     "how": "Diligence 2–3 phát là bay mũ, phát tiếp vào đầu là chết."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết, phải lột mũ trước."
+    },
+    {
+     "part": "Pelvis and Left Leg",
+     "label": "Hông và chân trái",
+     "how": "Phá là chết. Railgun nạp đầy bắn chân một phát là xong."
+    }
+   ],
+   "parts": {
+    "Pelvis and Left Leg": "Hông và chân trái",
+    "Right Leg": "Chân phải"
+   }
+  },
+  "Scout Strider": {
+   "manual": true,
+   "summary": "Bot lái ngồi hở sau lưng. Lách sang bên hoặc đứng chỗ cao bắn thẳng vào nó. Không thì bắn eo bằng súng xuyên giáp vừa.",
+   "weak": [
+    {
+     "part": "Pilot",
+     "label": "Bot lái",
+     "how": "Không có giáp, bắn chết là xe đổ. Lách sang hông hoặc đứng chỗ cao mà bắn."
+    },
+    {
+     "part": "Waist",
+     "label": "Eo",
+     "how": "Phá là chết. Dominator, Liberator Penetrator bắn được."
+    },
+    {
+     "part": "Legs (2)",
+     "label": "Chân",
+     "how": "Giáp vừa nhưng rất trâu. Không còn cách nào khác thì dồn đạn vào đây."
+    }
+   ],
+   "parts": {
+    "Front Plate": "Tấm chắn trước",
+    "Turret System": "Cụm súng",
+    "Waist": "Eo"
+   }
+  },
+  "Reinforced Scout Strider": {
+   "manual": true,
+   "summary": "Không có bot lái hở như bản thường. Nhắm 4 quả tên lửa hai bên hông, ít máu nhất, bắn nổ là gần chết.",
+   "weak": [
+    {
+     "part": "Rockets (4)",
+     "label": "Tên lửa",
+     "how": "Chỉ 100 máu, súng thường bắn được. Nổ là xe gần như tàn."
+    },
+    {
+     "part": "Waist",
+     "label": "Eo",
+     "how": "To, không trâu, phá là chết. Diligence Counter Sniper, Adjudicator bắn nhanh."
+    },
+    {
+     "part": "Legs (2)",
+     "label": "Chân",
+     "how": "Giáp vừa, hết tên lửa thì dồn đạn vào đây, chậm nhưng chắc."
+    }
+   ],
+   "parts": {
+    "Rocket Rails (2)": "Giá tên lửa (2)",
+    "Turret System": "Cụm súng",
+    "Waist": "Eo"
+   }
+  },
+  "Cyborg Hound": {
+   "manual": true,
+   "summary": "Chó máy chạy rất nhanh, luôn đi theo bầy, thường lao xéo tới. Dùng súng bắn nhanh như Stalwart, Breaker hoặc súng làm choáng như Punisher.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết. Súng thiện xạ xuyên giáp vừa bắn 1 phát."
+    },
+    {
+     "part": "Torso",
+     "label": "Thân",
+     "how": "Giáp mỏng, phá là chết. Máu thấp nên súng bắn nhanh hạ gọn."
+    }
+   ],
+   "parts": {
+    "Forelegs(2)": "Chân trước (2)",
+    "Hind Legs(2)": "Chân sau (2)"
+   }
+  },
+  "Trooper": {
+   "manual": true,
+   "summary": "Bot lính thường, bắn đầu hoặc ném lựu đạn là chết. Diệt trước khi nó bắn pháo sáng gọi thêm quân.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Chỉ 40 máu, bắn 1 phát là chết."
+    },
+    {
+     "part": "Torso",
+     "label": "Thân",
+     "how": "Không giáp, súng nào cũng hạ nhanh."
+    },
+    {
+     "part": "Arms (2)",
+     "label": "Tay",
+     "how": "Bắn rụng tay cầm súng thì nó chỉ còn đánh tay không."
+    }
+   ],
+   "parts": {}
+  },
+  "Commissar": {
+   "manual": true,
+   "summary": "Bot chỉ huy cầm súng lục và kiếm, thích đứng xa bắn. Bắn đầu là chết. Diệt trước khi nó bắn pháo sáng gọi quân.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, giáp mỏng, một phát là chết."
+    },
+    {
+     "part": "Torso",
+     "label": "Thân",
+     "how": "Giáp mỏng, súng thường hạ được."
+    }
+   ],
+   "parts": {}
+  },
+  "Brawler": {
+   "manual": true,
+   "summary": "Bot cầm kiếm lao vào chém, bị nhiều con vây là khó kịp tiêm stim. Đầu nó dùng máu thân nên bắn ngực cũng hiệu quả như bắn đầu.",
+   "weak": [
+    {
+     "part": "Torso",
+     "label": "Thân",
+     "how": "Không giáp, 100 máu, to dễ trúng, phá là chết."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Dùng chung máu thân, không chết nhanh hơn bắn ngực."
+    },
+    {
+     "part": "Left Arm",
+     "label": "Tay trái",
+     "how": "Phá là chết. Tay này giấu súng pháo sáng gọi quân."
+    }
+   ],
+   "parts": {
+    "Left Arm": "Tay trái",
+    "Right Arm": "Tay phải"
+   }
+  },
+  "MG Raider": {
+   "manual": true,
+   "summary": "Bot súng máy, bắn gần như liên tục ở tầm vừa. Bắn đè về phía nó cho nó bắn lệch. Nhận diện bằng 2 cánh tản nhiệt trên ba lô.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, một phát là chết."
+    },
+    {
+     "part": "Backpack",
+     "label": "Ba lô nguồn",
+     "how": "Bắn nổ là chết, kể cả lúc nó đã nằm xuống."
+    },
+    {
+     "part": "Torso",
+     "label": "Thân",
+     "how": "Không giáp, súng nào cũng hạ được."
+    }
+   ],
+   "parts": {
+    "Backpack Main": "Ba lô (máu riêng)"
+   }
+  },
+  "Rocket Raider": {
+   "manual": true,
+   "summary": "Nhỏ, đứng xa bắn tên lửa hất văng người. Bắn đè cho nó lệch tay, rồi bắn đầu.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, một phát là chết."
+    },
+    {
+     "part": "Right Arm",
+     "label": "Tay phải",
+     "how": "Tay cầm ống phóng, phá là chết."
+    },
+    {
+     "part": "Torso",
+     "label": "Thân",
+     "how": "Không giáp, súng nào cũng hạ được."
+    }
+   ],
+   "parts": {
+    "Left Arm": "Tay trái",
+    "Right Arm": "Tay phải"
+   }
+  },
+  "Marauder": {
+   "manual": true,
+   "summary": "Như Trooper nhưng ngực có giáp. Bắn đầu là gọn nhất.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, không giáp, một phát là chết."
+    },
+    {
+     "part": "Torso",
+     "label": "Thân",
+     "how": "Có giáp vừa, súng thường xuyên kém. Nhắm đầu hoặc chân."
+    },
+    {
+     "part": "Legs (2)",
+     "label": "Chân",
+     "how": "Không giáp, phá là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Assault Raider": {
+   "manual": true,
+   "summary": "Bot đeo ba lô phản lực, bay tới áp sát. Bắn nổ ba lô từ xa là nó chết, nhiều con đứng gần thì nổ dây chuyền.",
+   "weak": [
+    {
+     "part": "Jetpack",
+     "label": "Ba lô phản lực",
+     "how": "Phá là chết, nổ lan sang con khác. Bắn lúc nó còn ở xa."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, một phát là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Incendiary Rocket Raider": {
+   "manual": true,
+   "summary": "Bản lửa của Rocket Raider, bắn một phát đạn lửa mạnh. Bắn đè cho nó lệch tay, nhắm đầu.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, một phát là chết."
+    },
+    {
+     "part": "Torso",
+     "label": "Thân",
+     "how": "Không giáp, súng nào cũng hạ được."
+    }
+   ],
+   "parts": {}
+  },
+  "Jet Brigade Commissar": {
+   "manual": true,
+   "summary": "Bay tới áp sát bằng ba lô phản lực. Bắn nổ ba lô từ xa bằng Purifier, Punisher Plasma, Eruptor, thường chết luôn.",
+   "weak": [
+    {
+     "part": "Jetpack",
+     "label": "Ba lô phản lực",
+     "how": "Phá là chết, nổ lan sang bot đứng gần. Đừng để nó nổ sát mình."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, giáp mỏng, một phát là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Jet Brigade MG Raider": {
+   "manual": true,
+   "summary": "Bot súng máy có ba lô phản lực, bay tới rồi xả đạn. Bắn nổ ba lô từ xa là gọn.",
+   "weak": [
+    {
+     "part": "Jetpack",
+     "label": "Ba lô phản lực",
+     "how": "Phá là chết, nổ lan. Bắn lúc nó còn xa."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, một phát là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Jet Brigade Trooper": {
+   "manual": true,
+   "summary": "Lính đeo ba lô phản lực. Bắn nổ ba lô từ xa, cả đám đứng gần sẽ nổ dây chuyền.",
+   "weak": [
+    {
+     "part": "Jetpack",
+     "label": "Ba lô phản lực",
+     "how": "Phá là chết, nổ lan sang con khác."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, một phát là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Pyro Trooper": {
+   "manual": true,
+   "summary": "Bot phun lửa đeo bình xăng cao hơn đầu. Bắn nổ bình từ xa là chết, nhưng đứng xa ra vì nó nổ to.",
+   "weak": [
+    {
+     "part": "Fuel Tanks",
+     "label": "Bình nhiên liệu",
+     "how": "To, dễ trúng, bắn nổ là chết. Vừa bắn vừa lùi."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, một phát là chết."
+    }
+   ],
+   "parts": {
+    "Fuel Tanks Main": "Bình nhiên liệu (máu riêng)"
+   }
+  },
+  "Illuminate Overship": {
+   "manual": true,
+   "summary": "Tàu mẹ Illuminate, chỉ hạ được bằng Planetary Defense Cannon. Bắn sập khiên trước, rồi nhắm thẳng vào cửa Port gần nhất là một phát chết.",
+   "weak": [
+    {
+     "part": "Shield",
+     "label": "Khiên",
+     "how": "Phải bắn liên tục. Để quá 20 giây không ai bắn là khiên tự hồi."
+    },
+    {
+     "part": "Port",
+     "label": "Cửa Port",
+     "how": "Khiên sập rồi thì bắn trúng đây là tàu nổ. Khiên chỉ tắt 60 giây, phải nạp đạn nhanh."
+    }
+   ],
+   "parts": {
+    "Port": "Cửa Port"
+   }
+  },
+  "Leviathan": {
+   "manual": true,
+   "summary": "Cá voi bay khổng lồ, tia laser giết người trong nửa giây. Phá 4 tháp súng trước cho bớt nguy hiểm, rồi cả đội dồn chống tăng vào vây hoặc đuôi.",
+   "weak": [
+    {
+     "part": "Turrets (4)",
+     "label": "Tháp súng",
+     "how": "EAT hoặc Quasar một phát rụng một tháp. Hết tháp thì nó gần như vô hại."
+    },
+    {
+     "part": "Tail",
+     "label": "Đuôi",
+     "how": "Phá vây hoặc đuôi sẽ lộ nội tạng (chỗ phun lửa xanh)."
+    },
+    {
+     "part": "Internals",
+     "label": "Nội tạng",
+     "how": "Lộ ra sau khi phá vỏ, Anti-Materiel Rifle hay Laser Cannon bắn được, phá là chết."
+    }
+   ],
+   "parts": {
+    "Turrets (4)": "Tháp súng (4)",
+    "Front Vertebra": "Đốt sống trước",
+    "Front Fins (2)": "Vây trước (2)",
+    "Warp Disc": "Đĩa dịch chuyển",
+    "Forward-Middle Vertebra": "Đốt sống giữa trước",
+    "Forward-Middle Fins (2)": "Vây giữa trước (2)",
+    "Rearward-Middle Vertebra": "Đốt sống giữa sau",
+    "Rearward-Middle Fins (2)": "Vây giữa sau (2)",
+    "Rear Vertebra": "Đốt sống sau",
+    "Rear Fins (2)": "Vây sau (2)",
+    "Internals": "Nội tạng",
+    "Damaged Rearward- Middle Vertebra": "Đốt sống giữa sau (đã vỡ)"
+   }
+  },
+  "Crusher": {
+   "manual": true,
+   "summary": "Cực trâu và tự hồi máu, chống tăng một phát cũng không chết. Bắn vỡ mũ giáp rồi bắn đầu.",
+   "weak": [
+    {
+     "part": "Helmet",
+     "label": "Mũ giáp",
+     "how": "Ít máu nhưng giáp dày. Railgun, Autocannon, Bolt Pistol 1–2 phát là vỡ."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Lộ ra sau khi vỡ mũ, không tự hồi máu, phá là chết."
+    },
+    {
+     "part": "Legs (2)",
+     "label": "Chân",
+     "how": "Giáp mỏng, phá là chết nhưng rất nhiều máu, phải dồn đạn liên tục."
+    }
+   ],
+   "parts": {}
+  },
+  "Fleshmob": {
+   "manual": true,
+   "summary": "Khối thịt khổng lồ không có điểm chí mạng, chỉ còn cách dồn sát thương cho tới chết. Nhắm cụm đầu phía trên để ăn thêm sát thương.",
+   "weak": [
+    {
+     "part": "Head Chunks (6)",
+     "label": "Cụm đầu",
+     "how": "Nhận 150% sát thương vào thân. Variable chế độ TOTAL bắn trúng một loạt là gần chết."
+    },
+    {
+     "part": "Stomach Chunks (2)",
+     "label": "Cụm bụng",
+     "how": "To dễ trúng, truyền đủ sát thương vào thân."
+    },
+    {
+     "part": "Legs (2)",
+     "label": "Chân",
+     "how": "Không giáp, súng nào cũng bắn được."
+    }
+   ],
+   "parts": {
+    "Head Chunks (6)": "Cụm đầu (6)",
+    "Stomach Chunks (2)": "Cụm bụng (2)"
+   }
+  },
+  "Warp Ship": {
+   "manual": true,
+   "summary": "Tàu chở quân bay tới thả Illuminate xuống. Bắn sập khiên trước, rồi một phát Spear hoặc Recoilless vào thân là nổ. Đừng bắn hai bên sườn.",
+   "weak": [
+    {
+     "part": "Shield",
+     "label": "Khiên",
+     "how": "Phải bắn sập trước mới làm gì được thân tàu."
+    },
+    {
+     "part": "Beamer",
+     "label": "Đĩa chiếu tia",
+     "how": "Phần tròn dưới bụng, phá là chết."
+    },
+    {
+     "part": "Bow",
+     "label": "Mũi tàu",
+     "how": "Nhắm thân giữa hoặc mũi, sườn tàu có giáp bóc lớp rất tốn đạn."
+    }
+   ],
+   "parts": {
+    "Beamer": "Đĩa chiếu tia",
+    "Frontal Fuselage (2)": "Thân trước (2)",
+    "Rear Fuselage (2)": "Thân sau (2)",
+    "Stern (2)": "Đuôi tàu (2)",
+    "Bow": "Mũi tàu"
+   }
+  },
+  "Harvester": {
+   "manual": true,
+   "summary": "Có khiên năng lượng tự hồi. Bắn gãy một cái gai phát khiên quanh mắt là tắt khiên vĩnh viễn, rồi nhắm khớp chân.",
+   "weak": [
+    {
+     "part": "Shield Generators (3)",
+     "label": "Gai phát khiên",
+     "how": "Chỉ cần phá 1 cái là hết khiên luôn. Eruptor, Autocannon đạn flak 1–2 phát."
+    },
+    {
+     "part": "Left Hip Joint",
+     "label": "Khớp hông",
+     "how": "Thịt mềm nối chân, phá là chết."
+    },
+    {
+     "part": "Carapace Weakspots (2)",
+     "label": "Điểm yếu trên mai",
+     "how": "Giáp mỏng, phá xong mở được mai để bắn nội tạng bên trong."
+    },
+    {
+     "part": "Eye",
+     "label": "Mắt",
+     "how": "Nhận 120% sát thương vào thân."
+    }
+   ],
+   "parts": {
+    "Shield Generators (3)": "Gai phát khiên (3)",
+    "Chassis": "Thân máy",
+    "Carapace Weakspots (2)": "Điểm yếu trên mai (2)",
+    "Left Hip Joint": "Khớp hông trái",
+    "Right & Middle Hip Joints (2)": "Khớp hông phải và giữa (2)",
+    "Left Upper Thigh Armor": "Giáp đùi trên trái",
+    "Right & Middle Upper Thigh Armor (2)": "Giáp đùi trên phải và giữa (2)",
+    "Lower Thigh Armor (3)": "Giáp đùi dưới (3)",
+    "Shin armor (3)": "Giáp ống chân (3)",
+    "Left Foot Armor": "Giáp bàn chân trái",
+    "Right & Middle Foot Armor (2)": "Giáp bàn chân phải và giữa (2)",
+    "Exposed Leg Internals": "Ruột chân lộ ra",
+    "Damaged Chassis": "Thân máy (đã vỡ)",
+    "Internals (2)": "Nội tạng (2)",
+    "Right & Left Upper Leg Internals (3)": "Ruột đùi phải và trái (3)",
+    "Middle Upper Leg Internals": "Ruột đùi giữa",
+    "Lower Leg Internals (3)": "Ruột cẳng chân (3)"
+   }
+  },
+  "Veracitor": {
+   "manual": true,
+   "summary": "Người máy có phi công ngồi trong buồng lái. Phá đầu để tắt khiên, rồi bắn phi công hoặc điểm yếu buồng lái. Rất lì với chất nổ.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá xong thì khiên buồng lái tắt vĩnh viễn."
+    },
+    {
+     "part": "Pilot",
+     "label": "Phi công",
+     "how": "Bắn chết là cả cỗ máy đổ, không cần nhắm chỗ nào riêng."
+    },
+    {
+     "part": "Cockpit Weakspot",
+     "label": "Điểm yếu buồng lái",
+     "how": "Giáp mỏng, phá là chết. Đứng chỗ cao bắn càng dễ."
+    },
+    {
+     "part": "Upper Arms (2)",
+     "label": "Bắp tay",
+     "how": "MG-43, Maxigun xuyên được. Airburst Rocket Launcher nhắm buồng lái là trúng hết các khớp."
+    }
+   ],
+   "parts": {
+    "Chassis": "Thân máy",
+    "Internals (2)": "Nội tạng (2)",
+    "Lower Arms (2)": "Cẳng tay (2)",
+    "Arm Weakspots (2)": "Điểm yếu trên tay (2)",
+    "Rear Hip": "Hông sau",
+    "Upper Legs (2)": "Đùi (2)",
+    "Lower Legs (2)": "Cẳng chân (2)",
+    "Rear Leg": "Chân sau"
+   }
+  },
+  "Gatekeeper": {
+   "manual": true,
+   "summary": "Bản nặng của Veracitor, thích đứng xa bắn pháo plasma hất văng người. Phá sừng trên trán để tắt khiên rồi bắn phi công. Rất lì với chất nổ.",
+   "weak": [
+    {
+     "part": "Shield Generator",
+     "label": "Sừng phát khiên",
+     "how": "Chỉ 50 máu nhưng giáp dày, cần súng xuyên giáp nặng. Phá là tắt khiên vĩnh viễn."
+    },
+    {
+     "part": "Pilot",
+     "label": "Phi công",
+     "how": "Bắn chết là cỗ máy đổ, cần nhiều đạn hơn Veracitor."
+    },
+    {
+     "part": "Cockpit Weakspot",
+     "label": "Điểm yếu buồng lái",
+     "how": "Giáp mỏng, phá là chết."
+    },
+    {
+     "part": "Rear Weakspot",
+     "label": "Điểm yếu sau lưng",
+     "how": "Giáp mỏng, phá là chết. Vòng ra sau mà bắn."
+    }
+   ],
+   "parts": {
+    "Chassis": "Thân máy",
+    "Rear Weakspot": "Điểm yếu sau lưng",
+    "Shoulder Armor (2)": "Giáp vai (2)",
+    "Arm Armor (2)": "Giáp tay (2)",
+    "Gun Weakspots (2)": "Điểm yếu trên súng (2)",
+    "Internals (2)": "Nội tạng (2)"
+   }
+  },
+  "Stingray": {
+   "manual": true,
+   "summary": "Bay rất nhanh và rất xa, gần như không bắn được lúc đang bay. Đợi nó chậm lại để xả đạn (có vệt xanh trên đất) rồi mới bắn.",
+   "weak": [
+    {
+     "part": "Gun Ports",
+     "label": "Cửa súng",
+     "how": "Truyền đủ sát thương vào thân. Spear, W.A.S.P. tự bám mục tiêu; Laser Cannon bắn trúng ngay cả lúc nó đang bay."
+    }
+   ],
+   "parts": {
+    "Gun Ports": "Cửa súng"
+   }
+  },
+  "Watcher": {
+   "manual": true,
+   "summary": "Con duy nhất gọi được quân tiếp viện, thấy là diệt ngay. Bắn vào giữa thân, đừng bắn vây.",
+   "weak": [
+    {
+     "part": "Body",
+     "label": "Thân",
+     "how": "Anti-Materiel Rifle hay Railgun một phát là chết."
+    },
+    {
+     "part": "Eye",
+     "label": "Mắt",
+     "how": "Không giáp, súng thường bắn được."
+    },
+    {
+     "part": "Side Fins (2)",
+     "label": "Vây",
+     "how": "Mất vây nó vẫn sống, đừng phí đạn."
+    }
+   ],
+   "parts": {
+    "Body": "Thân",
+    "Upper Fin": "Vây trên",
+    "Lower Fin": "Vây dưới",
+    "Side Fins (2)": "Vây bên (2)"
+   }
+  },
+  "Overseer": {
+   "manual": true,
+   "summary": "Đánh cận chiến rất đau, đừng để nó lại gần. Súng bắn nhanh lột giáp rồi bắn vào thịt, hoặc dùng chất nổ đánh thẳng vào máu.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Có mũ giáp nặng, cần súng xuyên giáp vừa trở lên. Phá là chết."
+    },
+    {
+     "part": "Torso",
+     "label": "Thân",
+     "how": "Lột giáp ngực xong thì súng thường bắn được, phá là chết."
+    },
+    {
+     "part": "Right Arm",
+     "label": "Tay phải",
+     "how": "Tay cầm súng, phá là chết."
+    }
+   ],
+   "parts": {
+    "Crotch Armor": "Giáp hông dưới",
+    "Limb Armor (8)": "Giáp tay chân (8)",
+    "Right Arm": "Tay phải",
+    "Left Arm": "Tay trái"
+   }
+  },
+  "Crescent Overseer": {
+   "manual": true,
+   "summary": "Đứng xa bắn plasma vòng cầu như pháo. Lại gần thì nó bắn kém hẳn. Hay đứng thành cụm nên chất nổ diệt cả đám được.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Mũ giáp nặng, cần súng xuyên giáp vừa trở lên. Phá là chết."
+    },
+    {
+     "part": "Backpack",
+     "label": "Ba lô",
+     "how": "Giáp vừa, phá là chết."
+    },
+    {
+     "part": "Torso",
+     "label": "Thân",
+     "how": "Lột giáp xong thì súng thường bắn được, phá là chết."
+    }
+   ],
+   "parts": {
+    "Crotch Armor": "Giáp hông dưới",
+    "Limb Armor": "Giáp tay chân",
+    "Right Arm": "Tay phải",
+    "Left Arm": "Tay trái"
+   }
+  },
+  "Elevated Overseer": {
+   "manual": true,
+   "summary": "Bay lượn né đạn và giữ khoảng cách 10 mét. Dùng Blitzer, Arc Thrower hoặc Halt đạn choáng cho nó đứng im rồi bắn đầu.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết. Lúc nó bị choáng thì Senator hay Anti-Materiel Rifle một phát."
+    },
+    {
+     "part": "Jetpack",
+     "label": "Ba lô phản lực",
+     "how": "Giáp vừa, phá là chết."
+    },
+    {
+     "part": "Torso",
+     "label": "Thân",
+     "how": "Lột giáp rồi bắn thịt, phá là chết. Warrant tự bám mục tiêu, một băng là xong."
+    }
+   ],
+   "parts": {
+    "Crotch Armor": "Giáp hông dưới",
+    "Limb Armor": "Giáp tay chân",
+    "Right Arm": "Tay phải",
+    "Left Arm": "Tay trái"
+   }
+  },
+  "Wretch": {
+   "manual": true,
+   "summary": "Lao tới vồ như Hunter. Lúc nó nhảy thì trượt, cúi hoặc nằm xuống để né. Súng máy hoặc lửa xử lý cả bầy tốt.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Giáp mỏng, ít máu."
+    },
+    {
+     "part": "Legs (2)",
+     "label": "Chân",
+     "how": "Giáp mỏng, truyền hết sát thương vào thân."
+    },
+    {
+     "part": "Claws (2)",
+     "label": "Móng vuốt",
+     "how": "Giáp dày nhất trên người nó, đừng bắn vào đây."
+    }
+   ],
+   "parts": {}
+  },
+  "Obtruder": {
+   "manual": true,
+   "summary": "Đánh yếu, bắn chậm, thường đi thành đàn. Dùng súng bắn nhanh dễ xoay, hoặc Autocannon đạn flak hay súng điện để quét cả đàn.",
+   "weak": [
+    {
+     "part": "Eye",
+     "label": "Mắt",
+     "how": "Không giáp, súng nào cũng bắn được."
+    },
+    {
+     "part": "Body",
+     "label": "Thân",
+     "how": "Giáp mỏng, phá là chết."
+    }
+   ],
+   "parts": {
+    "Body": "Thân",
+    "Vertical Fins (2)": "Vây dọc (2)",
+    "Lateral Fins (2)": "Vây ngang (2)"
+   }
+  },
+  "Voteless": {
+   "manual": true,
+   "summary": "Đi theo bầy đông để cản đường. Dùng súng bắn nhanh, lửa hoặc khí độc. Dính lửa là đủ chết, khí độc còn làm chúng quay ra đánh nhau.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Giáp mỏng, phá là chết."
+    },
+    {
+     "part": "Legs",
+     "label": "Chân",
+     "how": "Phá là chết, có con vẫn bò tới được nên coi chừng."
+    }
+   ],
+   "parts": {}
+  },
+  "Hive Lord": {
+   "manual": true,
+   "summary": "Con lớn nhất game, 150.000 máu. Né được thì né. Muốn hạ thì cả đội phải mang thật nhiều chống tăng để bóc giáp rồi bắn vào thịt.",
+   "weak": [
+    {
+     "part": "Mouth",
+     "label": "Miệng",
+     "how": "Giáp mỏng, nhận đủ sát thương. Nhắm lúc nó há miệng."
+    },
+    {
+     "part": "Inner Flesh (6)",
+     "label": "Thịt bên trong",
+     "how": "Lộ ra sau khi bóc giáp bằng chống tăng. Không ăn sát thương nổ, nên dùng đạn thường."
+    },
+    {
+     "part": "Dorsal Plate Armor (6)",
+     "label": "Giáp lưng",
+     "how": "Bóc bằng chống tăng. Eagle Strafing Run, Orbital Gatling Barrage giúp bóc nhanh."
+    }
+   ],
+   "parts": {
+    "Crown": "Mào",
+    "Jaws": "Hàm",
+    "Mandibles (2)": "Hàm dưới (2)",
+    "Dorsal Plate Armor (6)": "Giáp lưng (6)",
+    "Sterna Plate Armor (6)": "Giáp ngực (6)",
+    "Lower Sterna Plate Armor": "Giáp ngực dưới",
+    "Fins (14)": "Vây (14)"
+   }
+  },
+  "Spore Burst Bile Titan": {
+   "manual": true,
+   "summary": "Như Bile Titan nhưng trâu hơn một chút, phun bào tử che tầm nhìn và làm đám bọ gần đó chạy nhanh hơn. Chống tăng bắn vào đầu.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết. EAT cần thêm phát so với Titan thường vì đầu nhiều máu hơn."
+    },
+    {
+     "part": "Lower Sac",
+     "label": "Túi dưới bụng",
+     "how": "Không giáp, súng thường bắn vỡ được để nó hết phun."
+    },
+    {
+     "part": "Underside",
+     "label": "Bụng dưới",
+     "how": "Giáp vừa, phá là chết. Chui gầm bắn súng xuyên giáp vừa."
+    }
+   ],
+   "parts": {
+    "Upper Sac": "Túi trên",
+    "Lower Sac": "Túi dưới bụng",
+    "Front Left Leg Flesh": "Thịt chân trước trái"
+   }
+  },
+  "Bile Titan": {
+   "manual": true,
+   "summary": "Giữ khoảng cách, dùng stratagem tấn công hoặc chống tăng bắn vào đầu. Recoilless, EAT một phát trúng đầu là chết.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết. Recoilless, EAT một phát."
+    },
+    {
+     "part": "Lower Sac",
+     "label": "Túi dưới bụng",
+     "how": "Không giáp, súng thường bắn vỡ được."
+    },
+    {
+     "part": "Underside",
+     "label": "Bụng dưới",
+     "how": "Giáp vừa, phá là chết."
+    }
+   ],
+   "parts": {
+    "Upper Sac": "Túi trên",
+    "Lower Sac": "Túi dưới bụng",
+    "Front Left Leg Flesh": "Thịt chân trước trái"
+   }
+  },
+  "Dragonroach": {
+   "manual": true,
+   "summary": "Gián rồng bay lượn rồi bổ nhào phun lửa. Nghe tiếng vỗ cánh là nó sắp lao xuống. Bắn cánh hoặc chống tăng vào đầu.",
+   "weak": [
+    {
+     "part": "Wings (4)",
+     "label": "Cánh",
+     "how": "Không giáp, phá là chết. Súng thường bắn được."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết, cần chống tăng."
+    },
+    {
+     "part": "Thorax Sac",
+     "label": "Túi ngực",
+     "how": "Không giáp, súng thường bắn vỡ được."
+    }
+   ],
+   "parts": {
+    "Thorax Sac": "Túi ngực",
+    "Abdomen Sac": "Túi bụng",
+    "Thorax Innards": "Ruột ngực",
+    "Abdomen Innards": "Ruột bụng",
+    "Abdomen Armor": "Giáp bụng"
+   }
+  },
+  "Impaler": {
+   "manual": true,
+   "summary": "Lúc nó cắm vòi xuống đất để tấn công là lộ đầu không giáp, bắn ngay. Recoilless, Autocannon hay Eagle 500kg rất hợp.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Giáp mỏng khi lộ, nhận 150% sát thương, phá là chết."
+    },
+    {
+     "part": "Butt",
+     "label": "Mông",
+     "how": "Giáp mỏng, nhận 140% sát thương."
+    },
+    {
+     "part": "Leg Flesh (4)",
+     "label": "Thịt chân",
+     "how": "Bóc giáp chân rồi xả Stalwart hay MG-43 vào, phá là chết."
+    },
+    {
+     "part": "Tentacle Flesh (3)",
+     "label": "Vòi",
+     "how": "Bắn đủ thì nó rút vòi lại, dùng khi sắp bị đâm."
+    }
+   ],
+   "parts": {
+    "Tentacle Armor (3)": "Giáp vòi (3)",
+    "Tentacle Flesh (3)": "Vòi (3)",
+    "Crest Armor": "Giáp mào"
+   }
+  },
+  "Charger Behemoth": {
+   "manual": true,
+   "summary": "Trâu hơn Charger thường, nhưng cách đánh vẫn vậy: né sang bên khi nó lao tới, chống tăng bắn vào đầu. Spear trúng thân là chết luôn.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết. EAT, Quasar, Recoilless nhắm thẳng mặt."
+    },
+    {
+     "part": "Butt",
+     "label": "Mông",
+     "how": "Không giáp, phá là chết, nhưng bản này chỉ nhận một nửa sát thương ở mông nên lâu hơn Charger thường."
+    },
+    {
+     "part": "Leg Flesh (4)",
+     "label": "Thịt chân",
+     "how": "Bóc giáp chân thì súng nào cũng bắn được, phá là chết."
+    }
+   ],
+   "parts": {
+    "Front Leg Armor (2)": "Giáp chân trước (2)",
+    "Rear Leg Armor (2)": "Giáp chân sau (2)"
+   }
+  },
+  "Caustic Charger": {
+   "manual": true,
+   "summary": "Như Charger thường nhưng nổ khí độc khi chết, đứng xa ra. Nếu để nó chết vì chảy máu thì không nổ.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết. EAT, Quasar, Recoilless một phát."
+    },
+    {
+     "part": "Leg Flesh (4)",
+     "label": "Thịt chân",
+     "how": "Bóc giáp chân rồi bắn thịt, phá là chết."
+    },
+    {
+     "part": "Spore Flesh (6)",
+     "label": "Bọc bào tử",
+     "how": "Giáp mỏng, súng thường bắn được."
+    }
+   ],
+   "parts": {
+    "Front Leg Armor (2)": "Giáp chân trước (2)",
+    "Rear Leg Armor (2)": "Giáp chân sau (2)"
+   }
+  },
+  "Rupture Charger": {
+   "manual": true,
+   "summary": "Đào hầm dưới đất rồi trồi lên ngay cạnh mình. Chất nổ buộc nó phải trồi lên. Đầu và chân trước cứng hơn Charger thường.",
+   "weak": [
+    {
+     "part": "Butt",
+     "label": "Mông",
+     "how": "Không giáp, nhận 150% sát thương, bắn từ phía sau."
+    },
+    {
+     "part": "Leg Flesh (4)",
+     "label": "Thịt chân",
+     "how": "Giáp vừa, phá là chết."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Giáp dày hơn Charger thường, chống tăng vẫn phá được, phá là chết."
+    }
+   ],
+   "parts": {
+    "Frontal Tarsal Plate Armor (2)": "Giáp cẳng chân trước (2)",
+    "Front Leg Armor (2)": "Giáp chân trước (2)",
+    "Rear Leg Armor (2)": "Giáp chân sau (2)"
+   }
+  },
+  "Alpha Commander": {
+   "manual": true,
+   "summary": "Đánh như Brood Commander. Súng xuyên giáp vừa hoặc chất nổ là tốt nhất. Mất đầu vẫn gọi được tổ bọ, nên phải giết hẳn.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết, nhưng nó vẫn lao tới và gọi quân được một lúc."
+    },
+    {
+     "part": "Claws (2)",
+     "label": "Càng",
+     "how": "Phá cả 2 càng là chết."
+    },
+    {
+     "part": "Legs (4)",
+     "label": "Chân",
+     "how": "Không giáp, bắn gãy chân cho nó chậm lại."
+    }
+   ],
+   "parts": {}
+  },
+  "Brood Commander": {
+   "manual": true,
+   "summary": "Trâu, ăn nhiều đạn. Chất nổ hoặc súng xuyên giáp vừa là tốt nhất. Mất đầu nó vẫn chạy và gọi được tổ bọ.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết nhưng nó vẫn chạy một lúc lâu, cận chiến đánh choáng nó cho chết hẳn."
+    },
+    {
+     "part": "Legs (4)",
+     "label": "Chân",
+     "how": "Không giáp, súng thường bắn gãy được, nó chạy chậm hẳn."
+    },
+    {
+     "part": "Claws (2)",
+     "label": "Càng",
+     "how": "Phá là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Stalker": {
+   "manual": true,
+   "summary": "Tàng hình, lưỡi kéo ngã người, vuốt chém đau. Thấy là diệt ngay. Bắn đầu, dùng súng làm choáng hoặc đạn lửa (nó ăn thêm 25% sát thương lửa).",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Chỉ 175 máu, phá là chết."
+    },
+    {
+     "part": "Underbelly",
+     "label": "Bụng dưới",
+     "how": "Giáp mỏng, phá là chết."
+    }
+   ],
+   "parts": {
+    "Body Armor": "Giáp thân"
+   }
+  },
+  "Caustic Spewer": {
+   "manual": true,
+   "summary": "Bắn đầu bằng súng xuyên giáp vừa, hoặc bắn miệng bằng súng thường. Chất nổ vào lưng, mông cũng hạ nhanh.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết, cấp khó cao cần súng xuyên giáp vừa."
+    },
+    {
+     "part": "Mouth",
+     "label": "Miệng",
+     "how": "Không giáp, súng nào cũng bắn được, phá là chết."
+    },
+    {
+     "part": "Butt",
+     "label": "Mông",
+     "how": "Trâu với đạn thường nhưng không chịu được chất nổ, phá là chết."
+    }
+   ],
+   "parts": {
+    "Spinal Plates": "Giáp sống lưng",
+    "Front Legs (2)": "Chân trước (2)",
+    "Rear Legs (2)": "Chân sau (2)"
+   }
+  },
+  "Nursing Spewer": {
+   "manual": true,
+   "summary": "Bắn đầu là nhanh nhất, súng nào cũng bắn được. Một quả lựu đạn Impact ném dưới bụng thường giết luôn.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết, súng thường bắn được."
+    },
+    {
+     "part": "Mouth",
+     "label": "Miệng",
+     "how": "Không giáp, phá là chết."
+    },
+    {
+     "part": "Butt",
+     "label": "Mông",
+     "how": "Không chịu được chất nổ và plasma, phá là chết."
+    }
+   ],
+   "parts": {
+    "Spinal Plates": "Giáp sống lưng",
+    "Front Legs (2)": "Chân trước (2)",
+    "Rear Legs (2)": "Chân sau (2)"
+   }
+  },
+  "Rupture Spewer": {
+   "manual": true,
+   "summary": "Đào hầm đánh rồi rút. Chất nổ buộc nó phải trồi lên. Đầu cứng hơn Spewer thường, cần súng xuyên giáp vừa.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Cần súng xuyên giáp vừa, phá là chết."
+    },
+    {
+     "part": "Mouth",
+     "label": "Miệng",
+     "how": "Không giáp, súng nào cũng bắn được, phá là chết."
+    },
+    {
+     "part": "Butt",
+     "label": "Mông",
+     "how": "Phá là chết. Chất nổ hạ nhanh, các con đứng gần nổ dây chuyền."
+    }
+   ],
+   "parts": {
+    "Spinal Plates": "Giáp sống lưng",
+    "Front Legs (2)": "Chân trước (2)",
+    "Rear Legs (2)": "Chân sau (2)"
+   }
+  },
+  "Noxious Spewer": {
+   "manual": true,
+   "summary": "Nhảy vào phun độc làm mình chậm và hết chạy được. Giữ khoảng cách, bắn đầu hoặc miệng.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết, súng thường bắn được."
+    },
+    {
+     "part": "Butt",
+     "label": "Mông",
+     "how": "Không chịu được chất nổ, phá là chết."
+    },
+    {
+     "part": "Mouth",
+     "label": "Miệng",
+     "how": "Không giáp, phá là chết."
+    }
+   ],
+   "parts": {
+    "Spinal Plates": "Giáp sống lưng",
+    "Front Legs (2)": "Chân trước (2)",
+    "Rear Legs (2)": "Chân sau (2)"
+   }
+  },
+  "Predator Stalker": {
+   "manual": true,
+   "summary": "Yếu hơn Stalker thường, không có lưỡi kéo nhưng vồ liên tục. Súng làm choáng như Cookout rất hợp vì nó còn ăn thêm sát thương lửa.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "175 máu, phá là chết."
+    },
+    {
+     "part": "Underbelly",
+     "label": "Bụng dưới",
+     "how": "Giáp mỏng, phá là chết."
+    }
+   ],
+   "parts": {
+    "Body Armor": "Giáp thân",
+    "Left Legs (2)": "Chân trái (2)",
+    "Right Legs (2)": "Chân phải (2)"
+   }
+  },
+  "Hive Guard": {
+   "manual": true,
+   "summary": "Cúi xuống lấy giáp đầu chắn đạn. Một người bắn đầu cho nó đứng yên, người kia vòng sang bên bắn càng hoặc thân.",
+   "weak": [
+    {
+     "part": "Claws (2)",
+     "label": "Càng",
+     "how": "Giáp mỏng, phá cả 2 càng là chết."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Giáp nặng, cần súng xuyên giáp vừa như MG-43, Maxigun, Reprimand. Phá là chết."
+    },
+    {
+     "part": "Front Legs (2)",
+     "label": "Chân trước",
+     "how": "Phần không giáp phía sau tấm chắn, bắn gãy để nó yếu đi."
+    }
+   ],
+   "parts": {
+    "Frontal Tarsal Plate Armor (2)": "Giáp cẳng chân trước (2)",
+    "Front Legs (2)": "Chân trước (2)",
+    "Rear Legs (2)": "Chân sau (2)"
+   }
+  },
+  "Caustic Warrior": {
+   "manual": true,
+   "summary": "Nổ axit khi chết, giết nó ở khoảng cách vừa phải. Bắn đầu rồi để nó tự chảy máu mà chết thì không nổ.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết. Bắn xong đứng xa để nó chảy máu, sẽ không nổ."
+    },
+    {
+     "part": "Legs(4)",
+     "label": "Chân",
+     "how": "Bắn gãy chân để nó không chạy nhanh lên được."
+    }
+   ],
+   "parts": {}
+  },
+  "Alpha Warrior": {
+   "manual": true,
+   "summary": "Mất đầu nó còn chạy nhanh và cắn rất đau, phải giết hẳn chứ đừng để nó chảy máu. Súng bắn nhanh hoặc chất nổ dọn bầy tốt.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết nhưng nó còn quẫy một lúc, bắn tiếp cho chết hẳn."
+    },
+    {
+     "part": "Legs (4)",
+     "label": "Chân",
+     "how": "Bắn gãy chân cho nó chậm lại."
+    }
+   ],
+   "parts": {}
+  },
+  "Spore Burst Warrior": {
+   "manual": true,
+   "summary": "Chết thì nổ bào tử che tầm nhìn và làm bọ gần đó chạy nhanh hơn. Đốt cho chết bằng lửa hoặc laser thì không nổ.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết. Để nó chảy máu đến chết thì không nổ bào tử."
+    },
+    {
+     "part": "Legs (4)",
+     "label": "Chân",
+     "how": "Bắn gãy để nó không chạy nhanh được."
+    }
+   ],
+   "parts": {}
+  },
+  "Warrior": {
+   "manual": true,
+   "summary": "Bọ chiến binh chậm, ít nguy hiểm. Bắn đầu là nhanh nhất, súng bắn nhanh hoặc chất nổ dọn cả bầy.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "110 máu, phá là chết. Mất đầu nó còn quẫy một lúc."
+    },
+    {
+     "part": "Legs (4)",
+     "label": "Chân",
+     "how": "Bắn gãy chân để nó không tăng tốc được."
+    }
+   ],
+   "parts": {}
+  },
+  "Rupture Warrior": {
+   "manual": true,
+   "summary": "Đào hầm rồi trồi lên ngay dưới chân mình. Chạy vượt qua chỗ nó đang đào để né. Đầu và càng cứng, bắn chân cho dễ.",
+   "weak": [
+    {
+     "part": "Legs (4)",
+     "label": "Chân",
+     "how": "Giáp mỏng, súng thường bắn được."
+    },
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Giáp nặng, cần súng xuyên giáp vừa, phá là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Predator Hunter": {
+   "manual": true,
+   "summary": "Tàng hình như Stalker và phun axit. Bắn đầu là chết nhanh, bắn chân để nó hết vồ được.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Chỉ 40 máu, một phát là chết."
+    },
+    {
+     "part": "Legs (4)",
+     "label": "Chân",
+     "how": "Bắn gãy là nó chậm hẳn, không vồ được."
+    }
+   ],
+   "parts": {}
+  },
+  "Spore Burst Hunter": {
+   "manual": true,
+   "summary": "Chết thì nổ bào tử. Đốt bằng lửa hoặc laser thì không nổ. Đừng đánh cận chiến vì bào tử nổ liên tục làm mình choáng.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, một phát là chết."
+    },
+    {
+     "part": "Legs (4)",
+     "label": "Chân",
+     "how": "Bắn gãy để nó không vồ được."
+    }
+   ],
+   "parts": {}
+  },
+  "Hunter": {
+   "manual": true,
+   "summary": "Yếu nhưng nhanh, hay vồ. Ưu tiên bắn trước trong bầy. Bắn đầu là chết, dính lửa vài giây cũng chết.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "40 máu, một phát là chết."
+    },
+    {
+     "part": "Legs (4)",
+     "label": "Chân",
+     "how": "Bắn gãy chân hoặc cánh là nó hết vồ."
+    }
+   ],
+   "parts": {}
+  },
+  "Scavenger": {
+   "manual": true,
+   "summary": "Bọ nhỏ, súng nào cũng giết được. Giết nhanh trước khi nó gọi tổ bọ. Đánh cận chiến vào đầu cũng chết, đỡ tốn đạn.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "20 máu, một phát là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Caustic Spitter": {
+   "manual": true,
+   "summary": "Bọ nhỏ phun axit. Súng nào cũng giết được. Nổ một con là cả đám quanh nó nổ theo.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "20 máu, một phát là chết."
+    },
+    {
+     "part": "Limbs (6)",
+     "label": "Chân",
+     "how": "Không giáp, phá là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Pouncer": {
+   "manual": true,
+   "summary": "Bọ nhỏ nhảy vồ rất nhanh, ưu tiên giết trước các bọ nhỏ khác.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "20 máu, một phát là chết."
+    },
+    {
+     "part": "Limbs (6)",
+     "label": "Chân",
+     "how": "Không giáp, phá là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Spore Burst Scavenger": {
+   "manual": true,
+   "summary": "Chết thì nổ bào tử làm bọ khác chạy nhanh hơn. Đốt bằng lửa hoặc laser thì không nổ.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "20 máu, một phát là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Shrieker": {
+   "manual": true,
+   "summary": "Bọ bay bổ nhào. Laser, shotgun hoặc Autocannon đạn flak hạ dễ. Bắn trúng lúc nó đang lao xuống thì xác rơi trúng mình, nhớ né.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Không giáp, một phát là chết."
+    },
+    {
+     "part": "Wings (2)",
+     "label": "Cánh",
+     "how": "Phá là chết. Nằm xuống hoặc nấp sau đá để nó khó lao trúng."
+    }
+   ],
+   "parts": {}
+  },
+  "Noxious Scavenger": {
+   "manual": true,
+   "summary": "Bọ nhỏ chạy nhanh, cắn gây độc làm mình chậm. Giết từ xa, súng nào cũng được.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "20 máu, một phát là chết."
+    }
+   ],
+   "parts": {}
+  },
+  "Charger": {
+   "manual": true,
+   "summary": "Né sang ngang hoặc chéo về phía nó khi nó lao tới, đừng né quá sớm. Chống tăng bắn vào đầu là chết ngay. Không có chống tăng thì bắn bóc giáp chân rồi xả vào thịt.",
+   "weak": [
+    {
+     "part": "Head",
+     "label": "Đầu",
+     "how": "Phá là chết. EAT, Recoilless, Quasar một phát."
+    },
+    {
+     "part": "Butt",
+     "label": "Mông",
+     "how": "Không giáp, nhận 150% sát thương, phá là chết. Vòng ra sau mà bắn."
+    },
+    {
+     "part": "Leg Flesh (4)",
+     "label": "Thịt chân",
+     "how": "Bóc giáp chân thì súng nào cũng bắn được, phá là chết."
+    },
+    {
+     "part": "Inner Flesh",
+     "label": "Thịt bên trong",
+     "how": "Lộ ra khi vỡ giáp thân, nhận gấp 3 sát thương. Spear, Recoilless bắn vào thân sẽ làm vỡ giáp."
+    }
+   ],
+   "parts": {
+    "Front Leg Armor (2)": "Giáp chân trước (2)",
+    "Rear Leg Armor (2)": "Giáp chân sau (2)"
+   }
   }
  }
 }

@@ -153,7 +153,8 @@
       const tip = el("span", "qt-spot-tip"); tip.append(el("b", null, w.label)); if (w.how) tip.append(el("span", null, w.how)); dot.append(tip);
       const on = () => { dot.classList.add("on"); li.classList.add("on"); }, off = () => { dot.classList.remove("on"); li.classList.remove("on"); };
       for (const n of [dot, li]) { n.addEventListener("mouseenter", on); n.addEventListener("mouseleave", off); }
-      dot.addEventListener("click", on);
+      // Chạm trên điện thoại: bật chấm này, tắt các chấm khác cùng ảnh; chạm lại để tắt
+      dot.addEventListener("click", () => { const was = dot.classList.contains("on"); fig.querySelectorAll(".qt-spot.on").forEach((d) => d.classList.remove("on")); notes.querySelectorAll("li.on").forEach((x) => x.classList.remove("on")); if (!was) on(); });
       fig.append(dot);
     });
     const body = el("div", "wk-detail-body");
@@ -255,7 +256,7 @@
   function open(cat, filter) { state.cat = cat; state.q = ""; state.f = filter || "all"; renderList(); window.scrollTo({ top: 0 }); }
 
   // Cho tab Quân Trang dùng chung thẻ điểm yếu địch
-  window.HD2Wiki = { load, enemyCard: (name) => { const e = D.enemies.find((x) => x.name === name); return e ? enemyDetail(e, true) : null; } };
+  window.HD2Wiki = { load, enemies: () => D.enemies, enemyCard: (name) => { const e = D.enemies.find((x) => x.name === name); return e ? enemyDetail(e, true) : null; } };
 
   // Cho tab khác mở thẳng một mục Wiki (vd: Quân Trang → tất cả địch phe Automaton)
   window.openWiki = async (cat, filter) => { location.hash = "#wiki"; await load(); open(cat, filter); };

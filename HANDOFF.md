@@ -38,22 +38,23 @@ Tài liệu tóm tắt toàn bộ phiên làm việc đầu tiên giữa ngườ
 ### Wiki (tab mới, bố cục tham khảo DiversHub)
 - Trang đầu có 5 ô: 117 Giáp, 107 Vũ khí, 94 Stratagem, 19 Booster, 88 Địch. Danh sách có tìm kiếm và bộ lọc. Bấm vào món thì mở hộp chi tiết.
 - Chi tiết địch: ảnh có chấm, điểm yếu, **bảng bộ phận** (máu, mức giáp tô màu, % truyền vào thân, phá là chết). Lấy từ Anatomy Table của wiki.
-- Điểm yếu: 19 con soạn tay trong `meta.json`, 57 con có chấm trong `spots.json`. Cách đánh do Gemini viết (`wiki-vi.json`). Con nào chưa có thì **tự suy từ bảng bộ phận** (`autoWeak` trong `wiki.js`).
+- Điểm yếu: 19 con soạn tay trong `meta.json`, 57 con có chấm trong `spots.json`. Cách đánh trong `wiki-vi.json` (Claude viết tay, xem mục Tab Điểm Yếu). Con nào chưa có thì **tự suy từ bảng bộ phận** (`autoWeak` trong `wiki.js`).
 - 367/367 mô tả đã có tiếng Việt. Chỉ số súng, loại vũ khí, tên bộ phận cũng đã Việt hóa.
+
+### Tab Điểm Yếu (làm ngày 14/12, phiên 2)
+- Tab riêng giữa Quân Trang và Wiki (`#diem-yeu`, `assets/weak.js`): nút chọn phe (có số loại), ô tìm tên (tìm cả 3 phe), thẻ to chia nhóm giáp nhẹ → chống tăng, thanh nhóm dính dưới header khi cuộn. Màn rộng 3 thẻ một hàng, điện thoại 1 thẻ.
+- Quân Trang đã bỏ mục Điểm yếu, thay bằng nút "Điểm yếu N loại địch phe X" dưới dòng tagline, bấm thì sang tab mới đúng phe.
+- Cách đánh của 87/88 con do Claude viết tay (không chờ Gemini) trong `scripts/weak-src/{automaton,terminids,illuminate}.mjs`, tên bộ phận trong `scripts/weak-src/parts.mjs`. Chạy `node scripts/weak-merge.mjs` để gộp vào `data/wiki-vi.json` (đánh dấu `manual: true`, Gemini không ghi đè). Vox Engine giữ bản Gemini.
+- Muốn sửa câu chữ một con: sửa file trong `scripts/weak-src/` rồi chạy lại `weak-merge.mjs`.
 
 ## 2. Đang dở / chờ người dùng chốt
 
-1. **Tab "Điểm Yếu" riêng**: có người góp ý mục Điểm yếu ở Quân Trang bị hẹp. Đề xuất đã gửi, **chờ "bắt đầu làm"**:
-   - Tab giữa Quân Trang và Wiki, có nút chọn phe và ô tìm tên.
-   - Mọi con hiện sẵn thẻ to, chia nhóm nhẹ → chống tăng (thanh nhóm dính trên đầu khi cuộn), 2–3 thẻ một hàng.
-   - Quân Trang bỏ mục Điểm yếu, thay bằng nút dẫn sang tab mới.
-2. **Số "nhảy nhảy" như Companion**: đề xuất, **chờ chốt**:
+1. **Số "nhảy nhảy" như Companion**: đề xuất, **chờ chốt**:
    - (1) Mọi con số lăn khi cập nhật, lóe xanh/đỏ.
    - (2) % giải phóng tự nhích từng giây theo tốc độ đo được.
    - (3) Tùy chọn: Cloudflare Worker trung chuyển, hỏi API mỗi 30 giây và dịch tin mới sau 1–2 phút bằng Cron Trigger (gói free đủ dùng).
-3. **Gemini viết điểm yếu**: lúc bàn giao mới 1/88 con có bản Gemini (hết hạn mức ngày 14/12). Lịch hằng ngày tự viết tiếp, khoảng 3 ngày xong. Muốn nhanh thì chạy tay `gh workflow run armory.yml` sau 15:00.
-4. **Duyệt nội dung**: người dùng (đang chơi) cần duyệt gợi ý meta trong `meta.json` (soạn theo 7.2.1, game đã lên 8.0.x) và vị trí chấm điểm yếu. Một số chấm đặt theo phỏng đoán: Vox Engine, Rocket Devastator, Charger Behemoth, Hive Guard, Brood Commander. Các con không có chấm: Fleet Carrier, MG Raider, Jet Brigade MG Raider (không có ảnh), Leviathan, Fleshmob, Warp Ship, Illuminate Overship, Veracitor, Gatekeeper, Crescent Overseer, Rupture Charger, Brood Commander.
-5. **Góp ý bản dịch chiến dịch**: người dùng từng nói sẽ góp ý thêm phần dịch "Chiến dịch đang diễn ra".
+2. **Duyệt nội dung**: người dùng (đang chơi) cần duyệt gợi ý meta trong `meta.json` (soạn theo 7.2.1, game đã lên 8.0.x) và vị trí chấm điểm yếu. Một số chấm đặt theo phỏng đoán: Vox Engine, Rocket Devastator, Charger Behemoth, Hive Guard, Brood Commander. Các con không có chấm: Fleet Carrier, MG Raider, Jet Brigade MG Raider (không có ảnh), Leviathan, Fleshmob, Warp Ship, Illuminate Overship, Veracitor, Gatekeeper, Crescent Overseer, Rupture Charger, Brood Commander.
+3. **Góp ý bản dịch chiến dịch**: người dùng từng nói sẽ góp ý thêm phần dịch "Chiến dịch đang diễn ra".
 
 ## 3. Ý tưởng để sau (chỉ mới bàn)
 - Vote cộng đồng: "anh em VN đang mang gì" (Cloudflare D1/KV, chống spam).

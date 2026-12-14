@@ -10,9 +10,9 @@ Trang fan tiếng Việt (không chính thức) cho Helldivers 2: Major Order, m
 - Yêu cầu **0đ chi phí duy trì** (trừ tên miền đã mua).
 
 ## Kiến trúc
-- Web tĩnh thuần HTML/CSS/JS, không framework, không bước build: `index.html`, `assets/app.js` (Tổng Quan, Bản Tin, Mặt Trận, đồng hồ, tab), `assets/armory.js` (tab Quân Trang), `assets/wiki.js` (tab Wiki), `assets/style.css`.
+- Web tĩnh thuần HTML/CSS/JS, không framework, không bước build: `index.html`, `assets/app.js` (Tổng Quan, Bản Tin, Mặt Trận, đồng hồ, tab), `assets/armory.js` (tab Quân Trang), `assets/weak.js` (tab Điểm Yếu, dùng chung thẻ địch của wiki.js), `assets/wiki.js` (tab Wiki), `assets/style.css`.
 - Dữ liệu trực tiếp: trình duyệt gọi API cộng đồng `https://api.helldivers2.dev/api/v1` (header `X-Super-Client`/`X-Super-Contact` = `helldivers2-vietnam`, không bao giờ ghi email người dùng). Mệnh Lệnh/mặt trận 60 giây, bản tin/thống kê 5 phút.
-- Dữ liệu tĩnh trong `data/`: `translations.json` (bản dịch tin/MO), `episodes.json` (chiến dịch), `armory.json` (Helldivers Hub, MIT), `armor.json` + `enemies.json` (Helldivers Wiki, CC BY-NC-SA), `wiki-vi.json` (bản dịch Gemini cho Wiki), `meta.json` (gợi ý meta tự soạn + chấm điểm yếu 19 con nổi bật), `spots.json` (chấm điểm yếu các con còn lại), `patch.json` (tóm tắt bản vá Steam).
+- Dữ liệu tĩnh trong `data/`: `translations.json` (bản dịch tin/MO), `episodes.json` (chiến dịch), `armory.json` (Helldivers Hub, MIT), `armor.json` + `enemies.json` (Helldivers Wiki, CC BY-NC-SA), `wiki-vi.json` (bản dịch Gemini cho Wiki; cách đánh địch do Claude viết tay trong `scripts/weak-src/`, gộp bằng `scripts/weak-merge.mjs`, có `manual: true` nên Gemini không ghi đè), `meta.json` (gợi ý meta tự soạn + chấm điểm yếu 19 con nổi bật), `spots.json` (chấm điểm yếu các con còn lại), `patch.json` (tóm tắt bản vá Steam).
 - Triển khai: **Cloudflare Workers** (kết nối Git): mỗi lần push lên `main` tự đưa lên web sau ~1 phút. `.assetsignore` chặn file không phải web (scripts, tmp, .github, .tools, *.md…).
 - Tên miền `helldivers2vn.io.vn` mua ở iNET, nameserver trỏ về Cloudflare.
 

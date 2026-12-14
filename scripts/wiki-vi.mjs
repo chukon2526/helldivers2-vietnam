@@ -72,7 +72,7 @@ for (let i = 0; i < todo.length && Date.now() < deadline && calls-- > 0; i += 40
 const src = await read("tmp/enemy-src.json", {});
 const need = enemies.enemies.filter((e) => {
   const key = hash(JSON.stringify([src[e.name] || "", e.parts]));
-  e._h = key; return store.enemies[e.name]?.h !== key;
+  e._h = key; return !store.enemies[e.name]?.manual && store.enemies[e.name]?.h !== key;
 });
 console.log(`Địch cần viết điểm yếu: ${need.length}/${enemies.enemies.length}`);
 const SYS_E = STYLE + `

@@ -160,84 +160,16 @@
       }
     }
 
-    // Điểm yếu địch: ảnh to, chấm đánh số chỉ vào từng điểm yếu, chú thích bên cạnh
-    const en = sec("Điểm yếu địch", "Rê chuột hoặc chạm vào từng điểm để xem cách đánh");
-    const eGrid = el("div", "qt-weak-grid");
-    for (const t of fm.enemies) {
-      const e = data.foes.get(norm(t.name));
-      const c = el("article", "qt-weak");
-      const fig = el("div", "qt-weak-fig");
-      fig.append(img(e?.img, t.name, "qt-weak-img"));
-      const notes = el("ol", "qt-weak-notes");
-      (t.spots || []).forEach((sp, k) => {
-        const dot = el("button", "qt-spot", String(k + 1));
-        dot.type = "button"; dot.style.left = sp.x + "%"; dot.style.top = sp.y + "%";
-        dot.setAttribute("aria-label", `${sp.label}: ${sp.how}`);
-        const tip = el("span", "qt-spot-tip"); tip.append(el("b", null, sp.label), el("span", null, sp.how));
-        dot.append(tip);
-        const li = el("li"); li.append(el("b", null, sp.label), el("span", null, sp.how));
-        const on = () => { dot.classList.add("on"); li.classList.add("on"); }, off = () => { dot.classList.remove("on"); li.classList.remove("on"); };
-        for (const n of [dot, li]) { n.addEventListener("mouseenter", on); n.addEventListener("mouseleave", off); }
-        dot.addEventListener("click", () => { const was = dot.classList.contains("on"); fig.querySelectorAll(".qt-spot.on").forEach((d) => d.classList.remove("on")); notes.querySelectorAll("li.on").forEach((x) => x.classList.remove("on")); if (!was) on(); });
-        fig.append(dot); notes.append(li);
-      });
-      const b = el("div", "qt-weak-body");
-      b.append(el("div", "qt-weak-name", t.name));
-      const m = el("div", "qt-item-meta");
-      if (e?.health) m.append(el("span", null, "Máu " + nf.format(e.health)));
-      if (e?.minDifficulty) m.append(el("span", null, "Xuất hiện từ cấp " + e.minDifficulty + "+"));
-      b.append(m);
-      if (notes.childNodes.length) b.append(notes);
-      b.append(el("p", "qt-why", t.tip));
-      c.append(fig, b); eGrid.append(c);
-    }
-    en.append(eGrid);
-    // Tất cả địch của phe: bấm để mở, xếp theo mức giáp từ nhẹ tới chống tăng; bấm từng con để xem điểm yếu.
+    // Điểm yếu địch đã chuyển sang tab riêng: chỉ để nút dẫn sang
     const all = data.enemies.filter((e) => e.faction === faction);
-    const det = el("details", "qt-all-foes");
-    det.append(el("summary", null, `Xem tất cả ${all.length} loại địch phe ${f.vi}`));
-    det.addEventListener("toggle", () => { if (det.open && !det.dataset.done) { det.dataset.done = "1"; fillFoes(det, all); } }, { once: false });
-    en.append(det);
-
+    const go = el("a", "qt-to-weak"); go.href = "#diem-yeu";
+    go.onclick = (ev) => { ev.preventDefault(); window.openWeak ? window.openWeak(faction) : (location.hash = "#diem-yeu"); };
+    const gi = el("span", "ico"); gi.style.setProperty("--ico", 'url("icons/target.svg")');
+    const gt = el("span"); gt.append(el("b", null, `Điểm yếu ${all.length} loại địch phe ${f.vi}`), el("small", null, "Bắn vào đâu để hạ nhanh từng con, có ảnh chấm sẵn chỗ cần nhắm"));
+    go.append(gi, gt, el("span", "qt-to-weak-arrow", "›"));
+    body.querySelector(".qt-tagline").after(go);
 
     if (animate) { body.classList.remove("qt-in"); void body.offsetWidth; body.classList.add("qt-in"); }
-  }
-
-  const TIERS = [["Giáp nhẹ", "Súng thường hạ được"], ["Giáp vừa", "Cần súng xuyên giáp vừa"], ["Giáp nặng", "Cần xuyên giáp nặng hoặc chất nổ"], ["Giáp chống tăng", "Xe tăng, quái khổng lồ: mang vũ khí chống tăng"]];
-  function tierOf(e) {
-    const main = e.parts?.find((p) => p.name === "Main");
-    const av = main?.av ?? Math.max(0, ...(e.parts || []).map((p) => p.av ?? 0));
-    if (av >= 4) return 3;
-    if (av === 3 || (e.health || 0) >= 2000) return 2;
-    return av === 2 ? 1 : 0;
-  }
-  async function fillFoes(det, all) {
-    const box = el("div", "qt-foe-groups"); det.append(box);
-    if (window.HD2Wiki) await window.HD2Wiki.load().catch(() => {});
-    TIERS.forEach(([title, sub], t) => {
-      const list = all.filter((e) => tierOf(e) === t).sort((a, b) => (a.health || 0) - (b.health || 0));
-      if (!list.length) return;
-      const h = el("h4", "qt-tier t" + t, title); h.append(el("small", null, " · " + sub + " · " + list.length + " loại"));
-      const grid = el("div", "qt-foe-list");
-      for (const e of list) {
-        const r = el("button", "qt-foe"); r.type = "button";
-        r.append(img(e.img, e.name, "qt-foe-img"), el("span", "qt-foe-name", e.name), el("span", "qt-foe-hp", e.health ? nf.format(e.health) + " máu" : "–"), el("span", "qt-foe-d", e.minDifficulty ? "cấp " + e.minDifficulty + "+" : ""));
-        r.onclick = () => {
-          const open = grid.querySelector(".qt-foe-open");
-          const same = open && open.dataset.name === e.name;
-          grid.querySelectorAll(".qt-foe.on").forEach((x) => x.classList.remove("on"));
-          if (open) open.remove();
-          if (same || !window.HD2Wiki) return;
-          const card = window.HD2Wiki.enemyCard(e.name); if (!card) return;
-          const p = el("div", "qt-foe-open qt-weak"); p.dataset.name = e.name;
-          const [fig, body] = card;
-          p.append(fig, body); r.classList.add("on"); r.after(p);
-          p.scrollIntoView({ block: "nearest", behavior: "smooth" });
-        };
-        grid.append(r);
-      }
-      box.append(h, grid);
-    });
   }
 
   function credits() {
