@@ -44,8 +44,8 @@ const src = {};
 // Bảng giải phẫu: {{Anatomy Row | part_name = … | health = … | av = … | durability = … | percent_to_main = … | fatal = …}}
 function anatomy(src0) {
   const parts = [];
-  for (const m of src0.matchAll(/\{\{\s*Anatomy Row([\s\S]*?)\n\s*\}\}/g)) {
-    const f = (k) => { const r = m[1].match(new RegExp(`\\|\\s*${k}\\s*=\\s*([^\\n|]*)`)); return r ? r[1].replace(/<br\s*\/?>/gi, " ").replace(/\{\{[^}]*\}\}|\[\[|\]\]|'{2,}/g, "").replace(/\s+/g, " ").trim() : ""; };
+  for (const m of src0.replace(/<!--[\s\S]*?-->/g, "").matchAll(/\{\{\s*Anatomy Row([\s\S]*?)\n\s*\}\}/g)) {
+    const f = (k) => { const r = m[1].match(new RegExp(`\\|\\s*${k}\\s*=\\s*([^\\n|]*)`)); return r ? r[1].replace(/<!--.*?-->/g, "").replace(/<br\s*\/?>/gi, " ").replace(/\{\{[^}]*\}\}|\[\[|\]\]|'{2,}/g, "").replace(/\s+/g, " ").trim() : ""; };
     const name = f("part_name"); if (!name) continue;
     const num = (v) => { const x = v.match(/\d[\d,]*/); return x ? parseInt(x[0].replace(/,/g, ""), 10) : null; };
     const hp = f("health");

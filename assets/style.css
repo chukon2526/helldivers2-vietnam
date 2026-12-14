@@ -681,3 +681,85 @@ body.fit main.wrap { padding-top: 12px; padding-bottom: 12px; }
   .qt-weak { grid-template-columns: 1fr; }
   .qt-weak-fig { max-width: 340px; width: 100%; margin: 0 auto; }
 }
+
+/* ===== Tab Wiki ===== */
+.qt-more { margin-top: 12px; background: none; border: 1px solid var(--accent); color: var(--accent); font: 600 14px "Chakra Petch", sans-serif; padding: 8px 14px; cursor: pointer; }
+.qt-more:hover { background: rgba(255,225,0,.08); }
+.wk-home { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.wk-tile { position: relative; display: grid; justify-items: start; gap: 6px; padding: 22px 20px; min-height: 150px; background: linear-gradient(135deg, #1b2027, var(--panel)); border: 1px solid var(--line); color: var(--text); cursor: pointer; text-align: left; overflow: hidden; transition: border-color .2s, transform .2s; }
+.wk-tile .ico { width: 34px; height: 34px; background: var(--accent); }
+.wk-tile::after { content: ""; position: absolute; right: -30px; bottom: -30px; width: 120px; height: 120px; border: 2px solid rgba(255,225,0,.12); transform: rotate(45deg); }
+.wk-tile:hover { border-color: var(--accent); transform: translateY(-3px); }
+.wk-tile-n { font: 700 40px/1 "Chakra Petch", sans-serif; color: var(--accent); }
+.wk-tile-t { font: 700 16px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.wk-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 12px; }
+.wk-back { background: none; border: 1px solid var(--line); color: var(--muted); font: 600 14px "Chakra Petch", sans-serif; padding: 6px 12px; cursor: pointer; }
+.wk-back:hover { color: var(--accent); border-color: var(--accent); }
+.wk-cat { margin: 0; font: 700 22px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.wk-search { margin-left: auto; min-width: 240px; flex: 0 1 340px; background: #0c0f12; border: 1px solid var(--line); color: var(--text); padding: 8px 12px; font: 14px "Be Vietnam Pro", sans-serif; }
+.wk-search:focus { outline: none; border-color: var(--accent); }
+.wk-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip.active { background: var(--accent); color: #111; border-color: var(--accent); }
+.wk-count { color: var(--muted); font-size: 13px; margin: 10px 0; }
+.wk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.wk-card { --fc: var(--accent); display: flex; align-items: center; gap: 12px; padding: 10px; background: var(--panel); border: 1px solid var(--line); color: var(--text); text-align: left; cursor: pointer; transition: border-color .15s, transform .15s; animation: itemIn .35s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i, 0) * .015s); }
+.wk-card:hover { border-color: var(--fc); transform: translateY(-2px); }
+.wk-img { flex: none; object-fit: contain; background: #0c0f12; border: 1px solid var(--line); }
+.wk-img.icon { width: 52px; height: 52px; padding: 4px; }
+.wk-img.wide { width: 96px; height: 52px; padding: 2px; }
+.wk-img.tall { width: 52px; height: 66px; }
+.wk-img.square { width: 64px; height: 64px; }
+.wk-card-t { min-width: 0; }
+.wk-card-name { font: 700 14px "Chakra Petch", sans-serif; line-height: 1.25; }
+.wk-sub { color: var(--muted); font-size: 12px; margin-top: 3px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.wk-sub .qt-code kbd { width: 16px; height: 16px; font-size: 10px; }
+.wk-dialog { width: min(980px, 94vw); max-height: 90vh; }
+.wk-dialog .about-head h2 { color: var(--fc, var(--accent)); }
+.wk-detail { display: grid; grid-template-columns: minmax(220px, 360px) 1fr; gap: 20px; align-items: start; }
+.wk-hero { width: 100%; object-fit: contain; background: radial-gradient(circle, #1b2027, #0c0f12 70%); border: 1px solid var(--line); }
+.wk-hero.icon { aspect-ratio: 1; padding: 40px; }
+.wk-hero.wide { aspect-ratio: 16/9; padding: 14px; }
+.wk-hero.tall { aspect-ratio: 4/5; }
+.wk-hero-fig { width: 100%; }
+.wk-detail-body { min-width: 0; }
+.wk-kv { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0 0 12px; font-size: 14px; }
+.wk-kv dt { color: var(--muted); }
+.wk-kv dd { margin: 0; font-weight: 600; }
+.wk-box { background: #0c0f12; border-left: 3px solid var(--fc, var(--accent)); padding: 8px 12px; margin: 10px 0; }
+.wk-box b { font: 700 14px "Chakra Petch", sans-serif; text-transform: uppercase; letter-spacing: .05em; color: var(--fc, var(--accent)); }
+.wk-box p { margin: 4px 0 0; font-size: 14px; line-height: 1.5; }
+.wk-quote { color: var(--muted); font-style: italic; font-size: 14px; line-height: 1.55; }
+.wk-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.wk-tags span { border: 1px solid var(--line); padding: 3px 8px; font-size: 12.5px; }
+.wk-h { font: 700 15px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin: 16px 0 6px; }
+.wk-table { overflow-x: auto; }
+.wk-parts { width: 100%; border-collapse: collapse; font-size: 13px; }
+.wk-parts th { text-align: left; color: var(--muted); font-weight: 600; padding: 5px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.wk-parts td { padding: 5px 8px; border-bottom: 1px solid #20262e; }
+.wk-parts tr.soft td:first-child { color: #8fe3a5; font-weight: 700; }
+.wk-parts .av0, .wk-parts .av1 { color: #8fe3a5; } .wk-parts .av2 { color: #ffd36b; } .wk-parts .av3 { color: #ff9f5a; }
+.wk-parts .av4, .wk-parts .av5, .wk-parts .av6, .wk-parts .av7 { color: #ff6b6b; }
+@media (max-width: 760px) {
+  .wk-detail { grid-template-columns: 1fr; }
+  .wk-search { margin-left: 0; flex: 1 1 100%; min-width: 0; }
+  .wk-grid { grid-template-columns: 1fr 1fr; }
+  .wk-card { flex-direction: column; text-align: center; }
+  .wk-sub { justify-content: center; }
+}
+.about.wk-dialog { max-width: 980px; width: min(980px, calc(100% - 32px)); } .wk-dialog .about-body { max-height: calc(90vh - 60px); overflow: auto; }
+
+/* Danh sách tất cả địch theo mức giáp, bấm để mở điểm yếu */
+.qt-all-foes { margin-top: 14px; border: 1px solid var(--line); background: var(--panel); }
+.qt-all-foes > summary { padding: 10px 14px; font-size: 15px; }
+.qt-all-foes[open] > summary { border-bottom: 1px solid var(--line); }
+.qt-foe-groups { padding: 4px 14px 14px; }
+.qt-tier { font: 700 14px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; margin: 16px 0 8px; padding-left: 10px; border-left: 4px solid; }
+.qt-tier small { font: 500 12.5px "Be Vietnam Pro", sans-serif; color: var(--muted); text-transform: none; letter-spacing: 0; }
+.qt-tier.t0 { color: #8fe3a5; } .qt-tier.t1 { color: #ffd36b; } .qt-tier.t2 { color: #ff9f5a; } .qt-tier.t3 { color: #ff6b6b; }
+.qt-foe-list { grid-auto-flow: row dense; }
+button.qt-foe { background: none; border: 0; border-bottom: 1px solid var(--line); color: var(--text); text-align: left; cursor: pointer; width: 100%; }
+button.qt-foe:hover, button.qt-foe.on { background: rgba(255,225,0,.06); }
+button.qt-foe.on .qt-foe-name { color: var(--accent); }
+.qt-foe-open { grid-column: 1 / -1; margin: 6px 0 10px; animation: itemIn .35s cubic-bezier(.2,.8,.2,1) both; }
+.qt-foe-open .wk-detail-body { min-width: 0; }
+.qt-foe-open .qt-weak-fig { max-width: 300px; }

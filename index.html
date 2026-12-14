@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&family=Montserrat:wght@500;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=202612141301">
+  <link rel="stylesheet" href="assets/style.css?v=202612141323">
 </head>
 <body>
   <div id="boot" role="status" aria-live="polite">
@@ -51,6 +51,7 @@
       <a href="#mat-tran" data-view="mat-tran"><span class="ico" style="--ico:url(&quot;icons/liberation.svg&quot;)" aria-hidden="true"></span>Mặt Trận</a>
       <a href="#ban-tin" data-view="ban-tin"><span class="ico" style="--ico:url(&quot;icons/medal.svg&quot;)" aria-hidden="true"></span>Bản Tin</a>
       <a href="#quan-trang" data-view="quan-trang"><span class="ico" style="--ico:url(&quot;icons/defense.svg&quot;)" aria-hidden="true"></span>Quân Trang</a>
+      <a href="#wiki" data-view="wiki"><span class="ico" style="--ico:url(&quot;icons/helldiver.svg&quot;)" aria-hidden="true"></span>Wiki</a>
       <button id="share-btn" class="share-btn" type="button" title="Sao chép link trang để gửi đồng đội"><span class="ico" style="--ico:url(&quot;icons/helldiver.svg&quot;)" aria-hidden="true"></span><span class="share-label">Gửi link cho đồng đội</span></button>
     </nav>
   </header>
@@ -120,7 +121,19 @@
       <div id="qt-body"><div class="skeleton"></div></div>
       <p id="qt-credits" class="qt-credits"></p>
     </section>
+
+    <!-- ============ WIKI ============ -->
+    <section id="wiki" class="view" hidden>
+      <h2 class="section-title">Wiki <small>Tra cứu giáp, vũ khí, stratagem, booster và địch</small></h2>
+      <div id="wk-body"><div class="skeleton"></div></div>
+      <p class="qt-credits">Vũ khí, stratagem, booster &amp; icon: <a href="https://github.com/damiascus/helldivers-hub-loadout-data" target="_blank" rel="noopener">Helldivers Hub</a> (MIT) · Giáp, địch, bộ phận &amp; ảnh: <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki</a> (CC BY-NC-SA 4.0) · Bản dịch tiếng Việt: Helldivers 2 Vietnam.</p>
+    </section>
   </main>
+
+  <dialog id="wk-dialog" class="about wk-dialog" aria-labelledby="wk-dialog-title">
+    <div class="about-head"><h2 id="wk-dialog-title"></h2><button id="wk-dialog-close" class="about-x" aria-label="Đóng">✕</button></div>
+    <div id="wk-dialog-body" class="about-body"></div>
+  </dialog>
 
   <dialog id="about" class="about" aria-labelledby="about-title">
     <div class="about-head"><h2 id="about-title">Giới thiệu &amp; nguồn</h2><button id="about-close" class="about-x" aria-label="Đóng">✕</button></div>
@@ -134,7 +147,8 @@
     </div>
   </dialog>
 
-  <script src="assets/app.js?v=202612141301"></script>
-  <script src="assets/armory.js?v=202612141301"></script>
+  <script src="assets/app.js?v=202612141323"></script>
+  <script src="assets/wiki.js?v=202612141323"></script>
+  <script src="assets/armory.js?v=202612141323"></script>
 </body>
 </html>
