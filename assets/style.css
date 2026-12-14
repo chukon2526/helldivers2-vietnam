@@ -1308,3 +1308,7 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
 .lore-toast.out { opacity: 0; }
 @media (max-width: 720px) { .lore-warn { top: 100px; left: 12px; right: 12px; transform: none; max-width: none; font-size: 13px; } }
 @media (prefers-reduced-motion: reduce) { .lore-warn, .lore-death { animation: none; } }
+/* Ảnh minh họa giai đoạn: giữ tỉ lệ gốc 16:9, không cắt */
+.lore-fig img { aspect-ratio: auto; }
+.lore-fig { max-width: 720px; }
+@media (max-width: 860px) { .lore .lore-hero { padding-top: 48vw; } }

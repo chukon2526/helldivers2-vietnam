@@ -8,7 +8,13 @@
   const REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)");
   const ICON = { terminid: "faction-terminids", automaton: "faction-automaton", illuminate: "faction-illuminate" };
   const FC = { terminid: "terminids", automaton: "automaton", illuminate: "illuminate" };
-  const IMG = { official: "assets/lore/official.webp", intercepted: "assets/lore/truth.webp", desert: "assets/lore/desert.webp" };
+  const IMG = { official: "assets/lore/official.webp?v=2", intercepted: "assets/lore/truth.webp", desert: "assets/lore/desert.webp" };
+  // Ảnh minh họa đặt ở đầu từng giai đoạn: [đường dẫn, mô tả, rộng, cao]
+  const ERA_IMG = {
+    "galactic-war-1": ["assets/lore/hd1.webp", "Bốn Helldiver chiến đấu giữa bầy Bugs trong cuộc chiến thứ nhất", 1600, 900],
+    "galactic-war-2-2184": ["assets/lore/parade.webp", "Đoàn quân Helldiver tập hợp dưới cờ đầu lâu", 1600, 900],
+    "galactic-war-2-2186": ["assets/lore/desert.webp", "Helldiver cắm cờ Siêu Trái Đất trên xác Terminid", 1400, 700],
+  };
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   let D = null, mode = "official", busy = false;
 
@@ -30,7 +36,8 @@
   // Khuôn mới: mỗi "section" là một giai đoạn (period) gồm nhiều sự kiện (events)
   function era(s) {
     let h = `<section class="lore-ch lore-era" id="${esc(s.id)}"><h3 class="lore-era-h">${esc(s.period)}</h3>`;
-    if (s.id === "galactic-war-2-2184") h += `<figure class="lore-fig"><img src="${IMG.desert}" alt="Helldiver cắm cờ Siêu Trái Đất trên xác Terminid" loading="lazy" width="1400" height="700"></figure>`;
+    const fig = ERA_IMG[s.id];
+    if (fig) h += `<figure class="lore-fig"><img src="${fig[0]}" alt="${esc(fig[1])}" loading="lazy" width="${fig[2]}" height="${fig[3]}"></figure>`;
     h += `<ol class="lore-time lore-ev">${s.events.map((e) => { const x = e[mode] || {}; return `<li id="${esc(e.id)}"><span class="lore-when">${esc(e.date)}</span><h4>${esc(x.title)}</h4>${x.highlight ? `<p class="lore-hl">${md(x.highlight)}</p>` : ""}${paras(x.paragraphs)}${srcs(e.sourceIds)}</li>`; }).join("")}</ol>`;
     return h + "</section>";
   }
