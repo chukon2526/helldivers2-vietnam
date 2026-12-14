@@ -575,7 +575,7 @@ body.fit main.wrap { padding-top: 12px; padding-bottom: 12px; }
 #mo-list .mo-head { position: relative; overflow: hidden; }
 #mo-list .mo-head::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 100%; background: linear-gradient(180deg, transparent, rgba(255,255,255,.12), transparent); animation: scanIn 4s 1s ease-in-out infinite; pointer-events: none; }
 /* Thanh tiến độ có ánh sáng chạy */
-.bar-fill { position: relative; overflow: hidden; }
+.bar-fill { overflow: hidden; }
 .bar-fill::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgba(255,255,255,.28), transparent); transform: translateX(-100%); animation: shine 3.2s ease-in-out infinite; }
 @keyframes shine { 0%, 55% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
 /* Nút Strohmann lóe sáng khi rê chuột */
