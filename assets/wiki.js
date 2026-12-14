@@ -115,6 +115,28 @@
       mini: (e) => [["Máu", e.health ? nf.format(e.health) : null], ["Giáp", mainAv(e) != null ? AV[mainAv(e)] : null]],
     },
   };
+
+  // ---------- Tab hai tầng cho trang danh sách (giống cách chia của Helldivers Wiki) ----------
+  // tabs: [khóa, tên, mô tả]; sub(x): nhóm con của một món (tầng 2), subOrder: thứ tự nhóm con.
+  const SHIP = ["Patriotic Administration Center", "Orbital Cannons", "Hangar", "Bridge", "Engineering Bay", "Robotics Workshop"];
+  const GREN = (g) => { const t = g.traits || []; return t.includes("Anti-Tank") ? "Chống tăng" : t.includes("Incendiary") ? "Gây cháy" : t.includes("Caustic") || /Gas/i.test(g.name) ? "Khí độc"
+    : t.includes("Stun") || t.includes("Arc") ? "Choáng & điện" : t.includes("Explosive") ? "Nổ" : "Đặc biệt"; };
+  const TIER = (e) => { const m = mainAv(e) ?? 0; let t = m >= 5 ? 3 : m === 4 ? 2 : m === 3 ? 1 : 0; if ((e.health || 0) >= 2000 && t < 2) t = 2; return ["Giáp nhẹ", "Giáp vừa", "Giáp nặng", "Chống tăng"][t]; };
+  const TABS = {
+    giap: { tabs: [["Light", "Giáp nhẹ", "Giáp nhẹ cho tốc độ và thể lực tốt nhất, đổi lại chịu đòn kém."], ["Medium", "Giáp vừa", "Giáp vừa cân bằng giữa khả năng chịu đòn và độ cơ động."], ["Heavy", "Giáp nặng", "Giáp nặng chịu đòn tốt nhất nhưng chạy chậm, hồi thể lực chậm."]],
+      tab: (a) => a.type, sub: (a) => a.source === "Superstore" ? "Superstore" : /Warbond/.test(a.source || "") ? "Warbond" : "Khác", subOrder: ["Warbond", "Superstore", "Khác"] },
+    "vu-khi": { tabs: [["primary", "Vũ khí chính", "Súng mang theo từ đầu trận. Từ cấp Sergeant (cấp 10) có thể mở khóa phụ kiện và hoa văn cho súng."], ["secondary", "Vũ khí phụ", "Súng lục và vũ khí cận chiến, dùng khi hết đạn súng chính hoặc cần tay trống."], ["grenade", "Lựu đạn", "Vũ khí ném: nổ, gây cháy, khí độc, choáng, chống tăng."]],
+      tab: (w) => w.slot, sub: (w) => w.slot === "grenade" ? GREN(w) : vi(w.type),
+      subOrder: ["Súng trường tấn công", "Súng trường thiện xạ", "Bắn tỉa", "Tiểu liên", "Shotgun", "Chất nổ", "Năng lượng", "Súng lục", "Cận chiến", "Đặc biệt", "Nổ", "Gây cháy", "Khí độc", "Choáng & điện", "Chống tăng"] },
+    stratagem: { tabs: () => [...new Set(D.armory.stratagems.map((s) => s.group))].map((g) => [g, vi(g), {
+        "Support Weapons": "Vũ khí hỗ trợ được thả xuống bằng Hellpod, mỗi người mang được một khẩu.", Orbital: "Đòn bắn từ Super Destroyer trên quỹ đạo, hồi lâu nhưng không giới hạn lần dùng.",
+        Eagle: "Đòn không kích của Eagle, dùng được vài lần rồi phải về tàu nạp lại.", Backpack: "Ba lô: khiên, phản lực, tiếp đạn, chó máy…", Emplacement: "Ụ cố định, mìn và công sự đặt xuống tại chỗ.",
+        Sentry: "Tháp pháo tự động bắn địch trong tầm.", Vehicle: "Phương tiện và bộ giáp Exo." }[g] || ""]),
+      tab: (s) => s.group, sub: (s) => SHIP.includes(s.source) ? s.source : "Warbond", subOrder: [...SHIP, "Warbond"] },
+    booster: { tabs: [["all", "Booster", "Booster áp dụng cho cả đội, mỗi người mang một cái."]], tab: () => "all", sub: (b) => b.source === "Helldivers Mobilize!" ? "Helldivers Mobilize!" : "Warbond khác", subOrder: ["Helldivers Mobilize!", "Warbond khác"] },
+    dich: { tabs: Object.entries(FAC).map(([k, v]) => [k, v[0], { Automaton: "Quân đoàn robot: bắn xa, giáp dày, nhiều điểm yếu tản nhiệt sau lưng.", Terminids: "Bầy bọ: đông, lao vào cận chiến, con lớn có giáp nặng.", Illuminate: "Người ngoài hành tinh: khiên năng lượng, phi thuyền và lính Voteless đông như kiến." }[k]]),
+      tab: (e) => e.faction, sub: TIER, subOrder: ["Giáp nhẹ", "Giáp vừa", "Giáp nặng", "Chống tăng"] },
+  };
   const findBy = (cat, s) => CATS[cat].items().find((x) => slug(CATS[cat].name(x)) === s);
   const href = (cat, x) => `#wiki/${cat}` + (x ? "/" + slug(CATS[cat].name(x)) : "");
   // Tên mục cũ (giữ cho openWiki cũ)
@@ -202,7 +224,7 @@
   const link = (h, cls, text) => { const a = el("a", cls, text); a.href = h; return a; };
   const crumbs = (list) => { const n = el("nav", "wk2-crumbs"); list.forEach(([t, h], i) => { if (i) n.append(el("span", "sep", "/")); n.append(h ? link(h, null, t) : el("span", null, t)); }); return n; };
   const lists = {}; // trạng thái lọc của từng danh sách
-  const ls = (cat) => (lists[cat] ||= { q: "", f: "all", sort: "name", ap: "all", passive: "all" });
+  const ls = (cat) => (lists[cat] ||= { q: "", f: "", sub: "all", sort: "name", ap: "all", passive: "all" });
 
   function hero({ cr, kicker, title, desc, stats, img, shape, color, tags }) {
     const h = el("section", "wk2-hero"); if (color) h.style.setProperty("--fc", color);
@@ -260,7 +282,7 @@
       const chips = el("div", "wk2-tile-chips");
       const gs = c.groups(); if (gs.length > 1) for (const [g, label] of gs) {
         const n = c.items().filter((x) => c.groupOf(x) === g).length;
-        const a = link(href(cat), "wk2-chip"); a.append(label + " ", el("b", null, n)); a.onclick = () => { ls(cat).f = g; }; chips.append(a);
+        const a = link(href(cat), "wk2-chip"); a.append(label + " ", el("b", null, n)); a.onclick = () => { ls(cat).f = g; ls(cat).sub = "all"; ls(cat).q = ""; }; chips.append(a);
       }
       const cover = link(href(cat), "wk2-tile-cover"); cover.setAttribute("aria-label", "Mở " + c.title);
       card.append(cover, t, im, chips);
@@ -294,53 +316,59 @@
   const fmtSec = (s) => s >= 60 ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}` : s + " giây";
 
   function renderList(box, cat) {
-    const c = CATS[cat], st = ls(cat);
-    const groups = c.groups();
+    const c = CATS[cat], st = ls(cat), T2 = TABS[cat];
+    const tabs = typeof T2.tabs === "function" ? T2.tabs() : T2.tabs;
+    if (!tabs.some(([k]) => k === st.f)) st.f = tabs[0][0];
     box.append(hero({ cr: [["Wiki", "#wiki"], [c.title]], kicker: "Hồ sơ quân trang", title: c.title, desc: c.desc,
-      stats: [["Tất cả", nf.format(c.items().length)], ...(groups.length > 1 ? groups.map(([g, l]) => [l, nf.format(c.items().filter((x) => c.groupOf(x) === g).length)]) : [])] }));
+      stats: [["Tất cả", nf.format(c.items().length)], ...(tabs.length > 1 ? tabs.map(([g, l]) => [l, nf.format(c.items().filter((x) => T2.tab(x) === g).length)]) : [])] }));
     const bar = el("div", "wk2-bar");
-    const search = el("input", "wk-search"); search.type = "search"; search.placeholder = "Tìm trong " + c.title.toLowerCase() + "…"; search.value = st.q;
+    const search = el("input", "wk-search"); search.type = "search"; search.placeholder = "Tìm trong mọi " + c.title.toLowerCase() + "…"; search.value = st.q;
     bar.append(search);
     const sel = (opts, val, on, label) => { const s = el("select", "wk2-select"); s.setAttribute("aria-label", label); for (const [k, v] of opts) { const o = el("option", null, v); o.value = k; s.append(o); } s.value = val; s.onchange = () => on(s.value); bar.append(s); return s; };
     if (c.ap) sel([["all", "Mọi mức xuyên"], ["2", "Xuyên giáp nhẹ (2)"], ["3", "Xuyên giáp vừa (3)"], ["4", "Xuyên giáp nặng (4)"], ["5", "Chống tăng (5+)"]], st.ap, (v) => { st.ap = v; draw(); }, "Lọc mức xuyên giáp");
     if (cat === "giap") sel([["all", "Mọi passive"], ...[...new Set(D.armor.map((a) => a.passive).filter(Boolean))].sort().map((p) => [p, p])], st.passive, (v) => { st.passive = v; draw(); }, "Lọc passive");
     if (c.sorts.length > 1) sel(c.sorts.map(([k, v]) => [k, "Xếp theo: " + v]), st.sort, (v) => { st.sort = v; draw(); }, "Sắp xếp");
-    const chips = el("div", "wk-chips wk2-chips");
-    const body = el("div");
-    const drawChips = () => {
-      chips.replaceChildren();
-      if (groups.length < 2) return;
-      for (const [g, label] of [["all", "Tất cả"], ...groups]) {
-        const n = g === "all" ? c.items().length : c.items().filter((x) => c.groupOf(x) === g).length;
-        const ch = el("button", "chip" + (st.f === g ? " active" : "")); ch.type = "button"; ch.append(label + " ", el("small", null, n));
-        ch.onclick = () => { st.f = g; drawChips(); draw(); }; chips.append(ch);
-      }
-    };
-    const draw = () => {
-      body.replaceChildren();
-      const q = fold(st.q).replace(/[^a-z0-9]/g, "");
-      let items = c.items().filter((x) => (!q || fold(c.text(x)).replace(/[^a-z0-9]/g, "").includes(q)));
+    const tabRow = el("div", "wk2-tabs"), desc = el("p", "wk2-tabdesc"), subRow = el("div", "wk2-tabs sub"), body = el("div");
+    const order = (k) => { const i = T2.subOrder.indexOf(k); return i < 0 ? 99 : i; };
+    const tabBtn = (row, label, n, on, active) => { const b = el("button", "wk2-tab" + (active ? " active" : "")); b.type = "button"; b.append(label); if (n != null) b.append(el("small", null, n)); b.onclick = on; row.append(b); };
+    const filtered = () => {
+      let items = c.items();
       if (c.ap && st.ap !== "all") items = items.filter((w) => { const a = apOf(w); return a != null && (st.ap === "5" ? a >= 5 : a === +st.ap); });
       if (cat === "giap" && st.passive !== "all") items = items.filter((a) => a.passive === st.passive);
       const dir = st.sort === "name" ? 1 : -1;
-      items = [...items].sort((a, b) => st.sort === "name" ? c.name(a).localeCompare(c.name(b)) : dir * ((c.sortVal(a, st.sort) ?? -1) - (c.sortVal(b, st.sort) ?? -1)));
-      let i = 0, total = 0;
-      for (const [g, label] of groups) {
-        if (st.f !== "all" && st.f !== g) continue;
-        const list = items.filter((x) => c.groupOf(x) === g);
-        if (!list.length) continue;
-        total += list.length;
-        const sec = el("section", "wk2-sec");
-        const h = el("h3", "wk2-sec-h", label); h.append(el("small", null, nf.format(list.length)));
-        const grid = el("div", "wk2-grid " + (c.compact ? "compact" : c.shape));
-        for (const x of list) grid.append(cardFor(cat, x, i++));
-        sec.append(h, grid); body.append(sec);
+      return [...items].sort((a, b) => st.sort === "name" ? c.name(a).localeCompare(c.name(b)) : dir * ((c.sortVal(a, st.sort) ?? -1) - (c.sortVal(b, st.sort) ?? -1)));
+    };
+    const grid = (list) => { const g = el("div", "wk2-grid " + (c.compact ? "compact" : c.shape)); list.forEach((x, i) => g.append(cardFor(cat, x, i))); return g; };
+    const draw = () => {
+      tabRow.replaceChildren(); subRow.replaceChildren(); body.replaceChildren();
+      const q = fold(st.q).replace(/[^a-z0-9]/g, "");
+      const all = filtered();
+      if (q) {
+        // Đang tìm: bỏ qua tab, tìm trong cả mục, chia theo tab
+        tabRow.hidden = subRow.hidden = desc.hidden = true;
+        const hits = all.filter((x) => fold(c.text(x)).replace(/[^a-z0-9]/g, "").includes(q));
+        for (const [k, label] of tabs) {
+          const l = hits.filter((x) => T2.tab(x) === k); if (!l.length) continue;
+          const sec = el("section", "wk2-sec"); const h = el("h3", "wk2-sec-h", label); h.append(el("small", null, nf.format(l.length))); sec.append(h, grid(l)); body.append(sec);
+        }
+        if (!hits.length) body.append(el("p", "muted wk2-empty", "Không tìm thấy món nào."));
+        return;
       }
-      if (!total) body.append(el("p", "muted wk2-empty", "Không có món nào khớp."));
+      tabRow.hidden = tabs.length < 2; desc.hidden = false;
+      for (const [k, label] of tabs) tabBtn(tabRow, label, all.filter((x) => T2.tab(x) === k).length, () => { st.f = k; st.sub = "all"; draw(); }, st.f === k);
+      desc.textContent = (tabs.find(([k]) => k === st.f) || [])[2] || "";
+      const inTab = all.filter((x) => T2.tab(x) === st.f);
+      const subs = [...new Set(inTab.map(T2.sub))].sort((a, b) => order(a) - order(b));
+      if (st.sub !== "all" && !subs.includes(st.sub)) st.sub = "all";
+      subRow.hidden = subs.length < 2;
+      tabBtn(subRow, "Tất cả", inTab.length, () => { st.sub = "all"; draw(); }, st.sub === "all");
+      for (const k of subs) tabBtn(subRow, k, inTab.filter((x) => T2.sub(x) === k).length, () => { st.sub = k; draw(); }, st.sub === k);
+      const list = st.sub === "all" ? inTab : inTab.filter((x) => T2.sub(x) === st.sub);
+      body.append(list.length ? grid(list) : el("p", "muted wk2-empty", "Không có món nào khớp bộ lọc."));
     };
     search.oninput = () => { st.q = search.value; draw(); };
-    box.append(bar, chips, body);
-    drawChips(); draw();
+    box.append(bar, tabRow, desc, subRow, body);
+    draw();
   }
 
   // ---------- Trang chi tiết ----------
@@ -490,7 +518,7 @@
   // Cho tab Quân Trang / Điểm Yếu dùng chung thẻ điểm yếu địch
   window.HD2Wiki = { load, enemies: () => D.enemies, enemyCard: (name) => { const e = D.enemies.find((x) => x.name === name); return e ? enemyDetail(e, true) : null; } };
   // Cho tab khác mở thẳng một mục Wiki
-  window.openWiki = (cat, filter) => { const c = OLD[cat] || cat; if (filter) ls(c).f = filter; location.hash = "#wiki/" + c; };
+  window.openWiki = (cat, filter) => { const c = OLD[cat] || cat; if (filter) Object.assign(ls(c), { f: filter, sub: "all", q: "" }); location.hash = "#wiki/" + c; };
 
   window.addEventListener("hashchange", render);
   render();
