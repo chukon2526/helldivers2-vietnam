@@ -9,6 +9,18 @@
   const ICON = { terminid: "faction-terminids", automaton: "faction-automaton", illuminate: "faction-illuminate" };
   const FC = { terminid: "terminids", automaton: "automaton", illuminate: "illuminate" };
   const IMG = { official: "assets/lore/official.webp?v=2", intercepted: "assets/lore/truth.webp", desert: "assets/lore/desert.webp" };
+  // Ảnh minh họa cho từng sự kiện: id sự kiện → [tên file trong assets/lore/ev, mô tả, rộng, cao]
+  const EV_IMG = {
+    "malevelon-va-cyberstan": ["creek", "Áp phích Remember the Creek: mũ Helldiver bị bỏ lại trong rừng Malevelon Creek", 810, 1200],
+    "meridia": ["meridia", "Dị điểm màu tím còn lại ở chỗ hành tinh Meridia", 1200, 1200],
+    "benh-vien-vernen-wells": ["tank-you", "Tranh vẽ của trẻ em gửi lời cảm ơn Helldiver", 1200, 675],
+    "gloom-va-dss": ["gloom", "Đội Helldiver đi giữa mây bào tử The Gloom", 1200, 675],
+    "calypso": ["calypso", "Báo Freedom's Beacon đưa tin Illuminate tấn công Calypso", 1200, 1200],
+    "tran-sieu-trai-dat": ["great-host", "Hạm đội vây quanh một hành tinh đang cháy", 1080, 540],
+    "tai-thiet-va-tyranny-park": ["se-map", "Bản đồ Siêu Trái Đất sau trận Illuminate tấn công, bản 2185", 1200, 675],
+    "seasse": ["void", "Helldiver trước những buồng Illuminate trong The Void", 987, 583],
+    "wings-of-annihilation": ["wings", "Helldiver giữ cờ Siêu Trái Đất giữa thành phố bị quân máy tấn công", 1200, 960],
+  };
   // Ảnh minh họa đặt ở đầu từng giai đoạn: [đường dẫn, mô tả, rộng, cao]
   const ERA_IMG = {
     "galactic-war-1": ["assets/lore/hd1.webp", "Bốn Helldiver chiến đấu giữa bầy Bugs trong cuộc chiến thứ nhất", 1600, 900],
@@ -39,8 +51,8 @@
   function era(s) {
     let h = `<section class="lore-ch lore-era" id="${esc(s.id)}"><h3 class="lore-era-h">${esc(s.period)}</h3>`;
     const fig = ERA_IMG[s.id];
-    if (fig) h += `<figure class="lore-fig"><img src="${fig[0]}" alt="${esc(fig[1])}" loading="lazy" width="${fig[2]}" height="${fig[3]}"></figure>`;
-    h += `<ol class="lore-time lore-ev">${s.events.map((e) => { const x = e[mode] || {}; return `<li id="${esc(e.id)}"><span class="lore-when">${esc(e.date)}</span><h4>${esc(x.title)}</h4>${x.highlight ? `<p class="lore-hl">${md(x.highlight)}</p>` : ""}${paras(x.paragraphs)}${srcs(e.sourceIds)}</li>`; }).join("")}</ol>`;
+    if (fig) h += `<figure class="lore-fig"><img src="${fig[0]}" alt="${esc(fig[1])}" loading="lazy" width="${fig[2]}" height="${fig[3]}" style="aspect-ratio:${fig[2]}/${fig[3]}"></figure>`;
+    h += `<ol class="lore-time lore-ev">${s.events.map((e) => { const x = e[mode] || {}; return `<li id="${esc(e.id)}"><span class="lore-when">${esc(e.date)}</span><h4>${esc(x.title)}</h4>${EV_IMG[e.id] ? `<figure class="lore-fig lore-evfig${EV_IMG[e.id][3] > EV_IMG[e.id][2] * 1.1 ? " tall" : EV_IMG[e.id][3] > EV_IMG[e.id][2] * 0.7 ? " sq" : ""}"><img src="assets/lore/ev/${EV_IMG[e.id][0]}.webp" alt="${esc(EV_IMG[e.id][1])}" loading="lazy" width="${EV_IMG[e.id][2]}" height="${EV_IMG[e.id][3]}" style="aspect-ratio:${EV_IMG[e.id][2]}/${EV_IMG[e.id][3]}"></figure>` : ""}${x.highlight ? `<p class="lore-hl">${md(x.highlight)}</p>` : ""}${paras(x.paragraphs)}${srcs(e.sourceIds)}</li>`; }).join("")}</ol>`;
     return h + "</section>";
   }
 
