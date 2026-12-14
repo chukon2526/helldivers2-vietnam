@@ -1318,3 +1318,12 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
 .lore-evfig img { max-height: 420px; object-fit: contain; background: #05070a; }
 .lore-evfig.tall { max-width: 300px; }
 .lore-evfig.sq { max-width: 420px; }
+/* Từ khóa: chữ in đậm vàng (bản bot đỏ), tên phe theo màu phe */
+.lore-ch p b, .lore-ch li > p b, .lore-hl b { font: inherit; font-weight: 800; text-transform: none; color: var(--accent); text-shadow: none; }
+.lore.truth .lore-ch p b, .lore.truth .lore-hl b { color: #ff5146; }
+.lore-key { color: var(--accent); }
+.lore.truth .lore-key { color: #ff5146; }
+.lf-t { color: var(--terminids) !important; font-weight: 700; }
+.lf-a { color: var(--automaton) !important; font-weight: 700; }
+.lf-c { color: #ff8f6b !important; font-weight: 700; }
+.lf-i { color: var(--illuminate) !important; font-weight: 700; }

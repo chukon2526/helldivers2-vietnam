@@ -30,7 +30,13 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   let D = null, mode = "official", busy = false;
 
-  const md = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+  // Tên phe tô theo màu phe; chữ in đậm (**...**) tô vàng (bản bot: đỏ)
+  const FAC_RE = /\b(Terminids?|Bugs|Automatons?|Cyborgs?|Illuminate|Voteless|The Great Host)\b/g;
+  const FAC_CLS = (w) => (/^(Terminid|Bugs)/.test(w) ? "t" : /^Automaton/.test(w) ? "a" : /^Cyborg/.test(w) ? "c" : "i");
+  const facs = (h) => h.replace(FAC_RE, (w) => `<span class="lf-${FAC_CLS(w)}">${w}</span>`);
+  const md = (t) => facs(esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"));
+  // Tiêu đề đầu trang: tô vàng các cụm "Siêu Trái Đất" / "Trái Đất"
+  const heroTitle = (t) => facs(esc(t).replace(/(Siêu Trái Đất|Trái Đất)/g, '<span class="lore-key">$1</span>'));
   const paras = (arr) => (arr || []).map((p) => `<p>${md(p)}</p>`).join("");
   const FAC4 = (n) => (/terminid|bug/i.test(n) ? ["terminids", "faction-terminids"] : /automaton/i.test(n) ? ["automaton", "faction-automaton"] : /illuminate/i.test(n) ? ["illuminate", "faction-illuminate"] : ["muted", ""]);
   function guide(g) {
@@ -84,7 +90,7 @@
     const truth = mode === "intercepted";
     const hero = `<div class="lore-hero" style="--img:url('/${truth ? IMG.intercepted : IMG.official}')"><div class="lore-hero-txt">
       <div class="lore-kicker">${esc(M.eyebrow)}</div>
-      <h2>${esc(M.title)}${truth ? '<span class="lore-cursor">█</span>' : ""}</h2>
+      <h2>${heroTitle(M.title)}${truth ? '<span class="lore-cursor">█</span>' : ""}</h2>
       <p class="lore-sub">${esc(M.intro)}</p>
       <p class="lore-date">Cập nhật đến ${esc(D.inUniverseDate)}</p>
     </div></div>`;
