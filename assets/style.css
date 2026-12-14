@@ -514,3 +514,24 @@ body.fit main.wrap { padding-top: 12px; padding-bottom: 12px; }
 .sn-big { font: 800 44px/0.9 "Montserrat", sans-serif; letter-spacing: .01em; color: #fff; }
 
 .boot-mark.ico { display: block; width: 84px; height: 84px; margin: 0 auto; background: var(--accent); }
+
+/* Header: ảnh nền mờ dần từ phía logo */
+.topbar-inner { position: relative; isolation: isolate; }
+.topbar-inner > :not(.hdr-art) { position: relative; z-index: 1; }
+.hdr-art { position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: var(--hdr-img, url("biomes/scorched-moor.jpg")) center 40% / cover no-repeat;
+  opacity: .6;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, transparent 14%, #000 42%, #000 68%, transparent 92%);
+          mask-image: linear-gradient(90deg, transparent 0, transparent 14%, #000 42%, #000 68%, transparent 92%); }
+.hdr-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,12,15,.15), rgba(10,12,15,.55)); }
+
+/* Tab có icon + nút gửi link */
+.tabs { align-items: center; }
+.tabs a { display: inline-flex; align-items: center; gap: 7px; }
+.tabs a .ico { width: 15px; height: 15px; opacity: .8; }
+.tabs a.active .ico { opacity: 1; }
+.share-btn { margin-left: auto; display: inline-flex; align-items: center; gap: 7px; background: transparent; color: var(--accent); border: 1px solid rgba(255,225,0,.45); padding: 5px 12px; font: 700 12px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+.share-btn:hover { background: rgba(255,225,0,.1); }
+.share-btn .ico { width: 14px; height: 14px; }
+.share-btn.ok { color: #6fdc8c; border-color: #6fdc8c; }
+@media (max-width: 760px) { .share-label { display: none; } .share-btn { padding: 5px 8px; } .tabs a .ico { display: none; } }

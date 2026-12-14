@@ -932,6 +932,17 @@
   // Hộp "Giới thiệu & nguồn"
   const about = $("#about");
   $("#about-btn").onclick = () => about.showModal ? about.showModal() : about.setAttribute("open", "");
+  const share = $("#share-btn");
+  if (share) share.onclick = async () => {
+    const url = location.origin + "/";
+    const label = share.querySelector(".share-label");
+    try {
+      if (navigator.share && matchMedia("(pointer: coarse)").matches) { await navigator.share({ title: "Helldivers 2 Vietnam", url }); return; }
+      await navigator.clipboard.writeText(url);
+      share.classList.add("ok"); label.textContent = "Đã chép link!";
+    } catch { label.textContent = url; }
+    setTimeout(() => { share.classList.remove("ok"); label.textContent = "Gửi link cho đồng đội"; }, 2500);
+  };
   $("#about-close").onclick = () => about.close ? about.close() : about.removeAttribute("open");
   about.addEventListener("click", (e) => { if (e.target === about) about.close(); });
   route();

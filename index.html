@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&family=Montserrat:wght@500;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=202612140310">
+  <link rel="stylesheet" href="assets/style.css?v=202612141204">
 </head>
 <body>
   <div id="boot" role="status" aria-live="polite">
@@ -31,6 +31,7 @@
   </div>
   <header class="topbar">
     <div class="wrap topbar-inner">
+      <div class="hdr-art" aria-hidden="true"></div>
       <a class="brand" href="#tong-quan">
         <span class="brand-mark ico" style="--ico:url(&quot;icons/helldiver.svg&quot;)" aria-hidden="true"></span>
         <span>
@@ -46,9 +47,10 @@
     </div>
     <div class="ticker" aria-label="Tin nhanh"><div class="ticker-track" id="ticker"></div></div>
     <nav class="wrap tabs" aria-label="Trang">
-      <a href="#tong-quan" data-view="tong-quan">Tổng Quan</a>
-      <a href="#mat-tran" data-view="mat-tran">Mặt Trận</a>
-      <a href="#ban-tin" data-view="ban-tin">Bản Tin</a>
+      <a href="#tong-quan" data-view="tong-quan"><span class="ico" style="--ico:url(&quot;icons/faction-humans.svg&quot;)" aria-hidden="true"></span>Tổng Quan</a>
+      <a href="#mat-tran" data-view="mat-tran"><span class="ico" style="--ico:url(&quot;icons/liberation.svg&quot;)" aria-hidden="true"></span>Mặt Trận</a>
+      <a href="#ban-tin" data-view="ban-tin"><span class="ico" style="--ico:url(&quot;icons/medal.svg&quot;)" aria-hidden="true"></span>Bản Tin</a>
+      <button id="share-btn" class="share-btn" type="button" title="Sao chép link trang để gửi đồng đội"><span class="ico" style="--ico:url(&quot;icons/helldiver.svg&quot;)" aria-hidden="true"></span><span class="share-label">Gửi link cho đồng đội</span></button>
     </nav>
   </header>
 
@@ -121,6 +123,6 @@
     </div>
   </dialog>
 
-  <script src="assets/app.js?v=202612140310"></script>
+  <script src="assets/app.js?v=202612141204"></script>
 </body>
 </html>
