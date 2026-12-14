@@ -1196,3 +1196,30 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
   .tabs .donate-m, .tabs .share-btn { flex-shrink: 0; padding: 4px 6px; }
   .donate-m + .share-btn { margin-left: 4px; }
 }
+/* Cốt Truyện v2: ảnh đầu trang thật, nguồn đối chiếu */
+.lore .lore-hero { display: block; min-height: 340px; padding: 40px 36px; background: linear-gradient(90deg, rgba(8,12,20,.92) 0%, rgba(8,12,20,.72) 42%, rgba(8,12,20,.05) 75%), var(--img) center / cover no-repeat; }
+.lore .lore-hero-txt { max-width: 560px; position: relative; }
+.lore-hero h2 { text-shadow: 0 2px 12px rgba(0,0,0,.6); }
+.lore-date { margin: 0; font: 600 12px "Chakra Petch", sans-serif; letter-spacing: .12em; color: var(--lc); text-transform: uppercase; }
+.lore.truth .lore-hero { background: repeating-linear-gradient(0deg, rgba(255,0,0,.08) 0 2px, transparent 2px 4px), linear-gradient(90deg, rgba(12,0,0,.94) 0%, rgba(12,0,0,.75) 45%, rgba(40,0,0,.15) 80%), var(--img) center / cover no-repeat; }
+.lore-fig { margin: 0 0 16px; border: 2px solid var(--lc); }
+.lore-fig img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; }
+.lore.truth .lore-fig img { filter: grayscale(.6) sepia(.6) hue-rotate(-40deg) saturate(3) contrast(1.1); }
+.lore-fac-t { display: block; color: #fff !important; font-size: 14px; margin-bottom: 6px; }
+.lore.truth .lore-fac-t { color: #ff8a80 !important; }
+.lore-src { font-size: 12px !important; color: var(--muted) !important; line-height: 1.6 !important; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; margin-top: 8px !important; }
+.lore-src span { font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--lc); }
+.lore-src a { color: var(--muted); text-decoration: underline dotted; }
+.lore-src a:hover { color: var(--text); }
+.lore.truth .lore-src a { color: #b77; }
+.lore-time li > p:not(.lore-src) { margin: 6px 0 0; }
+.lore-foot { margin: 24px 0 0 !important; font-size: 12px !important; color: var(--muted) !important; border-top: 1px solid var(--line); padding-top: 12px; }
+.lore.truth .lore-foot { border-top-color: #3a0000; color: #a77 !important; }
+@media (max-width: 860px) {
+  .lore .lore-hero { min-height: 0; padding: 150px 18px 20px; background-position: center top; background: linear-gradient(180deg, rgba(8,12,20,0) 0, rgba(8,12,20,.85) 140px, rgba(8,12,20,.95) 100%), var(--img) center top / 100% auto no-repeat, #0d1118; }
+  .lore.truth .lore-hero { background: repeating-linear-gradient(0deg, rgba(255,0,0,.08) 0 2px, transparent 2px 4px), linear-gradient(180deg, rgba(12,0,0,0) 0, rgba(12,0,0,.85) 140px, rgba(12,0,0,.95) 100%), var(--img) center top / 100% auto no-repeat, #0d0000; }
+}
+@media (min-width: 861px) {
+  .lore .lore-hero { min-height: 380px; background: linear-gradient(90deg, #0b111c 0%, #0b111c 46%, rgba(11,17,28,0) 62%), var(--img) right center / auto 100% no-repeat, #0b111c; }
+  .lore.truth .lore-hero { background: repeating-linear-gradient(0deg, rgba(255,0,0,.08) 0 2px, transparent 2px 4px), linear-gradient(90deg, #0c0000 0%, #0c0000 46%, rgba(12,0,0,0) 62%), var(--img) right center / auto 100% no-repeat, #0c0000; }
+}

@@ -78,3 +78,4 @@ Tài liệu tóm tắt toàn bộ phiên làm việc đầu tiên giữa ngườ
 - "Kì thị" chỉ nhắm vào 3 phe địch trong game, không đụng nhóm người ngoài đời (đã thống nhất với người dùng).
 - Biên niên chỉ ghi mốc chắc chắn: Malevelon Creek, Meridia, Illuminate trở lại, trận bảo vệ Siêu Trái Đất. Thêm mốc mới: sửa mảng `events` ở cả PROP và TRUTH.
 - Điện thoại: thanh tab 7 mục được thu gọn (CSS cuối file) để nút ☕ và gửi link không tràn.
+- **14/12 (bản 2):** nội dung giờ do NGƯỜI DÙNG viết, nằm trong `data/lore.json` (mode `official` / `intercepted`, 7 mục, 21 mốc biên niên, nguồn đối chiếu `sources`). Không tự sửa câu chữ, chỉ sửa khi người dùng gửi bản mới. Ảnh thật trong `assets/lore/` (official = tượng đài, truth = Automaton mắt đỏ, desert = ảnh ở mục 04), đã thay hình SVG cũ.
