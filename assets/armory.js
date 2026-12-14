@@ -185,7 +185,7 @@
       b.append(el("div", "qt-weak-name", t.name));
       const m = el("div", "qt-item-meta");
       if (e?.health) m.append(el("span", null, "Máu " + nf.format(e.health)));
-      if (e?.minDifficulty) m.append(el("span", null, "Từ độ khó " + e.minDifficulty));
+      if (e?.minDifficulty) m.append(el("span", null, "Xuất hiện từ cấp " + e.minDifficulty + "+"));
       b.append(m);
       if (notes.childNodes.length) b.append(notes);
       b.append(el("p", "qt-why", t.tip));
@@ -198,7 +198,7 @@
     const list = el("div", "qt-foe-list");
     for (const e of all) {
       const r = el("div", "qt-foe");
-      r.append(img(e.img, e.name, "qt-foe-img"), el("span", "qt-foe-name", e.name), el("span", "qt-foe-hp", e.health ? nf.format(e.health) + " máu" : "–"), el("span", "qt-foe-d", e.minDifficulty ? "độ khó " + e.minDifficulty + "+" : ""));
+      r.append(img(e.img, e.name, "qt-foe-img"), el("span", "qt-foe-name", e.name), el("span", "qt-foe-hp", e.health ? nf.format(e.health) + " máu" : "–"), el("span", "qt-foe-d", e.minDifficulty ? "cấp " + e.minDifficulty + "+" : ""));
       list.append(r);
     }
     det.append(list); en.append(det);
