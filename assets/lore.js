@@ -51,7 +51,7 @@
     const toggle = truth
       ? `<div class="lore-end"><button type="button" class="lore-back">${esc(M.toggleLabel)}</button><p>${esc(M.toggleHint)}</p></div>`
       : `<div class="lore-end"><button type="button" class="lore-forbid"><span class="lore-forbid-btn" aria-hidden="true"></span><span class="lore-forbid-txt"><b>${esc(M.toggleLabel)}</b><small>${esc(M.toggleHint)}</small></span></button></div>`;
-    const foot = `<p class="lore-foot">${esc(D.outOfUniverseNote)} Ảnh: Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, dùng cho mục đích fan, phi thương mại.</p>`;
+    const foot = `<p class="lore-foot">${esc(D.outOfUniverseNote)} Ảnh và phông chữ Automaton (Bot Speak): Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, dùng cho mục đích fan, phi thương mại.</p>`;
     box.innerHTML = hero + `<div class="lore-main">${toc}<div class="lore-chs">${D.sections.map(section).join("")}${toggle}${foot}</div></div>`;
   }
 
@@ -62,6 +62,20 @@
     if (D) render();
   }
 
+  // Chữ "giải mã" dần: ký tự chưa chốt hiện ngẫu nhiên bằng chữ Automaton, chốt dần từ trái sang phải
+  const POOL = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+  function decode(el, text, dur, done) {
+    const chars = [...text];
+    const at = chars.map((c, i) => (c === " " ? 0 : dur * (0.15 + 0.65 * i / chars.length + Math.random() * 0.2)));
+    const t0 = performance.now();
+    const tick = () => {
+      const t = performance.now() - t0;
+      el.innerHTML = chars.map((c, i) => (t >= at[i] ? esc(c) : `<span class="u">${POOL[(Math.random() * POOL.length) | 0]}</span>`)).join("");
+      if (t < dur * 1.05) setTimeout(tick, 45); else { el.textContent = text; done && done(); }
+    };
+    tick();
+  }
+
   function glitchTo(m) {
     if (busy) return;
     const t = m === "intercepted";
@@ -69,14 +83,23 @@
     busy = true;
     const fx = document.createElement("div");
     fx.className = "lore-glitch" + (t ? "" : " back");
-    fx.innerHTML = t
-      ? `<div class="lg-bars"></div><div class="lg-msg">⚠ PHÁT HIỆN TRUY CẬP TRÁI PHÉP</div><div class="lg-sub">TÍN HIỆU BỊ CHIẾM QUYỀN · ĐANG GIẢI MÃ…</div>`
-      : `<div class="lg-bars"></div><div class="lg-msg">ĐANG KHÔI PHỤC SỰ THẬT CHÍNH THỨC</div><div class="lg-sub">BỘ CHÂN LÝ CẢM ƠN SỰ HỢP TÁC CỦA BẠN</div>`;
+    fx.setAttribute("role", "status");
+    fx.innerHTML = `<div class="lg-box"><div class="lg-kicker">${t ? "KÊNH 0xC4 · TÍN HIỆU LẠ" : "BỘ CHÂN LÝ · KẾT NỐI LẠI"}</div>`
+      + (t ? `<div class="lg-bot" aria-hidden="true"></div>` : "")
+      + `<div class="lg-vi"></div><div class="lg-sub">${t ? "TÍN HIỆU BỊ CHIẾM QUYỀN · ĐANG GIẢI MÃ…" : "BỘ CHÂN LÝ CẢM ƠN SỰ HỢP TÁC CỦA BẠN"}</div><div class="lg-bar"><i></i></div></div>`;
     document.body.append(fx);
-    view.classList.add("glitching");
-    setTimeout(() => { setMode(m); window.scrollTo({ top: 0 }); }, t ? 900 : 600);
-    setTimeout(() => { view.classList.remove("glitching"); fx.classList.add("out"); }, t ? 1500 : 1000);
-    setTimeout(() => { fx.remove(); busy = false; }, t ? 1900 : 1350);
+    const vi = fx.querySelector(".lg-vi"), sub = fx.querySelector(".lg-sub");
+    if (t) {
+      view.classList.add("glitching");
+      setTimeout(() => decode(fx.querySelector(".lg-bot"), "UNAUTHORIZED ACCESS DETECTED", 800, () => { vi.textContent = "⚠ PHÁT HIỆN TRUY CẬP TRÁI PHÉP"; vi.classList.add("on"); sub.classList.add("on"); }), 160);
+    } else {
+      vi.classList.add("on");
+      setTimeout(() => decode(vi, "ĐANG KHÔI PHỤC SỰ THẬT CHÍNH THỨC", 650, () => sub.classList.add("on")), 120);
+    }
+    const sw = t ? 1150 : 850, out = t ? 1750 : 1250;
+    setTimeout(() => { view.classList.remove("glitching"); setMode(m); window.scrollTo({ top: 0 }); }, sw);
+    setTimeout(() => fx.classList.add("out"), out);
+    setTimeout(() => { fx.remove(); busy = false; }, out + 650);
   }
 
   box.addEventListener("click", (e) => {
@@ -95,7 +118,7 @@
   }
   function onRoute() {
     const here = (location.hash || "").slice(1).split("/")[0] === "cot-truyen";
-    if (here) { load(); if (!wasHere) setMode("official"); }
+    if (here) { load(); document.fonts?.load('20px "BotSpeak"').catch(() => {}); if (!wasHere) setMode("official"); }
     if (!here && mode !== "official") { mode = "official"; view.classList.remove("truth"); document.body.classList.remove("lore-red"); }
     wasHere = here;
   }
