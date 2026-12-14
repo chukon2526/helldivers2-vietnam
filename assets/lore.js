@@ -80,6 +80,53 @@
     view.classList.toggle("truth", m === "intercepted");
     document.body.classList.toggle("lore-red", m === "intercepted");
     if (D) render();
+    if (m === "intercepted") watchStart(); else watchStop();
+  }
+
+  // Đọc bản bot quá lâu: cảnh báo, rồi Truth Enforcer "xử lý" người đọc và đưa về bản Bộ Chân Lý.
+  // Chỉ đếm khi đang mở tab này và trang đang hiện trên màn hình.
+  const WARN_AT = 90, CATCH_AT = 120;
+  let watchT = null, readSec = 0, warnEl = null;
+  function watchStop() { clearInterval(watchT); watchT = null; readSec = 0; warnEl?.remove(); warnEl = null; }
+  function watchStart() {
+    watchStop();
+    watchT = setInterval(() => {
+      if (document.hidden || busy || mode !== "intercepted") return;
+      readSec++;
+      if (readSec >= WARN_AT && !warnEl) {
+        warnEl = document.createElement("div");
+        warnEl.className = "lore-warn";
+        warnEl.setAttribute("role", "alert");
+        document.body.append(warnEl);
+      }
+      if (warnEl) warnEl.innerHTML = `<b>⚠ CẢNH BÁO</b> Truth Enforcer đang dò theo tín hiệu này. Bị định vị sau <span>${Math.max(0, CATCH_AT - readSec)}</span> giây.<button type="button">Ngắt kết nối</button>`;
+      if (readSec >= CATCH_AT) caught();
+    }, 1000);
+  }
+  document.addEventListener("click", (e) => { if (e.target.closest(".lore-warn button")) glitchTo("official"); });
+
+  function caught() {
+    watchStop();
+    busy = true;
+    const fx = document.createElement("div");
+    fx.className = "lore-death";
+    fx.setAttribute("role", "alert");
+    fx.innerHTML = `<div class="ld-stage ld-found"><div class="ld-stamp">BỘ CHÂN LÝ</div><div class="ld-big">TRUTH ENFORCER<br>ĐÃ PHÁT HIỆN BẠN</div><div class="ld-sub">Tiếp xúc trái phép với tài liệu chưa được phê duyệt. Giữ nguyên vị trí.</div></div>
+      <div class="ld-stage ld-dead"><div class="ld-big">BẠN ĐÃ TỬ VONG</div><div class="ld-sub">Nguyên nhân: được Truth Enforcer hỗ trợ ngừng đọc vĩnh viễn.</div><div class="ld-sub ld-re">Đang tái triển khai công dân mới…</div><div class="lg-bar"><i></i></div></div>`;
+    document.body.append(fx);
+    const quick = REDUCED.matches;
+    setTimeout(() => fx.classList.add("dead"), quick ? 1800 : 2600);
+    setTimeout(() => { setMode("official"); window.scrollTo({ top: 0 }); }, quick ? 3600 : 5200);
+    setTimeout(() => fx.classList.add("out"), quick ? 3800 : 5400);
+    setTimeout(() => {
+      fx.remove(); busy = false;
+      const t = document.createElement("div");
+      t.className = "lore-toast";
+      t.textContent = "Chào mừng trở lại, công dân. Bạn chưa thấy gì cả.";
+      document.body.append(t);
+      setTimeout(() => t.classList.add("out"), 3500);
+      setTimeout(() => t.remove(), 4200);
+    }, quick ? 4200 : 6000);
   }
 
   // Chữ "giải mã" dần: ký tự chưa chốt hiện ngẫu nhiên bằng chữ Automaton, chốt dần từ trái sang phải
@@ -139,7 +186,7 @@
   function onRoute() {
     const here = (location.hash || "").slice(1).split("/")[0] === "cot-truyen";
     if (here) { load(); document.fonts?.load('20px "BotSpeak"').catch(() => {}); if (!wasHere) setMode("official"); }
-    if (!here && mode !== "official") { mode = "official"; view.classList.remove("truth"); document.body.classList.remove("lore-red"); }
+    if (!here && mode !== "official") { mode = "official"; view.classList.remove("truth"); document.body.classList.remove("lore-red"); watchStop(); }
     wasHere = here;
   }
   window.addEventListener("hashchange", onRoute);

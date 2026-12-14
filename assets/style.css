@@ -1280,3 +1280,31 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
 .lore-hl { font-weight: 700; color: var(--lc) !important; border-left: 3px solid var(--lc); padding: 6px 0 6px 12px; background: rgba(255,225,0,.05); }
 .lore.truth .lore-ev h4 { font-family: ui-monospace, Consolas, monospace; color: #ff5146; text-shadow: 0 0 8px rgba(255,40,30,.5); }
 .lore.truth .lore-hl { background: rgba(255,40,30,.07); color: #ff8a80 !important; }
+/* Truth Enforcer: cảnh báo khi đọc bản bot quá lâu, rồi "tử vong" và quay về */
+.lore-warn { position: fixed; left: 50%; top: 118px; transform: translateX(-50%); z-index: 90; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center; max-width: calc(100vw - 24px); padding: 10px 14px; background: #ffe100; color: #0a0c0f; font: 600 14px "Be Vietnam Pro", sans-serif; box-shadow: 0 6px 24px rgba(0,0,0,.5); border: 2px solid #0a0c0f; animation: lwPulse 1s steps(2) infinite; }
+.lore-warn b { font: 800 14px "Montserrat", sans-serif; letter-spacing: .06em; }
+.lore-warn span { font: 700 16px "Chakra Petch", sans-serif; }
+.lore-warn button { all: unset; cursor: pointer; padding: 4px 10px; background: #0a0c0f; color: #ffe100; font: 700 12px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+@keyframes lwPulse { 50% { box-shadow: 0 6px 24px rgba(0,0,0,.5), 0 0 0 4px rgba(255,225,0,.35); } }
+.lore-death { position: fixed; inset: 0; z-index: 110; display: grid; place-items: center; text-align: center; padding: 20px; background: #ffe100; animation: ldFlash .18s steps(2) 4; transition: opacity .5s; }
+.lore-death.out { opacity: 0; }
+.ld-stage { grid-area: 1 / 1; transition: opacity .4s; }
+.ld-found { color: #0a0c0f; }
+.ld-stamp { display: inline-block; border: 4px solid #0a0c0f; padding: 6px 16px; font: 800 18px "Montserrat", sans-serif; letter-spacing: .2em; transform: rotate(-4deg); margin-bottom: 18px; }
+.ld-big { font: 800 clamp(30px, 6vw, 72px)/1.05 "Montserrat", sans-serif; text-transform: uppercase; animation: ldIn .4s cubic-bezier(.2,.8,.2,1) both; }
+.ld-sub { margin-top: 14px; font: 600 clamp(14px, 1.8vw, 18px) "Be Vietnam Pro", sans-serif; }
+.ld-dead { opacity: 0; color: #e8e8e8; }
+.lore-death.dead { background: #050505; animation: none; }
+.lore-death.dead .ld-found { opacity: 0; }
+.lore-death.dead .ld-dead { opacity: 1; }
+.lore-death.dead .ld-big { color: #d32f2f; letter-spacing: .06em; animation: ldIn .9s ease-out both; }
+.ld-re { color: #9aa3ad; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; }
+.ld-dead .lg-bar { margin-top: 16px; }
+.ld-dead .lg-bar i { background: #ffe100; box-shadow: 0 0 10px #ffe100; animation-duration: 2.4s; animation-delay: .6s; }
+.lore-death:not(.dead) .lg-bar i { animation: none; }
+@keyframes ldFlash { 50% { background: #fff6a0; } }
+@keyframes ldIn { from { opacity: 0; transform: scale(1.15); } to { opacity: 1; transform: none; } }
+.lore-toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 90; padding: 12px 18px; background: #0a0c0f; color: #ffe100; border: 1px solid #ffe100; font: 600 14px "Be Vietnam Pro", sans-serif; box-shadow: 0 6px 24px rgba(0,0,0,.5); transition: opacity .6s; max-width: calc(100vw - 24px); text-align: center; }
+.lore-toast.out { opacity: 0; }
+@media (max-width: 720px) { .lore-warn { top: 100px; left: 12px; right: 12px; transform: none; max-width: none; font-size: 13px; } }
+@media (prefers-reduced-motion: reduce) { .lore-warn, .lore-death { animation: none; } }
