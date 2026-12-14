@@ -102,7 +102,7 @@
     } else if (!opt.preview) {
       const like = el("button", "qb-btn like" + (liked.has(b.id) ? " on" : ""), `👍 ${b.likes}`); like.type = "button"; like.title = "Thích bộ này";
       like.onclick = async () => {
-        if (liked.has(b.id)) return toast("Mày thích bộ này rồi.");
+        if (liked.has(b.id)) return toast("Bạn đã thích bộ này rồi.");
         like.disabled = true;
         try { const r = await api(`/builds/${b.id}/like`, { method: "POST", body: JSON.stringify({ device }) }); b.likes = r.likes; liked.add(b.id); store.set("qb-liked", [...liked].slice(-500)); like.textContent = `👍 ${b.likes}`; like.classList.add("on"); }
         catch (e) { toast(e.message); } finally { like.disabled = false; }
@@ -266,7 +266,7 @@
     try {
       const r = await api("/builds", { method: "POST", body: JSON.stringify({ ...draft, opened, website: $("#qb-hp").value }) });
       $("#qb-edit").close();
-      toast("Đăng xong! Bộ của mày đã lên bảng.");
+      toast("Đăng xong! Bộ quân trang đã lên bảng.");
       board.sort = "new"; board.faction = ""; renderChips(); await loadBoard(true);
       copyLinkLater(r.id);
     } catch (e) { msg.className = "qb-msg err"; msg.textContent = e.message; }
