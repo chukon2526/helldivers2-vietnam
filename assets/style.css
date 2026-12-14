@@ -1273,3 +1273,10 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
 .lore-pro { border-left: 3px solid var(--lc); padding-left: 16px; }
 .lore-pro > p { font-size: 16px; }
 @media (max-width: 860px) { .lore-facs4 { grid-template-columns: 1fr; } }
+/* Cốt Truyện v5: giai đoạn + sự kiện, câu cần nhớ in đậm */
+.lore-era-h { font-size: clamp(20px, 2.6vw, 28px) !important; }
+.lore-ev li { margin-bottom: 26px; }
+.lore-ev h4 { font: 800 17px/1.3 "Montserrat", sans-serif; text-transform: uppercase; color: #fff; margin: 4px 0 8px; }
+.lore-hl { font-weight: 700; color: var(--lc) !important; border-left: 3px solid var(--lc); padding: 6px 0 6px 12px; background: rgba(255,225,0,.05); }
+.lore.truth .lore-ev h4 { font-family: ui-monospace, Consolas, monospace; color: #ff5146; text-shadow: 0 0 8px rgba(255,40,30,.5); }
+.lore.truth .lore-hl { background: rgba(255,40,30,.07); color: #ff8a80 !important; }

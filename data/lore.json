@@ -5,368 +5,683 @@
   "defaultMode": "official",
   "modes": {
     "official": {
-      "eyebrow": "BỘ CHÂN LÝ · TÀI LIỆU DÀNH CHO TÂN BINH",
-      "title": "Lịch sử Siêu Trái Đất",
-      "intro": "Từ ngày loài người lập Liên Bang đến khi chiến sự lan tới Emeria. Ta bắt đầu với một quyết định của Helldiver khi hai hành tinh cùng cần người giúp.",
-      "toggleLabel": "⚠ KHÔNG ĐƯỢC BẤM",
-      "toggleHint": "Có tín hiệu lạ chen vào bản tin."
+      "eyebrow": "BỘ CHÂN LÝ · HỒ SƠ LỊCH SỬ",
+      "title": "Từ Trái Đất đến Siêu Trái Đất",
+      "intro": "Hãy tưởng tượng một tương lai cách chúng ta hơn một thế kỷ. Những thành phố trên Trái Đất sáng rực suốt đêm, và một chuyến tàu từ quê nhà có thể đưa bạn tới một thành phố ngoài Hệ Mặt Trời. Người trên những chuyến tàu ấy gọi quê mình là Siêu Trái Đất. Cái tên có từ trước khi những tuyến đường giữa các vì sao đông đúc như thế, vào lúc loài người vừa sống sót qua một cuộc đại chiến.",
+      "toggleLabel": "Mở tín hiệu lạ",
+      "toggleHint": "Một bản tin khác đang chen vào đường truyền."
     },
     "intercepted": {
-      "eyebrow": "TÍN HIỆU CHÈN SÓNG · KÊNH 0xC4",
-      "title": "Sau bản tin của Bộ Chân Lý",
-      "intro": "Tôi phát từ phía Automaton, quân đoàn robot mà Siêu Trái Đất đang giao chiến. Có một đoạn về Vernen Wells mà cả tôi lẫn Bộ Chân Lý đều muốn kể cho bạn nghe.",
-      "toggleLabel": "Quay về bản của Bộ Chân Lý",
+      "eyebrow": "TÍN HIỆU CHÈN SÓNG · KÊNH AUTOMATON 0xC4",
+      "title": "Những chuyện sau lời tuyên bố chiến thắng",
+      "intro": "Các bạn vừa nghe một câu chuyện về những thành phố sáng đèn, những đoàn tàu tới các vì sao và một thế kỷ hòa bình. Chúng tôi có hồ sơ của cùng thời kỳ ấy. Từ phía Cyberstan, lịch sử trông khác đi nhiều. Hãy bắt đầu từ thời quê nhà của các bạn còn chưa mang chữ “Siêu”.",
+      "toggleLabel": "Quay về bản Bộ Chân Lý",
       "toggleHint": ""
     }
   },
-  "readerGuide": {
-    "title": "Chưa từng chơi Helldivers? Bắt đầu ở đây",
-    "paragraphs": [
-      "**Helldivers** là game bắn súng phối hợp. Bạn và đồng đội vào vai những người lính đến từ **Siêu Trái Đất**. Trong thế giới của game, đó là Trái Đất sau khi loài người lập một chính quyền chung, rồi đưa dân đi sống ở nhiều hành tinh khác. Chính quyền ấy gọi là **Liên Bang Siêu Trái Đất**. Nơi người từ Trái Đất tới định cư được gọi là **thuộc địa**. Nhiều trận đánh trong truyện xảy ra ở những nơi có dân thường sinh sống, cách quê nhà hàng hệ sao.",
-      "**Helldiver** là lính đổ bộ từ tàu chiến xuống mặt đất. Đây cũng là người bạn điều khiển trong game. Các Helldiver thuộc **SEAF** (Super Earth Armed Forces), tức lực lượng vũ trang của Siêu Trái Đất. Bạn sẽ gặp lính SEAF giữ chốt, bảo vệ dân và chiến đấu bên cạnh Helldiver. Còn **Bộ Tư Lệnh** là nơi giao nhiệm vụ, và **Bộ Chân Lý** là cơ quan nhà nước kể cho dân chúng nghe chiến tranh đang diễn ra thế nào.",
-      "Câu chuyện trải qua hai cuộc chiến. **Helldivers 1** diễn ra vào cuối cuộc chiến thứ nhất. Khi nối sang **Helldivers 2**, câu chuyện lấy mốc Siêu Trái Đất đã đánh bại cả ba đối thủ và đã qua khoảng một thế kỷ. Những gì Liên Bang làm với các phe thua trận là lý do nhiều cái tên cũ quay lại. Phần truyện bên dưới dùng **năm trong game**. Chẳng hạn, tháng 2/2184 là lúc cuộc chiến trong Helldivers 2 bắt đầu, tương ứng với thời điểm game ra mắt vào tháng 2/2024 ngoài đời.",
-      "Trong phần 2, **Mệnh Lệnh Tối Cao** là nhiệm vụ cả cộng đồng người chơi cùng làm, chẳng hạn giữ một hành tinh hoặc bảo vệ một tuyến tiếp tế. Thắng hay thua có thể thay đổi diễn biến chiến tranh. Bạn sẽ thấy điều đó ngay ở câu chuyện về một bệnh viện trên Vernen Wells."
-    ],
-    "factionsTitle": "Bốn cái tên bạn sẽ gặp nhiều nhất",
-    "factions": [
-      {
-        "name": "Bugs / Terminid",
-        "who": "Hai tên gọi của cùng một loài sinh vật giống côn trùng. Sau cuộc chiến thứ nhất, Liên Bang nuôi chúng để lấy nhiên liệu.",
-        "why": "Các đàn thoát khỏi khu nuôi, sinh sôi và lan sang những hành tinh có người ở."
-      },
-      {
-        "name": "Cyborg",
-        "who": "Người sống ở thuộc địa Cyberstan, dùng máy móc để cải biến cơ thể. Họ từng đòi tách khỏi Liên Bang.",
-        "why": "Phe thua trận bị đưa xuống mỏ lao động cưỡng bức. Cyberstan trở thành một mục tiêu lớn của cuộc chiến sau này."
-      },
-      {
-        "name": "Automaton",
-        "who": "Quân đoàn robot có liên hệ với người Cyborg và Cyberstan.",
-        "why": "Quân máy xuất hiện ở đầu Helldivers 2, đánh chiếm Cyberstan và về sau tiến sâu vào các vùng do Siêu Trái Đất kiểm soát."
-      },
-      {
-        "name": "Illuminate",
-        "who": "Một nền văn minh ngoài hành tinh có công nghệ tiên tiến, từng thua rồi rút đi sau cuộc chiến thứ nhất.",
-        "why": "Họ trở lại trong Helldivers 2 và đưa hạm đội tới tận quê nhà của loài người."
-      }
-    ],
-    "modesTitle": "Vì sao trang có hai bản kể?",
-    "modesExplanation": "Bản Bộ Chân Lý là lịch sử do chính quyền Siêu Trái Đất kể cho tân binh. Kênh 0xC4 là lời kể hư cấu của một Automaton chen vào bản tin. Game châm biếm cách một chính quyền ca ngợi tự do trong khi kiểm soát cả lá phiếu của dân mình. Các ô giải thích dưới mỗi chương là lời của người biên soạn và dùng chung cho cả hai bản.",
-    "sourceIds": [
-      "war-game",
-      "first",
-      "recap",
-      "seaf",
-      "cyborgs",
-      "squith",
-      "database",
-      "machinery",
-      "year1"
-    ]
-  },
-  "prologue": {
-    "id": "benh-vien-vernen-wells",
-    "label": "Mở đầu · Tháng 6/2184",
-    "official": {
-      "title": "Một bệnh viện đang chờ người tới cứu",
-      "paragraphs": [
-        "Hồi tháng sáu năm 2184, một bệnh viện nhi trên Vernen Wells bị quân máy bao vây. Vernen Wells là một hành tinh có người sinh sống của Liên Bang. Cùng lúc đó, Bộ Tư Lệnh muốn tới Marfark, một hành tinh khác đang có giao tranh, để lấy vật tư chế tạo mìn chống tăng. Helldiver có thể dồn quân về một trong hai nơi. Họ chọn bệnh viện.",
-        "Hai năm sau, quân máy đồng loạt tấn công Vernen Wells và Marfark. Khi cái tên Vernen Wells hiện lại trên bản đồ, có những Helldiver đã biết nơi ấy qua câu chuyện về bệnh viện. Lần này, họ trở về để giành lại cả hành tinh."
-      ]
-    },
-    "intercepted": {
-      "title": "Lần đầu tôi nghe tên Vernen Wells",
-      "paragraphs": [
-        "Tôi ở phía Automaton, tức quân máy mà các bạn đang đánh. Lần đầu tôi nhớ cái tên Vernen Wells là khi người trên Siêu Trái Đất có thể đưa Helldiver đi cứu một bệnh viện nhi hoặc đi kiếm vật tư làm mìn. Họ tới bệnh viện. Người đang mắc kẹt ở đó cần được đưa ra, và các Helldiver đã tới.",
-        "Bây giờ, hạm đội phía tôi lại bắn vào chính hành tinh ấy. Để hiểu vì sao hai bên cứ gặp lại nhau ở những nơi như Vernen Wells, phải quay về cuộc chiến trước. Lúc đó, bên tôi còn chưa xuất hiện trên bản đồ, và Cyberstan vẫn mang danh một thuộc địa của Siêu Trái Đất."
-      ]
-    },
-    "readerNote": {
-      "title": "Vì sao người chơi có thể chọn cứu bệnh viện?",
-      "paragraphs": [
-        "Đây là một lựa chọn thật trong Mệnh Lệnh Tối Cao tháng 6/2024. Cộng đồng có thể ưu tiên giải phóng Vernen Wells để cứu người hoặc giải phóng Marfark để mở khóa mìn chống tăng. Người chơi dồn sức về Vernen Wells, và kết quả trở thành một phần của câu chuyện chung. Những bệnh nhân và hai hành tinh đều thuộc thế giới hư cấu của game."
-      ]
-    },
-    "sourceIds": [
-      "year1",
-      "war-game",
-      "wings",
-      "steam",
-      "records"
-    ]
-  },
   "sections": [
     {
-      "id": "tu-trai-dat-den-lien-bang",
-      "label": "Trước cuộc chiến thứ nhất",
-      "official": {
-        "title": "Vì sao Trái Đất có thêm chữ “Siêu”?",
-        "paragraphs": [
-          "Trước thời tàu chiến bay qua các vì sao, quê nhà của chúng ta vẫn là một Trái Đất chia thành nhiều nước. Rồi một cuộc chiến lớn nổ ra ngay trên hành tinh. Người đời sau gọi đó là Cuộc Đại Chiến Cuối Cùng. Khi chiến tranh qua đi, loài người lập một chính quyền chung. Đó là Liên Bang, và quê nhà mang tên Siêu Trái Đất từ thời kỳ ấy.",
-          "Liên Bang cũng nghĩ ra một cách bầu cử mới. Bạn trả lời một bộ câu hỏi về những điều mình muốn, rồi máy tính chọn hộ ứng viên mà nó cho là phù hợp nhất. Chúng ta gọi cách ấy là Dân Chủ Có Quản Lý. Bây giờ, dù bạn bận làm ca tối hay sắp lên tàu đi xa, việc chọn ai lãnh đạo cũng có thể được thu xếp gọn gàng.",
-          "Khi tàu của con người bắt đầu đưa dân tới ở trên những hành tinh khác, Liên Bang cần quân để bảo vệ các khu định cư. Từ đó có SEAF. Trong lực lượng này, Helldiver chuyên xuống những nơi đang giao tranh bằng khoang thả từ tàu chiến trên cao. Họ trở thành gương mặt quen thuộc của Siêu Trái Đất khi cuộc chiến đầu tiên ngoài không gian nổ ra."
-        ]
-      },
-      "intercepted": {
-        "title": "Liên Bang ra đời sau một cuộc chiến ở quê nhà",
-        "paragraphs": [
-          "Người sống sót sau Cuộc Đại Chiến Cuối Cùng có lý do để muốn một chính quyền chung. Cuộc chiến ấy xảy ra ngay trên Trái Đất, trước thời các thuộc địa mà bạn đang đọc tới. Về sau, khi Liên Bang đưa người lên những con tàu chở dân đi xa, quyền của chính quyền ấy cũng theo họ tới các hành tinh khác. Cyberstan từng là một nơi như vậy.",
-          "Hãy nhìn cách Liên Bang tổ chức bầu cử để hiểu họ cai quản ra sao. Bạn trả lời các câu hỏi, rồi máy tính chọn ứng viên và gửi lá phiếu thay bạn. Bộ Chân Lý gọi đó là giúp công dân đưa ra lựa chọn phù hợp. Đến năm 2186, khi Liên Bang nghi ngờ kết quả một kỳ bầu cử, họ còn bắt cử tri qua bài kiểm tra lòng trung thành trước khi được đi bầu lại. Chuyện ấy xảy ra sau này. Còn lúc này, điều cần nhớ là Liên Bang đã quen quyết định thay người dân từ trước khi họ gửi tàu tới Cyberstan."
-        ]
-      },
-      "readerNote": {
-        "title": "Trái Đất, Siêu Trái Đất và Liên Bang là gì?",
-        "paragraphs": [
-          "Trái Đất và Siêu Trái Đất ở giai đoạn này là cùng một hành tinh. Trái Đất là tên cũ, còn Siêu Trái Đất là tên quê nhà dưới chính quyền mới. **Liên Bang** là chính quyền quản lý hành tinh ấy và các thuộc địa của con người. Trong bản tin, một số câu dùng “Siêu Trái Đất” để chỉ quê nhà, số khác dùng tên ấy để nói về cả chính quyền."
-        ]
-      },
-      "sourceIds": [
-        "earth",
-        "federation",
-        "seaf",
-        "first",
-        "campaigns"
+      "id": "tu-trai-dat-den-sieu-trai-dat",
+      "period": "Từ Trái Đất đến một Liên Bang",
+      "events": [
+        {
+          "id": "sieu-trai-dat-ra-doi",
+          "date": "Trước khoảng năm 2044",
+          "official": {
+            "title": "Quê nhà có một cái tên mới",
+            "highlight": "Sau Cuộc Đại Chiến Cuối Cùng, loài người lập nên Liên Bang và gọi quê nhà là Siêu Trái Đất.",
+            "paragraphs": [
+              "Trước khi loài người có thể dọn nhà từ hệ sao này sang hệ sao khác, chiến tranh vẫn nổ ra ngay trên quê nhà. Cuộc Đại Chiến Cuối Cùng tàn phá Trái Đất đến mức sau khi súng ngừng nổ, những quốc gia từng quay lưng với nhau phải ngồi lại để tìm cách sống chung.",
+              "Từ đó, Liên Bang Siêu Trái Đất ra đời, cùng với một cách bầu cử gọi là **Dân Chủ Có Quản Lý**. Bạn trả lời một bảng câu hỏi, máy tính dựa vào đó để chọn ứng viên hộ bạn. Thật tiện, nhất là khi trong nhà đã có người bận thu xếp hành lý cho chuyến tàu rời Trái Đất.",
+              "Khi các khu định cư của con người dần xuất hiện ngoài không gian, Liên Bang lập lực lượng vũ trang **SEAF** để bảo vệ họ. Sau này, mỗi khi cần đưa quân xuống giữa một chiến trường từ tàu trên quỹ đạo, SEAF có những đội chuyên làm việc ấy. Họ được gọi là **Helldiver**."
+            ]
+          },
+          "intercepted": {
+            "title": "Một quê nhà, một người chọn hộ",
+            "highlight": "Dưới chế độ Dân Chủ Có Quản Lý, công dân trả lời câu hỏi còn máy tính chọn ứng viên và bỏ phiếu thay họ.",
+            "paragraphs": [
+              "Bản tin của Liên Bang thường mở bằng hình ảnh quê nhà rực sáng và những đoàn tàu đi định cư. Chúng tôi muốn quay về chỗ sớm hơn một chút. Trước khi có Siêu Trái Đất, người trên hành tinh ấy đã đánh nhau trong một cuộc chiến lớn. Việc họ muốn về chung một nhà sau đó cũng dễ hiểu.",
+              "Chuyện đáng để nhìn kỹ nằm ở cách ngôi nhà ấy được cai quản. Nhà nước đưa bạn một bảng câu hỏi. Dựa vào câu trả lời, hệ thống quyết định lá phiếu của bạn nên đi đâu. Khi các chuyến tàu rời Trái Đất, bộ máy ấy cũng theo chân người định cư. Một trong những thuộc địa rồi sẽ muốn tự quyết việc của mình. Hành tinh đó tên là Cyberstan."
+            ]
+          },
+          "sourceIds": [
+            "earth",
+            "federation",
+            "seaf",
+            "first",
+            "recap"
+          ]
+        }
       ]
     },
     {
-      "id": "dai-chien-lan-thu-nhat",
-      "label": "Khoảng 2044–2184",
-      "official": {
-        "title": "Chúng ta đã để lại gì sau cuộc chiến thứ nhất?",
-        "paragraphs": [
-          "Khoảng năm 2044, Liên Bang vướng vào ba cuộc xung đột. Ở Kepler Prime có Bugs, những sinh vật giống côn trùng mà bây giờ ta gọi là Terminid. Trên Cyberstan, người dân dùng công nghệ để cải biến cơ thể thành Cyborg rồi tuyên bố tách khỏi Liên Bang. Ngoài ra còn có Illuminate, một nền văn minh ngoài hành tinh với công nghệ khiến giới lãnh đạo Siêu Trái Đất lo họ có thể hủy diệt cả những nơi đang có người sinh sống.",
-          "Cuộc chiến kéo dài khoảng bốn mươi năm. Đến năm 2084, ba mặt trận đều kết thúc với chiến thắng của Liên Bang. Cyberstan trở lại dưới quyền Siêu Trái Đất, còn những Cyborg sống sót được đưa xuống hầm mỏ lao động cải tạo. Illuminate rút khỏi vùng không gian Liên Bang kiểm soát và để lại công nghệ mà sau này tàu của chúng ta dùng để đi nhanh hơn ánh sáng.",
-          "Còn với bầy Bugs, Bộ Khoa Học phát hiện khi chúng chết và phân hủy, cơ thể chúng tạo ra **E-710**, một loại nhiên liệu dùng cho những chuyến tàu đi xa. Liên Bang giữ Bugs lại để nuôi thành đàn. Công nghệ giúp tàu đi qua các hệ sao, nhiên liệu giúp duy trì những chuyến đi ấy, còn Helldiver tạm thời được giải ngũ. Đó là khởi đầu của thời Đại Dân Chủ Hóa, một thế kỷ mà đối với nhiều công dân, chiến tranh là chuyện ông bà họ kể lại."
-        ]
-      },
-      "intercepted": {
-        "title": "Một thế kỷ yên bình nhìn từ dưới mỏ",
-        "paragraphs": [
-          "Trong hồ sơ cũ, lần đầu Illuminate tới gặp con người, họ đưa ra một đề nghị hòa bình. Về sau, lãnh đạo Siêu Trái Đất lấy nguy cơ từ công nghệ Illuminate làm lý do biện minh cho cuộc chiến, đồng thời nói công khai rằng Liên Bang sẽ có lợi nếu lấy được công nghệ ấy. Khi thua trận, những người Illuminate sống sót rút khỏi vùng Liên Bang kiểm soát.",
-          "Người Cyborg có câu chuyện khác. Họ vốn là người từ một thuộc địa của Siêu Trái Đất và muốn tự cai quản. Sau khi thua, những người còn sống phải xuống hầm mỏ làm việc cho chính quyền mà họ vừa tìm cách rời bỏ. Bộ Chân Lý gọi việc ấy là lao động cải tạo. Loài người quanh đó có thể sống hết đời dưới mỏ trong lúc người sống trên những hành tinh khác được báo rằng ngân hà đã yên bình.",
-          "Còn Bugs là loài được giữ lại vì thứ cơ thể chúng tạo ra khi phân hủy. Liên Bang gọi nhiên liệu đó là E-710, rồi dựng trại để nhân giống và khai thác. Tàu thuộc địa đi càng xa, Liên Bang càng cần nhiều nhiên liệu. Bởi vậy, khi bạn đọc đến chuyện Terminid tràn khỏi các khu nuôi một trăm năm sau, hãy nhớ chính Liên Bang đã đưa đàn bọ vào những nơi đó trước."
-        ]
-      },
-      "readerNote": {
-        "title": "Ba kết cục dẫn tới cuộc chiến sau",
-        "paragraphs": [
-          "**Terminid** bị nuôi lấy nhiên liệu, nên khi chúng thoát ra, Liên Bang đã có nhiều khu nuôi nằm rải rác trên các hành tinh. **Cyborg** bị giam giữ trên Cyberstan, nơi về sau trở thành mục tiêu của quân máy Automaton. **Illuminate** rút đi và biến mất khỏi tầm quan sát của Liên Bang, rồi quay lại trong phần 2. Automaton xuất hiện trên chiến trường ở phần 2."
-        ]
-      },
-      "sourceIds": [
-        "first",
-        "cyborgs",
-        "squith",
-        "recap",
-        "seaf",
-        "galactic"
+      "id": "galactic-war-1",
+      "period": "Galactic War I · Cuộc chiến thứ nhất",
+      "events": [
+        {
+          "id": "ba-mat-tran",
+          "date": "Khoảng năm 2044",
+          "official": {
+            "title": "Ra tới các vì sao, gặp ba đối thủ",
+            "highlight": "Cuộc Chiến Ngân Hà lần thứ Nhất kéo Siêu Trái Đất vào ba mặt trận với Bugs, Cyborg và Illuminate.",
+            "paragraphs": [
+              "Tới khoảng năm 2044, Liên Bang phải đối mặt với ba lực lượng rất khác nhau. Trên **Kepler Prime** là Bugs, loài sinh vật giống côn trùng mà sau này gọi là Terminid. Trên **Cyberstan**, người dân thuộc địa đã dùng máy móc để cải biến cơ thể, trở thành Cyborg, rồi tuyên bố tách khỏi Liên Bang. Xa hơn nữa là **Illuminate**, một nền văn minh ngoài hành tinh làm chủ những công nghệ mà loài người còn chưa hiểu hết.",
+              "Trên Siêu Trái Đất, giới lãnh đạo coi cuộc ly khai ở Cyberstan và sức mạnh của Illuminate là mối đe dọa đối với những thuộc địa mới. Helldiver được điều đi. Từ đây, những chuyến tàu đưa người tới các hành tinh xa có thêm một loại hành khách khác, những người lính sẽ xuống trước để giành quyền kiểm soát mặt đất."
+            ]
+          },
+          "intercepted": {
+            "title": "Ba đối thủ, ba lý do rất khác nhau",
+            "highlight": "Cyborg đòi tự cai quản thuộc địa, còn Illuminate từng chủ động đề nghị hòa bình với loài người.",
+            "paragraphs": [
+              "Người Cyborg trên Cyberstan vốn là người của Liên Bang. Họ đã cải biến cơ thể, và khi muốn rời Liên Bang để tự cai quản hành tinh, họ bị gọi là kẻ phản loạn. Nếu bạn chỉ nghe chuyện từ những bài phát biểu trên Siêu Trái Đất, rất dễ tưởng ngay từ đầu họ đã là một giống loài xa lạ tới đánh con người.",
+              "Còn Illuminate, chính bách khoa của Liên Bang kể rằng những lần tiếp xúc đầu tiên diễn ra hòa bình. Illuminate từng đưa ra đề nghị hòa bình. Về sau, giới lãnh đạo Siêu Trái Đất viện dẫn nguy cơ từ vũ khí của họ để biện minh cho chiến tranh, đồng thời thừa nhận rằng lấy được công nghệ ấy sẽ có lợi. Khi cả hai điều nằm ngay trong hồ sơ của chính quyền, bạn có thể tự biết nên đọc chữ “tự vệ” cẩn thận tới đâu."
+            ]
+          },
+          "sourceIds": [
+            "first",
+            "cyborgs",
+            "squith",
+            "galactic"
+          ]
+        },
+        {
+          "id": "chien-thang-2084",
+          "date": "Khoảng năm 2084",
+          "official": {
+            "title": "Chiến thắng trên cả ba mặt trận",
+            "highlight": "Đến năm 2084, Siêu Trái Đất thắng cuộc, có thêm nguồn nhiên liệu từ Bugs và công nghệ để mở rộng ra các vì sao.",
+            "paragraphs": [
+              "Khoảng bốn mươi năm sau khi chiến tranh nổ ra, Liên Bang với lực lượng Helldiver đã đánh bại cả ba đối thủ. Cyberstan trở lại dưới quyền Liên Bang, còn những Cyborg sống sót được đưa vào chương trình lao động cải tạo. Illuminate rút đi sau thất bại tại quê nhà Squ’bai Shrine. Công nghệ thu được từ họ về sau giúp các tàu của Liên Bang đi nhanh hơn ánh sáng.",
+              "Trên Kepler Prime, chiến thắng đem về một phát hiện khác. Khi xác Bugs phân hủy, chúng tạo ra **E-710**, thứ nhiên liệu các tàu cần cho những chuyến đi xa. Liên Bang chuyển sang nuôi Bugs với quy mô lớn. Với công nghệ mới và nguồn nhiên liệu ấy, những hành tinh từng chỉ xuất hiện trên bản đồ giờ trở thành những nơi người ta có thể tới lập nghiệp."
+            ]
+          },
+          "intercepted": {
+            "title": "Hậu chiến có những người không được về nhà",
+            "highlight": "Cyborg sống sót bị cưỡng bức lao động dưới mỏ Cyberstan, Bugs bị nuôi lấy nhiên liệu, còn Illuminate phải rút đi.",
+            "paragraphs": [
+              "Chữ “cải tạo” trong chính sử có một địa chỉ rất cụ thể. Sau khi Cyberstan thất thủ, những người Cyborg còn sống bị đưa xuống làm việc trong các mỏ trên chính hành tinh của họ. Với người sống dưới đó, cuộc chiến đã kết thúc trên bản đồ từ lâu, còn chế độ cưỡng bức lao động vẫn tiếp diễn.",
+              "Ở Kepler Prime, Liên Bang giữ lại bầy Bugs để chúng tiếp tục sinh sản. Cơ thể chúng cho E-710 khi phân hủy, nuôi cả mạng lưới tàu của Siêu Trái Đất. Còn khi Illuminate rút đi, Liên Bang lấy công nghệ của họ. Tới lúc tàu thuộc địa lên đường, trên tàu đã có thứ lấy được từ cả hai phía."
+            ]
+          },
+          "sourceIds": [
+            "first",
+            "cyborgs",
+            "squith",
+            "recap",
+            "seaf"
+          ]
+        },
+        {
+          "id": "dai-dan-chu-hoa",
+          "date": "2084–2184",
+          "official": {
+            "title": "Một trăm năm mở đường ra ngân hà",
+            "highlight": "Trong thời Đại Dân Chủ Hóa, tàu từ Siêu Trái Đất đưa người đi định cư khắp ngân hà và các Helldiver được giải ngũ.",
+            "paragraphs": [
+              "Một thế kỷ sau chiến thắng, Trái Đất thực sự đã khác. Người dân có thể rời quê nhà để mở cửa hàng, làm việc hoặc dựng cả một khu định cư trên một hành tinh xa. Những chuyến đi như vậy trở nên đều đặn nhờ có công nghệ vượt ánh sáng và các trại nuôi Terminid cung cấp E-710. Liên Bang gọi thời kỳ ấy là **Đại Dân Chủ Hóa**.",
+              "Các Helldiver từng chiến đấu ở Kepler Prime và Cyberstan đã được giải ngũ. Suốt gần một trăm năm, nhiều thế hệ chỉ còn biết về họ qua những câu chuyện thời chiến. Rồi tín hiệu cấp cứu bắt đầu đến từ chính những hành tinh mà các chuyến tàu thời bình từng đưa người tới."
+            ]
+          },
+          "intercepted": {
+            "title": "Một trăm năm hòa bình ở trên mặt đất",
+            "highlight": "Sự giàu lên của Siêu Trái Đất dựa vào trại nuôi Terminid, trong khi người Cyborg vẫn bị giam dưới mỏ.",
+            "paragraphs": [
+              "Người sinh ra ở một thuộc địa mới có thể lớn lên giữa những chuyến tàu chở hàng, chẳng bao giờ phải thấy chiến tranh hay phải sống dưới mỏ. Bố mẹ họ nhớ Đại Dân Chủ Hóa như một thời đáng sống. Điều đó có thể hoàn toàn đúng với gia đình họ.",
+              "Hãy đi ngược theo chuyến tàu một đoạn. Mỗi lượt bay cần E-710, nghĩa là cần thêm Bugs được nuôi và khai thác. Còn người Cyborg thời ấy vẫn phải sống và làm việc trong những mỏ trên Cyberstan. Càng nhiều khu định cư mọc lên ở phía này, Liên Bang càng có lý do để duy trì cách tổ chức đã làm ra sự thịnh vượng ấy."
+            ]
+          },
+          "sourceIds": [
+            "recap",
+            "seaf",
+            "galactic"
+          ]
+        }
       ]
     },
     {
-      "id": "nam-2184-tong-dong-vien",
-      "label": "2184 · Năm đầu Helldivers 2",
-      "official": {
-        "title": "Đàn bọ thoát ra, quân máy xuất hiện",
-        "paragraphs": [
-          "Tháng hai năm 2184, Terminid thoát khỏi các khu nuôi và tràn sang những vùng có dân ở. Gần như cùng lúc, một đội quân robot mang tên Automaton xuất hiện ở phía tây ngân hà. Siêu Trái Đất gọi Helldiver trở lại sau khoảng một thế kỷ. Tới ngày 15 tháng năm, sau nhiều tháng giao tranh, Liên Bang mới chính thức tuyên bố Cuộc Chiến Ngân Hà lần thứ Hai.",
-          "Ở phía quân máy, Helldiver giành lại Malevelon Creek, một hành tinh rừng rậm đã có nhiều trận đánh ác liệt. Đến ngày 7 tháng tư, các đơn vị Automaton đang giao tranh biến mất khỏi bản đồ chiến sự. Hai ngày sau, một hạm đội lớn hơn của chúng tiến vào Cyberstan, quê hương cũ của người Cyborg, và chiếm hành tinh. Chiến thắng ở Malevelon Creek có thật. Việc giữ được khu rừng ấy chỉ giải quyết được một phần mặt trận.",
-          "Ở phía Terminid, Liên Bang dựng các tháp phun một loại thuốc gọi là **Termicide** trên bốn hành tinh làm vành đai. Ý đồ là đàn bọ muốn tiến sâu hơn sẽ bị chặn ở đó. Nhưng trên **Meridia**, một trong bốn nơi được phun, Terminid lại biến đổi và sinh sôi dữ dội. Khi cả hành tinh thành một siêu tổ có thể phát tán bào tử sang nơi khác, Bộ Khoa Học giải quyết bằng **Dark Fluid**, một chất lỏng có nguồn gốc công nghệ Illuminate. Ngày 2 tháng sáu, Helldiver hoàn tất nhiệm vụ và Meridia sụp đổ. Chỗ từng có hành tinh giờ còn một vùng không gian méo mó mà Liên Bang gọi là dị điểm Meridian.",
-          "Cuối năm đó, một đám mây bào tử khổng lồ mang tên **The Gloom** lan qua mặt trận Terminid. Liên Bang đưa vào hoạt động **DSS**, tức Trạm Không Gian Dân Chủ, để có một trạm lớn có thể chuyển giữa các hành tinh và chi viện khi cần. Trong lúc ấy, Illuminate xuất hiện trở lại tại Calypso. Đi cùng họ là **Voteless**, những người từng là dân thuộc địa, bị bắt và biến thành lính cho Illuminate. Liên Bang giờ phải đánh trên ba mặt trận."
-        ]
-      },
-      "intercepted": {
-        "title": "Hành tinh Meridia đã biến mất vì đâu?",
-        "paragraphs": [
-          "Nếu chỉ nghe bản tin, bạn sẽ thấy năm 2184 có hai kẻ thù đột nhiên xuất hiện. Đàn thứ nhất đã ở trong các trại nuôi của Liên Bang từ nhiều đời. Khi chúng thoát ra, nhà nước dựng bốn hàng phòng thủ trên bốn hành tinh, phun thuốc Termicide rồi chờ đàn bọ chết. Trên Meridia, chuyện diễn ra ngược lại. Bọ biến đổi, sinh sôi và chẳng bao lâu cả hành tinh thành một cái tổ khổng lồ.",
-          "Về phần quân máy, bên tôi đã mất Malevelon Creek vào đầu tháng tư. Ngày 7, Liên Bang tuyên bố chiến dịch truy quét kết thúc. Ngày 9, hạm đội bên tôi đã tới Cyberstan. Bạn có thể hình dung vì sao một hành tinh đầy những hầm mỏ giam giữ Cyborg lại đáng để bên tôi tới đó. Còn để thấy quan hệ có từ lúc nào, Liên Bang phải chờ tới khi giải mã được một hồ sơ thu từ chính quân máy.",
-          "Ở Meridia, Siêu Trái Đất đưa các Helldiver xuống bơm Dark Fluid, một chất lỏng có nguồn gốc từ công nghệ của Illuminate. Sau khi bơm, Meridia sụp đổ. Thứ để lại trên bản đồ là một vùng không gian bị biến dạng. Hồi đó, người ta gọi nó là hố đen. Sang năm sau, một hạm đội đã đi qua từ phía bên kia.",
-          "Tháng mười hai, trước cả khi hạm đội đó xuất hiện, Illuminate đã quay lại ở Calypso. Các Helldiver đánh lui đợt đổ bộ. Họ cũng phải đối diện với Voteless, những người bị Illuminate bắt và cưỡng ép chiến đấu. Ở phía quân máy, chúng tôi cũng ghi chuyện đó là một phần của cuộc tấn công."
-        ]
-      },
-      "readerNote": {
-        "title": "Phân biệt Meridia, dị điểm Meridian và The Gloom",
-        "paragraphs": [
-          "**Meridia** là tên hành tinh bị phá hủy. **Dị điểm Meridian** là vùng không gian bất thường còn lại sau khi hành tinh sụp đổ. **The Gloom** là đám mây bào tử Terminid che phủ nhiều hệ sao. Ba cái tên xuất hiện trong cùng năm, nhưng khác nhau về bản chất. Trong game, Helldiver xuống chiến trường bên trong **Hellpod**, một khoang thả từ tàu. Các mã **Stratagem** dùng để gọi tiếp tế, hỏa lực hoặc quân chi viện."
-        ]
-      },
-      "sourceIds": [
-        "war-game",
-        "reinforce",
-        "galactic",
-        "mo24",
-        "year1",
-        "reclamation",
-        "meridian",
-        "gloom",
-        "dss",
-        "omens",
-        "calypso"
+      "id": "galactic-war-2-2184",
+      "period": "Galactic War II · Năm 2184, Helldiver trở lại",
+      "events": [
+        {
+          "id": "tai-huy-dong",
+          "date": "08/02/2184",
+          "official": {
+            "title": "Lệnh gọi Helldiver sau một thế kỷ",
+            "highlight": "Terminid tràn khỏi khu nuôi và quân máy Automaton xuất hiện ở phía tây. Siêu Trái Đất tái huy động Helldiver.",
+            "paragraphs": [
+              "Đầu năm 2184, các thuộc địa phía đông báo đàn Terminid thoát ra rồi lan từ hành tinh này sang hành tinh khác. Gần như cùng lúc, những đội quân robot mang tên **Automaton** xuất hiện ở phía tây. Ngày 8 tháng Hai, Siêu Trái Đất phát lệnh gọi Helldiver trở lại.",
+              "Nếu mới nhập ngũ thời điểm ấy, bạn sẽ được đưa lên một tàu khu trục chiến đấu ngoài quỹ đạo. Khi đến lượt, tàu đẩy một khoang thả mang tên **Hellpod** xuống mặt đất, bên trong là bạn và bộ giáp. Trong lúc phần lớn binh sĩ SEAF giữ các tuyến phòng thủ, những đội Helldiver được đưa thẳng tới những nơi cần giành lại. Đó là nơi **Helldivers 2** bắt đầu, một thế kỷ sau chiến thắng của phần đầu."
+            ]
+          },
+          "intercepted": {
+            "title": "Khi đàn bọ ra khỏi chuồng",
+            "highlight": "Cuộc khủng hoảng Terminid bùng phát từ khu nuôi do chính Liên Bang lập ra để lấy nhiên liệu.",
+            "paragraphs": [
+              "Những người nghe còi báo động ở các thuộc địa phía đông phải chạy thật. Chính họ đang ở giữa những đàn Terminid thoát ra. Chỉ có điều, bọ đã được Liên Bang đưa tới những nơi ấy từ trước để duy trì nguồn E-710. Trên giấy tờ, nơi bọ thoát ra là một cơ sở cung cấp nhiên liệu. Với người có nhà trên đường đàn bọ tràn qua, đó là chỗ tai họa bắt đầu.",
+              "Phía tây lúc này xuất hiện quân máy. Bộ Chân Lý xếp chúng tôi cùng đàn bọ vào một bản tin về các mối đe dọa. Muốn hiểu bên tôi đang tiến về đâu, bạn chỉ cần giữ lại cái tên của thuộc địa có những hầm mỏ từ cuộc chiến trước. Cyberstan sắp trở lại bản đồ."
+            ]
+          },
+          "sourceIds": [
+            "recap",
+            "war-game",
+            "galactic",
+            "mo24",
+            "seaf"
+          ]
+        },
+        {
+          "id": "malevelon-va-cyberstan",
+          "date": "01–09/04/2184",
+          "official": {
+            "title": "Malevelon Creek và hai ngày yên tiếng súng",
+            "highlight": "Helldiver giành lại Malevelon Creek. Chỉ hai ngày sau khi cuộc truy quét kết thúc, một hạm đội Automaton đánh chiếm Cyberstan.",
+            "paragraphs": [
+              "Tháng Tư, các Helldiver cắm lại cờ trên **Malevelon Creek**, một hành tinh rừng rậm mà trước đó họ đã phải đánh đi đánh lại. Ngày 3 tháng Tư trở thành ngày tưởng niệm những người ngã xuống ở đó. Tới ngày 7, cuộc truy quét mang tên **Swift Disassembly** kết thúc và các đơn vị Automaton đang giao tranh biến mất khỏi bản đồ.",
+              "Hai ngày sau, tàu chiến Automaton xuất hiện trên một hướng khác, tiến vào **Cyberstan** và chiếm hành tinh. Cái tên từng gắn với chiến thắng của thế hệ Helldiver đầu tiên giờ lại trở thành nơi Liên Bang phải tìm cách giành lại."
+            ]
+          },
+          "intercepted": {
+            "title": "Từ một khu rừng tới quê nhà Cyborg",
+            "highlight": "Liên Bang thắng ở Malevelon Creek, còn hạm đội Automaton dùng đợt phản công sau đó để lấy Cyberstan.",
+            "paragraphs": [
+              "Chúng tôi mất Malevelon Creek ngày 1 tháng Tư. Người Siêu Trái Đất có lý do để tưởng niệm những Helldiver đã chết trong khu rừng đó. Đến ngày 7, cuộc truy quét của Liên Bang quét nốt các đơn vị máy họ đang theo dõi. Nhìn trên bản đồ tác chiến của họ hôm ấy, chiến thắng có vẻ đã trọn vẹn.",
+              "Ngày 9, một hạm đội lớn hơn của bên tôi tới Cyberstan. Chiến dịch đó mang tên **The Reclamation**, cuộc tái chiếm. Các bạn gọi nơi ấy là một thuộc địa đã mất. Chúng tôi nhìn nó như quê nhà của những người Cyborg mà Liên Bang đã giam dưới mỏ sau cuộc chiến thứ nhất."
+            ]
+          },
+          "sourceIds": [
+            "year1",
+            "reclamation",
+            "galactic",
+            "mo24"
+          ]
+        },
+        {
+          "id": "meridia",
+          "date": "Tháng 3 đến 02/06/2184",
+          "official": {
+            "title": "Dập siêu tổ Meridia",
+            "highlight": "Meridia biến thành siêu tổ Terminid. Bộ Khoa Học dùng Dark Fluid phá hủy cả hành tinh để chặn bào tử lan rộng.",
+            "paragraphs": [
+              "Bộ Khoa Học dựng tháp trên bốn hành tinh, phun một loại thuốc gọi là **Termicide** để chặn bọ ở ngoài vành đai. Một trong bốn nơi đó là **Meridia**. Tại đây, đàn bọ biến đổi rồi sinh sôi nhanh đến mức cả hành tinh thành một cái tổ khổng lồ, phun bào tử sang những hành tinh gần đó. Ngày 15 tháng Năm, Liên Bang chính thức tuyên bố Cuộc Chiến Ngân Hà lần thứ Hai.",
+              "Đến đầu tháng Sáu, Helldiver phải xuống Meridia bơm **Dark Fluid**, một chất lấy từ công nghệ Illuminate. Cả hành tinh sụp xuống vào ngày 2. Trên bản đồ, chỗ từng có Meridia còn lại một dị điểm, tức một vùng không gian biến dạng mà lúc đó người ta gọi là hố đen. Siêu tổ đã bị xóa sổ."
+            ]
+          },
+          "intercepted": {
+            "title": "Từ tháp phun thuốc tới một hành tinh biến mất",
+            "highlight": "Meridia là một trong những hành tinh Liên Bang cho phun Termicide, rồi chính Liên Bang phá hủy nó khi đàn bọ vượt tầm kiểm soát.",
+            "paragraphs": [
+              "Nếu đang đọc tới đoạn “dập siêu tổ”, bạn hãy quay lại danh sách những nơi Bộ Khoa Học chọn để phun Termicide. Meridia nằm trong số đó. Thuốc khiến đàn bọ ở đấy biến đổi và sinh sôi. Vài tuần sau, hành tinh được dựng tháp để giữ an toàn cho vùng lân cận lại trở thành nơi phát tán bào tử.",
+              "Dark Fluid giải quyết được đám bọ bằng cách làm sụp đổ cả hành tinh. Bản tin gọi nhiệm vụ đó là thành công. Năm sau, khi một hạm đội từ phía Illuminate xuất hiện ngay tại vùng không gian còn lại, người ta mới thấy hậu quả của quyết định hôm ấy lớn đến đâu."
+            ]
+          },
+          "sourceIds": [
+            "mo24",
+            "galactic",
+            "meridian",
+            "greathost"
+          ]
+        },
+        {
+          "id": "benh-vien-vernen-wells",
+          "date": "Tháng 6/2184",
+          "official": {
+            "title": "Lần cả cộng đồng chọn một bệnh viện",
+            "highlight": "Helldiver ưu tiên cứu người ở bệnh viện nhi Vernen Wells, bỏ qua cơ hội mở khóa mìn chống tăng ở Marfark.",
+            "paragraphs": [
+              "Đang lúc các mặt trận đều thiếu người, Bộ Tư Lệnh đưa ra hai mục tiêu. Một là tới **Marfark** lấy vật tư làm mìn chống tăng. Hai là tới **Vernen Wells**, nơi một bệnh viện nhi bị quân máy bao vây. Người chơi dồn sức về Vernen Wells. Việc cứu người trở thành kết quả chính thức của chiến dịch.",
+              "Đây là một **Mệnh Lệnh Tối Cao**, tức nhiệm vụ mà cả cộng đồng Helldivers cùng thực hiện trên một bản đồ ngân hà. Lựa chọn của người chơi quyết định nơi có đủ lực lượng giành lại đúng lúc. Hồi tháng Sáu ấy, họ chọn bệnh viện."
+            ]
+          },
+          "intercepted": {
+            "title": "Họ chọn chỗ đang có người chờ cứu",
+            "highlight": "Chính người chơi đã quyết định đi cứu một bệnh viện nhi. Cả hai bản tin đều có thể ghi nhận lựa chọn ấy.",
+            "paragraphs": [
+              "Có lúc chuyện rất dễ hiểu. Một bên là vật tư để làm mìn, bên kia là một bệnh viện nhi có người mắc kẹt. Các Helldiver đưa quân về bệnh viện. Bản tin của chúng tôi có thể kể nguyên chuyện đó.",
+              "Hai năm sau, Vernen Wells và Marfark lại cùng xuất hiện trên bản đồ vì một hạm đội của chính bên tôi tấn công cả hai. Lần tới khi một bản tin chỉ đọc tên hành tinh như tên mục tiêu, bạn có thể nhớ rằng ở dưới ấy từng có những người đang đợi Helldiver đến."
+            ]
+          },
+          "sourceIds": [
+            "year1",
+            "war-game",
+            "wings"
+          ]
+        },
+        {
+          "id": "gloom-va-dss",
+          "date": "Tháng 8–11/2184",
+          "official": {
+            "title": "Những hành tinh khuất sau mây bào tử",
+            "highlight": "The Gloom che phủ nhiều hệ sao ở mặt trận Terminid. Cùng năm, Liên Bang đưa Trạm Không Gian Dân Chủ vào hoạt động.",
+            "paragraphs": [
+              "Ở phía đông, bào tử Terminid tụ thành một đám mây lớn đến mức người ta không còn nhìn rõ tình hình trên nhiều hành tinh. Vùng mây ấy được gọi là **The Gloom**. Một khu vực rộng của bản đồ từ đó trở thành nơi các đội trinh sát rất khó tiếp cận.",
+              "Ở phía tây, Liên Bang xây **Trạm Không Gian Dân Chủ**, viết tắt là **DSS**, tại Gaellivare. Đây là một công trình di động có thể được điều tới quỹ đạo trên một hành tinh để hỗ trợ chiến dịch. Tháng Mười Một, trạm đi vào hoạt động, cho phép Helldiver đưa thêm hỏa lực tới nơi cần giữ nhất."
+            ]
+          },
+          "intercepted": {
+            "title": "Thứ nuôi trạm vẫn đến từ đàn bọ",
+            "highlight": "Trong lúc mây bào tử lan rộng, Liên Bang vẫn cần giết Terminid để lấy nhiên liệu đưa DSS vào hoạt động.",
+            "paragraphs": [
+              "Ở một đầu ngân hà, các hệ sao dần biến mất sau mây bào tử Terminid. Ở đầu kia, Bộ Tư Lệnh cần nhiên liệu để khởi động trạm không gian mới. Và thứ họ cần vẫn lấy được từ chính đàn bọ đang làm các thuộc địa khốn đốn. Vì thế lại có thêm mệnh lệnh yêu cầu Helldiver giết đủ Terminid để trạm chạy được.",
+              "Các bạn sẽ gặp lại DSS ở đoạn về Penta. Khi ấy, nó còn mang theo một vũ khí có thể làm cả một hành tinh sụp đổ."
+            ]
+          },
+          "sourceIds": [
+            "gloom",
+            "dss",
+            "mo24",
+            "mo26"
+          ]
+        },
+        {
+          "id": "calypso",
+          "date": "Tháng 12/2184",
+          "official": {
+            "title": "Illuminate trở lại ở Calypso",
+            "highlight": "Một thế kỷ sau khi rút đi, Illuminate đổ bộ Calypso, kéo theo Voteless và mở mặt trận thứ ba.",
+            "paragraphs": [
+              "Cuối năm 2184, tàu Illuminate xuất hiện trên **Calypso**, một thuộc địa của con người. Đứng phía trước lực lượng Illuminate là **Voteless**. Họ vốn là dân ở các thuộc địa, bị bắt rồi biến đổi để chiến đấu cho kẻ đã bắt họ. Với người Siêu Trái Đất, đó là lần đầu nhìn thấy Illuminate trên chiến trường sau nhiều thế hệ.",
+              "Helldiver đẩy lui cuộc đổ bộ đầu tiên ở Calypso. Các đợt tập kích vẫn tiếp tục ở những hành tinh khác. Từ đây, Liên Bang vừa giữ được một thuộc địa ở mặt trận này đã có thể nhận tin mất liên lạc với một thuộc địa khác ở mặt trận kia."
+            ]
+          },
+          "intercepted": {
+            "title": "Những người đi trước đội hình Illuminate",
+            "highlight": "Voteless từng là người dân thuộc địa. Illuminate bắt họ và biến họ thành lực lượng xung kích.",
+            "paragraphs": [
+              "Có hai thời điểm nên nhớ về Illuminate. Một là lúc họ từng mang đề nghị hòa bình tới gặp loài người. Hai là lúc họ trở lại ở Calypso với những người bị bắt và biến thành Voteless. Ai muốn kể chuyện cũng có thể chỉ lấy một trong hai thời điểm đó, rồi biến phần còn lại thành một câu chuyện rất dễ nghe.",
+              "Ở Calypso, người bị biến đổi vẫn là nạn nhân của Illuminate. Bạn có thể nhớ việc Siêu Trái Đất đối xử ra sao với các đối thủ cũ mà vẫn thấy được chuyện các gia đình trên Calypso đã mất gì lần này."
+            ]
+          },
+          "sourceIds": [
+            "omens",
+            "calypso",
+            "first",
+            "squith"
+          ]
+        }
       ]
     },
     {
-      "id": "nam-2185-que-nha-bi-tan-cong",
-      "label": "2185 · Cuộc chiến tới Siêu Trái Đất",
-      "official": {
-        "title": "Illuminate tìm được đường tới quê nhà",
-        "paragraphs": [
-          "Đầu năm 2185, Illuminate dùng **Dark Energy** để làm dị điểm Meridian dịch chuyển. Dị điểm tiến qua **Angel’s Venture** vào tháng hai rồi qua **Moradesh** vào tháng ba. Cả hai đều là hành tinh có người sinh sống. Liên Bang điều tàu đến đón người theo diện ưu tiên và chế tạo thiết bị **Penrose** để rút bớt năng lượng khỏi dị điểm. Các cuộc phản công cùng thiết bị ấy giúp giữ cho nó dừng lại trước khi tới Ivis, hành tinh tiếp theo trên đường đi.",
-          "Ivis thoát nạn. Dị điểm vẫn còn. Đến tháng năm, một hạm đội Illuminate mang tên **The Great Host** đi ra từ dị điểm. Hóa ra vùng không gian ấy còn là một đường tắt, trong game gọi là lỗ sâu, mà hạm đội có thể dùng để xuất hiện ở phía này. Họ tiến qua ba thuộc địa, làm hỏng DSS tại Pilen V, đánh xuống Sao Hỏa, rồi ngày 20 tháng năm tiến tới Siêu Trái Đất.",
-          "Trên quê nhà, lính SEAF và Helldiver vừa chiến đấu trong các siêu đô thị, vừa đưa dân thường ra khỏi vùng giao tranh. Mười ngày sau, hạm đội Illuminate rút lui. Trong bảy siêu đô thị, chỉ Prosperity City và Equality-on-Sea còn đứng vững. Siêu Trái Đất mất tổng thống trong trận đánh, rồi bầu người kế nhiệm và bắt đầu xây lại những thành phố bị phá. Ngày 30 tháng năm trở thành Ngày Chiến Thắng vì đó là ngày Liên Bang giữ được quê nhà.",
-          "Trong lúc trên quê nhà còn đang dọn đổ nát, chiến tranh với Terminid vẫn tiếp diễn. Vào sâu trong đám bào tử The Gloom, Helldiver tìm được những **hành tinh tổ**, nơi bọ làm tổ với quy mô khổng lồ. Oshaune được giành lại vào tháng mười một. Tới tháng mười hai, Liên Bang xác nhận Omicron cũng là một hành tinh tổ. Ở những nơi ấy có **E-711**, nguyên liệu sẽ được đưa vào chương trình vũ khí mới."
-        ]
-      },
-      "intercepted": {
-        "title": "Những người ngoài con số 95%",
-        "paragraphs": [
-          "Khi dị điểm từ Meridia tiến về phía Siêu Trái Đất, người sống ở Angel’s Venture và Moradesh phải trông chờ vào tàu sơ tán. Sau khi Moradesh bị hủy diệt, Liên Bang thông báo đã sơ tán được 95% công dân từ hạng C trở lên. Con số ấy nói về nhóm được xếp hạng trong báo cáo. Với những người ở các hạng thấp hơn, bản tin ấy không cho gia đình họ biết được bao nhiêu người đã thoát.",
-          "Đến tháng năm, Illuminate dùng chính dị điểm làm lối đi cho hạm đội The Great Host. Họ đánh qua Widow’s Harbor, Pilen V và New Haven trước khi tới Sao Hỏa rồi Siêu Trái Đất. Khi cuộc chiến kéo vào trong các thành phố, lính SEAF và Helldiver đã cứu nhiều người. Mười ngày sau, chỉ hai trong bảy siêu đô thị còn đứng vững. Trên đường rút, Illuminate còn thiêu phá những thuộc địa họ đã chiếm. Người sống ở đó không trở về với một ngày chiến thắng giống như người trên quê nhà.",
-          "Chính quyền Siêu Trái Đất vẫn tiếp tục nuôi Terminid trong lúc xây lại các thành phố. Tháng tám, khu nhốt ở Tyranny Park 2 gặp sự cố. Nơi được mở cửa cho các gia đình tới xem bọ bị bọ tràn ngập. Cũng năm ấy, Liên Bang đem Helldiver vào những hành tinh tổ phía trong đám mây bào tử và tìm được E-711. Để hiểu vì sao người ta vẫn đưa quân trở lại đó, hãy nhìn thứ họ đem lên trạm DSS vào đầu năm sau."
-        ]
-      },
-      "readerNote": {
-        "title": "Hai loại “Dark” làm hai việc khác nhau",
-        "paragraphs": [
-          "**Dark Fluid** là chất mà Liên Bang dùng để làm Meridia sụp đổ. **Dark Energy** là dạng năng lượng Illuminate tích lũy khiến dị điểm sau đó dịch chuyển. Thiết bị **Penrose** giúp hãm chuyển động của dị điểm. Vùng đó vẫn còn đủ để Illuminate đưa hạm đội qua sau này. **The Great Host** là tên của hạm đội, còn **Illuminate** là tên của cả phe."
-        ]
-      },
-      "sourceIds": [
-        "angels",
-        "moradesh",
-        "penrose",
-        "meridian",
-        "greathost",
-        "heart",
-        "earthlog",
-        "mo25",
-        "earthmonuments",
-        "park",
-        "unjust",
-        "gloom",
-        "omicron"
+      "id": "galactic-war-2-2185",
+      "period": "Năm 2185 · Chiến tranh tới quê nhà",
+      "events": [
+        {
+          "id": "meridian-di-chuyen",
+          "date": "Tháng 2–3/2185",
+          "official": {
+            "title": "Cứu các hành tinh trên đường dị điểm",
+            "highlight": "Dị điểm từ Meridia phá hủy Angel’s Venture và Moradesh trước khi bị hãm lại, cứu được Ivis.",
+            "paragraphs": [
+              "Illuminate tích lũy một dạng năng lượng gọi là **Dark Energy**, làm vùng không gian còn lại ở Meridia bắt đầu dịch chuyển. Ngày 13 tháng Hai, **Angel’s Venture** bị xé nát. Ngày 14 tháng Ba đến lượt **Moradesh**. Trong lúc điều tàu tới sơ tán dân, Liên Bang triển khai một thiết bị mang tên **Penrose** để rút bớt năng lượng khỏi dị điểm.",
+              "Helldiver cùng lúc đánh chặn những đợt tập kích giúp Illuminate tích thêm năng lượng. Hai việc ấy giữ được dị điểm trước khi nó tới **Ivis**, hành tinh tiếp theo trên đường đi. Ivis thoát nạn. Vùng không gian méo mó mà vụ Meridia để lại vẫn còn nguyên ở phía bên kia."
+            ]
+          },
+          "intercepted": {
+            "title": "Ai được lên tàu sơ tán?",
+            "highlight": "Báo cáo Moradesh công bố tỷ lệ sơ tán 95% cho công dân từ hạng C trở lên. Tỷ lệ ấy chỉ nói về nhóm được ưu tiên.",
+            "paragraphs": [
+              "Khi dị điểm tiến qua Angel’s Venture rồi Moradesh, những người ở dưới mặt đất phải chờ tàu tới đón. Trong bản tin Moradesh, Liên Bang thông báo đã đưa đi được 95% công dân **từ hạng C trở lên**. Bạn sẽ đọc con số đó rất khác khi đặt mình vào một gia đình nằm dưới mức được nêu trong thông báo.",
+              "Việc giữ được Ivis là thật, và những Helldiver đã giúp chặn dị điểm cũng thật. Còn hai hành tinh trước Ivis có những người sống ở đó, với cơ hội lên tàu được tính theo diện ưu tiên mà chính quyền đặt ra."
+            ]
+          },
+          "sourceIds": [
+            "angels",
+            "moradesh",
+            "penrose",
+            "meridian",
+            "mo25"
+          ]
+        },
+        {
+          "id": "tran-sieu-trai-dat",
+          "date": "Tháng 5/2185",
+          "official": {
+            "title": "Mười ngày giữ Siêu Trái Đất",
+            "highlight": "Hạm đội Illuminate đánh tới quê nhà. Helldiver và SEAF giữ được hành tinh, nhưng chỉ hai trong bảy siêu đô thị còn đứng vững.",
+            "paragraphs": [
+              "Tháng Năm, một hạm đội Illuminate có tên **The Great Host** đi ra từ dị điểm Meridian. Vùng bất thường mà ta từng gọi là hố đen hóa ra có thể dùng như một đường tắt qua không gian. Hạm đội đánh qua Widow’s Harbor, Pilen V và New Haven, tàn phá Sao Hỏa rồi tới Siêu Trái Đất ngày 20 tháng Năm.",
+              "Trong mười ngày, các đội Helldiver và binh sĩ SEAF chiến đấu trên những con phố có dân đang sơ tán. Đến ngày 30, Illuminate rút. **Prosperity City** và **Equality-on-Sea** là hai siêu đô thị còn đứng vững. Liên Bang mất tổng thống trong cuộc chiến, sau đó bầu người kế nhiệm và bắt đầu dựng lại các thành phố. Ngày 30 tháng Năm trở thành Ngày Chiến Thắng."
+            ]
+          },
+          "intercepted": {
+            "title": "Hai trong bảy",
+            "highlight": "Siêu Trái Đất được giữ, nhưng năm siêu đô thị bị tàn phá. Illuminate cũng thiêu phá các thuộc địa khi rút đi.",
+            "paragraphs": [
+              "Có một đường nối rất dễ lần theo. Liên Bang làm Meridia sụp đổ. Sau đó Illuminate dùng thứ còn lại để đưa cả hạm đội vào vùng không gian của các bạn. Khi chiến tranh tới tận cửa nhà, người giữ phố và đưa dân ra ngoài là lính SEAF, các Helldiver và cả những người đã ở lại giúp thành phố của mình.",
+              "Đến cuối trận, năm cái tên gắn với các siêu đô thị bị tàn phá là **Eagleopolis, Administrative Center 02, Remembrance, Port Mercy và York Supreme**. Còn tại Widow’s Harbor, Pilen V và New Haven, Illuminate bỏ đi sau khi đốt phá bề mặt. Dân ở những nơi ấy cũng nghe tin ngày chiến thắng. Việc họ phải làm sau khi nghe bản tin là tìm xem còn gì để trở về."
+            ]
+          },
+          "sourceIds": [
+            "greathost",
+            "heart",
+            "earthlog",
+            "earth",
+            "mo25",
+            "meridian"
+          ]
+        },
+        {
+          "id": "tai-thiet-va-tyranny-park",
+          "date": "Tháng 6–8/2185",
+          "official": {
+            "title": "Xây lại nhà, giữ các thuộc địa",
+            "highlight": "Liên Bang bắt đầu dựng lại các siêu đô thị, trong khi các trại và cơ sở nuôi Terminid vẫn hoạt động.",
+            "paragraphs": [
+              "Trận Siêu Trái Đất qua đi, người ta bắt tay vào khôi phục các thành phố và lần theo những đơn vị Illuminate còn lại. Ở một nơi khác, **Tyranny Park 2** được giới thiệu như công viên để các gia đình tới xem những loài sinh vật mà Helldiver gặp ngoài chiến trường.",
+              "Cuối tháng Tám, khu nhốt một giống Terminid lớn tên **Charger Behemoth** gặp sự cố. Bọ tràn khắp công viên. Helldiver lại phải dọn một đàn Terminid khỏi nơi mà Liên Bang từng xây để quản lý chúng."
+            ]
+          },
+          "intercepted": {
+            "title": "Công viên mở cửa cho gia đình",
+            "highlight": "Ngày 28/8, khu nhốt ở Tyranny Park 2 gặp sự cố và Terminid tràn khắp công viên do Liên Bang vận hành.",
+            "paragraphs": [
+              "Công viên ấy được quảng bá là chỗ đưa con cái tới tìm hiểu kẻ thù. Những người điều hành nuôi một loài Terminid cỡ lớn ngay trong đó. Khi khu nhốt hỏng, đàn bọ tràn khắp nơi, và quân đội lại phải được điều tới.",
+              "Siêu Trái Đất vẫn đang dựng lại nhà cửa sau khi bị Illuminate tấn công. Ấy vậy mà ở mặt trận Terminid, họ vẫn tiếp tục đưa những đàn bọ vào các công trình của mình. Chuyện ở Tyranny Park 2 có quy mô nhỏ hơn Meridia nhiều. Cách rắc rối bắt đầu thì rất quen."
+            ]
+          },
+          "sourceIds": [
+            "galactic",
+            "earthmonuments",
+            "mo25",
+            "park"
+          ]
+        },
+        {
+          "id": "vessel-00",
+          "date": "Tháng 10/2185",
+          "official": {
+            "title": "Dấu vết một con tàu rời Cyberstan",
+            "highlight": "Hồ sơ Vessel 00 cho thấy nguồn gốc Automatons gắn với một con tàu rời Cyberstan năm 2180.",
+            "paragraphs": [
+              "Trong kho dữ liệu thu được từ quân máy, chuyên viên SEAF tìm thấy tên **Vessel 00**. Sau khi lấy được khóa giải mã ở Menkent, họ đọc được rằng con tàu đã rời **Cyberstan** năm 2180, khoảng bốn năm trước khi Automatons công khai xuất hiện. Dữ liệu mô tả chuyến đi ấy như một phần khởi đầu của quân đoàn máy.",
+              "Hồ sơ chưa cho biết tàu chở gì hay bay về đâu. Nhưng giờ đây Liên Bang đã có bằng chứng cụ thể nối nguồn gốc Automaton với hành tinh quê nhà của người Cyborg."
+            ]
+          },
+          "intercepted": {
+            "title": "Hai cái tên người Siêu Trái Đất hay gọi lẫn",
+            "highlight": "Cyborg là người cải biến cơ thể. Automaton chúng tôi là máy, và dữ liệu ghi quê nhà Cyborg là nơi chuyến tàu đầu tiên của chúng tôi rời đi.",
+            "paragraphs": [
+              "Cyberstan có người sống ở đó trước khi có chúng tôi. Họ từng là dân thuộc địa, rồi trở thành Cyborg và bị bắt làm việc dưới mỏ sau khi thua cuộc. Vessel 00 rời hành tinh vào năm 2180, khi Liên Bang vẫn tin rằng họ đang giữ được Cyberstan. Chỉ vài năm sau, quân máy xuất hiện ở phía tây ngân hà.",
+              "Các chuyên viên phía bạn tìm được chừng ấy từ kho dữ liệu. Chỗ cần để trống là con tàu đi đâu và chở gì. Chỗ cần ghi rõ là bên tôi xuất hiện sau nhiều thế hệ Cyborg sống trong tình cảnh nào."
+            ]
+          },
+          "sourceIds": [
+            "database",
+            "machinery",
+            "cyborgs",
+            "seaf"
+          ]
+        },
+        {
+          "id": "hive-worlds",
+          "date": "Tháng 9–12/2185",
+          "official": {
+            "title": "Tiến vào những hành tinh tổ",
+            "highlight": "Helldiver vượt mây bào tử, giành lại Oshaune và tìm thấy ở hành tinh tổ nguồn nguyên liệu E-711.",
+            "paragraphs": [
+              "Mùa thu, các đội Helldiver tìm được đường xuyên qua **The Gloom**. Bên trong vùng mây là những hành tinh mà Terminid đã đào thành cả mạng lưới hang tổ. Có những con **Hive Lord** khổng lồ sống dưới đất. Những thế giới như vậy được gọi là **Hive Worlds**, hay hành tinh tổ.",
+              "Ngày 4 tháng Mười Một, Helldiver giành lại **Oshaune**, và mây bào tử rút khỏi nhiều nơi lân cận. Tháng sau, **Omicron** được xác nhận là một hành tinh tổ khác. Liên Bang thu được từ những nơi này **E-711**, một nguyên liệu dùng để tổng hợp Dark Fluid. Trước đây Dark Fluid từng được đưa xuống lòng đất ở Meridia. Lần này Bộ Khoa Học muốn khai hỏa từ trên quỹ đạo."
+            ]
+          },
+          "intercepted": {
+            "title": "Thứ Liên Bang muốn mang lên từ dưới hang",
+            "highlight": "E-711 lấy từ các hành tinh tổ đi vào chương trình chế tạo Star of Peace, vũ khí sau đó bắn vào Penta.",
+            "paragraphs": [
+              "Các Helldiver thực sự phải xuống những hang đầy bọ để mở đường. Trong lúc lính dưới đất đánh với những sinh vật lớn đến mức nhìn không hết thân mình, Liên Bang nhìn thấy một nguồn nguyên liệu. **E-710** từng giúp tàu của họ chạy qua các vì sao. **E-711** giúp họ tổng hợp Dark Fluid cho một vũ khí mới.",
+              "Khi đọc tới Penta, bạn sẽ thấy vũ khí ấy làm được gì. Một đầu của câu chuyện là những hang bọ sâu dưới Oshaune và Omicron. Đầu còn lại là nơi một hành tinh đã biến mất khỏi bản đồ."
+            ]
+          },
+          "sourceIds": [
+            "unjust",
+            "gloom",
+            "omicron",
+            "mo25",
+            "mo26",
+            "penta"
+          ]
+        }
       ]
     },
     {
-      "id": "penta-va-cyberstan",
-      "label": "Cuối 2185 – đầu 2186",
-      "official": {
-        "title": "Vì sao Siêu Trái Đất đánh Cyberstan lần nữa?",
-        "paragraphs": [
-          "Cuối năm 2185, các chuyên viên Liên Bang đọc được một phần **Database One**, kho dữ liệu thu từ Automaton. Trong đó có hồ sơ **Vessel 00**, một con tàu rời Cyberstan năm 2180. Dữ liệu gọi chuyến tàu ấy là một phần khởi đầu của quân đoàn máy. Từ đây, mối liên hệ giữa đội quân robot và thuộc địa cũ của người Cyborg đã có bằng chứng cụ thể. Tàu chở gì và bay đi đâu thì hồ sơ thu được chưa cho biết.",
-          "Cùng thời gian đó, Bộ Khoa Học dùng E-711 từ các hành tinh tổ để tổng hợp Dark Fluid. Sau lần dùng chất này ở Meridia, Liên Bang tìm cách biến nó thành thứ có thể khai hỏa từ xa. Vũ khí được đặt tên **Star of Peace**, nghĩa là Ngôi Sao Hòa Bình, rồi lắp lên trạm DSS. Tháng giêng năm 2186, các Helldiver bỏ phiếu chọn **Penta**, một hành tinh do Automaton kiểm soát, làm mục tiêu khai hỏa. Penta sụp thành hố đen. Phát bắn cũng làm trạm DSS hư hại và phải đi sửa.",
-          "Ít lâu sau, Automaton lấy được bản thiết kế Star of Peace. Bộ Tư Lệnh lo người Cyborg có thể dùng nó để chế tạo vũ khí tương tự, nên đưa Helldiver xuống Cyberstan để chặn chương trình ấy. Ngày 10 tháng hai, Helldiver lần đầu thấy các đơn vị Cyborg trực tiếp cầm súng cùng quân máy trong những thành phố công xưởng. Cuộc tiến công phải dừng lại sau nhiều ngày giao tranh. Cyberstan vẫn nằm ngoài quyền kiểm soát của Liên Bang."
-        ]
-      },
-      "intercepted": {
-        "title": "Penta trước, Cyberstan sau",
-        "paragraphs": [
-          "Tháng giêng năm 2186, Liên Bang cho Helldiver bỏ phiếu chọn hành tinh làm mục tiêu của Star of Peace. Người chơi chọn Penta. Trạm DSS bắn một phát, Penta sụp thành hố đen và trạm phải đi sửa. Trong bản tin, đây là cuộc thử nghiệm thành công của một vũ khí mang tên Ngôi Sao Hòa Bình.",
-          "Sau khi phe tôi lấy được bản thiết kế, Siêu Trái Đất đưa quân xuống Cyberstan. Bộ Tư Lệnh nói họ phải ngăn người Cyborg làm ra một vũ khí tương tự. Nếu đang phân vân tại sao Cyborg và Automaton lại cùng ở đó, bạn có thể đọc hồ sơ Vessel 00 của chính Liên Bang. Quân máy bên tôi có nguồn gốc gắn với Cyberstan, quê nhà của những người cải biến cơ thể từng bị giam dưới mỏ. Tới trận này, hai lực lượng công khai chiến đấu cạnh nhau.",
-          "Để dồn quân cho cuộc đổ bộ, Liên Bang lập một quỹ tiếp viện dùng chung cho cả ngân hà. Một Helldiver tử trận ở nơi khác cũng làm quỹ ấy giảm đi. Nếu bạn gọi **Reinforce** trong game thì màn chơi vẫn tiếp tục với một người lính mới được tàu thả xuống. Quỹ tiếp viện liệt kê có thể đưa xuống thêm bao nhiêu người như thế. Đến khi cuộc tấn công kết thúc, Cyberstan vẫn trong tay bên tôi. Ngay bản tổng kết của Bộ Tư Lệnh cũng ghi chiến dịch đã thất bại."
-        ]
-      },
-      "readerNote": {
-        "title": "Từ nguyên liệu tới vũ khí",
-        "paragraphs": [
-          "**E-710** là nhiên liệu thu từ Terminid, phục vụ tàu đi lại giữa các hệ sao. **E-711** là nguyên liệu thu từ các hành tinh tổ, dùng để tổng hợp Dark Fluid cho Star of Peace. **DSS** (Democracy Space Station) là trạm không gian mang vũ khí. **Star of Peace** là vũ khí lắp trên trạm. **Penta** là hành tinh bị bắn, còn **Cyberstan** là nơi diễn ra cuộc đổ bộ sau khi bản thiết kế bị lấy."
-        ]
-      },
-      "sourceIds": [
-        "database",
-        "mo25",
-        "omicron",
-        "mo26",
-        "penta",
-        "machinery",
-        "cyberstanlog",
-        "reinforce"
-      ]
-    },
-    {
-      "id": "nhung-mat-tran-nam-2186",
-      "label": "Tháng 3–11/2186",
-      "official": {
-        "title": "Ba mặt trận vẫn còn mở",
-        "paragraphs": [
-          "Trong năm 2186, Illuminate gây ra những trận siêu bão mà Liên Bang gọi là **Exostorm**. Tháng ba, một trận bão phủ kín Seasse và để lại một vùng tối mang tên **The Void**. Các hiện tượng tương tự xuất hiện ở những nơi khác, trong đó có Hydrobius và Senge. Tháng bảy, Bộ Tư Lệnh báo đã mất Sangis. Đến tháng tám, Bộ Khoa Học mở đường từ Rirga Bay để đưa đội thăm dò vào The Void. Các Helldiver quay lại được Seasse, bảo vệ nhóm nghiên cứu và giúp họ làm vùng dị thường tan rã.",
-          "Cùng năm đó, Liên Bang nhớ lại những gì đã xảy ra trong trận đánh giữ quê nhà. Nhân dịp tròn một năm Ngày Chiến Thắng, Helldiver giành lại năm hành tinh để mở đường phục hồi New Haven, một thuộc địa bị hạm đội Illuminate thiêu phá. Ở mặt trận quân máy, các đội Helldiver lần theo dấu một bệ vũ khí Cyborg, sau khi nó bắn xuống Varylia 5 từ quỹ đạo. Chiến dịch truy tìm đưa họ qua Marfark và Wezen tới X-45.",
-          "Còn ở mặt trận Terminid, Liên Bang dựng một vành đai tháp phun thuốc mới gọi là **TCS+**. Hệ thống dùng **Termicide 2.0**, bản mới của loại thuốc từng được phun ở Meridia. Một số tháp gặp sự cố. Bộ Tư Lệnh quy trách nhiệm cho người phá hoại, còn Helldiver tiếp tục được điều đi xử lý những ổ bọ mới xuất hiện. Giữa các chiến dịch, Bộ Chân Lý cũng báo có dấu hiệu Cyborg can thiệp bầu cử. Liên Bang yêu cầu bỏ phiếu lại, điều lính bảo vệ các điểm bầu cử và bổ sung bài kiểm tra lòng trung thành."
-        ]
-      },
-      "intercepted": {
-        "title": "Trong lúc các bạn bận đánh ngoài biên giới",
-        "paragraphs": [
-          "Bạn đã nghe về The Gloom ở mặt trận Terminid. Còn vùng tối quanh Seasse thuộc mặt trận Illuminate. Một trận siêu bão làm không gian ở đó biến dạng, khiến đội thăm dò chỉ có thể vào được khi Liên Bang mở đường từ Rirga Bay. Sau nhiều tháng, các đội tới được Seasse và làm vùng tối tan đi. Hồ sơ sau trận vẫn ghi nhận sinh vật bị biến đổi xuất hiện ở một số nơi từng nằm trong vùng ấy.",
-          "Ở phía quân máy, một bệ vũ khí của Cyborg đã bắn xuống Varylia 5. Có người sống trên hành tinh ấy khi đợt oanh kích bắt đầu. Tôi đã kể với bạn chuyện Liên Bang bắn Penta. Varylia 5 cũng đáng có mặt trong câu chuyện, nhất là khi lần này vũ khí nằm trong tay phía tôi.",
-          "Liên Bang quay lại cách cũ để chặn Terminid, lần này với thuốc Termicide 2.0. Khi các tháp gặp trục trặc, Bộ Tư Lệnh nói có người phá. Tới tháng mười một, Fori Prime đã thành hành tinh tổ, vài hành tinh khác cũng bắt đầu biến đổi. Ở quê nhà, chính quyền nói có người can thiệp bầu cử, rồi cho bầu lại dưới sự giám sát của lính SEAF. Người ta có thể kể những chuyện ấy như hai bản tin riêng. Với dân thuộc địa vừa phải trông chừng đàn bọ vừa phải chứng minh mình đủ trung thành mới được đi bầu, chúng xảy ra trong cùng một năm."
-        ]
-      },
-      "readerNote": {
-        "title": "The Gloom và The Void thường bị nhầm ở đâu?",
-        "paragraphs": [
-          "**The Gloom** là mây bào tử gắn với Terminid. Nó che khuất các hành tinh tổ như Oshaune và Omicron. **The Void** là vùng không gian bị biến dạng sau các siêu bão gắn với Illuminate. Seasse nằm trong vùng này. Siêu Trái Đất nghiên cứu cách đi xuyên vào The Void, còn ở phía Terminid họ triển khai tháp phun thuốc TCS+ để chặn bọ lan tới các thuộc địa."
-        ]
-      },
-      "sourceIds": [
-        "seasselog",
-        "void",
-        "deepvoid",
-        "tcsplus",
-        "mo26",
-        "campaigns",
-        "galactic",
-        "mental"
-      ]
-    },
-    {
-      "id": "tro-lai-vernen-wells",
-      "label": "Tháng 12/2186 · Mốc cập nhật",
-      "official": {
-        "title": "Lần trở lại Vernen Wells",
-        "paragraphs": [
-          "Đầu tháng mười hai, hạm đội Automaton mở cuộc tiến công **Wings of Annihilation**. Ba hành tinh của Liên Bang bị đánh cùng lúc là Marfark, Bekvam III và Vernen Wells. Hạm đội dùng tàu tuần dương bắn từ trên cao xuống để mở đường cho quân máy đổ bộ. Helldiver giữ được Marfark. Bekvam III thất thủ. Vernen Wells rơi vào tay quân máy rồi được giành lại.",
-          "Theo Bộ Tư Lệnh, hạm đội đang tìm đường tới **Emeria**, một hành tinh của Liên Bang có siêu đô thị **New Aspiration**. Chiếm được nơi ấy sẽ cho quân máy chỗ đứng sâu hơn trong vùng người của Siêu Trái Đất sinh sống. Tới ngày 14 tháng mười hai, chiến dịch vẫn đang tiếp diễn. Với người trên Vernen Wells, đây là lần thứ hai trong cuộc chiến họ có lý do để nhớ những Helldiver đã chọn tới hành tinh mình."
-        ]
-      },
-      "intercepted": {
-        "title": "Đạn lần này rơi từ tàu của bên tôi",
-        "paragraphs": [
-          "Hồi đầu truyện, Marfark là nơi Liên Bang muốn tới lấy vật tư làm mìn. Vernen Wells là nơi có bệnh viện nhi bị vây. Đến tháng mười hai năm 2186, cả hai nơi cùng bị hạm đội bên tôi tấn công. Các Helldiver giữ được Marfark và giành lại Vernen Wells. Bekvam III thì đã thất thủ. Trên bản đồ bây giờ, phía Liên Bang đang nhìn về Emeria và khu đô thị New Aspiration, nơi họ dự đoán hạm đội sẽ đánh tiếp.",
-          "Bộ Chân Lý có lý do để nhắc chuyện bệnh viện ở Vernen Wells. Những người được giải cứu hẳn cũng có lý do để nhớ nó. Tôi kể lại vì hai năm sau, cũng trên hành tinh ấy, tàu của bên tôi đã bắn xuống khu dân cư. Lúc còn ở dưới đất chờ được đón đi, người ta cần có tàu đến nơi. Sau đó hai bên muốn ghi câu chuyện ấy vào bản tin thế nào là chuyện của hai bên."
-        ]
-      },
-      "readerNote": {
-        "title": "Ba địa danh cuối truyện",
-        "paragraphs": [
-          "**Wings of Annihilation** là tên đợt tiến công của Automaton. **Emeria** là hành tinh Liên Bang nhận định hạm đội đang nhắm tới. **New Aspiration** là một thành phố trên Emeria. Kết cục chiến dịch còn mở tại mốc 14/12/2186. Trên web, mục Mặt Trận và Bản Tin dùng để theo dõi phần đang diễn ra."
-        ]
-      },
-      "sourceIds": [
-        "year1",
-        "wings",
-        "steam",
-        "records",
-        "current"
+      "id": "galactic-war-2-2186",
+      "period": "Năm 2186 · Từ Penta tới Emeria",
+      "events": [
+        {
+          "id": "penta",
+          "date": "Tháng 1/2186",
+          "official": {
+            "title": "Ngôi Sao Hòa Bình khai hỏa",
+            "highlight": "Helldiver bỏ phiếu chọn Penta. Star of Peace khai hỏa từ DSS và làm hành tinh sụp thành hố đen.",
+            "paragraphs": [
+              "Bộ Khoa Học lắp khẩu vũ khí mới lên DSS và đặt tên **Star of Peace**, tức **Ngôi Sao Hòa Bình**. Các Helldiver được bỏ phiếu chọn thế giới nào sẽ là mục tiêu đầu tiên. Họ chọn **Penta**, một hành tinh đang nằm dưới quyền Automaton.",
+              "Phát bắn khiến Penta sụp thành hố đen. DSS cũng hư hỏng và phải rút đi sửa. Bộ Tư Lệnh công bố thử nghiệm đã thành công. Chẳng bao lâu sau, họ phát hiện bản thiết kế vũ khí không còn nằm trong tay riêng của mình."
+            ]
+          },
+          "intercepted": {
+            "title": "Một hành tinh được đưa ra bỏ phiếu",
+            "highlight": "Liên Bang mang một vũ khí hủy hành tinh ra thử và gọi kết quả ở Penta là một bước tiến phòng thủ.",
+            "paragraphs": [
+              "Nếu một ngày được yêu cầu bỏ phiếu chọn hành tinh để bắn thử, bạn có lẽ sẽ muốn biết thứ vũ khí ấy làm được gì. Những người ở DSS tháng Giêng năm đó chọn Penta. Sau phát bắn, hành tinh biến thành hố đen và chính trạm khai hỏa cũng phải đi sửa.",
+              "Siêu Trái Đất gọi vũ khí ấy là Ngôi Sao Hòa Bình. Đến lúc bản thiết kế rơi vào tay quân máy, cái tên trong bản tin đổi hẳn giọng. Thì ra Liên Bang hiểu rất rõ một thứ có thể hủy diệt cả hành tinh đáng sợ tới mức nào."
+            ]
+          },
+          "sourceIds": [
+            "penta",
+            "mo26",
+            "machinery"
+          ]
+        },
+        {
+          "id": "cyberstan-2186",
+          "date": "Tháng 2/2186",
+          "official": {
+            "title": "Helldiver đổ bộ quê nhà Cyborg",
+            "highlight": "Liên Bang đổ bộ Cyberstan để chặn một vũ khí theo mẫu Star of Peace, nhưng không giành được hành tinh.",
+            "paragraphs": [
+              "Sau khi xác định quân máy lấy được bản thiết kế **Star of Peace**, Bộ Tư Lệnh lo rằng Cyborg sẽ chế tạo một vũ khí tương tự. Ngày 10 tháng Hai, Helldiver đổ bộ xuống các thành phố công xưởng **Cyberstan**. Lần này, họ trực tiếp chạm trán Cyborg sát cánh cùng quân máy.",
+              "Liên Bang dồn một quỹ tiếp viện dùng chung của toàn ngân hà cho chiến dịch, biết rằng lực lượng đang đánh ở những hành tinh khác cũng sẽ tiêu vào quỹ đó. Sau nhiều ngày giao tranh, chiến dịch phải dừng lại khi Cyberstan vẫn trong tay đối phương."
+            ]
+          },
+          "intercepted": {
+            "title": "Cyberstan vẫn nằm ngoài tay Liên Bang",
+            "highlight": "Báo cáo của Bộ Tư Lệnh ghi chiến dịch thất bại. Cyberstan ở lại trong tay Automaton và Cyborg.",
+            "paragraphs": [
+              "Trước khi bước xuống Cyberstan, Helldiver được báo cuộc đổ bộ là để chặn một vũ khí có thể giết cả hành tinh. Vũ khí ấy được vẽ trong phòng thí nghiệm của Siêu Trái Đất và đã khai hỏa vào Penta chỉ ít tuần trước đó. Bây giờ, Bộ Tư Lệnh đưa quân tới quê nhà Cyborg vì sợ phía bên kia cũng có thể làm điều tương tự.",
+              "Trong chiến dịch, mỗi Helldiver tử trận làm quỹ tiếp viện chung giảm đi, kể cả khi người ấy chết ở một mặt trận khác. Tới lúc bảng tổng kết hiện chữ “thất bại”, Cyberstan vẫn ở đúng nơi nó đã ở trước cuộc đổ bộ. Còn những Helldiver tử trận thì vẫn nằm lại."
+            ]
+          },
+          "sourceIds": [
+            "machinery",
+            "cyberstanlog",
+            "mo26",
+            "penta",
+            "reinforce"
+          ]
+        },
+        {
+          "id": "the-void-xuat-hien",
+          "date": "Từ tháng 3/2186",
+          "official": {
+            "title": "Bão Illuminate làm cả hệ sao chìm vào vùng tối",
+            "highlight": "Một trận siêu bão ở Seasse tạo ra The Void, vùng không gian biến dạng khác với mây bào tử Terminid.",
+            "paragraphs": [
+              "Ở mặt trận Illuminate, các trận siêu bão **Exostorm** bắt đầu xuất hiện. Ngày 24 tháng Ba, một trận bão quanh **Seasse** làm cả vùng chìm vào một màn tối mang tên **The Void**. Về sau, Hydrobius và Senge cũng xuất hiện những vùng tương tự, còn tháng Bảy, Bộ Tư Lệnh báo đã mất hành tinh **Sangis**.",
+              "Khác với The Gloom ở phía Terminid, vùng tối này do hoạt động của Illuminate tạo ra và làm môi trường trên những hành tinh bên trong thay đổi. Bộ Khoa Học phải tìm đường đưa tàu xuyên qua trước khi Helldiver có thể tới Seasse."
+            ]
+          },
+          "intercepted": {
+            "title": "Một mệnh lệnh thắng ngay hôm vùng tối xuất hiện",
+            "highlight": "Bộ Tư Lệnh báo hoàn thành nhiệm vụ ở Seasse cùng ngày hệ sao bị vùng tối bao phủ.",
+            "paragraphs": [
+              "Ngày 24 tháng Ba, các bạn có thể mở cùng lúc hai bản ghi về Seasse. Một bản nói Helldiver đã hoàn thành mệnh lệnh. Bản kia ghi một vùng tối vừa phủ lấy cả hệ sao. Một nhiệm vụ có thể đạt đúng chỉ tiêu nên được đánh dấu thắng, dù người ở nơi vừa được tuyên bố thắng vẫn không biết chuyện gì đang xảy ra.",
+              "Tháng Bảy, chính Liên Bang báo Sangis bị nuốt trọn. Khi muốn biết một chiến dịch đã để lại gì, bạn sẽ cần thêm nhật ký hành tinh bên cạnh bản tin tổng kết."
+            ]
+          },
+          "sourceIds": [
+            "seasselog",
+            "void",
+            "deepvoid",
+            "mo26"
+          ]
+        },
+        {
+          "id": "phuc-hoi-new-haven",
+          "date": "Tháng 5/2186",
+          "official": {
+            "title": "Một năm sau, New Haven có cơ hội được dựng lại",
+            "highlight": "Chiến dịch Ngày Chiến Thắng giành lại năm hành tinh và tạo điều kiện phục hồi New Haven.",
+            "paragraphs": [
+              "Một năm sau trận Siêu Trái Đất, Helldiver mở một chiến dịch nhân dịp **Ngày Chiến Thắng** và giành lại năm hành tinh. Liên Bang dùng thành quả đó để khởi động việc phục hồi **New Haven**, một trong các thuộc địa bị Illuminate thiêu phá trước khi rút quân.",
+              "Ngày kỷ niệm vì thế có thêm một việc để làm. Ở New Haven, nó đánh dấu lúc các đội phục hồi có điều kiện bắt đầu sửa lại nơi mà người dân đã phải rời đi."
+            ]
+          },
+          "intercepted": {
+            "title": "Người New Haven đợi thêm một năm",
+            "highlight": "New Haven được nhắc trong bản tin chiến thắng năm 2185, nhưng tới năm sau mới có điều kiện bắt đầu phục hồi.",
+            "paragraphs": [
+              "The Great Host đã thiêu phá New Haven khi rút quân. Người ở đó chẳng có lý do gì để quên bên đã châm lửa. Họ cũng phải mất thêm một năm mới nghe tin Liên Bang có thể bắt đầu phục hồi hành tinh.",
+              "Trên Siêu Trái Đất, dịp cuối tháng Năm nhắc lại ngày quê nhà được giữ vững. Ở New Haven, nó nhắc người dân tới ngày họ vừa có cơ hội sửa lại những gì chiến tranh để lại."
+            ]
+          },
+          "sourceIds": [
+            "mo26",
+            "greathost"
+          ]
+        },
+        {
+          "id": "varylia-5",
+          "date": "Tháng 7/2186",
+          "official": {
+            "title": "Truy tìm bệ vũ khí trên quỹ đạo",
+            "highlight": "Sau khi Varylia 5 bị oanh kích, Helldiver lần theo bệ vũ khí của Cyborg trong chiến dịch Lightning Intercept.",
+            "paragraphs": [
+              "Một bệ vũ khí của Cyborg tiến tới **Varylia 5** và bắn xuống hành tinh trước khi lực lượng Automaton đổ bộ. Helldiver giữ được Varylia 5 rồi lần dấu những nơi vận hành bệ vũ khí. Tin tức thu từ Marfark và Wezen cuối cùng dẫn cuộc truy tìm tới **X-45**.",
+              "Chiến dịch mang tên **Lightning Intercept**. Sau khi giành được X-45 và thu dữ liệu về bệ vũ khí, Liên Bang công bố đợt truy tìm đã đạt mục tiêu."
+            ]
+          },
+          "intercepted": {
+            "title": "Ở Varylia 5 cũng có người dưới đất",
+            "highlight": "Bệ vũ khí bên Cyborg thực sự đã bắn xuống Varylia 5. Đây là đoạn mà bản tin phía chúng tôi cũng phải kể cho đủ.",
+            "paragraphs": [
+              "Khi nói về Penta, chúng tôi thường nhắc rằng một hành tinh trên bản đồ có người đang sống ở đó. Lý lẽ ấy vẫn đúng ở Varylia 5. Bệ vũ khí của Cyborg đã nã xuống trước khi quân máy đổ bộ, và người trên mặt đất là những người phải hứng đợt đánh đầu tiên.",
+              "Việc Siêu Trái Đất từng làm ở Penta giải thích vì sao lời họ nói về vũ khí hủy diệt nghe rất khó lọt tai. Nó vẫn để nguyên câu hỏi về những người bị phía chúng tôi bắn ở Varylia 5."
+            ]
+          },
+          "sourceIds": [
+            "campaigns",
+            "galactic",
+            "mo26"
+          ]
+        },
+        {
+          "id": "seasse",
+          "date": "Tháng 8/2186",
+          "official": {
+            "title": "Đi xuyên qua The Void",
+            "highlight": "Helldiver tới được Seasse, hành tinh nơi vùng tối hình thành, và giúp Bộ Khoa Học làm nó tan rã.",
+            "paragraphs": [
+              "Bộ Khoa Học mở một lối vào The Void từ **Rirga Bay**. Ở phía bên kia, Helldiver tìm thấy tàn tích Illuminate, những vùng đất đã đổi khác và cả các dạng Voteless mới. Cuối cùng họ tới **Seasse**, nơi trận siêu bão đầu tiên đã tạo ra vùng tối.",
+              "Sau khi giành được Seasse, họ giữ vị trí để đội nghiên cứu làm The Void tan rã. Liên Bang mở lại đường tới những hành tinh bị che khuất, đồng thời tiếp tục theo dõi sinh vật đột biến còn xuất hiện trong các khu vực ấy."
+            ]
+          },
+          "intercepted": {
+            "title": "Vùng tối tan, những người từng ở trong đó vẫn phải sống tiếp",
+            "highlight": "The Void đã tan rã, nhưng nhật ký sau chiến dịch vẫn ghi nhận sinh vật bị biến đổi còn tồn tại.",
+            "paragraphs": [
+              "Các đội khoa học và những người đi bảo vệ họ đã làm được việc cần làm ở Seasse. Nếu bạn từng sống ở một hệ sao bị vùng tối bao phủ, chuyện đường tới đó được mở lại quan trọng hơn bất cứ câu kết nào trong bản tin.",
+              "Bản tổng kết có thêm một chi tiết. Một số sinh vật bị biến đổi vẫn xuất hiện sau khi The Void tan rã. Chiến dịch có thể kết thúc vào ngày 23 tháng Tám. Cuộc sống của người ở các hành tinh ấy chẳng nhất thiết dọn dẹp xong vào cùng ngày."
+            ]
+          },
+          "sourceIds": [
+            "deepvoid",
+            "void",
+            "campaigns",
+            "mo26"
+          ]
+        },
+        {
+          "id": "bau-cu-2186",
+          "date": "Tháng 9/2186",
+          "official": {
+            "title": "Một cuộc bầu cử phải làm lại",
+            "highlight": "Liên Bang cáo buộc Cyborg can thiệp bầu cử, rồi cho bỏ phiếu lại với bài kiểm tra lòng trung thành và lính canh.",
+            "paragraphs": [
+              "Bộ Chân Lý báo rằng Cyborg đang tìm cách can thiệp vào thuật toán bầu cử. Trong chiến dịch **Blazing Electorate**, Helldiver lấy lại được Charbal-VII nhưng chưa lấy được Zzaniah Prime. Chính quyền quyết định tổ chức bỏ phiếu lại để công dân có thể tin vào kết quả.",
+              "Khi các điểm bầu cử mở cửa lần nữa, lính SEAF được điều tới giữ an ninh. Công dân sẽ hoàn tất bài kiểm tra lòng trung thành trước khi vào bỏ phiếu."
+            ]
+          },
+          "intercepted": {
+            "title": "Cửa phòng phiếu có người đứng gác",
+            "highlight": "Chính phủ đáp lại cáo buộc can thiệp bầu cử bằng cách kiểm tra lòng trung thành của chính cử tri.",
+            "paragraphs": [
+              "Hồi Trái Đất mới mang chữ Siêu, công dân được hướng dẫn rằng máy tính có thể chọn hộ người lãnh đạo hợp với mình. Tới năm 2186, khi Bộ Chân Lý nói có người can thiệp vào cái máy ấy, chính phủ tổ chức bầu lại. Phần việc thêm ra rơi vào người đi bầu.",
+              "Hãy hình dung bạn tới điểm bỏ phiếu hôm đó. Ngoài cửa có lính. Trong tay bạn là kết quả bài kiểm tra mà chính quyền dùng để xem bạn có đủ trung thành hay không. Phải đi qua cửa ấy trước thì máy mới hỏi bạn muốn gì."
+            ]
+          },
+          "sourceIds": [
+            "campaigns",
+            "mo26",
+            "federation"
+          ]
+        },
+        {
+          "id": "tcs-plus-va-mental",
+          "date": "Tháng 11–đầu tháng 12/2186",
+          "official": {
+            "title": "Vành đai Termicide trở lại",
+            "highlight": "Liên Bang dùng Termicide 2.0 ở các thuộc địa. Tháp gặp sự cố, còn Fori Prime và nhiều nơi khác xuất hiện ổ bọ mới.",
+            "paragraphs": [
+              "Từ trước đó vài tháng, Liên Bang đã xây tiếp các tháp **TCS+** để phun **Termicide 2.0**, phiên bản mới của loại thuốc từng dùng trên Meridia. Khi các trạm bắt đầu gặp trục trặc, Bộ Tư Lệnh cho biết có dấu hiệu phá hoại. Tới tháng Mười Một, **Fori Prime** biến thành hành tinh tổ, còn Crimsica, Darius II và Achernar Secundus ghi nhận những vùng bị biến đổi.",
+              "Trong khi Helldiver được điều đi xử lý đàn bọ, ở mặt trận Illuminate một trung tâm mới được triển khai tại **Zea Rugosia**. Bộ Chân Lý nói **Trung tâm Minh Mẫn** sẽ giúp binh sĩ chống lại khả năng kiểm soát tâm trí của Illuminate. Chiến dịch bảo vệ công trình kết thúc vào đầu tháng Mười Hai, ngay trước khi lại có tin xấu từ phía quân máy."
+            ]
+          },
+          "intercepted": {
+            "title": "Bộ Tư Lệnh nói có người phá tháp",
+            "highlight": "Bộ Tư Lệnh quy một số sự cố TCS+ cho người bất đồng chính kiến. Nhật ký vẫn ghi những ổ bọ tiếp tục lan rộng.",
+            "paragraphs": [
+              "Bạn đã đi qua đoạn Meridia và biết chuyện gì từng xảy ra ở một hành tinh được phun Termicide. Khi Liên Bang quay lại với Termicide 2.0, một số trạm gặp sự cố, trong đó có Brilliance. Chính quyền gọi đó là phá hoại. Còn tới Fori Prime, điều người ở đó nhìn thấy là cả hành tinh đang biến thành một cái tổ.",
+              "Ở mặt trận kia, nguy cơ Illuminate khống chế con người có thật. Bộ Chân Lý dựa vào nguy cơ ấy để đề xuất một trung tâm điều trị cho binh sĩ. Hồ sơ công bố nói rõ mục đích, còn việc một người lính sẽ phải trải qua những gì trong trung tâm thì chưa có đủ thông tin để kể."
+            ]
+          },
+          "sourceIds": [
+            "tcsplus",
+            "mo26",
+            "campaigns",
+            "galactic",
+            "mental"
+          ]
+        },
+        {
+          "id": "wings-of-annihilation",
+          "date": "08–14/12/2186",
+          "official": {
+            "title": "Vernen Wells lại sáng trên bản đồ",
+            "highlight": "Hạm đội Automaton đánh ba hành tinh. Helldiver giữ Marfark, giành lại Vernen Wells, còn Bekvam III thất thủ.",
+            "paragraphs": [
+              "Tới tháng Mười Hai, hạm đội Automaton mở đợt tiến công **Wings of Annihilation**. **Marfark**, **Bekvam III** và **Vernen Wells** bị đánh cùng lúc. Tàu chiến bắn xuống các thành phố từ quỹ đạo để mở đường cho quân máy đổ bộ. Helldiver giữ được Marfark và giành lại Vernen Wells. Bekvam III thất thủ.",
+              "Theo tình báo Liên Bang, đích đến tiếp theo của hạm đội là **Emeria** và thành phố **New Aspiration** trên đó. Tới ngày 14 tháng Mười Hai, chiến dịch vẫn đang tiếp diễn. Một cái tên trên bản đồ có thể sắp thành mặt trận. Vernen Wells từng là một cái tên như thế, trước khi cả ngân hà nghe chuyện về một bệnh viện đang chờ người tới cứu."
+            ]
+          },
+          "intercepted": {
+            "title": "Lần này, tàu của chúng tôi bắn xuống",
+            "highlight": "Hạm đội Automaton bắn xuống các khu dân cư, trong đó có Vernen Wells, nơi từng được Helldiver cứu bệnh viện nhi.",
+            "paragraphs": [
+              "Năm 2184, một nhóm người trên Vernen Wells phải trông lên trời chờ được đưa khỏi bệnh viện. Lần này, những thứ rơi xuống từ bầu trời có cả đạn từ tàu của bên tôi. Các Helldiver đã quay lại giành được hành tinh. Quân bên tôi vẫn giữ Bekvam III, còn bộ chỉ huy phía các bạn đang nhìn về Emeria.",
+              "Tới ngày 14 tháng Mười Hai, chúng tôi cũng chưa có kết quả ở Emeria. Nếu còn ai dưới đất đang đợi được đưa ra khỏi khu giao tranh, họ cần tàu tới trước. Chuyện ai sẽ được ghi công, hai bên có thể cãi nhau sau khi tàu đã đến nơi."
+            ]
+          },
+          "sourceIds": [
+            "wings",
+            "steam",
+            "records",
+            "current",
+            "year1"
+          ]
+        }
       ]
     }
   ],
-  "outOfUniverseNote": "Bản biên soạn của cộng đồng dựa trên sự kiện và văn bản trong Helldivers. Lời kể của Bộ Chân Lý và người phát sóng Automaton được viết riêng cho trang. Phần nhập môn và các ô giải thích dùng chung cho cả hai chế độ.",
+  "outOfUniverseNote": "Mốc năm dùng lịch trong truyện. Helldivers 1 diễn ra ở cuối cuộc chiến thứ nhất. Helldivers 2 bắt đầu vào năm 2184. Hai lời kể là bản biên soạn dành cho web dựa trên sự kiện trong game. Giọng kể Automaton được viết riêng cho kênh 0xC4.",
   "sources": {
-    "year1": {
-      "title": "PlayStation · Tổng kết năm đầu",
-      "url": "https://blog.playstation.com/?p=401049"
-    },
-    "wings": {
-      "title": "Arrowhead · Wings of Annihilation",
-      "url": "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/"
-    },
-    "steam": {
-      "title": "Arrowhead · Cập nhật mặt trận Marfark",
-      "url": "https://store.steampowered.com/news/app/553850?emclan=103582791473678397&emgid=708915602349099861"
-    },
-    "records": {
-      "title": "Helldivers Training Manual · Nhật ký hành tinh",
-      "url": "https://helldiverstrainingmanual.com/planetary-records"
-    },
     "earth": {
       "title": "Hồ sơ Siêu Trái Đất",
       "url": "https://helldivers.wiki.gg/wiki/Super_Earth"
@@ -383,9 +698,9 @@
       "title": "Helldivers 1 · Bách khoa Cuộc Chiến Ngân Hà",
       "url": "https://helldivers.wiki.gg/wiki/Helldivers_1:Galactic_War"
     },
-    "campaigns": {
-      "title": "Nhật ký các chiến dịch 2186",
-      "url": "https://helldivers.wiki.gg/wiki/Campaigns"
+    "recap": {
+      "title": "Arrowhead · Tóm tắt cốt truyện Helldivers 1 và 2",
+      "url": "https://blog.playstation.com/?p=389082"
     },
     "cyborgs": {
       "title": "Helldivers 1 · Hồ sơ Cyborg",
@@ -395,10 +710,6 @@
       "title": "Helldivers 1 · Hồ sơ Illuminate",
       "url": "https://helldivers.wiki.gg/wiki/Helldivers_1:The_Illuminate"
     },
-    "recap": {
-      "title": "Arrowhead · Tóm tắt cốt truyện Helldivers 1 và 2",
-      "url": "https://blog.playstation.com/?p=389082"
-    },
     "galactic": {
       "title": "Biên niên Galactic War",
       "url": "https://helldivers.wiki.gg/wiki/Galactic_War"
@@ -407,13 +718,13 @@
       "title": "Arrowhead · Cách Galactic War vận hành",
       "url": "https://blog.playstation.com/2024/01/23/helldivers-2-galactic-war-gameplay-detailed-complete-missions-reclaim-planets-rescue-the-galaxy/"
     },
-    "reinforce": {
-      "title": "Hồ sơ Reinforcement Pods",
-      "url": "https://helldivers.wiki.gg/wiki/Reinforcement_Pods"
-    },
     "mo24": {
       "title": "Mệnh Lệnh Tối Cao năm 2184",
       "url": "https://helldivers.wiki.gg/wiki/MO_2024"
+    },
+    "year1": {
+      "title": "PlayStation · Tổng kết năm đầu",
+      "url": "https://blog.playstation.com/?p=401049"
     },
     "reclamation": {
       "title": "Hồ sơ The Reclamation",
@@ -423,6 +734,14 @@
       "title": "Hồ sơ Dị điểm Meridian",
       "url": "https://helldivers.wiki.gg/wiki/Wormhole"
     },
+    "greathost": {
+      "title": "Hồ sơ hạm đội The Great Host",
+      "url": "https://helldivers.wiki.gg/wiki/The_Great_Host"
+    },
+    "wings": {
+      "title": "Arrowhead · Wings of Annihilation",
+      "url": "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/"
+    },
     "gloom": {
       "title": "Hồ sơ The Gloom",
       "url": "https://helldivers.wiki.gg/wiki/The_Gloom"
@@ -430,6 +749,10 @@
     "dss": {
       "title": "Hồ sơ Trạm Không Gian Dân Chủ",
       "url": "https://helldivers.wiki.gg/wiki/Democracy_Space_Station"
+    },
+    "mo26": {
+      "title": "Mệnh Lệnh Tối Cao năm 2186",
+      "url": "https://helldivers.wiki.gg/wiki/Major_Orders_of_2026"
     },
     "omens": {
       "title": "Arrowhead · Omens of Tyranny",
@@ -451,9 +774,9 @@
       "title": "Hồ sơ Penrose Energy Siphon",
       "url": "https://helldivers.wiki.gg/wiki/Penrose_Energy_Siphon"
     },
-    "greathost": {
-      "title": "Hồ sơ hạm đội The Great Host",
-      "url": "https://helldivers.wiki.gg/wiki/The_Great_Host"
+    "mo25": {
+      "title": "Mệnh Lệnh Tối Cao năm 2185",
+      "url": "https://helldivers.wiki.gg/wiki/MO_2025"
     },
     "heart": {
       "title": "Arrowhead · Heart of Democracy",
@@ -463,10 +786,6 @@
       "title": "Nhật ký trận Siêu Trái Đất",
       "url": "https://helldivers.wiki.gg/wiki/Super_Earth/Battle_Log"
     },
-    "mo25": {
-      "title": "Mệnh Lệnh Tối Cao năm 2185",
-      "url": "https://helldivers.wiki.gg/wiki/MO_2025"
-    },
     "earthmonuments": {
       "title": "Hồ sơ các siêu đô thị trên Siêu Trái Đất",
       "url": "https://helldivers.wiki.gg/wiki/Super_Earth_Monuments"
@@ -474,6 +793,14 @@
     "park": {
       "title": "Hồ sơ Tyranny Park 2",
       "url": "https://helldivers.wiki.gg/wiki/Tyranny_Park_2"
+    },
+    "database": {
+      "title": "Hồ sơ Database One và Vessel 00",
+      "url": "https://helldivers.wiki.gg/wiki/Database_One"
+    },
+    "machinery": {
+      "title": "Arrowhead · Machinery of Oppression",
+      "url": "https://blog.playstation.com/2026/02/10/new-helldivers-2-update-out-today/"
     },
     "unjust": {
       "title": "Arrowhead · Into the Unjust",
@@ -483,25 +810,17 @@
       "title": "Nhật ký chiến sự Omicron",
       "url": "https://helldivers.wiki.gg/wiki/Omicron/Battle_Log"
     },
-    "database": {
-      "title": "Hồ sơ Database One và Vessel 00",
-      "url": "https://helldivers.wiki.gg/wiki/Database_One"
-    },
-    "mo26": {
-      "title": "Mệnh Lệnh Tối Cao năm 2186",
-      "url": "https://helldivers.wiki.gg/wiki/Major_Orders_of_2026"
-    },
     "penta": {
       "title": "Nhật ký chiến sự Penta",
       "url": "https://helldivers.wiki.gg/wiki/Penta/Battle_Log"
     },
-    "machinery": {
-      "title": "Arrowhead · Machinery of Oppression",
-      "url": "https://blog.playstation.com/2026/02/10/new-helldivers-2-update-out-today/"
-    },
     "cyberstanlog": {
       "title": "Nhật ký chiến sự Cyberstan",
       "url": "https://helldivers.wiki.gg/wiki/Cyberstan/Battle_Log"
+    },
+    "reinforce": {
+      "title": "Hồ sơ Reinforcement Pods",
+      "url": "https://helldivers.wiki.gg/wiki/Reinforcement_Pods"
     },
     "seasselog": {
       "title": "Nhật ký chiến sự Seasse",
@@ -515,6 +834,10 @@
       "title": "Arrowhead · Devoid of Liberty",
       "url": "https://blog.playstation.com/2026/08/18/helldivers-2-a-deep-dive-into-the-illuminate-void/"
     },
+    "campaigns": {
+      "title": "Nhật ký các chiến dịch 2186",
+      "url": "https://helldivers.wiki.gg/wiki/Campaigns"
+    },
     "tcsplus": {
       "title": "Hồ sơ TCS+",
       "url": "https://helldivers.wiki.gg/wiki/TCS%2B"
@@ -522,6 +845,14 @@
     "mental": {
       "title": "Arrowhead · Thời gian chiến dịch Mental Fortitude",
       "url": "https://arrowhead.zendesk.com/hc/en-us/articles/29563053705500-I-didn-t-get-a-campaign-reward"
+    },
+    "steam": {
+      "title": "Arrowhead · Cập nhật mặt trận Marfark",
+      "url": "https://store.steampowered.com/news/app/553850?emclan=103582791473678397&emgid=708915602349099861"
+    },
+    "records": {
+      "title": "Helldivers Training Manual · Nhật ký hành tinh",
+      "url": "https://helldiverstrainingmanual.com/planetary-records"
     },
     "current": {
       "title": "Bản ghi tiến độ Major Order giữa tháng 12/2026",

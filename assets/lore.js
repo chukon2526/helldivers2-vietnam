@@ -27,7 +27,16 @@
     return `<p class="lore-src"><span>Đối chiếu</span>${list.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join("")}</p>`;
   }
 
+  // Khuôn mới: mỗi "section" là một giai đoạn (period) gồm nhiều sự kiện (events)
+  function era(s) {
+    let h = `<section class="lore-ch lore-era" id="${esc(s.id)}"><h3 class="lore-era-h">${esc(s.period)}</h3>`;
+    if (s.id === "galactic-war-2-2184") h += `<figure class="lore-fig"><img src="${IMG.desert}" alt="Helldiver cắm cờ Siêu Trái Đất trên xác Terminid" loading="lazy" width="1400" height="700"></figure>`;
+    h += `<ol class="lore-time lore-ev">${s.events.map((e) => { const x = e[mode] || {}; return `<li id="${esc(e.id)}"><span class="lore-when">${esc(e.date)}</span><h4>${esc(x.title)}</h4>${x.highlight ? `<p class="lore-hl">${md(x.highlight)}</p>` : ""}${paras(x.paragraphs)}${srcs(e.sourceIds)}</li>`; }).join("")}</ol>`;
+    return h + "</section>";
+  }
+
   function section(s) {
+    if (s.events) return era(s);
     const m = s[mode] || {};
     const truth = mode === "intercepted";
     let h = `<section class="lore-ch${s === D.prologue ? " lore-pro" : ""}" id="${esc(s.id)}"><div class="lore-n">${esc(s.label)}</div><h3>${esc(m.title)}</h3>`;
@@ -58,7 +67,7 @@
       <p class="lore-sub">${esc(M.intro)}</p>
       <p class="lore-date">Cập nhật đến ${esc(D.inUniverseDate)}</p>
     </div></div>`;
-    const toc = `<nav class="lore-toc" aria-label="Mục lục">${D.readerGuide ? `<button type="button" data-go="lore-nhap-mon"><span>Nhập môn</span>${esc(D.readerGuide.title)}</button>` : ""}${all().map((s) => `<button type="button" data-go="${esc(s.id)}"><span>${esc(s.label)}</span>${esc((s[mode] || {}).title)}</button>`).join("")}</nav>`;
+    const toc = `<nav class="lore-toc" aria-label="Mục lục">${D.readerGuide ? `<button type="button" data-go="lore-nhap-mon"><span>Nhập môn</span>${esc(D.readerGuide.title)}</button>` : ""}${all().map((s) => `<button type="button" data-go="${esc(s.id)}"><span>${esc(s.events ? s.events[0].date : s.label)}</span>${esc(s.events ? s.period : (s[mode] || {}).title)}</button>`).join("")}</nav>`;
     const toggle = truth
       ? `<div class="lore-end"><button type="button" class="lore-back">${esc(M.toggleLabel)}</button>${M.toggleHint ? `<p>${esc(M.toggleHint)}</p>` : ""}</div>`
       : `<div class="lore-end"><button type="button" class="lore-forbid"><span class="lore-forbid-btn" aria-hidden="true"></span><span class="lore-forbid-txt"><b>${esc(M.toggleLabel)}</b>${M.toggleHint ? `<small>${esc(M.toggleHint)}</small>` : ""}</span></button></div>`;
