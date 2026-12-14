@@ -1074,7 +1074,7 @@ button.qt-foe.on .qt-foe-name { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { .donate-btn { animation: none; box-shadow: 0 0 10px rgba(255,225,0,.45); } }
 .donate { max-width: 420px; }
 .donate-body { text-align: center; font-size: 15px; line-height: 1.55; }
-.donate-qr { display: block; width: 100%; max-width: 340px; height: auto; margin: 4px auto 10px; border: 1px solid var(--line); }
+.donate-qr { display: block; width: 100%; max-width: 360px; height: auto; margin: 4px auto 10px; border: 1px solid var(--line); }
 .donate-hint { color: var(--muted); font-size: 13px; }
 .donate-btn.donate-m { display: none; }
 @media (max-width: 720px) {
