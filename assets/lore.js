@@ -27,9 +27,11 @@
     if (g.modesExplanation) h += `<h4>${esc(g.modesTitle)}</h4><p>${md(g.modesExplanation)}</p>`;
     return h + srcs(g.sourceIds) + "</section>";
   }
+  // Người dùng muốn bỏ các dòng "Đối chiếu" dưới từng mục, chỉ giữ một dòng nguồn ngắn ở chân trang.
+  const SHOW_SRC = false;
   function srcs(ids) {
     const list = (ids || []).map((id) => D.sources[id]).filter(Boolean);
-    if (!list.length) return "";
+    if (!SHOW_SRC || !list.length) return "";
     return `<p class="lore-src"><span>Đối chiếu</span>${list.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join("")}</p>`;
   }
 
@@ -78,7 +80,7 @@
     const toggle = truth
       ? `<div class="lore-end"><button type="button" class="lore-back">${esc(M.toggleLabel)}</button>${M.toggleHint ? `<p>${esc(M.toggleHint)}</p>` : ""}</div>`
       : `<div class="lore-end"><button type="button" class="lore-forbid"><span class="lore-forbid-btn" aria-hidden="true"></span><span class="lore-forbid-txt"><b>${esc(M.toggleLabel)}</b>${M.toggleHint ? `<small>${esc(M.toggleHint)}</small>` : ""}</span></button></div>`;
-    const foot = `<p class="lore-foot">${esc(D.outOfUniverseNote)} Ảnh và phông chữ Automaton (Bot Speak): Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, dùng cho mục đích fan, phi thương mại.</p>`;
+    const foot = `<p class="lore-foot">Nguồn: <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki</a> và <a href="https://blog.playstation.com/tag/helldivers-2/" target="_blank" rel="noopener">PlayStation Blog</a>. Ảnh và phông chữ Automaton (Bot Speak): Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, dùng cho mục đích fan, phi thương mại.</p>`;
     box.innerHTML = hero + `<div class="lore-main">${toc}<div class="lore-chs">${D.readerGuide ? guide(D.readerGuide) : ""}${all().map(section).join("")}${toggle}${foot}</div></div>`;
   }
 

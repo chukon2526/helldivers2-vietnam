@@ -1312,3 +1312,4 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
 .lore-fig img { aspect-ratio: auto; }
 .lore-fig { max-width: 720px; }
 @media (max-width: 860px) { .lore .lore-hero { padding-top: 48vw; } }
+.lore-foot a { color: inherit; text-decoration: underline dotted; }
