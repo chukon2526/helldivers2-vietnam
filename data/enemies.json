@@ -1,0 +1,710 @@
+{
+ "source": {
+  "name": "Helldivers Wiki",
+  "url": "https://helldivers.wiki.gg",
+  "license": "CC BY-NC-SA 4.0"
+ },
+ "enemies": [
+  {
+   "name": "Fleet Carrier",
+   "faction": "Automaton",
+   "health": 18001,
+   "minDifficulty": 1,
+   "desc": "Massive capital ships, these units act as command centers for Automaton ground forces"
+  },
+  {
+   "name": "Factory Strider",
+   "faction": "Automaton",
+   "health": 10000,
+   "minDifficulty": 4,
+   "desc": "Massive Automaton quad-walker, armed with twin fusion gatling guns and a large burst-cannon. Capable of creating and deploying squads of Devastators.",
+   "img": "armory/e/factory-strider.webp"
+  },
+  {
+   "name": "Vox Engine",
+   "faction": "Automaton",
+   "health": 9000,
+   "minDifficulty": 7,
+   "desc": "Massive Cyborg Mech equipped with heavy fusion cannons, a missile array, and gatling guns.",
+   "img": "armory/e/vox-engine.webp"
+  },
+  {
+   "name": "Annihilator Tank",
+   "faction": "Automaton",
+   "health": 4000,
+   "minDifficulty": 3,
+   "desc": "Tank-armored Automaton unit armed with fusion machine guns and a large cannon.",
+   "img": "armory/e/annihilator-tank.webp"
+  },
+  {
+   "name": "Shredder Tank",
+   "faction": "Automaton",
+   "health": 4000,
+   "minDifficulty": 3,
+   "desc": "Tank variant armed with a quad-linked heavy fusion cycler turret.",
+   "img": "armory/e/shredder-tank.webp"
+  },
+  {
+   "name": "Barrager Tank",
+   "faction": "Automaton",
+   "health": 4000,
+   "minDifficulty": 7,
+   "desc": "Tank variant armed with a large missile array capable of direct & mortar fire.",
+   "img": "armory/e/barrager-tank.webp"
+  },
+  {
+   "name": "Dropship",
+   "faction": "Automaton",
+   "health": 3500,
+   "minDifficulty": 1,
+   "desc": "Unarmed Automaton ship that drops in fellow Automaton units in response to a Bot Drop flare.",
+   "img": "armory/e/dropship.webp"
+  },
+  {
+   "name": "War Strider",
+   "faction": "Automaton",
+   "health": 3500,
+   "minDifficulty": 6,
+   "desc": "Heavily armored Automaton walker unit armed with Heavy Fusion Repeaters and explosive grenade launchers.",
+   "img": "armory/e/war-strider.webp"
+  },
+  {
+   "name": "Hulk Bruiser",
+   "faction": "Automaton",
+   "health": 1800,
+   "minDifficulty": 4,
+   "desc": "Hulk variant equipped with a burst rocket launcher and fusion autocannon.",
+   "img": "armory/e/hulk-bruiser.webp"
+  },
+  {
+   "name": "Hulk Scorcher",
+   "faction": "Automaton",
+   "health": 1800,
+   "minDifficulty": 4,
+   "desc": "Hulk variant armed with a heavy flamethrower and large sawblade, specializing in close-quarters combat.",
+   "img": "armory/e/hulk-scorcher.webp"
+  },
+  {
+   "name": "Hulk Obliterator",
+   "faction": "Automaton",
+   "health": 1800,
+   "minDifficulty": 3,
+   "desc": "Large, heavily armored Automaton unit armed with dual rocket launchers.",
+   "img": "armory/e/hulk-obliterator.webp"
+  },
+  {
+   "name": "Hulk Firebomber",
+   "faction": "Automaton",
+   "health": 1800,
+   "minDifficulty": 4,
+   "desc": "Hulk variant equipped with a large flamethrower and incendiary grenade launcher.",
+   "img": "armory/e/hulk-firebomber.webp"
+  },
+  {
+   "name": "Jet Brigade Hulk Bruiser",
+   "faction": "Automaton",
+   "health": 1800,
+   "minDifficulty": 4,
+   "desc": "A variant of the Hulk Bruiser equipped with a large jetpack, allowing them to leap great distances.",
+   "img": "armory/e/jet-brigade-hulk-bruiser.webp"
+  },
+  {
+   "name": "Jet Brigade Hulk Scorcher",
+   "faction": "Automaton",
+   "health": 1800,
+   "minDifficulty": 4,
+   "desc": "A variant of the Hulk Scorcher equipped with a large jetpack, allowing them to leap great distances.",
+   "img": "armory/e/jet-brigade-hulk-scorcher.webp"
+  },
+  {
+   "name": "Autonomous Strafer",
+   "faction": "Automaton",
+   "health": 1200,
+   "minDifficulty": null,
+   "desc": "Flying Automaton unit that circles the battlefield before descending in strafing runs using their dual Fusion Gatling Cannons.",
+   "img": "armory/e/autonomous-strafer.webp"
+  },
+  {
+   "name": "Gunship",
+   "faction": "Automaton",
+   "health": 950,
+   "minDifficulty": 5,
+   "desc": "Medium-armored flying Automaton unit armed with fusion machine guns and rockets.",
+   "img": "armory/e/gunship.webp"
+  },
+  {
+   "name": "Devastator",
+   "faction": "Automaton",
+   "health": 750,
+   "minDifficulty": 2,
+   "desc": "Medium-armored Automaton unit armed with fusion assault cannons.",
+   "img": "armory/e/devastator.webp"
+  },
+  {
+   "name": "Berserker",
+   "faction": "Automaton",
+   "health": 750,
+   "minDifficulty": 2,
+   "desc": "Durable Automaton unit armed with dual chainsaws that specialize in close-quarters combat.",
+   "img": "armory/e/berserker.webp"
+  },
+  {
+   "name": "Rocket Devastator",
+   "faction": "Automaton",
+   "health": 750,
+   "minDifficulty": 1,
+   "desc": "Devastator variant armed with fusion arm cannons and shoulder-mounted rocket launchers, capable of hitting Helldivers behind cover.",
+   "img": "armory/e/rocket-devastator.webp"
+  },
+  {
+   "name": "Heavy Devastator",
+   "faction": "Automaton",
+   "health": 750,
+   "minDifficulty": 1,
+   "desc": "Devastator variant armed with a fusion machine gun and a large shield, capable of suppressing Helldivers and blocking incoming fire.",
+   "img": "armory/e/heavy-devastator.webp"
+  },
+  {
+   "name": "Incendiary MG Devastator",
+   "faction": "Automaton",
+   "health": 750,
+   "minDifficulty": 3,
+   "desc": "Heavy Devastator variant with a slower-firing incendiary fusion machine gun.",
+   "img": "armory/e/incendiary-mg-devastator.webp"
+  },
+  {
+   "name": "Conflagration Devastator",
+   "faction": "Automaton",
+   "health": 750,
+   "minDifficulty": 1,
+   "desc": "Devastator variant armed with an incendiary fusion shotgun and a large shield, capable of suppressing Helldivers and blocking incoming fire.",
+   "img": "armory/e/conflagration-devastator.webp"
+  },
+  {
+   "name": "Jet Brigade Devastator",
+   "faction": "Automaton",
+   "health": 750,
+   "minDifficulty": null,
+   "desc": "Devastator variant equipped with a jetpack for leaping large distances.",
+   "img": "armory/e/jet-brigade-devastator.webp"
+  },
+  {
+   "name": "Radical",
+   "faction": "Automaton",
+   "health": 750,
+   "minDifficulty": 1,
+   "desc": "Cybernetically enhanced human soldiers equipped with a heavy shotgun and \"techno-martial arts.\"",
+   "img": "armory/e/radical.webp"
+  },
+  {
+   "name": "Agitator",
+   "faction": "Automaton",
+   "health": 750,
+   "minDifficulty": 1,
+   "desc": "Cyborg field commanders, able to take direct command of their Automaton underlings.",
+   "img": "armory/e/agitator.webp"
+  },
+  {
+   "name": "Scout Strider",
+   "faction": "Automaton",
+   "health": 500,
+   "minDifficulty": 3,
+   "desc": "Armored Automaton recon walker, armed with a heavy fusion repeater and manned by a single Trooper shielded from small arms fire from the front.",
+   "img": "armory/e/scout-strider.webp"
+  },
+  {
+   "name": "Reinforced Scout Strider",
+   "faction": "Automaton",
+   "health": 500,
+   "minDifficulty": 8,
+   "desc": "A reinforced variant of the Scout Strider armed with rockets and armor surrounding the entire pilot.",
+   "img": "armory/e/reinforced-scout-strider.webp"
+  },
+  {
+   "name": "Cyborg Hound",
+   "faction": "Automaton",
+   "health": 420,
+   "minDifficulty": 1,
+   "desc": "Quick and aggressive cybernetically-enhanced canines specialized in mauling their enemies to death.",
+   "img": "armory/e/cyborg-hound.webp"
+  },
+  {
+   "name": "Trooper",
+   "faction": "Automaton",
+   "health": 125,
+   "minDifficulty": 1,
+   "desc": "Light Automaton unit armed with a fusion SMG and explosive grenades.",
+   "img": "armory/e/trooper.webp"
+  },
+  {
+   "name": "Commissar",
+   "faction": "Automaton",
+   "health": 125,
+   "minDifficulty": 1,
+   "desc": "Light Automaton squad leader armed with a sidearm and heat blade for versatile offensive options.",
+   "img": "armory/e/commissar.webp"
+  },
+  {
+   "name": "Brawler",
+   "faction": "Automaton",
+   "health": 125,
+   "minDifficulty": 1,
+   "desc": "Light Automaton unit armed with twin heated blades that specializes in close-quarters combat.",
+   "img": "armory/e/brawler.webp"
+  },
+  {
+   "name": "MG Raider",
+   "faction": "Automaton",
+   "health": 125,
+   "minDifficulty": 2,
+   "desc": "Reinforced Automaton unit armed with a fusion machine gun, explosive grenades, and a volatile backpack with a tendency to explode."
+  },
+  {
+   "name": "Rocket Raider",
+   "faction": "Automaton",
+   "health": 125,
+   "minDifficulty": 2,
+   "desc": "Light Automaton unit armed with a rocket launcher.",
+   "img": "armory/e/rocket-raider.webp"
+  },
+  {
+   "name": "Marauder",
+   "faction": "Automaton",
+   "health": 125,
+   "minDifficulty": 5,
+   "desc": "Reinforced Automaton unit armed with a fusion rifle and explosive grenades.",
+   "img": "armory/e/marauder.webp"
+  },
+  {
+   "name": "Assault Raider",
+   "faction": "Automaton",
+   "health": 125,
+   "minDifficulty": 1,
+   "desc": "Light Automaton unit armed with a fusion pistol, a blade, and a jetpack.",
+   "img": "armory/e/assault-raider.webp"
+  },
+  {
+   "name": "Incendiary Rocket Raider",
+   "faction": "Automaton",
+   "health": 125,
+   "minDifficulty": 1,
+   "desc": "Light Automaton unit armed with a specialized rocket launcher.",
+   "img": "armory/e/incendiary-rocket-raider.webp"
+  },
+  {
+   "name": "Jet Brigade Commissar",
+   "faction": "Automaton",
+   "health": 125,
+   "minDifficulty": 1,
+   "desc": "Commissar variant equipped with a jetpack for leaping large distances.",
+   "img": "armory/e/jet-brigade-commissar.webp"
+  },
+  {
+   "name": "Jet Brigade MG Raider",
+   "faction": "Automaton",
+   "health": 125,
+   "minDifficulty": 2,
+   "desc": "MG Raider variant equipped with a jetpack for leaping large distances."
+  },
+  {
+   "name": "Jet Brigade Trooper",
+   "faction": "Automaton",
+   "health": 125,
+   "minDifficulty": 3,
+   "desc": "Trooper variant equipped with a jetpack for leaping large distances.",
+   "img": "armory/e/jet-brigade-trooper.webp"
+  },
+  {
+   "name": "Pyro Trooper",
+   "faction": "Automaton",
+   "health": null,
+   "minDifficulty": 1,
+   "desc": "Reinforced Automaton unit equipped with a flamethrower and a backpack-mounted fuel tank.",
+   "img": "armory/e/pyro-trooper.webp"
+  },
+  {
+   "name": "Illuminate Overship",
+   "faction": "Illuminate",
+   "health": 18001,
+   "minDifficulty": 1,
+   "desc": "Unarmed host ships, these units act as command centers for Illuminate ground forces.",
+   "img": "armory/e/illuminate-overship.webp"
+  },
+  {
+   "name": "Leviathan",
+   "faction": "Illuminate",
+   "health": 15000,
+   "minDifficulty": 8,
+   "desc": "Tank-armored flying Illuminate unit, armed with large beam cannons and bomb bays.",
+   "img": "armory/e/leviathan.webp"
+  },
+  {
+   "name": "Crusher",
+   "faction": "Illuminate",
+   "health": 6000,
+   "minDifficulty": 4,
+   "desc": "Ungainly flesh amalgamations that wield massive metallic clubs and are capable of regenerating tissue damage.",
+   "img": "armory/e/crusher.webp"
+  },
+  {
+   "name": "Fleshmob",
+   "faction": "Illuminate",
+   "health": 5000,
+   "minDifficulty": 1,
+   "desc": "An amalgamation of Voteless corpses, this large Illuminate unit specializes in close-quarters combat and charges at Helldivers to attack.",
+   "img": "armory/e/fleshmob.webp"
+  },
+  {
+   "name": "Warp Ship",
+   "faction": "Illuminate",
+   "health": 3500,
+   "minDifficulty": 1,
+   "desc": "Transport aircraft used for deploying reinforcements for the Illuminate.",
+   "img": "armory/e/warp-ship.webp"
+  },
+  {
+   "name": "Harvester",
+   "faction": "Illuminate",
+   "health": 3000,
+   "minDifficulty": 3,
+   "desc": "Massive autonomous tripod with an energy shield and a large laser weapon. Can also use arc weaponry in close quarters.",
+   "img": "armory/e/harvester.webp"
+  },
+  {
+   "name": "Veracitor",
+   "faction": "Illuminate",
+   "health": 3000,
+   "minDifficulty": 4,
+   "desc": "A piloted Illuminate war machine, with arm-like appendages.",
+   "img": "armory/e/veracitor.webp"
+  },
+  {
+   "name": "Gatekeeper",
+   "faction": "Illuminate",
+   "health": 2500,
+   "minDifficulty": 4,
+   "desc": "A piloted Illuminate war machine, with plasma guns and increased armor.",
+   "img": "armory/e/gatekeeper.webp"
+  },
+  {
+   "name": "Stingray",
+   "faction": "Illuminate",
+   "health": 800,
+   "minDifficulty": null,
+   "desc": "Flying Illuminate unit that deploys strafing runs against Helldivers, dealing massive damage over a large area.",
+   "img": "armory/e/stingray.webp"
+  },
+  {
+   "name": "Watcher",
+   "faction": "Illuminate",
+   "health": 600,
+   "minDifficulty": 1,
+   "desc": "Flying drone equipped with arc weaponry and the ability to call for reinforcements.",
+   "img": "armory/e/watcher.webp"
+  },
+  {
+   "name": "Overseer",
+   "faction": "Illuminate",
+   "health": 600,
+   "minDifficulty": 1,
+   "desc": "Elite unit equipped with an energy shield and a deadly lance capable of launching an explosive projectile, usually accompanies hordes of Voteless.",
+   "img": "armory/e/overseer.webp"
+  },
+  {
+   "name": "Crescent Overseer",
+   "faction": "Illuminate",
+   "health": 600,
+   "minDifficulty": 3,
+   "desc": "Elite unit equipped with a large plasma cannon, capable of direct & mortar fire, usually accompanies hordes of Voteless.",
+   "img": "armory/e/crescent-overseer.webp"
+  },
+  {
+   "name": "Elevated Overseer",
+   "faction": "Illuminate",
+   "health": 450,
+   "minDifficulty": 3,
+   "desc": "Elite unit equipped with automatic plasma rifles and jet-packs, usually accompanies hordes of Voteless.",
+   "img": "armory/e/elevated-overseer.webp"
+  },
+  {
+   "name": "Wretch",
+   "faction": "Illuminate",
+   "health": 450,
+   "minDifficulty": 1,
+   "desc": "Former Super Earth citizens twisted beyond recognition into ravenous predators as violent as they are nimble.",
+   "img": "armory/e/wretch.webp"
+  },
+  {
+   "name": "Obtruder",
+   "faction": "Illuminate",
+   "health": 400,
+   "minDifficulty": 1,
+   "desc": "Swarming drones that fire plasma projectiles and travel in groups. A variation of the watcher.",
+   "img": "armory/e/obtruder.webp"
+  },
+  {
+   "name": "Voteless",
+   "faction": "Illuminate",
+   "health": 100,
+   "minDifficulty": 1,
+   "desc": "An Agile skirmisher unit that attacks in hordes.",
+   "img": "armory/e/voteless.webp"
+  },
+  {
+   "name": "Hive Lord",
+   "faction": "Terminids",
+   "health": 150000,
+   "minDifficulty": 7,
+   "desc": "Gigantic Terminid capable of traversing underground, expelling bile and crushing targets with its body weight.",
+   "img": "armory/e/hive-lord.webp"
+  },
+  {
+   "name": "Spore Burst Bile Titan",
+   "faction": "Terminids",
+   "health": 7000,
+   "minDifficulty": 5,
+   "desc": "A mutated variant of the Bile Titan with a potent bile spew capable of buffing nearby enemies.",
+   "img": "armory/e/spore-burst-bile-titan.webp"
+  },
+  {
+   "name": "Bile Titan",
+   "faction": "Terminids",
+   "health": 6500,
+   "minDifficulty": 4,
+   "desc": "Massive Terminid with a potent bile attack, stomp attacks, and heavy armor.",
+   "img": "armory/e/bile-titan.webp"
+  },
+  {
+   "name": "Dragonroach",
+   "faction": "Terminids",
+   "health": 6500,
+   "minDifficulty": 5,
+   "desc": "Massive flying Terminid with a potent fire breath attack and heavy armor.",
+   "img": "armory/e/dragonroach.webp"
+  },
+  {
+   "name": "Impaler",
+   "faction": "Terminids",
+   "health": 4000,
+   "minDifficulty": 5,
+   "desc": "Heavily armored Terminid that uses large, bladed tentacles to disrupt Helldiver movements.",
+   "img": "armory/e/impaler.webp"
+  },
+  {
+   "name": "Charger Behemoth",
+   "faction": "Terminids",
+   "health": 3000,
+   "minDifficulty": 3,
+   "desc": "A Charger variant with even more durable armor.",
+   "img": "armory/e/charger-behemoth.webp"
+  },
+  {
+   "name": "Charger",
+   "faction": "Terminids",
+   "health": 2400,
+   "minDifficulty": 4,
+   "desc": "Fast-moving Terminid specialized in charging attacks. Covered head to claw in heavy armor.",
+   "img": "armory/e/charger.webp"
+  },
+  {
+   "name": "Caustic Charger",
+   "faction": "Terminids",
+   "health": 2400,
+   "minDifficulty": 6,
+   "desc": "A Charger variant that creates a thick fog and a massive explosion on death.",
+   "img": "armory/e/caustic-charger.webp"
+  },
+  {
+   "name": "Rupture Charger",
+   "faction": "Terminids",
+   "health": 2400,
+   "minDifficulty": null,
+   "desc": "A burrowing variant of the Charger.",
+   "img": "armory/e/rupture-charger.webp"
+  },
+  {
+   "name": "Alpha Commander",
+   "faction": "Terminids",
+   "health": 1000,
+   "minDifficulty": 8,
+   "desc": "A heavier variant of the Brood Commander, capable of calling in Alpha Warriors.",
+   "img": "armory/e/alpha-commander.webp"
+  },
+  {
+   "name": "Brood Commander",
+   "faction": "Terminids",
+   "health": 800,
+   "minDifficulty": 1,
+   "desc": "Leadership-class Terminid capable of coordinating attacks and deploying reinforcements.",
+   "img": "armory/e/brood-commander.webp"
+  },
+  {
+   "name": "Stalker",
+   "faction": "Terminids",
+   "health": 800,
+   "minDifficulty": 4,
+   "desc": "A specialized Terminid capable of turning partially invisible and ambushing Helldivers. Spawns from Stalker Lairs.",
+   "img": "armory/e/stalker.webp"
+  },
+  {
+   "name": "Caustic Spewer",
+   "faction": "Terminids",
+   "health": 750,
+   "minDifficulty": 3,
+   "desc": "An armored variant of the Nursing Spewer capable of launching Bile mortars.",
+   "img": "armory/e/caustic-spewer.webp"
+  },
+  {
+   "name": "Nursing Spewer",
+   "faction": "Terminids",
+   "health": 750,
+   "minDifficulty": 3,
+   "desc": "A sluggish, medium armored Terminid that can spew corrosive bile over a wide area.",
+   "img": "armory/e/nursing-spewer.webp"
+  },
+  {
+   "name": "Rupture Spewer",
+   "faction": "Terminids",
+   "health": 750,
+   "minDifficulty": 6,
+   "desc": "A burrowing variant of the Caustic Spewer.",
+   "img": "armory/e/rupture-spewer.webp"
+  },
+  {
+   "name": "Noxious Spewer",
+   "faction": "Terminids",
+   "health": 750,
+   "minDifficulty": 5,
+   "desc": "A variant of the Nursing Spewer which shoots slowing webs.",
+   "img": "armory/e/noxious-spewer.webp"
+  },
+  {
+   "name": "Predator Stalker",
+   "faction": "Terminids",
+   "health": 650,
+   "minDifficulty": 4,
+   "desc": "A mutated, more aggressive variant of the Stalker that is unable to cloak but spawns as a regular part of patrols.",
+   "img": "armory/e/predator-stalker.webp"
+  },
+  {
+   "name": "Hive Guard",
+   "faction": "Terminids",
+   "health": 500,
+   "minDifficulty": 2,
+   "desc": "A variant of the Warrior with medium armor covering its head and legs.",
+   "img": "armory/e/hive-guard.webp"
+  },
+  {
+   "name": "Caustic Warrior",
+   "faction": "Terminids",
+   "health": 325,
+   "minDifficulty": 2,
+   "desc": "A mutated variant of the Warrior that explodes upon death.",
+   "img": "armory/e/caustic-warrior.webp"
+  },
+  {
+   "name": "Alpha Warrior",
+   "faction": "Terminids",
+   "health": 325,
+   "minDifficulty": 8,
+   "desc": "A faster and deadlier variant of the Warrior. Spawned by Alpha Commanders.",
+   "img": "armory/e/alpha-warrior.webp"
+  },
+  {
+   "name": "Spore Burst Warrior",
+   "faction": "Terminids",
+   "health": 325,
+   "minDifficulty": 2,
+   "desc": "A mutated variant of the Warrior that explodes into a deadly spore cloud upon death.",
+   "img": "armory/e/spore-burst-warrior.webp"
+  },
+  {
+   "name": "Warrior",
+   "faction": "Terminids",
+   "health": 250,
+   "minDifficulty": 1,
+   "desc": "Medium sized Terminid adept in close-quarters combat.",
+   "img": "armory/e/warrior.webp"
+  },
+  {
+   "name": "Rupture Warrior",
+   "faction": "Terminids",
+   "health": 250,
+   "minDifficulty": 6,
+   "desc": "A burrowing variant of the Warrior.",
+   "img": "armory/e/rupture-warrior.webp"
+  },
+  {
+   "name": "Predator Hunter",
+   "faction": "Terminids",
+   "health": 175,
+   "minDifficulty": 2,
+   "desc": "A mutated variant of the Hunter that is significantly more aggressive, capable of cloaking, and can spew bile.",
+   "img": "armory/e/predator-hunter.webp"
+  },
+  {
+   "name": "Spore Burst Hunter",
+   "faction": "Terminids",
+   "health": 160,
+   "minDifficulty": 2,
+   "desc": "A mutated variant of the Hunter that explodes into a deadly spore cloud upon death.",
+   "img": "armory/e/spore-burst-hunter.webp"
+  },
+  {
+   "name": "Hunter",
+   "faction": "Terminids",
+   "health": 130,
+   "minDifficulty": 2,
+   "desc": "Stealthy Terminids engaging in ambush tactics, able to leap great distances and slow Helldivers with their tongue.",
+   "img": "armory/e/hunter.webp"
+  },
+  {
+   "name": "Scavenger",
+   "faction": "Terminids",
+   "health": 60,
+   "minDifficulty": 1,
+   "desc": "The lowliest of Terminids, slow and weak, but capable of attracting nearby bug breaches.",
+   "img": "armory/e/scavenger.webp"
+  },
+  {
+   "name": "Caustic Spitter",
+   "faction": "Terminids",
+   "health": 60,
+   "minDifficulty": 1,
+   "desc": "One of the smallest Terminids, but still deadly with its ranged acid spit.",
+   "img": "armory/e/caustic-spitter.webp"
+  },
+  {
+   "name": "Pouncer",
+   "faction": "Terminids",
+   "health": 60,
+   "minDifficulty": 2,
+   "desc": "Agile Terminids that are able to leap great distances to attack Helldivers.",
+   "img": "armory/e/pouncer.webp"
+  },
+  {
+   "name": "Spore Burst Scavenger",
+   "faction": "Terminids",
+   "health": 60,
+   "minDifficulty": 2,
+   "desc": "A mutated variant of the Scavenger that explodes into a deadly spore cloud upon death.",
+   "img": "armory/e/spore-burst-scavenger.webp"
+  },
+  {
+   "name": "Shrieker",
+   "faction": "Terminids",
+   "health": null,
+   "minDifficulty": 4,
+   "desc": "Flying Terminids specialized in hit-and-run tactics.",
+   "img": "armory/e/shrieker.webp"
+  },
+  {
+   "name": "Noxious Scavenger",
+   "faction": "Terminids",
+   "health": null,
+   "minDifficulty": 1,
+   "desc": "A mutated variant of the Scavenger that possesses the ability to bite, inflicting slowing poison.",
+   "img": "armory/e/noxious-scavenger.webp"
+  }
+ ]
+}

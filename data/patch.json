@@ -1,0 +1,40 @@
+{
+ "patches": [
+  {
+   "gid": "1851729137114402",
+   "version": "8.0.1",
+   "title": "Wings of Annihilation: 8.0.1",
+   "date": "2026-12-10T13:00:43.000Z",
+   "url": "https://store.steampowered.com/news/app/553850/view/1851729137114402",
+   "summary": null,
+   "changes": []
+  },
+  {
+   "gid": "1851095567590636",
+   "version": "8.0.0",
+   "title": "Wings of Annihilation: 8.0.0",
+   "date": "2026-12-08T10:00:25.000Z",
+   "url": "https://store.steampowered.com/news/app/553850/view/1851095567590636",
+   "summary": null,
+   "changes": []
+  },
+  {
+   "gid": "1849192144178073",
+   "version": "7.2.3",
+   "title": "Devoid of Liberty: 7.2.3",
+   "date": "2026-11-11T10:20:10.000Z",
+   "url": "https://store.steampowered.com/news/app/553850/view/1849192144178073",
+   "summary": null,
+   "changes": []
+  },
+  {
+   "gid": "1847920302234123",
+   "version": "7.2.2",
+   "title": "Devoid of Liberty: 7.2.2",
+   "date": "2026-10-29T10:00:06.000Z",
+   "url": "https://store.steampowered.com/news/app/553850/view/1847920302234123",
+   "summary": null,
+   "changes": []
+  }
+ ]
+}

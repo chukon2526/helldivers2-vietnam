@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&family=Montserrat:wght@500;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=202612141222">
+  <link rel="stylesheet" href="assets/style.css?v=202612141246">
 </head>
 <body>
   <div id="boot" role="status" aria-live="polite">
@@ -50,6 +50,7 @@
       <a href="#tong-quan" data-view="tong-quan"><span class="ico" style="--ico:url(&quot;icons/faction-humans.svg&quot;)" aria-hidden="true"></span>Tổng Quan</a>
       <a href="#mat-tran" data-view="mat-tran"><span class="ico" style="--ico:url(&quot;icons/liberation.svg&quot;)" aria-hidden="true"></span>Mặt Trận</a>
       <a href="#ban-tin" data-view="ban-tin"><span class="ico" style="--ico:url(&quot;icons/medal.svg&quot;)" aria-hidden="true"></span>Bản Tin</a>
+      <a href="#quan-trang" data-view="quan-trang"><span class="ico" style="--ico:url(&quot;icons/defense.svg&quot;)" aria-hidden="true"></span>Quân Trang</a>
       <button id="share-btn" class="share-btn" type="button" title="Sao chép link trang để gửi đồng đội"><span class="ico" style="--ico:url(&quot;icons/helldiver.svg&quot;)" aria-hidden="true"></span><span class="share-label">Gửi link cho đồng đội</span></button>
     </nav>
   </header>
@@ -110,6 +111,15 @@
       <div id="news-list" class="news-grid"></div>
       <button id="news-more" class="btn" hidden>Xem tin cũ hơn</button>
     </section>
+
+    <!-- ============ QUÂN TRANG ============ -->
+    <section id="quan-trang" class="view" hidden>
+      <h2 class="section-title">Quân Trang <small>Mang gì ra trận cho từng mặt trận</small></h2>
+      <div id="qt-patch"></div>
+      <div id="qt-factions" class="qt-factions" role="tablist" aria-label="Chọn phe"></div>
+      <div id="qt-body"><div class="skeleton"></div></div>
+      <p id="qt-credits" class="qt-credits"></p>
+    </section>
   </main>
 
   <dialog id="about" class="about" aria-labelledby="about-title">
@@ -120,9 +130,11 @@
       <p>Icon phe, hiểm họa môi trường, chiến dịch và Huân Chương: đồ họa của Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, bản vẽ lại từ <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki (wiki.gg)</a>.</p>
       <p>Ảnh minh họa bản tin do nhóm Helldivers 2 Vietnam thiết kế, có dùng hình ảnh từ Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment.</p>
       <p>Ảnh phong cảnh hành tinh: ảnh chụp từ Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, lấy từ <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki (wiki.gg)</a>, dùng cho mục đích fan, phi thương mại.</p>
+      <p>Quân Trang: danh mục vũ khí, stratagem và icon từ <a href="https://github.com/damiascus/helldivers-hub-loadout-data" target="_blank" rel="noopener">Helldivers Hub loadout data</a> (giấy phép MIT, © 2024 damiascus); thông tin địch và ảnh từ <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki</a> (CC BY-NC-SA 4.0); tóm tắt bản vá từ patch notes chính thức trên Steam. Gợi ý meta do nhóm tự soạn, có tham khảo <a href="https://u.gg/hd2" target="_blank" rel="noopener">U.GG</a>.</p>
     </div>
   </dialog>
 
-  <script src="assets/app.js?v=202612141222"></script>
+  <script src="assets/app.js?v=202612141246"></script>
+  <script src="assets/armory.js?v=202612141246"></script>
 </body>
 </html>

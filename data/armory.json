@@ -1,0 +1,3185 @@
+{
+ "source": {
+  "name": "Helldivers Hub loadout data",
+  "url": "https://github.com/damiascus/helldivers-hub-loadout-data",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2024 damiascus"
+ },
+ "primaries": [
+  {
+   "name": "AR-23 Liberator",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "None",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 90,
+    "capacity": 45,
+    "recoil": 11,
+    "fire rate": 640
+   },
+   "img": "armory/w/ar-23-liberator.webp"
+  },
+  {
+   "name": "MP-98 Knight",
+   "slot": "primary",
+   "type": "Submachine Gun",
+   "warbond": "Super Citizen Edition",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 50,
+    "capacity": 50,
+    "recoil": 20,
+    "fire rate": 1380
+   },
+   "img": "armory/w/mp-98-knight.webp"
+  },
+  {
+   "name": "R-63 Diligence",
+   "slot": "primary",
+   "type": "Marksman Rifle",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 165,
+    "capacity": 25,
+    "recoil": 26,
+    "fire rate": 350
+   },
+   "img": "armory/w/r-63-diligence.webp"
+  },
+  {
+   "name": "SMG-37 Defender",
+   "slot": "primary",
+   "type": "Submachine Gun",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 110,
+    "capacity": 45,
+    "recoil": 9,
+    "fire rate": 520
+   },
+   "img": "armory/w/smg-37-defender.webp"
+  },
+  {
+   "name": "SG-8 Punisher",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Light Armor Penetrating",
+    "Rounds Reload"
+   ],
+   "stats": {
+    "damage": 486,
+    "capacity": 16,
+    "recoil": 83,
+    "fire rate": 80
+   },
+   "img": "armory/w/sg-8-punisher.webp"
+  },
+  {
+   "name": "SG-225 Breaker",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 396,
+    "capacity": 16,
+    "recoil": 43,
+    "fire rate": 300
+   },
+   "img": "armory/w/sg-225-breaker.webp"
+  },
+  {
+   "name": "LAS-5 Scythe",
+   "slot": "primary",
+   "type": "Energy",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Light Armor Penetrating",
+    "Beam",
+    "Heat"
+   ],
+   "stats": {
+    "damage": 300,
+    "capacity": 8,
+    "recoil": 1
+   },
+   "img": "armory/w/las-5-scythe.webp"
+  },
+  {
+   "name": "AR-23P Liberator Penetrator",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Medium Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 65,
+    "capacity": 45,
+    "recoil": 12,
+    "fire rate": 640
+   },
+   "img": "armory/w/ar-23p-liberator-penetrator.webp"
+  },
+  {
+   "name": "R-63CS Diligence Counter Sniper",
+   "slot": "primary",
+   "type": "Marksman Rifle",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Medium Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 200,
+    "capacity": 15,
+    "recoil": 33,
+    "fire rate": 350
+   },
+   "img": "armory/w/r-63cs-diligence-counter-sniper.webp"
+  },
+  {
+   "name": "SG-8S Slugger",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Light Armor Penetrating",
+    "Rounds Reload"
+   ],
+   "stats": {
+    "damage": 330,
+    "capacity": 16,
+    "recoil": 83,
+    "fire rate": 80
+   },
+   "img": "armory/w/sg-8s-slugger.webp"
+  },
+  {
+   "name": "SG-225SP Breaker Spray & Pray",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 288,
+    "capacity": 26,
+    "recoil": 40,
+    "fire rate": 330
+   },
+   "img": "armory/w/sg-225sp-breaker-spray-pray.webp"
+  },
+  {
+   "name": "PLAS-1 Scorcher",
+   "slot": "primary",
+   "type": "Energy",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Light Armor Penetrating",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 200,
+    "capacity": 20,
+    "recoil": 20,
+    "fire rate": 250
+   },
+   "img": "armory/w/plas-1-scorcher.webp"
+  },
+  {
+   "name": "AR-23C Liberator Concussive",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "Steeled Veterans",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 75,
+    "capacity": 60,
+    "recoil": 22,
+    "fire rate": 400
+   },
+   "img": "armory/w/ar-23c-liberator-concussive.webp"
+  },
+  {
+   "name": "SG-225IE Breaker Incendiary",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Steeled Veterans",
+   "traits": [
+    "Light Armor Penetrating",
+    "Incendiary"
+   ],
+   "stats": {
+    "damage": 240,
+    "capacity": 26,
+    "recoil": 33,
+    "fire rate": 300
+   },
+   "img": "armory/w/sg-225ie-breaker-incendiary.webp"
+  },
+  {
+   "name": "JAR-5 Dominator",
+   "slot": "primary",
+   "type": "Explosive",
+   "warbond": "Steeled Veterans",
+   "traits": [
+    "Medium Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 275,
+    "capacity": 15,
+    "recoil": 58,
+    "fire rate": 250
+   },
+   "img": "armory/w/jar-5-dominator.webp"
+  },
+  {
+   "name": "LAS-16 Sickle",
+   "slot": "primary",
+   "type": "Energy",
+   "warbond": "Cutting Edge",
+   "traits": [
+    "Light Armor Penetrating",
+    "Heat"
+   ],
+   "stats": {
+    "damage": 60,
+    "fire limit": 8,
+    "recoil": 2,
+    "fire rate": 750
+   },
+   "img": "armory/w/las-16-sickle.webp"
+  },
+  {
+   "name": "SG-8P Punisher Plasma",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Cutting Edge",
+   "traits": [
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 225,
+    "capacity": 10,
+    "recoil": 78,
+    "fire rate": 80
+   },
+   "img": "armory/w/sg-8p-punisher-plasma.webp"
+  },
+  {
+   "name": "ARC-12 Blitzer",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Cutting Edge",
+   "traits": [],
+   "stats": {
+    "damage": 250,
+    "capacity": -1,
+    "recoil": 45,
+    "fire rate": 45
+   },
+   "img": "armory/w/arc-12-blitzer.webp"
+  },
+  {
+   "name": "BR-14 Adjudicator",
+   "slot": "primary",
+   "type": "Marksman Rifle",
+   "warbond": "Democratic Detonation",
+   "traits": [
+    "Medium Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 95,
+    "capacity": 30,
+    "recoil": 24,
+    "fire rate": 550
+   },
+   "img": "armory/w/br-14-adjudicator.webp"
+  },
+  {
+   "name": "R-36 Eruptor",
+   "slot": "primary",
+   "type": "Explosive",
+   "warbond": "Democratic Detonation",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 455,
+    "capacity": 5,
+    "recoil": 58,
+    "fire rate": 32
+   },
+   "img": "armory/w/r-36-eruptor.webp"
+  },
+  {
+   "name": "CB-9 Exploding Crossbow",
+   "slot": "primary",
+   "type": "Explosive",
+   "warbond": "Democratic Detonation",
+   "traits": [
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 620,
+    "capacity": 5,
+    "recoil": 26,
+    "fire rate": 50
+   },
+   "img": "armory/w/cb-9-exploding-crossbow.webp"
+  },
+  {
+   "name": "AR-61 Tenderiser",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "Polar Patriots",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 105,
+    "capacity": 35,
+    "recoil": 7,
+    "fire rate": 600
+   },
+   "img": "armory/w/ar-61-tenderiser.webp"
+  },
+  {
+   "name": "SMG-72 Pummeller",
+   "slot": "primary",
+   "type": "Submachine Gun",
+   "warbond": "Polar Patriots",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 85,
+    "capacity": 45,
+    "recoil": 9,
+    "fire rate": 475
+   },
+   "img": "armory/w/smg-72-pummeller.webp"
+  },
+  {
+   "name": "PLAS-101 Purifier",
+   "slot": "primary",
+   "type": "Energy",
+   "warbond": "Polar Patriots",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Chargeup",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 500,
+    "capacity": 15,
+    "recoil": 16,
+    "fire rate": 1000
+   },
+   "img": "armory/w/plas-101-purifier.webp"
+  },
+  {
+   "name": "AR-23A Liberator Carbine",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "Viper Commandos",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 90,
+    "capacity": 45,
+    "recoil": 18,
+    "fire rate": 920
+   },
+   "img": "armory/w/ar-23a-liberator-carbine.webp"
+  },
+  {
+   "name": "SG-451 Cookout",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Freedom's Flame",
+   "traits": [
+    "Light Armor Penetrating",
+    "Rounds Reload",
+    "Incendiary"
+   ],
+   "stats": {
+    "damage": 320,
+    "capacity": 16,
+    "recoil": 71,
+    "fire rate": 80
+   },
+   "img": "armory/w/sg-451-cookout.webp"
+  },
+  {
+   "name": "FLAM-66 Torcher",
+   "slot": "primary",
+   "type": "Special",
+   "warbond": "Freedom's Flame",
+   "traits": [
+    "Incendiary"
+   ],
+   "stats": {
+    "damage": 380,
+    "capacity": 100,
+    "recoil": 1
+   },
+   "img": "armory/w/flam-66-torcher.webp"
+  },
+  {
+   "name": "R-2124 Constitution",
+   "slot": "primary",
+   "type": "Marksman Rifle",
+   "warbond": "None",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Rounds Reload"
+   ],
+   "stats": {
+    "damage": 180,
+    "capacity": 5,
+    "recoil": 30,
+    "fire rate": 60
+   },
+   "img": "armory/w/r-2124-constitution.webp"
+  },
+  {
+   "name": "SG-20 Halt",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Truth Enforcers",
+   "traits": [
+    "Light Armor Penetrating",
+    "Medium Armor Penetrating",
+    "Rounds Reload"
+   ],
+   "stats": {
+    "damage (flechette)": 385,
+    "damage (stun)": 120,
+    "capacity": 16,
+    "recoil": 83,
+    "fire rate": 80
+   },
+   "img": "armory/w/sg-20-halt.webp"
+  },
+  {
+   "name": "SMG-32 Reprimand",
+   "slot": "primary",
+   "type": "Submachine Gun",
+   "warbond": "Truth Enforcers",
+   "traits": [
+    "Medium Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 140,
+    "capacity": 25,
+    "recoil": 32,
+    "fire rate": 490
+   },
+   "img": "armory/w/smg-32-reprimand.webp"
+  },
+  {
+   "name": "LAS-17 Double-edge Sickle",
+   "slot": "primary",
+   "type": "Energy",
+   "warbond": "Servants of Freedom",
+   "traits": [
+    "Light Armor Penetrating",
+    "Heat"
+   ],
+   "stats": {
+    "damage": 60,
+    "fire limit": 15,
+    "recoil": 2,
+    "fire rate": 700
+   },
+   "img": "armory/w/las-17-double-edge-sickle.webp"
+  },
+  {
+   "name": "R-6 Deadeye",
+   "slot": "primary",
+   "type": "Marksman Rifle",
+   "warbond": "Borderline Justice",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Rounds Reload"
+   ],
+   "stats": {
+    "damage": 300,
+    "capacity": 8,
+    "recoil": 83,
+    "fire rate": 100
+   },
+   "img": "armory/w/r-6-deadeye.webp"
+  },
+  {
+   "name": "R-2 Amendment",
+   "slot": "primary",
+   "type": "Marksman Rifle",
+   "warbond": "Masters of Ceremony",
+   "traits": [
+    "Light Armor Penetrating",
+    "Rounds Reload"
+   ],
+   "stats": {
+    "damage": 200,
+    "capacity": 20,
+    "recoil": 29,
+    "fire rate": 480
+   },
+   "img": "armory/w/r-2-amendment.webp"
+  },
+  {
+   "name": "AR-32 Pacifier",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "Force of Law",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Stun"
+   ],
+   "stats": {
+    "damage": 55,
+    "capacity": 40,
+    "recoil": 14,
+    "fire rate": 700
+   },
+   "img": "armory/w/ar-32-pacifier.webp"
+  },
+  {
+   "name": "VG-70 Variable",
+   "slot": "primary",
+   "type": "Special",
+   "warbond": "Control Group",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 85,
+    "capacity": 49,
+    "recoil": 7,
+    "fire rate": 550
+   },
+   "img": "armory/w/vg-70-variable.webp"
+  },
+  {
+   "name": "AR-2 Coyote",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "Dust Devils",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Incendiary"
+   ],
+   "stats": {
+    "damage": 75,
+    "capacity": 45,
+    "recoil": 17,
+    "fire rate": 600
+   },
+   "img": "armory/w/ar-2-coyote.webp"
+  },
+  {
+   "name": "AR/GL-21 One-Two",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "Python Commandos",
+   "traits": [
+    "Light Armor Penetrating",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 95,
+    "capacity": 40,
+    "recoil": 13,
+    "fire rate": 650
+   },
+   "img": "armory/w/ar-gl-21-one-two.webp"
+  },
+  {
+   "name": "MA5C Assault Rifle",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "Obedient Democracy Support Troopers",
+   "traits": [
+    "Medium Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 90,
+    "capacity": 32,
+    "recoil": 15,
+    "fire rate": 640
+   },
+   "img": "armory/w/ma5c-assault-rifle.webp"
+  },
+  {
+   "name": "M7S SMG",
+   "slot": "primary",
+   "type": "Submachine Gun",
+   "warbond": "Obedient Democracy Support Troopers",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed",
+    "Suppressed"
+   ],
+   "stats": {
+    "damage": 90,
+    "capacity": 48,
+    "recoil": 8,
+    "fire rate": 872
+   },
+   "img": "armory/w/m7s-smg.webp"
+  },
+  {
+   "name": "M90A Shotgun",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Obedient Democracy Support Troopers",
+   "traits": [
+    "Light Armor Penetrating",
+    "Rounds Reload"
+   ],
+   "stats": {
+    "damage": 726,
+    "capacity": 6,
+    "recoil": 83,
+    "fire rate": 80
+   },
+   "img": "armory/w/m90a-shotgun.webp"
+  },
+  {
+   "name": "StA-52 Assault Rifle",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "Righteous Revenants",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 90,
+    "capacity": 56,
+    "recoil": 7,
+    "fire rate": 790
+   },
+   "img": "armory/w/sta-52-assault-rifle.webp"
+  },
+  {
+   "name": "StA-11 SMG",
+   "slot": "primary",
+   "type": "Submachine Gun",
+   "warbond": "Righteous Revenants",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 100,
+    "capacity": 48,
+    "recoil": 9,
+    "fire rate": 1050
+   },
+   "img": "armory/w/sta-11-smg.webp"
+  },
+  {
+   "name": "PLAS-39 Accelerator Rifle",
+   "slot": "primary",
+   "type": "Sniper Rifle",
+   "warbond": "Righteous Revenants",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 350,
+    "capacity": 9,
+    "recoil": 3,
+    "fire rate": 550
+   },
+   "img": "armory/w/plas-39-accelerator-rifle.webp"
+  },
+  {
+   "name": "R-72 Censor",
+   "slot": "primary",
+   "type": "Marksman Rifle",
+   "warbond": "Redacted Regiment",
+   "traits": [
+    "Light Armor Penetrating",
+    "Suppressed"
+   ],
+   "stats": {
+    "damage": 165,
+    "capacity": 20,
+    "recoil": 13,
+    "fire rate": 400
+   },
+   "img": "armory/w/r-72-censor.webp"
+  },
+  {
+   "name": "AR-59 Suppressor",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "Redacted Regiment",
+   "traits": [
+    "Light Armor Penetrating",
+    "Suppressed"
+   ],
+   "stats": {
+    "damage": 80,
+    "capacity": 45,
+    "recoil": 13,
+    "fire rate": 850
+   },
+   "img": "armory/w/ar-59-suppressor.webp"
+  },
+  {
+   "name": "LAS-16 Trident",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Siege Breakers",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 360,
+    "capacity": 10,
+    "recoil": 2,
+    "fire rate": 300
+   },
+   "img": "armory/w/las-16-trident.webp"
+  },
+  {
+   "name": "SMG/FLAM-34 Stoker",
+   "slot": "primary",
+   "type": "Submachine Gun",
+   "warbond": "Entrenched Division",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed",
+    "Incendiary"
+   ],
+   "stats": {
+    "damage": 130,
+    "capacity": 45,
+    "recoil": 9,
+    "fire rate": 420
+   },
+   "img": "armory/w/smg-flam-34-stoker.webp"
+  },
+  {
+   "name": "SMG-203 Gallant",
+   "slot": "primary",
+   "type": "Submachine Gun",
+   "warbond": "Exo Experts",
+   "traits": [
+    "Medium Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 65,
+    "capacity": 50,
+    "recoil": 15,
+    "fire rate": 1380
+   },
+   "img": "armory/w/smg-203-gallant.webp"
+  },
+  {
+   "name": "R/40-K Hot-Shot Marksman Rifle",
+   "slot": "primary",
+   "type": "Marksman Rifle",
+   "warbond": "Castellan's Creed",
+   "traits": [
+    "Medium Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 275,
+    "capacity": 12,
+    "recoil": 19,
+    "fire rate": 210
+   },
+   "img": "armory/w/r-40-k-hot-shot-marksman-rifle.webp"
+  },
+  {
+   "name": "AR-11 Arbitrator",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "Ironclad Democracy",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 70,
+    "capacity": 45,
+    "recoil": 13,
+    "fire rate": 1200
+   },
+   "img": "armory/w/ar-11-arbitrator.webp"
+  },
+  {
+   "name": "GL-15 Evictor",
+   "slot": "primary",
+   "type": "Explosive",
+   "warbond": "Ironclad Democracy",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Explosive",
+    "Rounds Reload"
+   ],
+   "stats": {
+    "damage": 490,
+    "capacity": 4,
+    "recoil": 83,
+    "fire rate": 60
+   },
+   "img": "armory/w/gl-15-evictor.webp"
+  },
+  {
+   "name": "LAS-12 Sai",
+   "slot": "primary",
+   "type": "Energy",
+   "warbond": "Superstore",
+   "traits": [
+    "Medium Armor Penetrating",
+    "One Handed",
+    "Heat"
+   ],
+   "stats": {
+    "damage": 80,
+    "capacity": 4,
+    "recoil": 11,
+    "fire rate": 800
+   },
+   "img": "armory/w/las-12-sai.webp"
+  },
+  {
+   "name": "R-40 Sightliner",
+   "slot": "primary",
+   "type": "Marksman Rifle",
+   "warbond": "Scope of Authority",
+   "traits": [
+    "Heavy Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 350,
+    "capacity": 10,
+    "recoil": 76,
+    "fire rate": 40
+   },
+   "img": "armory/w/r-40-sightliner.webp"
+  },
+  {
+   "name": "AR-23L Liberator Legacy",
+   "slot": "primary",
+   "type": "Assault Rifle",
+   "warbond": "None",
+   "traits": [
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 90,
+    "capacity": 45,
+    "recoil": 14,
+    "fire rate": 660
+   },
+   "img": "armory/w/ar-23l-liberator-legacy.webp"
+  },
+  {
+   "name": "SG-97 Sweeper",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Superstore",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Rounds Reload"
+   ],
+   "stats": {
+    "damage": 504,
+    "capacity": 7,
+    "recoil": 76,
+    "fire rate": 150
+   },
+   "img": "armory/w/sg-97-sweeper.webp"
+  },
+  {
+   "name": "DBS-2 Double Freedom",
+   "slot": "primary",
+   "type": "Shotgun",
+   "warbond": "Superstore",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Rounds Reload"
+   ],
+   "stats": {
+    "damage": 840,
+    "capacity": 2,
+    "recoil": 163,
+    "fire rate": 650
+   },
+   "img": "armory/w/dbs-2-double-freedom.webp"
+  },
+  {
+   "name": "R-4 Hyena",
+   "slot": "primary",
+   "type": "Marksman Rifle",
+   "warbond": "None",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Incendiary"
+   ],
+   "stats": {
+    "damage": 220,
+    "capacity": 15,
+    "recoil": 54,
+    "fire rate": 190
+   },
+   "img": "armory/w/r-4-hyena.webp"
+  }
+ ],
+ "secondaries": [
+  {
+   "name": "P-2 Peacemaker",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "None",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 100,
+    "capacity": 15,
+    "recoil": 20,
+    "fire rate": 900
+   },
+   "img": "armory/w/p-2-peacemaker.webp"
+  },
+  {
+   "name": "P-19 Redeemer",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 70,
+    "capacity": 31,
+    "recoil": 14,
+    "fire rate": 1100
+   },
+   "img": "armory/w/p-19-redeemer.webp"
+  },
+  {
+   "name": "P-4 Senator",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Steeled Veterans",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed",
+    "Rounds Reload"
+   ],
+   "stats": {
+    "damage": 225,
+    "capacity": 6,
+    "recoil": 31,
+    "fire rate": 200
+   },
+   "img": "armory/w/p-4-senator.webp"
+  },
+  {
+   "name": "LAS-7 Dagger",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Cutting Edge",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed",
+    "Beam",
+    "Heat"
+   ],
+   "stats": {
+    "damage/sec": 250,
+    "fire limit": 7,
+    "recoil": 1
+   },
+   "img": "armory/w/las-7-dagger.webp"
+  },
+  {
+   "name": "GP-31 Grenade Pistol",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Democratic Detonation",
+   "traits": [
+    "One Handed",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 650,
+    "capacity": 1,
+    "recoil": 31,
+    "fire rate": 900
+   },
+   "img": "armory/w/gp-31-grenade-pistol.webp"
+  },
+  {
+   "name": "P-113 Verdict",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Polar Patriots",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 140,
+    "capacity": 10,
+    "recoil": 31,
+    "fire rate": 450
+   },
+   "img": "armory/w/p-113-verdict.webp"
+  },
+  {
+   "name": "SG-22 Bushwhacker",
+   "slot": "secondary",
+   "type": "Shotgun",
+   "warbond": "Viper Commandos",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 486,
+    "capacity": 3,
+    "recoil": 108,
+    "fire rate": 650
+   },
+   "img": "armory/w/sg-22-bushwhacker.webp"
+  },
+  {
+   "name": "P-72 Crisper",
+   "slot": "secondary",
+   "type": "Special",
+   "warbond": "Freedom's Flame",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Incendiary",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 380,
+    "capacity": 50,
+    "recoil": 2
+   },
+   "img": "armory/w/p-72-crisper.webp"
+  },
+  {
+   "name": "P-11 Stim Pistol",
+   "slot": "secondary",
+   "type": "Special",
+   "warbond": "Chemical Agents",
+   "traits": [
+    "One Handed",
+    "Rounds Reload",
+    "Stimulative"
+   ],
+   "stats": {
+    "damage": 0,
+    "capacity": 6,
+    "recoil": 6,
+    "fire rate": 70
+   },
+   "img": "armory/w/p-11-stim-pistol.webp"
+  },
+  {
+   "name": "PLAS-15 Loyalist",
+   "slot": "secondary",
+   "type": "Special",
+   "warbond": "Truth Enforcers",
+   "traits": [
+    "Medium Armor Penetrating",
+    "One Handed",
+    "Chargeup",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 125,
+    "capacity": 8,
+    "recoil": 6,
+    "fire rate": 1000
+   },
+   "img": "armory/w/plas-15-loyalist.webp"
+  },
+  {
+   "name": "CQC-19 Stun Lance",
+   "slot": "secondary",
+   "type": "Melee",
+   "warbond": "Urban Legends",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed",
+    "Stun"
+   ],
+   "stats": {
+    "damage": 165,
+    "attack speed": 1,
+    "stamina drain": 3
+   },
+   "img": "armory/w/cqc-19-stun-lance.webp"
+  },
+  {
+   "name": "Stun Baton",
+   "slot": "secondary",
+   "type": "Melee",
+   "warbond": "Superstore",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed",
+    "Stun"
+   ],
+   "stats": {
+    "damage": 120,
+    "attack speed": 1.28,
+    "stamina drain": 3
+   },
+   "img": "armory/w/stun-baton.webp"
+  },
+  {
+   "name": "GP-31 Ultimatum",
+   "slot": "secondary",
+   "type": "Special",
+   "warbond": "Servants of Freedom",
+   "traits": [
+    "Medium Armor Penetrating",
+    "One Handed",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 3000,
+    "capacity": 1,
+    "recoil": 31,
+    "fire rate": 900
+   },
+   "img": "armory/w/gp-31-ultimatum.webp"
+  },
+  {
+   "name": "CQC-5 Combat Hatchet",
+   "slot": "secondary",
+   "type": "Melee",
+   "warbond": "Superstore",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 240,
+    "attack speed": 1,
+    "stamina drain": 4
+   },
+   "img": "armory/w/cqc-5-combat-hatchet.webp"
+  },
+  {
+   "name": "LAS-58 Talon",
+   "slot": "secondary",
+   "type": "Special",
+   "warbond": "Borderline Justice",
+   "traits": [
+    "Medium Armor Penetrating",
+    "One Handed",
+    "Heat"
+   ],
+   "stats": {
+    "damage": 200,
+    "fire limit": 1,
+    "recoil": 2,
+    "fire rate": 750
+   },
+   "img": "armory/w/las-58-talon.webp"
+  },
+  {
+   "name": "CQC-2 Saber",
+   "slot": "secondary",
+   "type": "Melee",
+   "warbond": "Masters of Ceremony",
+   "traits": [
+    "Medium Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 188,
+    "attack speed": 1.28,
+    "stamina drain": 3
+   },
+   "img": "armory/w/cqc-2-saber.webp"
+  },
+  {
+   "name": "P-92 Warrant",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Superstore",
+   "traits": [
+    "Medium Armor Penetrating",
+    "One Handed",
+    "Guided"
+   ],
+   "stats": {
+    "damage": 80,
+    "capacity": 13,
+    "recoil": 31,
+    "fire rate": 450
+   },
+   "img": "armory/w/p-92-warrant.webp"
+  },
+  {
+   "name": "M6C/SOCOM Pistol",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Obedient Democracy Support Troopers",
+   "traits": [
+    "Light Armor Penetrating",
+    "One Handed",
+    "Suppressed"
+   ],
+   "stats": {
+    "damage": 125,
+    "capacity": 12,
+    "recoil": 20,
+    "fire rate": 900
+   },
+   "img": "armory/w/m6c-socom-pistol.webp"
+  },
+  {
+   "name": "P-35 Re-Educator",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Redacted Regiment",
+   "traits": [
+    "One Handed",
+    "Caustic",
+    "Heavy Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 60,
+    "capacity": 6,
+    "recoil": 10,
+    "fire rate": 110
+   },
+   "img": "armory/w/p-35-re-educator.webp"
+  },
+  {
+   "name": "CQC-73 Entrenchment Tool",
+   "slot": "secondary",
+   "type": "Melee",
+   "warbond": "Entrenched Division",
+   "traits": [
+    "Medium Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 165,
+    "attack speed": 1.28,
+    "stamina drain": 3
+   },
+   "img": "armory/w/cqc-73-entrenchment-tool.webp"
+  },
+  {
+   "name": "P-69 Veto",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Entrenched Division",
+   "traits": [
+    "Medium Armor Penetrating",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 105,
+    "capacity": 12,
+    "recoil": 30,
+    "fire rate": 750
+   },
+   "img": "armory/w/p-69-veto.webp"
+  },
+  {
+   "name": "P-33 Missile Pistol",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Exo Experts",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Anti-Tank",
+    "One Handed",
+    "Guided",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 1300,
+    "capacity": 1,
+    "recoil": 313,
+    "fire rate": 60
+   },
+   "img": "armory/w/p-33-missile-pistol.webp"
+  },
+  {
+   "name": "P/40-K Bolt Pistol",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Castellan's Creed",
+   "traits": [
+    "Heavy Armor Penetrating",
+    "Explosive",
+    "One Handed"
+   ],
+   "stats": {
+    "damage": 500,
+    "capacity": 6,
+    "recoil": 325,
+    "fire rate": 150
+   },
+   "img": "armory/w/p-40-k-bolt-pistol.webp"
+  },
+  {
+   "name": "P-34 Breacher",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Ironclad Democracy",
+   "traits": [
+    "One Handed",
+    "Anti-Tank",
+    "Sticky",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 2000,
+    "capacity": 1,
+    "recoil": 313,
+    "fire rate": 20
+   },
+   "img": "armory/w/p-34-breacher.webp"
+  },
+  {
+   "name": "P-44 Mist",
+   "slot": "secondary",
+   "type": "Pistol",
+   "warbond": "Scope of Authority",
+   "traits": [
+    "One Handed",
+    "Light Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 110,
+    "capacity": 25,
+    "recoil": 17,
+    "fire rate": 400
+   },
+   "img": "armory/w/p-44-mist.webp"
+  },
+  {
+   "name": "CQC-42 Machete",
+   "slot": "secondary",
+   "type": "Melee",
+   "warbond": "Superstore",
+   "traits": [
+    "One Handed",
+    "Medium Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 300,
+    "attack speed": 0.5,
+    "stamina drain": 5
+   },
+   "img": "armory/w/cqc-42-machete.webp"
+  }
+ ],
+ "grenades": [
+  {
+   "name": "G-12 High Explosive",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "None",
+   "traits": [
+    "Heavy Armor Penetrating",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 800,
+    "penetration": 4,
+    "outer radius": 7,
+    "fuse time": 3.5
+   },
+   "img": "armory/w/g-12-high-explosive.webp"
+  },
+  {
+   "name": "G-6 Frag",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Medium Armor Penetrating",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 500,
+    "penetration": 3,
+    "outer radius": 10,
+    "fuse time": 2.4
+   },
+   "img": "armory/w/g-6-frag.webp"
+  },
+  {
+   "name": "G-16 Impact",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Heavy Armor Penetrating",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 400,
+    "penetration": 4,
+    "outer radius": 7,
+    "fuse time": 0
+   },
+   "img": "armory/w/g-16-impact.webp"
+  },
+  {
+   "name": "G-3 Smoke",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Helldivers Mobilize!",
+   "traits": [
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 0,
+    "penetration": 0,
+    "outer radius": 8,
+    "fuse time": 2.4
+   },
+   "img": "armory/w/g-3-smoke.webp"
+  },
+  {
+   "name": "G-10 Incendiary",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Steeled Veterans",
+   "traits": [
+    "Incendiary",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 300,
+    "penetration": 3,
+    "outer radius": 7,
+    "fuse time": 2.9
+   },
+   "img": "armory/w/g-10-incendiary.webp"
+  },
+  {
+   "name": "G-23 Stun",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Cutting Edge",
+   "traits": [
+    "Explosive",
+    "Stun"
+   ],
+   "stats": {
+    "damage": 0,
+    "penetration": 6,
+    "outer radius": 10,
+    "fuse time": 1.8
+   },
+   "img": "armory/w/g-23-stun.webp"
+  },
+  {
+   "name": "G-123 Thermite",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Democratic Detonation",
+   "traits": [
+    "Anti-Tank",
+    "Sticky"
+   ],
+   "stats": {
+    "damage": 2000,
+    "penetration": 7,
+    "outer radius": 3,
+    "fuse time": 2.9
+   },
+   "img": "armory/w/g-123-thermite.webp"
+  },
+  {
+   "name": "G-13 Incendiary Impact",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Polar Patriots",
+   "traits": [
+    "Incendiary",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 150,
+    "penetration": 3,
+    "outer radius": 7,
+    "fuse time": 0
+   },
+   "img": "armory/w/g-13-incendiary-impact.webp"
+  },
+  {
+   "name": "K-2 Throwing Knife",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Viper Commandos",
+   "traits": [
+    "Medium Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 300,
+    "penetration": 3
+   },
+   "img": "armory/w/k-2-throwing-knife.webp"
+  },
+  {
+   "name": "G-4 Gas",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Chemical Agents",
+   "traits": [
+    "Caustic",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 3,
+    "penetration": 6,
+    "outer radius": 7,
+    "fuse time": 2.9
+   },
+   "img": "armory/w/g-4-gas.webp"
+  },
+  {
+   "name": "G-50 Seeker",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Servants of Freedom",
+   "traits": [
+    "Heavy Armor Penetrating",
+    "Explosive",
+    "Guided"
+   ],
+   "stats": {
+    "damage": 500,
+    "penetration": 4,
+    "outer radius": 7
+   },
+   "img": "armory/w/g-50-seeker.webp"
+  },
+  {
+   "name": "TED-63 Dynamite",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Borderline Justice",
+   "traits": [
+    "Heavy Armor Penetrating",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 1000,
+    "penetration": 4,
+    "outer radius": 12,
+    "fuse time": 5
+   },
+   "img": "armory/w/ted-63-dynamite.webp"
+  },
+  {
+   "name": "G-142 Pyrotech",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Masters of Ceremony",
+   "traits": [
+    "Incendiary",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 50,
+    "penetration": 3,
+    "outer radius": 5
+   },
+   "img": "armory/w/g-142-pyrotech.webp"
+  },
+  {
+   "name": "G-109 Urchin",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Force of Law",
+   "traits": [
+    "Sticky",
+    "Stun"
+   ],
+   "stats": {
+    "damage": 0,
+    "penetration": 6,
+    "outer radius": 4
+   },
+   "img": "armory/w/g-109-urchin.webp"
+  },
+  {
+   "name": "G-31 Arc",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Control Group",
+   "traits": [
+    "Explosive",
+    "Arc"
+   ],
+   "stats": {
+    "damage": 100,
+    "penetration": 4,
+    "outer radius": 10
+   },
+   "img": "armory/w/g-31-arc.webp"
+  },
+  {
+   "name": "G-7 Pineapple",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Dust Devils",
+   "traits": [
+    "Medium Armor Penetrating"
+   ],
+   "stats": {
+    "damage": 300,
+    "penetration": 3,
+    "outer radius": 10,
+    "fuse time": 2.4
+   },
+   "img": "armory/w/g-7-pineapple.webp"
+  },
+  {
+   "name": "TM-1 Lure Mine",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Redacted Regiment",
+   "traits": [
+    "Anti-Tank",
+    "Sticky",
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 1000,
+    "penetration": 5,
+    "outer radius": 8
+   },
+   "img": "armory/w/tm-1-lure-mine.webp"
+  },
+  {
+   "name": "G/SH-39 Shield",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Siege Breakers",
+   "traits": [
+    "Sticky"
+   ],
+   "stats": {
+    "damage": 0,
+    "penetration": 0,
+    "outer radius": 1.8
+   },
+   "img": "armory/w/g-sh-39-shield.webp"
+  },
+  {
+   "name": "G-48 Giga Grenade",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Entrenched Division",
+   "traits": [
+    "Explosive",
+    "Anti-Tank"
+   ],
+   "stats": {
+    "damage": 2000,
+    "penetration": 5,
+    "outer radius": 12
+   },
+   "img": "armory/w/g-48-giga-grenade.webp"
+  },
+  {
+   "name": "G/40-K Melta Mine",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Castellan's Creed",
+   "traits": [
+    "Explosive",
+    "Anti-Tank"
+   ],
+   "stats": {
+    "damage": 2000,
+    "penetration": 7,
+    "outer radius": 6
+   },
+   "img": "armory/w/g-40-k-melta-mine.webp"
+  },
+  {
+   "name": "G-8 Immolation",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Ironclad Democracy",
+   "traits": [
+    "Incendiary"
+   ],
+   "stats": {
+    "damage": 20,
+    "penetration": 0,
+    "outer radius": 10
+   },
+   "img": "armory/w/g-8-immolation.webp"
+  },
+  {
+   "name": "G-60 Anti-Tank Seeker",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Ironclad Democracy",
+   "traits": [
+    "Anti-Tank",
+    "Explosive",
+    "Guided"
+   ],
+   "stats": {
+    "damage": 1800,
+    "penetration": 5,
+    "outer radius": 12
+   },
+   "img": "armory/w/g-60-anti-tank-seeker.webp"
+  },
+  {
+   "name": "G-11 Caltrops",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Scope of Authority",
+   "traits": [
+    "Stun",
+    "Sticky"
+   ],
+   "stats": {
+    "damage": 50,
+    "penetration": 3,
+    "outer radius": 10
+   },
+   "img": "armory/w/g-11-caltrops.webp"
+  },
+  {
+   "name": "G-89 Smokescreen",
+   "slot": "grenade",
+   "type": "",
+   "warbond": "Superstore",
+   "traits": [
+    "Explosive"
+   ],
+   "stats": {
+    "damage": 0,
+    "penetration": 0,
+    "outer radius": 5
+   },
+   "img": "armory/w/g-89-smokescreen.webp"
+  }
+ ],
+ "stratagems": [
+  {
+   "name": "Machine Gun",
+   "full": "MG-43 Machine Gun",
+   "group": "Support Weapons",
+   "code": "saswd",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Patriotic Administration Center",
+   "desc": "A machine gun designed for stationary use. Trades higher power for increased recoil and reduced accuracy.",
+   "icon": "armory/s/mg-43-machine-gun.svg"
+  },
+  {
+   "name": "Anti-Materiel Rifle",
+   "full": "APW-1 Anti-Materiel Rifle",
+   "group": "Support Weapons",
+   "code": "sadws",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Patriotic Administration Center",
+   "desc": "A high caliber sniper rifle effective over long distances against light vehicle armor. This rifle must be aimed downscope.",
+   "icon": "armory/s/apw-1-anti-materiel-rifle.svg"
+  },
+  {
+   "name": "Stalwart",
+   "full": "M-105 Stalwart",
+   "group": "Support Weapons",
+   "code": "saswwa",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Patriotic Administration Center",
+   "desc": "A compact, low caliber machine gun. Trades power for ease of use, with faster reloading than heavier machine guns.",
+   "icon": "armory/s/m-105-stalwart.svg"
+  },
+  {
+   "name": "Expendable Anti-Tank",
+   "full": "EAT-17 Expendable Anti-tank",
+   "group": "Support Weapons",
+   "code": "ssawd",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 70,
+   "source": "Patriotic Administration Center",
+   "desc": "A single-use weapon specialized for damaging vehicle armor. Discarded after every use.",
+   "icon": "armory/s/eat-17-expendable-anti-tank.svg"
+  },
+  {
+   "name": "Recoilless Rifle",
+   "full": "GR-8 Recoilless Rifle",
+   "group": "Support Weapons",
+   "code": "sadda",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Patriotic Administration Center",
+   "desc": "A recoilless rifle effective against vehicle armor. Includes support backpack required for reloading.",
+   "icon": "armory/s/gr-8-recoilless-rifle.svg"
+  },
+  {
+   "name": "Flamethrower",
+   "full": "FLAM-40 Flamethrower",
+   "group": "Support Weapons",
+   "code": "sawsw",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Patriotic Administration Center",
+   "desc": "An incendiary weapon for close range. Will ignite targets, terrain, and any flammable teammates.",
+   "icon": "armory/s/flam-40-flamethrower.svg"
+  },
+  {
+   "name": "Autocannon",
+   "full": "AC-8 Autocannon",
+   "group": "Support Weapons",
+   "code": "saswwd",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Patriotic Administration Center",
+   "desc": "A fully-automatic cannon effective against light vehicle armor. Includes support backpack required for reloading.",
+   "icon": "armory/s/ac-8-autocannon.svg"
+  },
+  {
+   "name": "Railgun",
+   "full": "RS-422 Railgun",
+   "group": "Support Weapons",
+   "code": "sdswad",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Patriotic Administration Center",
+   "desc": "An experimental weapon which prioritizes armor penetration. Must be charged between shots - so choose targets carefully.",
+   "icon": "armory/s/rs-422-railgun.svg"
+  },
+  {
+   "name": "Spear",
+   "full": "FAF-14 SPEAR Launcher",
+   "group": "Support Weapons",
+   "code": "sswss",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Patriotic Administration Center",
+   "desc": "An anti-tank homing missle which must lock onto its target before launch. Effective against large and armored enemies.",
+   "icon": "armory/s/faf-14-spear-launcher.svg"
+  },
+  {
+   "name": "Orbital Gatling Barrage",
+   "full": "Orbital Gatling Barrage",
+   "group": "Orbital",
+   "code": "dsaww",
+   "callIn": 1,
+   "uses": -1,
+   "cooldown": 80,
+   "source": "Orbital Cannons",
+   "desc": "A barrage of high explosive rounds, fired from the Destroyer's high speed rotary autocannons.",
+   "icon": "armory/s/orbital-gatling-barrage.svg"
+  },
+  {
+   "name": "Orbital Airburst Strike",
+   "full": "Orbital Airburst Strike",
+   "group": "Orbital",
+   "code": "ddd",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 120,
+   "source": "Orbital Cannons",
+   "desc": "A projectile which explodes while airborne, creating a deadly rain of shrapnel. Not effective against heavy armor.",
+   "icon": "armory/s/orbital-airburst-strike.svg"
+  },
+  {
+   "name": "Orbital 120MM HE Barrage",
+   "full": "Orbital 120MM HE Barrage",
+   "group": "Orbital",
+   "code": "ddsads",
+   "callIn": 4,
+   "uses": -1,
+   "cooldown": 240,
+   "source": "Orbital Cannons",
+   "desc": "A precision artillery salvo over a small area, perfect for taking out concentrated enemy units.",
+   "icon": "armory/s/orbital-120mm-he-barrage.svg"
+  },
+  {
+   "name": "Orbital 380MM HE Barrage",
+   "full": "Orbital 380MM HE Barrage",
+   "group": "Orbital",
+   "code": "dswwass",
+   "callIn": 5,
+   "uses": -1,
+   "cooldown": 240,
+   "source": "Orbital Cannons",
+   "desc": "A prolonged barrage, wreaking extended destruction over a large area. Communication with teammates is advised.",
+   "icon": "armory/s/orbital-380mm-he-barrage.svg"
+  },
+  {
+   "name": "Orbital Walking Barrage",
+   "full": "Orbital Walking Barrage",
+   "group": "Orbital",
+   "code": "dsdsds",
+   "callIn": 2,
+   "uses": -1,
+   "cooldown": 240,
+   "source": "Orbital Cannons",
+   "desc": "A linear artillery barrage which moves at intervals, driving the enemy out from cover while allowing an advance.",
+   "icon": "armory/s/orbital-walking-barrage.svg"
+  },
+  {
+   "name": "Orbital Laser",
+   "full": "Orbital Laser",
+   "group": "Orbital",
+   "code": "dswds",
+   "callIn": 1,
+   "uses": 3,
+   "cooldown": 300,
+   "source": "Orbital Cannons",
+   "desc": "The Destroyer's laser cannon will sweep over the designated area, vaporizing all targets within the effective radius.",
+   "icon": "armory/s/orbital-laser.svg"
+  },
+  {
+   "name": "Orbital Railcannon Strike",
+   "full": "Orbital Railcannon Strike",
+   "group": "Orbital",
+   "code": "dwssd",
+   "callIn": 2,
+   "uses": -1,
+   "cooldown": 210,
+   "source": "Orbital Cannons",
+   "desc": "A high-velocity railcannon round fired at the largest target in close proximity to the beacon. Targeting is automatic.",
+   "icon": "armory/s/orbital-railcannon-strike.svg"
+  },
+  {
+   "name": "Eagle Strafing Run",
+   "full": "Eagle Strafing Run",
+   "group": "Eagle",
+   "code": "wdd",
+   "callIn": 1,
+   "uses": 3,
+   "cooldown": 8,
+   "source": "Hangar",
+   "desc": "A strafing run of the battlefield to clear small targets, delivered almost instantly.",
+   "icon": "armory/s/eagle-strafing-run.svg"
+  },
+  {
+   "name": "Eagle Airstrike",
+   "full": "Eagle Airstrike",
+   "group": "Eagle",
+   "code": "wdsd",
+   "callIn": 3,
+   "uses": 2,
+   "cooldown": 8,
+   "source": "Hangar",
+   "desc": "A barrage of bombs creating a non-targeted carpet of explosions.",
+   "icon": "armory/s/eagle-airstrike.svg"
+  },
+  {
+   "name": "Eagle Cluster Bomb",
+   "full": "Eagle Cluster Bomb",
+   "group": "Eagle",
+   "code": "wdssd",
+   "callIn": 3,
+   "uses": 4,
+   "cooldown": 8,
+   "source": "Hangar",
+   "desc": "A targeted air strike unable to destroy buildings, but efficient at clearing smaller targets.",
+   "icon": "armory/s/eagle-cluster-bomb.svg"
+  },
+  {
+   "name": "Eagle Napalm Airstrike",
+   "full": "Eagle Napalm Airstrike",
+   "group": "Eagle",
+   "code": "wdsw",
+   "callIn": 3,
+   "uses": 2,
+   "cooldown": 8,
+   "source": "Hangar",
+   "desc": "A barrage of napalm bombs, creating a wall of fire which will stop the enemy in their tracks.",
+   "icon": "armory/s/eagle-napalm-airstrike.svg"
+  },
+  {
+   "name": "Jump Pack",
+   "full": "LIFT-850 Jump Pack",
+   "group": "Backpack",
+   "code": "swwsw",
+   "callIn": 5,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Hangar",
+   "desc": "Enables the user to jump higher than 'gravity' and 'safety' would normally allow. Must be charged before use.",
+   "icon": "armory/s/lift-850-jump-pack.svg"
+  },
+  {
+   "name": "Eagle Smoke Strike",
+   "full": "Eagle Smoke Strike",
+   "group": "Eagle",
+   "code": "wdws",
+   "callIn": 3,
+   "uses": 2,
+   "cooldown": 8,
+   "source": "Hangar",
+   "desc": "A barrage of smoke grenades, creating a thick smoke screen to block enemies' line of sight.",
+   "icon": "armory/s/eagle-smoke-strike.svg"
+  },
+  {
+   "name": "Eagle 110MM Rocket Pods",
+   "full": "Eagle 110MM Rocket Pods",
+   "group": "Eagle",
+   "code": "wdwa",
+   "callIn": 3,
+   "uses": 2,
+   "cooldown": 8,
+   "source": "Hangar",
+   "desc": "A barrage of rocket pods, which the Eagle pilot will release on the largest target near the stratagem beacon.",
+   "icon": "armory/s/eagle-110mm-rocket-pods.svg"
+  },
+  {
+   "name": "Eagle 500kg Bomb",
+   "full": "Eagle 500kg Bomb",
+   "group": "Eagle",
+   "code": "wdsss",
+   "callIn": 3,
+   "uses": 1,
+   "cooldown": 8,
+   "source": "Hangar",
+   "desc": "A large bomb obliterating almost any target close to impact. Make sure to clear the area.",
+   "icon": "armory/s/eagle-500kg-bomb.svg"
+  },
+  {
+   "name": "Orbital Precision Strike",
+   "full": "Orbital Precision Strike",
+   "group": "Orbital",
+   "code": "ddw",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 100,
+   "source": "Bridge",
+   "desc": "A single precision shot from the Destroyer's 'ATLAS' cannon.",
+   "icon": "armory/s/orbital-precision-strike.svg"
+  },
+  {
+   "name": "Orbital Gas Strike",
+   "full": "Orbital Gas Strike",
+   "group": "Orbital",
+   "code": "ddsd",
+   "callIn": 1,
+   "uses": -1,
+   "cooldown": 75,
+   "source": "Bridge",
+   "desc": "A projectile which releases a cloud of corrosive gas, harmful to both organic and robotic lifeforms.",
+   "icon": "armory/s/orbital-gas-strike.svg"
+  },
+  {
+   "name": "Orbital EMS Strike",
+   "full": "Orbital EMS Strike",
+   "group": "Orbital",
+   "code": "ddas",
+   "callIn": 1,
+   "uses": -1,
+   "cooldown": 75,
+   "source": "Bridge",
+   "desc": "A \"\"compliance weapon\"\" to modify enemy behavior. The projectile temporarily stuns all targets within the strike radius.",
+   "icon": "armory/s/orbital-ems-strike.svg"
+  },
+  {
+   "name": "Orbital Smoke Strike",
+   "full": "Orbital Smoke Strike",
+   "group": "Orbital",
+   "code": "ddsw",
+   "callIn": 1,
+   "uses": -1,
+   "cooldown": 100,
+   "source": "Bridge",
+   "desc": "Creates a large, thick smoke screen to block targets' line of sight.",
+   "icon": "armory/s/orbital-smoke-strike.svg"
+  },
+  {
+   "name": "HMG Emplacement",
+   "full": "E/MG-101 HMG Emplacement",
+   "group": "Emplacement",
+   "code": "swadda",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Bridge",
+   "desc": "A manned fortification offering superior firepower against lightly armored targets. Slow to turn, so place it wisely.",
+   "icon": "armory/s/e-mg-101-hmg-emplacement.svg"
+  },
+  {
+   "name": "Shield Generator Relay",
+   "full": "FX-12 Shield Generator Relay",
+   "group": "Emplacement",
+   "code": "ssadad",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 90,
+   "source": "Bridge",
+   "desc": "A stationary energy shield which provides cover against projectiles. has a limited lifetime once deployed.",
+   "icon": "armory/s/fx-12-shield-generator-relay.svg"
+  },
+  {
+   "name": "Tesla Tower",
+   "full": "A/ARC-3 Tesla Tower",
+   "group": "Sentry",
+   "code": "swdwad",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 150,
+   "source": "Bridge",
+   "desc": "A turret which fires electrical charges at targets in close range. To avoid friendly fire, remain prone.",
+   "icon": "armory/s/a-arc-3-tesla-tower.svg"
+  },
+  {
+   "name": "Anti-Personnel Minefield",
+   "full": "MD-6 Anti-Personnel Minefield",
+   "group": "Emplacement",
+   "code": "sawd",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Engineering Bay",
+   "desc": "Deploys a defensive anti-personnel minefield, to halt enemy advance.",
+   "icon": "armory/s/md-6-anti-personnel-minefield.svg"
+  },
+  {
+   "name": "Supply Pack",
+   "full": "B-1 Supply Pack",
+   "group": "Backpack",
+   "code": "saswws",
+   "callIn": 5,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Engineering Bay",
+   "desc": "Supply boxes containing ammunition, with a backpack that allows the user to distribute boxes to fellow Helldivers.",
+   "icon": "armory/s/b-1-supply-pack.svg"
+  },
+  {
+   "name": "Grenade Launcher",
+   "full": "GL-21 Grenade Launcher",
+   "group": "Support Weapons",
+   "code": "sawas",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Engineering Bay",
+   "desc": "A grenade launcher effective against armored infantry. Not intended for use against vehicle armor or fortified buildings.",
+   "icon": "armory/s/gl-21-grenade-launcher.svg"
+  },
+  {
+   "name": "Laser Cannon",
+   "full": "LAS-98 Laser Cannon",
+   "group": "Support Weapons",
+   "code": "saswa",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Engineering Bay",
+   "desc": "A laser weapon firing a continuous beam. Doesn't require ammunition, but will need heat sink replaced if it overheats.",
+   "icon": "armory/s/las-98-laser-cannon.svg"
+  },
+  {
+   "name": "Incendiary Mines",
+   "full": "MD-I4 Incendiary Mines",
+   "group": "Emplacement",
+   "code": "saas",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Engineering Bay",
+   "desc": "Deploys a defensive incendiary minefield, which will set both terrain and targets alight when triggered.",
+   "icon": "armory/s/md-i4-incendiary-mines.svg"
+  },
+  {
+   "name": "\"Guard Dog\" Rover",
+   "full": "AX/LAS-5 \"Guard Dog\" Rover",
+   "group": "Backpack",
+   "code": "swawdd",
+   "callIn": 5,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Engineering Bay",
+   "desc": "An autonomous drone equipped with a laser rifle, providing 360Â° cover. Returns to backpack to cool down.",
+   "icon": "armory/s/ax-las-5-guard-dog-rover.svg"
+  },
+  {
+   "name": "Ballistic Shield Backpack",
+   "full": "SH-20 Ballistic Shield Backpack",
+   "group": "Backpack",
+   "code": "sasswa",
+   "callIn": 5,
+   "uses": -1,
+   "cooldown": 300,
+   "source": "Engineering Bay",
+   "desc": "A backpack which can be wielded as a one-handed ballistic shield, protecting against small arms fire.",
+   "icon": "armory/s/sh-20-ballistic-shield-backpack.svg"
+  },
+  {
+   "name": "Arc Thrower",
+   "full": "ARC-3 Arc Thrower",
+   "group": "Support Weapons",
+   "code": "sdswaa",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Engineering Bay",
+   "desc": "Projects an arc of lightning at close range. Charges up to project bolts, and may discharge through multiple targets.",
+   "icon": "armory/s/arc-3-arc-thrower.svg"
+  },
+  {
+   "name": "Shield Generator Pack",
+   "full": "SH-32 Shield Generator Pack",
+   "group": "Backpack",
+   "code": "swadad",
+   "callIn": 5,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Engineering Bay",
+   "desc": "Encloses the wearer in a spherical shield which blocks high-speed projectiles. Has a limited lifetime once deployed.",
+   "icon": "armory/s/sh-32-shield-generator-pack.svg"
+  },
+  {
+   "name": "Machine Gun Sentry",
+   "full": "A/MG-43 Machine Gun Sentry",
+   "group": "Sentry",
+   "code": "swddw",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Robotics Workshop",
+   "desc": "An agile automated machine gun turret. Will fire at targets even if Helldivers will be caught in the crossfire.",
+   "icon": "armory/s/a-mg-43-machine-gun-sentry.svg"
+  },
+  {
+   "name": "Gatling Sentry",
+   "full": "A/G-16 Gatling Sentry",
+   "group": "Sentry",
+   "code": "swda",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Robotics Workshop",
+   "desc": "An automated turret with an extremely high rate of fire. Caution: does not check if friendly units are in line of fire.",
+   "icon": "armory/s/a-g-16-gatling-sentry.svg"
+  },
+  {
+   "name": "Mortar Sentry",
+   "full": "A/M-12 Mortar Sentry",
+   "group": "Sentry",
+   "code": "swdds",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Robotics Workshop",
+   "desc": "A turret firing powerful shells in a high arc. Effective at long ranges, and able to strike at targets behind cover.",
+   "icon": "armory/s/a-m-12-mortar-sentry.svg"
+  },
+  {
+   "name": "\"Guard Dog\"",
+   "full": "AX/AR-23 \"Guard Dog\"",
+   "group": "Backpack",
+   "code": "swawds",
+   "callIn": 5,
+   "uses": -1,
+   "cooldown": 300,
+   "source": "Robotics Workshop",
+   "desc": "An autonomous drone equipped with a Liberator assault rifle, providing 360Â° cover. Returns to backpack to rearm.",
+   "icon": "armory/s/ax-ar-23-guard-dog.svg"
+  },
+  {
+   "name": "Autocannon Sentry",
+   "full": "A/AC-8 Autocannon Sentry",
+   "group": "Sentry",
+   "code": "swdwaw",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Robotics Workshop",
+   "desc": "An automated cannon turret firing anti-tank ammunition over long ranges. Sacrifice agility for range and power.",
+   "icon": "armory/s/a-ac-8-autocannon-sentry.svg"
+  },
+  {
+   "name": "Rocket Sentry",
+   "full": "A/MLS-4X Rocket Sentry",
+   "group": "Sentry",
+   "code": "swdda",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Robotics Workshop",
+   "desc": "A powerful automated turret, effective against armored targets. The turret will primarily aim at larger enemies.",
+   "icon": "armory/s/a-mls-4x-rocket-sentry.svg"
+  },
+  {
+   "name": "EMS Mortar Sentry",
+   "full": "A/M-23 EMS Mortar Sentry",
+   "group": "Sentry",
+   "code": "swdsd",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Robotics Workshop",
+   "desc": "A turret firing static field generators that slow the advance of enemies.",
+   "icon": "armory/s/a-m-23-ems-mortar-sentry.svg"
+  },
+  {
+   "name": "Patriot Exosuit",
+   "full": "EXO-45 Patriot Exosuit",
+   "group": "Vehicle",
+   "code": "dsawass",
+   "callIn": 0,
+   "uses": 2,
+   "cooldown": 600,
+   "source": "Robotics Workshop",
+   "desc": "A heavily-armored walking exosuit equipped with a rocket launcher and a heavy machine gun.",
+   "icon": "armory/s/exo-45-patriot-exosuit.svg"
+  },
+  {
+   "name": "Heavy Machine Gun",
+   "full": "MG-206 Heavy Machine Gun",
+   "group": "Support Weapons",
+   "code": "sawss",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Patriotic Administration Center",
+   "desc": "A very powerful but difficult-to-wield machine gun with intense recoil.",
+   "icon": "armory/s/mg-206-heavy-machine-gun.svg"
+  },
+  {
+   "name": "Quasar Cannon",
+   "full": "LAS-99 Quasar Cannon",
+   "group": "Support Weapons",
+   "code": "sswad",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Engineering Bay",
+   "desc": "Charges up to fire a powerful, explosive energy burst.  Has a long cooldown period after firing.",
+   "icon": "armory/s/las-99-quasar-cannon.svg"
+  },
+  {
+   "name": "Airburst Rocket Launcher",
+   "full": "RL-77 Airburst Rocket Launcher",
+   "group": "Support Weapons",
+   "code": "swwad",
+   "callIn": 3,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Patriotic Administration Center",
+   "desc": "Fires a rocket that detonates within proximity of a target, and deploys a cluster of explosive bomblets.",
+   "icon": "armory/s/rl-77-airburst-rocket-launcher.svg"
+  },
+  {
+   "name": "Emancipator Exosuit",
+   "full": "EXO-49 Emancipator Exosuit",
+   "group": "Vehicle",
+   "code": "asdwasw",
+   "callIn": 0,
+   "uses": 2,
+   "cooldown": 600,
+   "source": "Robotics Workshop",
+   "desc": "A heavily-armored walking exosuit equipped with dual autocannons.",
+   "icon": "armory/s/exo-49-emancipator-exosuit.svg"
+  },
+  {
+   "name": "Commando",
+   "full": "MLS-4X Commando",
+   "group": "Support Weapons",
+   "code": "sawsd",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 120,
+   "source": "Patriotic Administration Center",
+   "desc": "An expendable missile launcher equipped with four laser-guided missiles.",
+   "icon": "armory/s/mls-4x-commando.svg"
+  },
+  {
+   "name": "Anti-Tank Mines",
+   "full": "Anti-Tank Mines",
+   "group": "Emplacement",
+   "code": "saww",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Engineering Bay",
+   "desc": "Scatters powerful anti-tank mines that deal heavy, armor-penetrating damage. Minefield is less densely packed relative to smaller mines.",
+   "icon": "armory/s/anti-tank-mines.svg"
+  },
+  {
+   "name": "Sterilizer",
+   "full": "TX-41 Sterilizer",
+   "group": "Support Weapons",
+   "code": "sawsa",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Chemical Agents",
+   "desc": "Atomizes caustic chemicals into a fine mist that liquifies sensitive electronics and tissues. Blinds and slows most enemies.",
+   "icon": "armory/s/tx-41-sterilizer.svg"
+  },
+  {
+   "name": "\"Guard Dog\" Dog Breath",
+   "full": "AX/TX-13 \"Guard Dog\" Dog Breath",
+   "group": "Backpack",
+   "code": "swawdw",
+   "callIn": 9.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Chemical Agents",
+   "desc": "A done that defends its user by firing caustic gas at nearby enemies. Returns to backpack to refill.",
+   "icon": "armory/s/ax-tx-13-guard-dog-dog-breath.svg"
+  },
+  {
+   "name": "Orbital Napalm Barrage",
+   "full": "Orbital Napalm Barrage",
+   "group": "Orbital",
+   "code": "ddsadw",
+   "callIn": 11.15,
+   "uses": -1,
+   "cooldown": 300,
+   "source": "Orbital Cannons",
+   "desc": "Launches a prolonged barrage of napalm shells over a wide area, setting a swath of land ablaze in mere moments.",
+   "icon": "armory/s/orbital-napalm-barrage.svg"
+  },
+  {
+   "name": "Directional Shield",
+   "full": "SH-51 Directional Shield",
+   "group": "Backpack",
+   "code": "swadww",
+   "callIn": 9.75,
+   "uses": -1,
+   "cooldown": 300,
+   "source": "Urban Legends",
+   "desc": "A one-handed device that deploys a wide energy barrier in front of the user. The barrier is semipermeable and blocks high-speed projectiles from the outside only, leaving the user free to shoot through it.",
+   "icon": "armory/s/sh-51-directional-shield.svg"
+  },
+  {
+   "name": "Flame Sentry",
+   "full": "A/FLAM-40 Flame Sentry",
+   "group": "Sentry",
+   "code": "swdsww",
+   "callIn": 4.75,
+   "uses": -1,
+   "cooldown": 150,
+   "source": "Urban Legends",
+   "desc": "An automated flamethrower turret. Warning: fuel canister prone to explosion when ruptured.",
+   "icon": "armory/s/a-flam-40-flame-sentry.svg"
+  },
+  {
+   "name": "Anti-Tank Emplacement",
+   "full": "E/AT-12 Anti-Tank Emplacement",
+   "group": "Emplacement",
+   "code": "swaddd",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Urban Legends",
+   "desc": "A powerful manned gun emplacement, capable of taking out armored targets at long ranges.",
+   "icon": "armory/s/e-at-12-anti-tank-emplacement.svg"
+  },
+  {
+   "name": "StA-X3 WASP Launcher",
+   "full": "StA-X3 W.A.S.P. Launcher",
+   "group": "Backpack",
+   "code": "sswsd",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Patriotic Administration Center",
+   "desc": "A versatile missile launcher loaded with seven lock-on homing missiles. These can either be fired from the launcher directly or as an airburst. Includes support backpack required for reloading. Produced by Stal Arms.",
+   "icon": "armory/s/sta-x3-w-a-s-p-launcher.svg"
+  },
+  {
+   "name": "Gunner FRV",
+   "full": "M-102 Gunner FRV",
+   "group": "Vehicle",
+   "code": "asdsdsw",
+   "callIn": 10.5,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Hangar",
+   "desc": "A lightly-armored reconnaissance vehicle mounted with a heavy machinegun.",
+   "icon": "armory/s/m-102-gunner-frv.svg"
+  },
+  {
+   "name": "Portable Hellbomb",
+   "full": "B-100 Portable Hellbomb",
+   "group": "Backpack",
+   "code": "sdwww",
+   "callIn": 9.75,
+   "uses": -1,
+   "cooldown": 300,
+   "source": "Servants of Freedom",
+   "desc": "A backpack-mounted Hellbomb that can be armed by the wearer or an ally, starting a countdown. Users are recommended to remove the backpack before the countdown reaches zero.",
+   "icon": "armory/s/b-100-portable-hellbomb.svg"
+  },
+  {
+   "name": "Gas Mines",
+   "full": "MD-8 Gas Mines",
+   "group": "Emplacement",
+   "code": "saad",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 120,
+   "source": "Engineering Bay",
+   "desc": "Deploys mines that release gas on activation, temporarily blinding and slowing most enemies.",
+   "icon": "armory/s/md-8-gas-mines.svg"
+  },
+  {
+   "name": "Hover Pack",
+   "full": "Lift-860 Hover Pack",
+   "group": "Backpack",
+   "code": "swwsad",
+   "callIn": 9.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Borderline Justice",
+   "desc": "Offers its user brief fixed-height flight, stable enough for pinpoint marksmanship.",
+   "icon": "armory/s/lift-860-hover-pack.svg"
+  },
+  {
+   "name": "Grenadier Battlement",
+   "full": "E/GL-21 Grenadier Battlement",
+   "group": "Emplacement",
+   "code": "sdsad",
+   "callIn": 4.75,
+   "uses": -1,
+   "cooldown": 120,
+   "source": "Bridge",
+   "desc": "A stationary ballistic cover with a mounted grenade launcher. Can protect multiple Helldivers from small arms fire.",
+   "icon": "armory/s/e-gl-21-grenadier-battlement.svg"
+  },
+  {
+   "name": "One True Flag",
+   "full": "CQC-1 One True Flag",
+   "group": "Support Weapons",
+   "code": "saddw",
+   "callIn": 4.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Masters of Ceremony",
+   "desc": "The eternal colors of Super Earth can never be tainted. Only quenched, by the blood of its enemies.",
+   "icon": "armory/s/cqc-1-one-true-flag.svg"
+  },
+  {
+   "name": "De-Escalator",
+   "full": "GL-52 De-Escalator",
+   "group": "Support Weapons",
+   "code": "adwad",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Force of Law",
+   "desc": "A humane grenade launcher firing high-powered arc grenades.",
+   "icon": "armory/s/gl-52-de-escalator.svg"
+  },
+  {
+   "name": "\"Guard Dog\" K-9",
+   "full": "AX/ARC-3 \"Guard Dog\" K-9",
+   "group": "Backpack",
+   "code": "swawda",
+   "callIn": 9.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Force of Law",
+   "desc": "A humane, autonomous drone equipped with a modified Arc Thrower. Capable of projecting arcs of lightning through multiple targets. Does not need to recharge between shots.",
+   "icon": "armory/s/ax-arc-3-guard-dog-k-9.svg"
+  },
+  {
+   "name": "Epoch",
+   "full": "PLAS-45 Epoch",
+   "group": "Support Weapons",
+   "code": "sawad",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Control Group",
+   "desc": "A powerful plasma weapon that fires one blast at a time, each blast exploding on impact. Must be charged to fire. Warning: do not overcharge.",
+   "icon": "armory/s/plas-45-epoch.svg"
+  },
+  {
+   "name": "Laser Sentry",
+   "full": "A/LAS-98 Laser Sentry",
+   "group": "Sentry",
+   "code": "swdswd",
+   "callIn": 4.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Control Group",
+   "desc": "A turret firing powerful and precise laser beams. Warning: overloading heat sink may cause  adverse effects.",
+   "icon": "armory/s/a-las-98-laser-sentry.svg"
+  },
+  {
+   "name": "Warp Pack",
+   "full": "LIFT-182 Warp Pack",
+   "group": "Backpack",
+   "code": "sadsad",
+   "callIn": 9.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Control Group",
+   "desc": "A Dark Fluid-powered backpack that generates a portable micro-wormhole. This safe and well-understood technology allows the wearer to warp short distances. Warning: do not use while pack is  overloaded.",
+   "icon": "armory/s/lift-182-warp-pack.svg"
+  },
+  {
+   "name": "Speargun",
+   "full": "S-11 Speargun",
+   "group": "Support Weapons",
+   "code": "sdsawd",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Dust Devils",
+   "desc": "A speargun firing heavy-duty projectiles. These projectiles release a cloud of gas on impact, and must be carefully loaded one at a time.",
+   "icon": "armory/s/s-11-speargun.svg"
+  },
+  {
+   "name": "Expendable Napalm",
+   "full": "EAT-700 Expendable Napalm",
+   "group": "Support Weapons",
+   "code": "ssawa",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 140,
+   "source": "Dust Devils",
+   "desc": "A single-use weapon that fires a missile containing napalm cluster bombs that release upon impact.",
+   "icon": "armory/s/eat-700-expendable-napalm.svg"
+  },
+  {
+   "name": "Solo Silo",
+   "full": "MS-11 Solo Silo",
+   "group": "Emplacement",
+   "code": "swdss",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Dust Devils",
+   "desc": "A silo that fits one single, powerful missile. Comes with a handheld targeting remote.",
+   "icon": "armory/s/ms-11-solo-silo.svg"
+  },
+  {
+   "name": "\"Guard Dog\" Hot Dog",
+   "full": "AX/FLAM-75 Hot Dog",
+   "group": "Backpack",
+   "code": "swawaa",
+   "callIn": 9.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Python Commandos",
+   "desc": "An autonomous drone equipped with a flamethrower. Returns to pack to refill fuel canisters",
+   "icon": "armory/s/ax-flam-75-hot-dog.svg"
+  },
+  {
+   "name": "Defoliation Tool",
+   "full": "CQC-9 Defoliation Tool",
+   "group": "Support Weapons",
+   "code": "sadds",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Python Commandos",
+   "desc": "A useful field-clearing tool for removing trees, obstacles, and unlucky foes.",
+   "icon": "armory/s/cqc-9-defoliation-tool.svg"
+  },
+  {
+   "name": "Maxigun",
+   "full": "M-1000 Maxigun",
+   "group": "Support Weapons",
+   "code": "sadsww",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Python Commandos",
+   "desc": "A belt-fed minigun with an exceptional ammo capacity. Cannot be reloaded with standard non-belted munitions.",
+   "icon": "armory/s/m-1000-maxigun.svg"
+  },
+  {
+   "name": "C4 Pack",
+   "full": "B/MD C4 Pack",
+   "group": "Backpack",
+   "code": "sdwwdw",
+   "callIn": 9.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Redacted Regiment",
+   "desc": "A backpack containing six adhesive C4 charges and a handheld wireless electronic detonator. Charges can be deployed and detonated individually, or as multiple simultaneous blasts.",
+   "icon": "armory/s/b-md-c4-pack.svg"
+  },
+  {
+   "name": "Breaching Hammer",
+   "full": "CQC-20 Breaching Hammer",
+   "group": "Support Weapons",
+   "code": "sadaw",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Siege Breakers",
+   "desc": "A sledgehammer that can be wielded with or without an explosive charge attached to its head.",
+   "icon": null
+  },
+  {
+   "name": "Leveller",
+   "full": "EAT-411 Leveller",
+   "group": "Support Weapons",
+   "code": "ssaws",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 140,
+   "source": "Siege Breakers",
+   "desc": "A single-use weapon firing a high-yield missile. Discarded after every use.",
+   "icon": null
+  },
+  {
+   "name": "Belt-Fed Grenade Launcher",
+   "full": "GL-28 Belt-Fed Grenade Launcher",
+   "group": "Support Weapons",
+   "code": "sawaww",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Siege Breakers",
+   "desc": "A grenade launcher that can be fired continuously to deliver a nonstop barrage of explosives. ",
+   "icon": null
+  },
+  {
+   "name": "Gas Mortar Sentry",
+   "full": "A/GM-17 Gas Mortar Sentry",
+   "group": "Sentry",
+   "code": "swdsa",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 180,
+   "source": "Entrenched Division",
+   "desc": "An automated turret that fires gas shells. Its targeting system prioritizes hostiles not yet exhibiting symptoms caused by gas inhalation. Users are advised to stay significantly upwind of the resulting crowd control.",
+   "icon": "armory/s/a-gm-17-gas-mortar-sentry.svg"
+  },
+  {
+   "name": "Cremator",
+   "full": "B/FLAM-80 Cremator",
+   "group": "Support Weapons",
+   "code": "ssdsww",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Entrenched Division",
+   "desc": "Incendiary support fed by a massive fuel tank. This heavy flamethrower enables a continuous column of fire to cleanse the battlefield.",
+   "icon": "armory/s/b-flam-80-cremator.svg"
+  },
+  {
+   "name": "Bullet Storm",
+   "full": "MGX-42 Bullet Storm",
+   "group": "Support Weapons",
+   "code": "sasdwa",
+   "callIn": 6.75,
+   "uses": -1,
+   "cooldown": 70,
+   "source": "Exo Experts",
+   "desc": "An expendable pair of machine guns capable of spewing bullets from many barrels for sustained anti-personnel fire.",
+   "icon": "armory/s/mgx-42-bullet-storm.svg"
+  },
+  {
+   "name": "Lumberer Exosuit",
+   "full": "EXO-51 Lumberer Exosuit",
+   "group": "Vehicle",
+   "code": "asdwdaw",
+   "callIn": 10.5,
+   "uses": 3,
+   "cooldown": 420,
+   "source": "Exo Experts",
+   "desc": "A heavily-armored walking exosuit equipped with an anti-tank cannon and a flamethrower.",
+   "icon": "armory/s/exo-51-lumberer-exosuit.svg"
+  },
+  {
+   "name": "Breakthrough Exosuit",
+   "full": "EXO-55 Breakthrough Exosuit",
+   "group": "Vehicle",
+   "code": "asdadsw",
+   "callIn": 10.5,
+   "uses": 3,
+   "cooldown": 420,
+   "source": "Exo Experts",
+   "desc": "A heavily-armored walking exosuit equipped with a flak cannon and a ballistic shield.",
+   "icon": "armory/s/exo-55-breakthrough-exosuit.svg"
+  },
+  {
+   "name": "Meltagun",
+   "full": "40-K Meltagun",
+   "group": "Support Weapons",
+   "code": "sawaas",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Castellan's Creed",
+   "desc": "A short-ranged support weapon that fires a superheated blast of thermal energy, excelling against heavily-armored enemies and structures.",
+   "icon": "armory/s/40-k-meltagun.svg"
+  },
+  {
+   "name": "Apex",
+   "full": "AMW-20 Apex",
+   "group": "Support Weapons",
+   "code": "saawsa",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Scope of Authority",
+   "desc": "A colossal anti-materiel sniper rifle. While its immense kinetic recoil mandates its user crouch or lie prone, its backpack-fed 20mm rounds deliver final, un-appealable verdicts to armoured threats.",
+   "icon": "armory/s/amw-20-apex.svg"
+  },
+  {
+   "name": "Nova",
+   "full": "LAS-44 Nova",
+   "group": "Support Weapons",
+   "code": "sadss",
+   "callIn": 7.75,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Scope of Authority",
+   "desc": "A sleek energy rifle requiring a brief charge cycle to fire a high-precision, non-explosive thermal projectile. Features infinite ammunition and an optimised cooldown cycle enabled by venting steam after each discharge.",
+   "icon": "armory/s/las-44-nova.svg"
+  },
+  {
+   "name": "Eagle Gas Strike",
+   "full": "Eagle Gas Strike",
+   "group": "Eagle",
+   "code": "wdad",
+   "callIn": 4.1,
+   "uses": 2,
+   "cooldown": 15,
+   "source": "Hangar",
+   "desc": "",
+   "icon": "armory/s/eagle-gas-strike.svg"
+  },
+  {
+   "name": "Supply FRV",
+   "full": "M-103 Supply FRV",
+   "group": "Vehicle",
+   "code": "asaaswd",
+   "callIn": 10.5,
+   "uses": -1,
+   "cooldown": 480,
+   "source": "Hangar",
+   "desc": "A high-speed Fast Recon Vehicle equipped with an automated defense turret and a mounted supply rack, allowing frontline personnel to fully replenish ammunition and medical supplies on the move.",
+   "icon": "armory/s/m-103-supply-frv.svg"
+  },
+  {
+   "name": "Bastion MK XVI",
+   "full": "TD-220 Bastion MK XVI",
+   "group": "Vehicle",
+   "code": "asdsaswsw",
+   "callIn": 10.5,
+   "uses": -1,
+   "cooldown": 780,
+   "source": "Hangar",
+   "desc": "A heavily-armored tank destroyer armored with a 120mm high-velocity cannon and a heavy coaxial machinegun.",
+   "icon": "armory/s/td-220-bastion-mk-xvi.svg"
+  },
+  {
+   "name": "Maelstrom",
+   "full": "TD-110 Maelstrom",
+   "group": "Vehicle",
+   "code": "asdsaswad",
+   "callIn": 10.5,
+   "uses": -1,
+   "cooldown": 780,
+   "source": "Hangar",
+   "desc": "A heavily-armoured Infantry Fighting Vehicle (IFV) armed with front-mounted dual Gatling guns, equipped with a deployable smoke screen, and featuring rear-mounted missile silos--its projectiles laser-guided by the gunner's turret.",
+   "icon": "armory/s/td-110-maelstrom.svg"
+  }
+ ],
+ "boosters": [
+  {
+   "name": "Hellpod Space Optimization",
+   "effect": "Helldivers come out of the Hellpod fully stocked on Ammo, Grenades, and Stims.",
+   "source": "Helldivers Mobilize!",
+   "icon": "armory/b/hellpod-space-optimization.webp"
+  },
+  {
+   "name": "Vitality Enhancement",
+   "effect": "Allows all Helldivers to resist injury.",
+   "source": "Helldivers Mobilize!",
+   "icon": "armory/b/vitality-enhancement.webp"
+  },
+  {
+   "name": "UAV Recon Booster",
+   "effect": "Increases all Helldivers' effective radar range.",
+   "source": "Helldivers Mobilize!",
+   "icon": "armory/b/uav-recon-booster.webp"
+  },
+  {
+   "name": "Stamina Enhancement",
+   "effect": "Increases all Helldivers' stamina capacity and recovery.",
+   "source": "Helldivers Mobilize!",
+   "icon": "armory/b/stamina-enhancement.webp"
+  },
+  {
+   "name": "Muscle Enhancement",
+   "effect": "Allows Helldivers to traverse difficult terrain with ease.",
+   "source": "Helldivers Mobilize!",
+   "icon": "armory/b/muscle-enhancement.webp"
+  },
+  {
+   "name": "Increased Reinforcement Budget",
+   "effect": "Increases the number of available reinforcements.",
+   "source": "Helldivers Mobilize!",
+   "icon": "armory/b/increased-reinforcement-budget.webp"
+  },
+  {
+   "name": "Flexible Reinforcement Budget",
+   "effect": "Reduces time until new reinforcements are granted once they've been depleted.",
+   "source": "Steeled Veterans",
+   "icon": "armory/b/flexible-reinforcement-budget.webp"
+  },
+  {
+   "name": "Localization Confusion",
+   "effect": "Increases the time between enemy encounters",
+   "source": "Cutting Edge",
+   "icon": "armory/b/localization-confusion.webp"
+  },
+  {
+   "name": "Expert Extraction Pilot",
+   "effect": "Lowers the time it takes for the extraction shuttle to reach the extraction beacon.",
+   "source": "Democratic Detonation",
+   "icon": "armory/b/expert-extraction-pilot.webp"
+  },
+  {
+   "name": "Motivational Shocks",
+   "effect": "Allows all Helldivers to recover faster after being slowed by an attack, such as acid. Does not mitigate \"area effects,\" such as EMS strikes.",
+   "source": "Polar Patriots",
+   "icon": "armory/b/motivational-shocks.webp"
+  },
+  {
+   "name": "Experimental Infusion",
+   "effect": "In addition to restoring health, Stims temporarily increase movement speed and damage reduction.  Causes trembling.",
+   "source": "Viper Commandos",
+   "icon": "armory/b/experimental-infusion.webp"
+  },
+  {
+   "name": "Firebomb Hellpods",
+   "effect": "Lines all Hellpods with volatile incendiaries that detonate upon impact, igniting any units in vicinity of the drop site.",
+   "source": "Freedom's Flame",
+   "icon": "armory/b/firebomb-hellpods.webp"
+  },
+  {
+   "name": "Dead Sprint",
+   "effect": "Allows Helldivers to keep sprinting even when they are out of stamina, draining their health instead.",
+   "source": "Truth Enforcers",
+   "icon": "armory/b/dead-sprint.webp"
+  },
+  {
+   "name": "Armed Resupply Pods",
+   "effect": "Mounts a modified AR-23 Liberator to all resupply pods, allowing them to double as automatic turrets.",
+   "source": "Urban Legends",
+   "icon": "armory/b/armed-resupply-pods.webp"
+  },
+  {
+   "name": "Sample Extricator",
+   "effect": "Large enemies now have a small chance of dropping Samples on death. Capped at 10 drops per mission.",
+   "source": "Borderline Justice",
+   "icon": "armory/b/sample-extricator.webp"
+  },
+  {
+   "name": "Stun Pods",
+   "effect": "Exposes Hellpod wiring upon surface contact, stunning any units in the vicinity of the drop site.",
+   "source": "Force of Law",
+   "icon": "armory/b/stun-pods.svg"
+  },
+  {
+   "name": "Concealed Insertion",
+   "effect": "Equips Hellpods to deploy smokescreens on impact, obscuring Helldiver deployment.",
+   "source": "Redacted Regiment",
+   "icon": "armory/b/concealed-insertion.svg"
+  },
+  {
+   "name": "Surplus EAT Allocation",
+   "effect": "Grants two free uses of the Expendable Anti-Tank (EAT) Stratagem per mission; enough to grant a full squad one single-use rocket launcher each, provided squad members employ the proper equipment distribution protocol.",
+   "source": "Ironclad Democracy",
+   "icon": "armory/b/surplus-eat-allocation.svg"
+  },
+  {
+   "name": "Integrated Extinguishers",
+   "effect": "Equips Helldiver uniforms with form-fitting, automated, rapid-response fire suppression systems. Significantly reduces the time it takes to naturally extinguish flames without conducting ground-aided smothering manuevers.",
+   "source": "Ironclad Democracy",
+   "icon": "armory/b/integrated-extinguishers.svg"
+  }
+ ],
+ "passives": [
+  {
+   "name": "Democracy Protects",
+   "desc": "50% less chance of getting killed by lethal damage and prevents bleeding from chest hemorrhages."
+  },
+  {
+   "name": "Engineering Kit",
+   "desc": "Reduces recoil while crouching or laying down by 30% and increases grenade capacity by 2."
+  },
+  {
+   "name": "Extra Padding",
+   "desc": "Increases Armor Rating."
+  },
+  {
+   "name": "Fortified",
+   "desc": "Reduces recoil while crouching or laying down by 30% while granting 50% resistance to explosions."
+  },
+  {
+   "name": "Med Kit",
+   "desc": "Increases Stim capacity by 2 and increases their duration by two seconds."
+  },
+  {
+   "name": "Servo-Assisted",
+   "desc": "Increases grenade throwing range by 30% and adds 50% bonus to limb health."
+  },
+  {
+   "name": "Scout",
+   "desc": "Markers placed on maps scan the area every two seconds, reduces enemy detection by 30%."
+  },
+  {
+   "name": "Electrical Conduit",
+   "desc": "Provides 95% resistance to arc damage."
+  },
+  {
+   "name": "Peak Physique",
+   "desc": "Increases melee damage by 50%. Improves weapons handling with less drag on weapon movement."
+  },
+  {
+   "name": "Inflammable",
+   "desc": "Provides 75% damage resistance to fire, allowing bearer to rest assured in their inflammability."
+  },
+  {
+   "name": "Advanced Filtration",
+   "desc": "Provides 80% resistance to gas damage and effects."
+  },
+  {
+   "name": "Unflinching",
+   "desc": "Reduces the amount of aim punch from taking damage while firing a weapon by 95%, reducing the amount of camera shake along with it. Also decreases the amount of time required for your Helldiver to maniacly laugh while constinuously firing their weapon by 1 second."
+  },
+  {
+   "name": "Acclimated",
+   "desc": "Provides 50% resistance to fire, gas, acid, and electrical damage."
+  },
+  {
+   "name": "Siege-Ready",
+   "desc": "Increases reload speed of primary weapons by 30%. Increases ammo capacity of primary weapons by 20%."
+  },
+  {
+   "name": "Integrated Explosives",
+   "desc": "Armor explodes 1.5s after the wearer dies."
+  },
+  {
+   "name": "Gunslinger",
+   "desc": "Increases sidearms reload speed by 40%.  Sidearm draw/holster speed increased by 50%. Sidearm recoil reduced by 70%."
+  },
+  {
+   "name": "Reinforced Epaulettes",
+   "desc": "Increases reload speed of primary weapons by 30%. Gives wearer a 50% chance to avoid grievous limb injury. Increases melee damage by 50%."
+  },
+  {
+   "name": "Ballistic Padding",
+   "desc": "Provides 25% resistance to chest damage. Provides 25% resistance to explosive damage. Prevents all damage from bleeding if chest hemorrhages."
+  },
+  {
+   "name": "Adreno-Defibrillator",
+   "desc": "Provides one-time, short-lived resuscitation upon death, given that the Helldiver's body is still intact. Increases stim effect duration by 2.0s. Provides 50%  resistance to arc damage."
+  },
+  {
+   "name": "Feet First",
+   "desc": "Wearer makes 50% less noise when moving. Increases point-of-interest identification range by 30%. Provides immunity to leg injuries."
+  },
+  {
+   "name": "Desert Stormer",
+   "desc": "Provides 40% resistance to fire, gas, acid, and electrical damage. Increases throwing range by 20%."
+  },
+  {
+   "name": "Rock-Solid",
+   "desc": "Increases melee damage by 40%. Bearer is more resistant to being knocked prone."
+  },
+  {
+   "name": "Reduced Signature",
+   "desc": "Wearer makes 50% less noise when moving. Reduces range at which enemies can detect the wearer by 40%."
+  },
+  {
+   "name": "Supplemental Adrenaline",
+   "desc": "When the wearer takes damage, they regain some stamina. Provides a higher armor rating."
+  },
+  {
+   "name": "Concussive Padding, Reinforced",
+   "desc": "Provides 50% resistance to explosive damage. Provides a higher armor rating."
+  },
+  {
+   "name": "Concussive Padding, Hazmat",
+   "desc": "Provides 50% resistance to explosive damage. Provides 25% resistance to gas damage and effects. Sidearm recoil reduced by 30%."
+  },
+  {
+   "name": "Concussive Padding, Grenadier",
+   "desc": "Provides 50% resistance to explosive damage. Increases initial inventory and holding capacity of throwables by +2."
+  },
+  {
+   "name": "Oxygenator",
+   "desc": "Increases the wearer's walking speed and running speed. Increases the speed and duration of slides."
+  },
+  {
+   "name": "True Grit",
+   "desc": "Increases reload speed of support weapons by 30%. Slightly increases weapon ergonomics to reduce drag on weapon movement."
+  },
+  {
+   "name": "Blunt-Force Mitigation",
+   "desc": "Bearer is more resistant to being knocked prone. Reduces damage taken from impact and collisions by 30%. Provides a higher armor rating."
+  },
+  {
+   "name": "Stationary Shroud",
+   "desc": "Reduces weapon sway while aiming by 35%. Wearer makes 15% less noise when moving. Mimics foliage-level concealment, reducing enemy detection range while the wearer remains stationary and crouched or prone."
+  },
+  {
+   "name": "Kinetic Displacement Mitigation",
+   "desc": "Provides 50% damage resistance to fire, allowing bearer to rest assured in their inflammability. Gives the wearer a 50% chance to avoid grievous limb injury. Reduces damage taken from impact and collisions by 30%."
+  }
+ ]
+}

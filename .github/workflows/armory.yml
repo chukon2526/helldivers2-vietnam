@@ -1,0 +1,46 @@
+# Mỗi ngày cập nhật danh mục quân trang (Helldivers Hub, MIT) và thông tin địch (Helldivers Wiki, CC BY-NC-SA).
+name: Cập nhật quân trang
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: translate
+  cancel-in-progress: false
+
+jobs:
+  armory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Cài công cụ thu nhỏ ảnh
+        run: npm i --silent --no-save --no-audit --no-fund --prefix .tools sharp
+
+      - name: Danh mục vũ khí, stratagem
+        continue-on-error: true
+        run: node scripts/armory.mjs
+
+      - name: Thông tin địch
+        continue-on-error: true
+        run: node scripts/enemies.mjs
+
+      - name: Lưu và đẩy lên
+        run: |
+          git add data/armory.json data/enemies.json assets/armory
+          if git diff --cached --quiet; then echo "Không có gì mới."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Cập nhật tự động: danh mục quân trang"
+          git pull --rebase
+          git push

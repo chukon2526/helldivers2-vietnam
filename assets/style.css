@@ -590,3 +590,66 @@ body.fit main.wrap { padding-top: 12px; padding-bottom: 12px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ===== Tab Quân Trang ===== */
+.qt-patch { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); padding: 12px 16px; margin-bottom: 16px; }
+.qt-patch-head { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; }
+.qt-patch-tag { background: var(--accent); color: #111; font: 700 12px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; padding: 3px 10px; }
+.qt-patch-link { color: var(--accent); font: 600 13px "Chakra Petch", sans-serif; text-decoration: none; }
+.qt-patch-link:hover { text-decoration: underline; }
+.qt-warn { margin: 10px 0 0; color: #ffcf6b; font-size: 14px; }
+.qt-summary { margin: 8px 0 0; font-size: 14px; line-height: 1.55; }
+.qt-factions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+.qt-fac { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 12px; background: var(--panel); border: 2px solid var(--line); color: var(--muted); font: 700 16px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; cursor: pointer; transition: border-color .2s, color .2s, background .2s; }
+.qt-fac .ico { width: 26px; height: 26px; background: var(--fc); opacity: .6; }
+.qt-fac:hover { color: var(--text); border-color: color-mix(in srgb, var(--fc) 50%, var(--line)); }
+.qt-fac.active { color: var(--fc); border-color: var(--fc); background: color-mix(in srgb, var(--fc) 10%, var(--panel)); box-shadow: 0 0 18px color-mix(in srgb, var(--fc) 25%, transparent); }
+.qt-fac.active .ico { opacity: 1; }
+.qt-tagline { font-size: 15px; color: var(--text); border-left: 3px solid var(--fc); padding: 4px 12px; margin: 0 0 18px; background: color-mix(in srgb, var(--fc) 6%, transparent); }
+.qt-sec { margin-bottom: 24px; }
+.qt-h { font: 700 18px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 0 0 10px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.qt-h small { font: 500 13px "Be Vietnam Pro", sans-serif; color: var(--muted); text-transform: none; letter-spacing: 0; }
+.qt-slot { font: 700 13px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--fc); margin: 14px 0 8px; }
+.qt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.qt-item, .qt-enemy { display: flex; gap: 12px; background: var(--panel); border: 1px solid var(--line); padding: 10px 12px; transition: border-color .2s, transform .2s; }
+.qt-item:hover, .qt-enemy:hover { border-color: color-mix(in srgb, var(--fc) 60%, var(--line)); transform: translateY(-2px); }
+.qt-img { width: 56px; height: 56px; flex: none; object-fit: contain; background: #0c0f12; border: 1px solid var(--line); padding: 4px; }
+.qt-img.weapon { width: 96px; height: 56px; }
+.noimg { visibility: hidden; }
+.qt-item-body { min-width: 0; flex: 1; }
+.qt-item-name { font: 700 15px "Chakra Petch", sans-serif; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.qt-item-meta { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; margin-top: 4px; color: var(--muted); font-size: 12px; }
+.qt-code { display: inline-flex; gap: 2px; }
+.qt-code kbd { display: inline-grid; place-items: center; width: 20px; height: 20px; background: #0c0f12; border: 1px solid #3a434e; color: var(--accent); font: 700 12px/1 system-ui, sans-serif; }
+.qt-why { margin: 6px 0 0; font-size: 13.5px; line-height: 1.5; }
+.qt-chg { font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .06em; text-transform: uppercase; padding: 1px 6px; border: 1px solid; }
+.qt-chg.buff { color: #6fdc8c; } .qt-chg.nerf { color: #ff6b6b; } .qt-chg.change { color: #6bb8ff; } .qt-chg.new { color: var(--accent); }
+.qt-chg-note { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
+.qt-chg-note.buff { color: #8fe3a5; } .qt-chg-note.nerf { color: #ff9090; }
+.qt-loadouts { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 10px; }
+.qt-loadout { background: linear-gradient(135deg, color-mix(in srgb, var(--fc) 10%, var(--panel)), var(--panel)); border: 1px solid color-mix(in srgb, var(--fc) 40%, var(--line)); padding: 12px 14px; }
+.qt-loadout-name { font: 700 15px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--fc); }
+.qt-loadout-items { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.qt-lo-cell { background: #0c0f12; border: 1px solid var(--line); padding: 3px; }
+.qt-lo-img { display: block; width: 42px; height: 42px; object-fit: contain; }
+.qt-lo-img.weapon { width: 72px; }
+.qt-enemies { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; }
+.qt-enemy-img { width: 64px; height: 64px; flex: none; object-fit: contain; background: #0c0f12; border: 1px solid var(--line); }
+.qt-all-foes { margin-top: 10px; }
+.qt-all-foes summary { cursor: pointer; color: var(--accent); font: 600 14px "Chakra Petch", sans-serif; padding: 6px 0; }
+.qt-foe-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 4px 14px; margin-top: 6px; }
+.qt-foe { display: grid; grid-template-columns: 32px 1fr auto auto; gap: 10px; align-items: center; padding: 4px 6px; border-bottom: 1px solid var(--line); font-size: 13px; }
+.qt-foe-img { width: 32px; height: 32px; object-fit: contain; }
+.qt-foe-hp { color: var(--text); font-variant-numeric: tabular-nums; }
+.qt-foe-d { color: var(--muted); font-size: 12px; }
+.qt-refs { font-size: 14px; color: var(--muted); }
+.qt-refs a { color: var(--accent); margin-right: 12px; }
+.qt-credits { font-size: 12px; color: var(--muted); margin-top: 24px; border-top: 1px solid var(--line); padding-top: 10px; }
+.qt-credits a { color: var(--muted); }
+#qt-body.qt-in .qt-item, #qt-body.qt-in .qt-loadout, #qt-body.qt-in .qt-enemy { animation: itemIn .45s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i, 0) * .025s); }
+.view.enter .qt-item, .view.enter .qt-loadout, .view.enter .qt-enemy, .view.enter .qt-fac { animation: itemIn .5s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(.05s + var(--i, 0) * .025s); }
+@media (max-width: 700px) {
+  .qt-fac { font-size: 13px; padding: 10px 6px; gap: 6px; } .qt-fac .ico { width: 20px; height: 20px; }
+  .qt-grid, .qt-enemies, .qt-loadouts { grid-template-columns: 1fr; }
+  .tabs a { padding: 8px 6px; font-size: 11px; letter-spacing: .04em; }
+}
