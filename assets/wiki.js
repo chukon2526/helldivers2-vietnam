@@ -350,7 +350,7 @@
     for (const [label, val, max, shown] of rows) {
       if (val == null || val === "") continue;
       const r = el("div", "wk2-barrow"); r.append(el("span", "k", label));
-      const b = el("span", "wk2-bar"); if (max) { const pct = Math.max(4, Math.min(100, (val / max) * 100)); b.style.setProperty("--p", pct + "%"); } else b.classList.add("none");
+      const b = el("span", "wk2-meter"); if (max) { const pct = Math.max(4, Math.min(100, (val / max) * 100)); b.style.setProperty("--p", pct + "%"); } else b.classList.add("none");
       r.append(b, el("b", "v", shown ?? (typeof val === "number" ? nf.format(val) : val)));
       t.append(r);
     }

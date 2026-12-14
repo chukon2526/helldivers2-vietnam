@@ -990,9 +990,9 @@ button.qt-foe.on .qt-foe-name { color: var(--accent); }
 .wk2-barrow { display: grid; grid-template-columns: minmax(110px, 34%) 1fr auto; align-items: center; gap: 12px; padding: 7px 0; border-bottom: 1px solid #20262e; }
 .wk2-barrow .k { font: 600 12px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .wk2-barrow .v { font: 700 14px "Chakra Petch", sans-serif; white-space: nowrap; text-align: right; }
-.wk2-bar { height: 8px; background: repeating-linear-gradient(90deg, #2a3038 0 calc(10% - 3px), transparent calc(10% - 3px) 10%); position: relative; }
-.wk2-bar::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, var(--accent) 0 calc(10% - 3px), transparent calc(10% - 3px) 10%); clip-path: inset(0 calc(100% - var(--p, 0%)) 0 0); }
-.wk2-bar.none { background: none; }
+.wk2-meter { height: 8px; background: repeating-linear-gradient(90deg, #2a3038 0 calc(10% - 3px), transparent calc(10% - 3px) 10%); position: relative; }
+.wk2-meter::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, var(--accent) 0 calc(10% - 3px), transparent calc(10% - 3px) 10%); clip-path: inset(0 calc(100% - var(--p, 0%)) 0 0); }
+.wk2-meter.none { background: none; }
 .wk2-kv { display: grid; grid-template-columns: max-content 1fr; gap: 7px 16px; margin: 8px 0 0; font-size: 14px; }
 .wk2-kv dt { color: var(--muted); } .wk2-kv dd { margin: 0; font-weight: 600; }
 .wk2-note { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; line-height: 1.5; }
