@@ -172,16 +172,14 @@
     if (animate) { body.classList.remove("qt-in"); void body.offsetWidth; body.classList.add("qt-in"); }
   }
 
-  function credits() {
-    $("#qt-credits").innerHTML = 'Danh mục &amp; icon: <a href="https://github.com/damiascus/helldivers-hub-loadout-data" target="_blank" rel="noopener">Helldivers Hub</a> (MIT) · Thông tin địch: <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki</a> (CC BY-NC-SA 4.0) · Bản vá: patch notes chính thức trên Steam · Gợi ý: Helldivers 2 Vietnam tự soạn.';
-  }
+
 
   let shown = false;
   async function onRoute() {
     if ((location.hash || "").slice(1) !== "quan-trang") return;
     try {
       await load();
-      if (!shown) { shown = true; credits(); renderPatch(); renderTabs(); renderBody(false); }
+      if (!shown) { shown = true; renderPatch(); renderTabs(); renderBody(false); }
     } catch (e) {
       $("#qt-body").replaceChildren(el("p", "muted", "Không tải được dữ liệu quân trang. Thử tải lại trang."));
     }

@@ -98,7 +98,7 @@
     const toggle = truth
       ? `<div class="lore-end"><button type="button" class="lore-back">${esc(M.toggleLabel)}</button>${M.toggleHint ? `<p>${esc(M.toggleHint)}</p>` : ""}</div>`
       : `<div class="lore-end"><button type="button" class="lore-forbid"><span class="lore-forbid-btn" aria-hidden="true"></span><span class="lore-forbid-txt"><b>${esc(M.toggleLabel)}</b>${M.toggleHint ? `<small>${esc(M.toggleHint)}</small>` : ""}</span></button></div>`;
-    const foot = `<p class="lore-foot">Nguồn: <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki</a> và <a href="https://blog.playstation.com/tag/helldivers-2/" target="_blank" rel="noopener">PlayStation Blog</a>. Ảnh và phông chữ Automaton (Bot Speak): Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, dùng cho mục đích fan, phi thương mại.</p>`;
+    const foot = ""; // nguồn ảnh/chữ đã chuyển vào hộp ⓘ ở đầu trang
     box.innerHTML = hero + `<div class="lore-main">${toc}<div class="lore-chs">${D.readerGuide ? guide(D.readerGuide) : ""}${all().map(section).join("")}${toggle}${foot}</div></div>`;
   }
 

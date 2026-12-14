@@ -31,5 +31,5 @@ Trang fan tiếng Việt (không chính thức) cho Helldivers 2: Major Order, m
 
 ## Giới hạn đã chốt
 - Không chép ảnh, code, chữ của helldiverscompanion.com, DiversHub, U.GG. Không đọc tự động (scrape) U.GG/DiversHub. Không moi dữ liệu từ file game.
-- Ảnh/icon từ Helldivers Wiki được dùng, phải ghi nguồn (hộp ⓘ và chân tab).
+- Ảnh/icon từ Helldivers Wiki được dùng, phải ghi nguồn (chỉ ghi trong hộp ⓘ ở đầu trang; người dùng đã bỏ dòng nguồn ở chân các tab ngày 15/12).
 - Không đọc/xử lý chìa khóa, token của người dùng; người dùng tự dán bằng `gh secret set`.
