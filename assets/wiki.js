@@ -136,17 +136,18 @@
 
   function enemyDetail(e, compact) {
     const v = D.vi.enemies[e.name] || {};
-    const metaSpots = D.featured.get(e.name);
+    // Đã có danh sách điểm yếu viết tay thì dùng chấm trong spots.json (đặt theo từng bộ phận); bộ chấm cũ trong meta.json chỉ dùng khi chưa có.
+    const metaSpots = v.weak?.length ? null : D.featured.get(e.name);
     const spots = metaSpots || D.spots[e.name] || [];
     const fig = el("div", "qt-weak-fig wk-hero-fig");
     fig.append(img(e.img, e.name, "qt-weak-img"));
     // Danh sách điểm yếu: ưu tiên bản soạn tay (meta), không thì dùng bản Gemini viết từ wiki.
     const list = metaSpots ? metaSpots.map((s) => ({ label: s.label, how: s.how, x: s.x, y: s.y }))
-      : (v.weak?.length ? v.weak : autoWeak(e, spots)).map((w) => { const s = spots.find((p) => p.part && w.part && p.part === w.part) || spots.find((p) => norm(p.label) === norm(w.label)); return { ...w, x: s?.x, y: s?.y }; });
+      : (v.weak?.length ? v.weak : autoWeak(e, spots)).map((w) => { const s = spots.find((p) => p.part && w.part && p.part === w.part); return { ...w, x: s?.x, y: s?.y }; });
     if (!metaSpots) for (const s of spots) if (!list.some((w) => w.x === s.x && w.y === s.y)) list.push({ label: s.label, how: "", x: s.x, y: s.y });
     const notes = el("ol", "qt-weak-notes");
     list.forEach((w, k) => {
-      const li = el("li"); li.append(el("b", null, w.label), el("span", null, w.how || ""));
+      const li = el("li"); const lb = el("b", null, w.label); if (w.x == null && list.some((k) => k.x != null)) lb.append(el("small", "qt-nodot", " · không thấy trên ảnh")); li.append(lb, el("span", null, w.how || ""));
       notes.append(li);
       if (w.x == null) return;
       const dot = el("button", "qt-spot", String(k + 1)); dot.type = "button"; dot.style.left = w.x + "%"; dot.style.top = w.y + "%";

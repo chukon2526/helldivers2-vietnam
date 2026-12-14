@@ -45,7 +45,9 @@ Tài liệu tóm tắt toàn bộ phiên làm việc đầu tiên giữa ngườ
 - Tab riêng giữa Quân Trang và Wiki (`#diem-yeu`, `assets/weak.js`): nút chọn phe (có số loại), ô tìm tên (tìm cả 3 phe), thẻ to chia nhóm giáp nhẹ → chống tăng, thanh nhóm dính dưới header khi cuộn. Màn rộng 3 thẻ một hàng, điện thoại 1 thẻ.
 - Quân Trang đã bỏ mục Điểm yếu, thay bằng nút "Điểm yếu N loại địch phe X" dưới dòng tagline, bấm thì sang tab mới đúng phe.
 - Cách đánh của 87/88 con do Claude viết tay (không chờ Gemini) trong `scripts/weak-src/{automaton,terminids,illuminate}.mjs`, tên bộ phận trong `scripts/weak-src/parts.mjs`. Chạy `node scripts/weak-merge.mjs` để gộp vào `data/wiki-vi.json` (đánh dấu `manual: true`, Gemini không ghi đè). Vox Engine giữ bản Gemini.
-- Muốn sửa câu chữ một con: sửa file trong `scripts/weak-src/` rồi chạy lại `weak-merge.mjs`.
+- Chấm trên ảnh: `scripts/weak-src/spots.mjs`, mỗi bộ phận trong danh sách điểm yếu một chấm (tọa độ % khung vuông). Claude đã soi lại cả 85 ảnh có lưới (14/12, phiên 3). Bộ phận ảnh không chụp tới thì không chấm, trang tự ghi "không thấy trên ảnh". `weak-merge.mjs` ghi ra `data/spots.json` và báo lỗi nếu tên bộ phận sai. Bộ chấm cũ trong `meta.json` không còn dùng cho con đã có danh sách viết tay.
+- Vox Engine cũng đã viết tay lại (bản Gemini cũ ghi tên bộ phận lẫn mã rác).
+- Muốn sửa câu chữ hay dời chấm một con: sửa file trong `scripts/weak-src/` rồi chạy lại `node scripts/weak-merge.mjs`.
 
 ## 2. Đang dở / chờ người dùng chốt
 
@@ -53,8 +55,9 @@ Tài liệu tóm tắt toàn bộ phiên làm việc đầu tiên giữa ngườ
    - (1) Mọi con số lăn khi cập nhật, lóe xanh/đỏ.
    - (2) % giải phóng tự nhích từng giây theo tốc độ đo được.
    - (3) Tùy chọn: Cloudflare Worker trung chuyển, hỏi API mỗi 30 giây và dịch tin mới sau 1–2 phút bằng Cron Trigger (gói free đủ dùng).
-2. **Duyệt nội dung**: người dùng (đang chơi) cần duyệt gợi ý meta trong `meta.json` (soạn theo 7.2.1, game đã lên 8.0.x) và vị trí chấm điểm yếu. Một số chấm đặt theo phỏng đoán: Vox Engine, Rocket Devastator, Charger Behemoth, Hive Guard, Brood Commander. Các con không có chấm: Fleet Carrier, MG Raider, Jet Brigade MG Raider (không có ảnh), Leviathan, Fleshmob, Warp Ship, Illuminate Overship, Veracitor, Gatekeeper, Crescent Overseer, Rupture Charger, Brood Commander.
-3. **Góp ý bản dịch chiến dịch**: người dùng từng nói sẽ góp ý thêm phần dịch "Chiến dịch đang diễn ra".
+2. **Duyệt nội dung**: người dùng (đang chơi) cần duyệt gợi ý meta trong `meta.json` (soạn theo 7.2.1, game đã lên 8.0.x) và chấm điểm yếu. Ảnh tối hoặc góc khó nên chấm còn hơi đoán: Factory Strider, Vox Engine, Fleshmob, Leviathan, Crescent Overseer, Impaler, Rupture Charger, Hive Lord. Không có ảnh: Fleet Carrier, MG Raider, Jet Brigade MG Raider.
+3. **Rework tab Wiki**: người dùng muốn làm lại tab Wiki, **bàn trước rồi mới làm**.
+4. **Góp ý bản dịch chiến dịch**: người dùng từng nói sẽ góp ý thêm phần dịch "Chiến dịch đang diễn ra".
 
 ## 3. Ý tưởng để sau (chỉ mới bàn)
 - Vote cộng đồng: "anh em VN đang mang gì" (Cloudflare D1/KV, chống spam).

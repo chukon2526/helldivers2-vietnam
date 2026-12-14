@@ -1,54 +1,132 @@
 {
- "Vox Engine": [
+ "Factory Strider": [
   {
-   "part": "Fog Lights (2)",
-   "x": 38,
-   "y": 32,
-   "label": "Đèn pha"
+   "part": "Fusion Gatling Guns (2)",
+   "x": 30,
+   "y": 63,
+   "label": "Súng gatling"
+  },
+  {
+   "part": "Head Body",
+   "x": 46,
+   "y": 58,
+   "label": "Mắt (đầu)"
   }
  ],
- "Shredder Tank": [
+ "Vox Engine": [
+  {
+   "part": "Miniguns (2)",
+   "x": 27,
+   "y": 41,
+   "label": "Súng minigun"
+  }
+ ],
+ "Annihilator Tank": [
   {
    "part": "Turret Heatsink",
-   "x": 70,
-   "y": 36,
+   "x": 77,
+   "y": 38,
    "label": "Tản nhiệt tháp pháo"
   },
   {
    "part": "Engine Bay",
    "x": 88,
-   "y": 55,
+   "y": 52,
    "label": "Khoang động cơ"
+  },
+  {
+   "part": "Tracks (2)",
+   "x": 60,
+   "y": 66,
+   "label": "Bánh xích"
+  }
+ ],
+ "Shredder Tank": [
+  {
+   "part": "Turret Heatsink",
+   "x": 54,
+   "y": 40,
+   "label": "Tản nhiệt tháp pháo"
+  },
+  {
+   "part": "Engine Bay",
+   "x": 86,
+   "y": 58,
+   "label": "Khoang động cơ"
+  },
+  {
+   "part": "Tracks (2)",
+   "x": 55,
+   "y": 68,
+   "label": "Bánh xích"
   }
  ],
  "Barrager Tank": [
   {
    "part": "Launch Tubes",
-   "x": 85,
-   "y": 22,
+   "x": 45,
+   "y": 32,
    "label": "Ống phóng tên lửa"
+  },
+  {
+   "part": "Engine Bay",
+   "x": 88,
+   "y": 70,
+   "label": "Khoang động cơ"
+  },
+  {
+   "part": "Tracks (2)",
+   "x": 40,
+   "y": 80,
+   "label": "Bánh xích"
   }
  ],
  "Dropship": [
   {
+   "part": "Thruster (4)",
+   "x": 34,
+   "y": 60,
+   "label": "Động cơ đẩy"
+  },
+  {
    "part": "Fuselage",
-   "x": 55,
-   "y": 45,
+   "x": 54,
+   "y": 44,
    "label": "Thân tàu"
   }
  ],
  "War Strider": [
   {
    "part": "Eyes (2)",
-   "x": 44,
-   "y": 14,
+   "x": 48,
+   "y": 18,
    "label": "Mắt"
   },
   {
    "part": "Hip Joints (2)",
-   "x": 40,
-   "y": 58,
+   "x": 37,
+   "y": 52,
    "label": "Khớp hông"
+  },
+  {
+   "part": "Crotch",
+   "x": 52,
+   "y": 50,
+   "label": "Hông dưới"
+  }
+ ],
+ "Hulk Bruiser": [
+  {
+   "part": "Head",
+   "x": 36,
+   "y": 25,
+   "label": "Mắt (đầu)"
+  },
+  {
+   "part": "Arms (2)",
+   "x": 18,
+   "y": 48,
+   "label": "Tay"
   }
  ],
  "Hulk Scorcher": [
@@ -57,6 +135,12 @@
    "x": 43,
    "y": 35,
    "label": "Mắt (đầu)"
+  },
+  {
+   "part": "Legs (2)",
+   "x": 36,
+   "y": 70,
+   "label": "Chân"
   }
  ],
  "Hulk Obliterator": [
@@ -65,130 +149,306 @@
    "x": 60,
    "y": 36,
    "label": "Mắt (đầu)"
+  },
+  {
+   "part": "Arms (2)",
+   "x": 17,
+   "y": 52,
+   "label": "Tay"
   }
  ],
  "Hulk Firebomber": [
   {
    "part": "Head",
-   "x": 52,
-   "y": 42,
+   "x": 39,
+   "y": 44,
    "label": "Mắt (đầu)"
   }
  ],
  "Jet Brigade Hulk Bruiser": [
   {
-   "part": "Head",
-   "x": 47,
-   "y": 30,
-   "label": "Mắt (đầu)"
+   "part": "Jetpack",
+   "x": 48,
+   "y": 40,
+   "label": "Ba lô phản lực"
   }
  ],
  "Jet Brigade Hulk Scorcher": [
   {
+   "part": "Jetpack",
+   "x": 52,
+   "y": 22,
+   "label": "Ba lô phản lực"
+  },
+  {
    "part": "Head",
-   "x": 45,
-   "y": 38,
+   "x": 50,
+   "y": 37,
    "label": "Mắt (đầu)"
+  },
+  {
+   "part": "Legs (2)",
+   "x": 38,
+   "y": 70,
+   "label": "Chân"
   }
  ],
  "Autonomous Strafer": [
+  {
+   "part": "Wings(2)",
+   "x": 22,
+   "y": 25,
+   "label": "Cánh"
+  },
   {
    "part": "Fuselage",
    "x": 55,
    "y": 50,
    "label": "Thân"
+  }
+ ],
+ "Gunship": [
+  {
+   "part": "Rear Thrusters (2)",
+   "x": 82,
+   "y": 38,
+   "label": "Động cơ sau"
   },
   {
-   "part": "Wings (2)",
-   "x": 30,
-   "y": 22,
-   "label": "Cánh"
+   "part": "Front Thrusters (2)",
+   "x": 22,
+   "y": 45,
+   "label": "Động cơ trước"
+  },
+  {
+   "part": "Fuselage",
+   "x": 42,
+   "y": 40,
+   "label": "Thân tàu"
+  }
+ ],
+ "Devastator": [
+  {
+   "part": "Head",
+   "x": 52,
+   "y": 16,
+   "label": "Đầu"
+  },
+  {
+   "part": "Stomach",
+   "x": 52,
+   "y": 38,
+   "label": "Bụng"
+  },
+  {
+   "part": "Arms (2)",
+   "x": 14,
+   "y": 30,
+   "label": "Tay"
+  }
+ ],
+ "Berserker": [
+  {
+   "part": "Stomach",
+   "x": 46,
+   "y": 42,
+   "label": "Bụng"
+  },
+  {
+   "part": "Head",
+   "x": 48,
+   "y": 25,
+   "label": "Đầu"
+  },
+  {
+   "part": "Leg (2)",
+   "x": 36,
+   "y": 68,
+   "label": "Chân"
+  },
+  {
+   "part": "Pelvis",
+   "x": 50,
+   "y": 52,
+   "label": "Hông"
   }
  ],
  "Rocket Devastator": [
   {
    "part": "Rocket Pods",
-   "x": 76,
-   "y": 15,
-   "label": "Bệ tên lửa"
+   "x": 72,
+   "y": 14,
+   "label": "Ống tên lửa"
+  },
+  {
+   "part": "Head",
+   "x": 52,
+   "y": 32,
+   "label": "Đầu"
+  },
+  {
+   "part": "Stomach",
+   "x": 53,
+   "y": 47,
+   "label": "Bụng"
+  },
+  {
+   "part": "Pelvis",
+   "x": 52,
+   "y": 58,
+   "label": "Hông"
   }
  ],
  "Heavy Devastator": [
   {
    "part": "Head",
-   "x": 57,
+   "x": 53,
    "y": 20,
    "label": "Đầu"
   },
   {
    "part": "Stomach",
-   "x": 50,
-   "y": 45,
+   "x": 49,
+   "y": 44,
    "label": "Bụng"
   },
   {
    "part": "Shield",
-   "x": 75,
+   "x": 74,
    "y": 40,
-   "label": "Khiên (không xuyên)"
+   "label": "Khiên"
   }
  ],
  "Incendiary MG Devastator": [
   {
    "part": "Head",
-   "x": 53,
-   "y": 17,
+   "x": 40,
+   "y": 27,
    "label": "Đầu"
   },
   {
+   "part": "Stomach",
+   "x": 38,
+   "y": 42,
+   "label": "Bụng"
+  },
+  {
    "part": "Shield",
-   "x": 77,
-   "y": 45,
-   "label": "Khiên (không xuyên)"
+   "x": 66,
+   "y": 52,
+   "label": "Khiên"
   }
  ],
  "Conflagration Devastator": [
   {
    "part": "Head",
    "x": 53,
-   "y": 17,
+   "y": 24,
    "label": "Đầu"
   },
   {
    "part": "Stomach",
    "x": 52,
-   "y": 43,
+   "y": 42,
    "label": "Bụng"
   }
  ],
  "Jet Brigade Devastator": [
   {
    "part": "Jetpack",
-   "x": 37,
-   "y": 52,
+   "x": 42,
+   "y": 42,
    "label": "Ba lô phản lực"
+  },
+  {
+   "part": "Head",
+   "x": 62,
+   "y": 22,
+   "label": "Đầu"
+  },
+  {
+   "part": "Stomach",
+   "x": 55,
+   "y": 38,
+   "label": "Bụng"
   }
  ],
  "Radical": [
   {
    "part": "Head",
-   "x": 55,
-   "y": 23,
+   "x": 49,
+   "y": 24,
    "label": "Đầu"
+  },
+  {
+   "part": "Torso Circuits",
+   "x": 48,
+   "y": 40,
+   "label": "Mạch thân"
+  },
+  {
+   "part": "Pelvis and Left Leg",
+   "x": 45,
+   "y": 58,
+   "label": "Hông và chân trái"
   }
  ],
  "Agitator": [
   {
+   "part": "Helmet",
+   "x": 46,
+   "y": 12,
+   "label": "Mũ giáp"
+  },
+  {
    "part": "Head",
-   "x": 48,
-   "y": 15,
+   "x": 50,
+   "y": 18,
    "label": "Đầu"
+  },
+  {
+   "part": "Pelvis and Left Leg",
+   "x": 45,
+   "y": 60,
+   "label": "Hông và chân trái"
+  }
+ ],
+ "Scout Strider": [
+  {
+   "part": "Pilot",
+   "x": 37,
+   "y": 18,
+   "label": "Bot lái"
+  },
+  {
+   "part": "Waist",
+   "x": 45,
+   "y": 48,
+   "label": "Eo"
+  },
+  {
+   "part": "Legs (2)",
+   "x": 30,
+   "y": 70,
+   "label": "Chân"
   }
  ],
  "Reinforced Scout Strider": [
   {
+   "part": "Rockets (4)",
+   "x": 24,
+   "y": 24,
+   "label": "Tên lửa"
+  },
+  {
+   "part": "Waist",
+   "x": 55,
+   "y": 48,
+   "label": "Eo"
+  },
+  {
    "part": "Legs (2)",
-   "x": 62,
+   "x": 40,
    "y": 65,
    "label": "Chân"
   }
@@ -196,13 +456,13 @@
  "Cyborg Hound": [
   {
    "part": "Head",
-   "x": 45,
+   "x": 40,
    "y": 15,
    "label": "Đầu"
   },
   {
    "part": "Torso",
-   "x": 50,
+   "x": 46,
    "y": 45,
    "label": "Thân"
   }
@@ -210,9 +470,21 @@
  "Trooper": [
   {
    "part": "Head",
-   "x": 77,
-   "y": 8,
+   "x": 49,
+   "y": 10,
    "label": "Đầu"
+  },
+  {
+   "part": "Torso",
+   "x": 47,
+   "y": 32,
+   "label": "Thân"
+  },
+  {
+   "part": "Arms (2)",
+   "x": 58,
+   "y": 35,
+   "label": "Tay"
   }
  ],
  "Commissar": [
@@ -221,22 +493,52 @@
    "x": 50,
    "y": 10,
    "label": "Đầu"
+  },
+  {
+   "part": "Torso",
+   "x": 52,
+   "y": 30,
+   "label": "Thân"
   }
  ],
  "Brawler": [
   {
+   "part": "Torso",
+   "x": 53,
+   "y": 25,
+   "label": "Thân"
+  },
+  {
    "part": "Head",
-   "x": 47,
+   "x": 46,
    "y": 8,
    "label": "Đầu"
+  },
+  {
+   "part": "Left Arm",
+   "x": 65,
+   "y": 40,
+   "label": "Tay trái"
   }
  ],
  "Rocket Raider": [
   {
    "part": "Head",
-   "x": 77,
+   "x": 56,
    "y": 10,
    "label": "Đầu"
+  },
+  {
+   "part": "Right Arm",
+   "x": 34,
+   "y": 32,
+   "label": "Tay phải"
+  },
+  {
+   "part": "Torso",
+   "x": 55,
+   "y": 28,
+   "label": "Thân"
   }
  ],
  "Marauder": [
@@ -245,39 +547,69 @@
    "x": 45,
    "y": 10,
    "label": "Đầu"
+  },
+  {
+   "part": "Torso",
+   "x": 47,
+   "y": 30,
+   "label": "Thân"
+  },
+  {
+   "part": "Legs (2)",
+   "x": 42,
+   "y": 78,
+   "label": "Chân"
   }
  ],
  "Assault Raider": [
   {
-   "part": "Head",
-   "x": 48,
-   "y": 15,
-   "label": "Đầu"
+   "part": "Jetpack",
+   "x": 72,
+   "y": 44,
+   "label": "Ba lô phản lực"
   },
   {
-   "part": "Jetpack",
-   "x": 73,
-   "y": 45,
-   "label": "Ba lô phản lực"
+   "part": "Head",
+   "x": 47,
+   "y": 14,
+   "label": "Đầu"
   }
  ],
  "Incendiary Rocket Raider": [
   {
    "part": "Head",
-   "x": 63,
-   "y": 13,
+   "x": 68,
+   "y": 18,
    "label": "Đầu"
+  },
+  {
+   "part": "Torso",
+   "x": 68,
+   "y": 30,
+   "label": "Thân"
   }
  ],
  "Jet Brigade Commissar": [
   {
+   "part": "Jetpack",
+   "x": 52,
+   "y": 24,
+   "label": "Ba lô phản lực"
+  },
+  {
    "part": "Head",
    "x": 45,
-   "y": 8,
+   "y": 9,
    "label": "Đầu"
   }
  ],
  "Jet Brigade Trooper": [
+  {
+   "part": "Jetpack",
+   "x": 58,
+   "y": 27,
+   "label": "Ba lô phản lực"
+  },
   {
    "part": "Head",
    "x": 47,
@@ -287,150 +619,658 @@
  ],
  "Pyro Trooper": [
   {
+   "part": "Fuel Tanks",
+   "x": 30,
+   "y": 17,
+   "label": "Bình nhiên liệu"
+  },
+  {
    "part": "Head",
-   "x": 53,
-   "y": 10,
+   "x": 42,
+   "y": 13,
    "label": "Đầu"
+  }
+ ],
+ "Illuminate Overship": [
+  {
+   "part": "Shield",
+   "x": 50,
+   "y": 20,
+   "label": "Khiên"
+  },
+  {
+   "part": "Port",
+   "x": 52,
+   "y": 33,
+   "label": "Cửa Port"
+  }
+ ],
+ "Leviathan": [
+  {
+   "part": "Turrets (4)",
+   "x": 55,
+   "y": 52,
+   "label": "Tháp súng"
+  },
+  {
+   "part": "Tail",
+   "x": 18,
+   "y": 38,
+   "label": "Đuôi"
   }
  ],
  "Crusher": [
   {
+   "part": "Helmet",
+   "x": 50,
+   "y": 20,
+   "label": "Mũ giáp"
+  },
+  {
    "part": "Head",
-   "x": 55,
-   "y": 9,
+   "x": 53,
+   "y": 25,
    "label": "Đầu"
   },
   {
    "part": "Legs (2)",
-   "x": 45,
-   "y": 70,
+   "x": 28,
+   "y": 88,
    "label": "Chân"
+  }
+ ],
+ "Fleshmob": [
+  {
+   "part": "Head Chunks (6)",
+   "x": 45,
+   "y": 30,
+   "label": "Cụm đầu"
+  },
+  {
+   "part": "Stomach Chunks (2)",
+   "x": 55,
+   "y": 55,
+   "label": "Cụm bụng"
+  },
+  {
+   "part": "Legs (2)",
+   "x": 35,
+   "y": 75,
+   "label": "Chân"
+  }
+ ],
+ "Warp Ship": [
+  {
+   "part": "Beamer",
+   "x": 55,
+   "y": 60,
+   "label": "Đĩa chiếu tia"
+  },
+  {
+   "part": "Bow",
+   "x": 85,
+   "y": 45,
+   "label": "Mũi tàu"
+  }
+ ],
+ "Harvester": [
+  {
+   "part": "Shield Generators (3)",
+   "x": 55,
+   "y": 6,
+   "label": "Gai phát khiên"
+  },
+  {
+   "part": "Left Hip Joint",
+   "x": 32,
+   "y": 28,
+   "label": "Khớp hông"
+  },
+  {
+   "part": "Carapace Weakspots (2)",
+   "x": 42,
+   "y": 13,
+   "label": "Điểm yếu trên mai"
+  },
+  {
+   "part": "Eye",
+   "x": 57,
+   "y": 15,
+   "label": "Mắt"
+  }
+ ],
+ "Veracitor": [
+  {
+   "part": "Head",
+   "x": 58,
+   "y": 28,
+   "label": "Đầu"
+  },
+  {
+   "part": "Pilot",
+   "x": 49,
+   "y": 48,
+   "label": "Phi công"
+  },
+  {
+   "part": "Cockpit Weakspot",
+   "x": 52,
+   "y": 56,
+   "label": "Điểm yếu buồng lái"
+  },
+  {
+   "part": "Upper Arms (2)",
+   "x": 22,
+   "y": 38,
+   "label": "Bắp tay"
+  }
+ ],
+ "Gatekeeper": [
+  {
+   "part": "Shield Generator",
+   "x": 42,
+   "y": 32,
+   "label": "Sừng phát khiên"
+  },
+  {
+   "part": "Pilot",
+   "x": 52,
+   "y": 62,
+   "label": "Phi công"
+  },
+  {
+   "part": "Cockpit Weakspot",
+   "x": 64,
+   "y": 61,
+   "label": "Điểm yếu buồng lái"
+  }
+ ],
+ "Stingray": [
+  {
+   "part": "Gun Ports",
+   "x": 25,
+   "y": 68,
+   "label": "Cửa súng"
+  }
+ ],
+ "Watcher": [
+  {
+   "part": "Body",
+   "x": 35,
+   "y": 48,
+   "label": "Thân"
+  },
+  {
+   "part": "Eye",
+   "x": 42,
+   "y": 44,
+   "label": "Mắt"
+  },
+  {
+   "part": "Side Fins (2)",
+   "x": 40,
+   "y": 32,
+   "label": "Vây"
+  }
+ ],
+ "Overseer": [
+  {
+   "part": "Head",
+   "x": 55,
+   "y": 32,
+   "label": "Đầu"
+  },
+  {
+   "part": "Torso",
+   "x": 52,
+   "y": 50,
+   "label": "Thân"
+  },
+  {
+   "part": "Right Arm",
+   "x": 40,
+   "y": 40,
+   "label": "Tay phải"
+  }
+ ],
+ "Crescent Overseer": [
+  {
+   "part": "Backpack",
+   "x": 80,
+   "y": 43,
+   "label": "Ba lô"
+  },
+  {
+   "part": "Torso",
+   "x": 55,
+   "y": 50,
+   "label": "Thân"
   }
  ],
  "Elevated Overseer": [
   {
    "part": "Head",
-   "x": 33,
-   "y": 31,
+   "x": 38,
+   "y": 12,
    "label": "Đầu"
+  },
+  {
+   "part": "Torso",
+   "x": 35,
+   "y": 45,
+   "label": "Thân"
   }
  ],
  "Wretch": [
   {
    "part": "Head",
-   "x": 50,
+   "x": 52,
    "y": 22,
    "label": "Đầu"
+  },
+  {
+   "part": "Legs (2)",
+   "x": 52,
+   "y": 88,
+   "label": "Chân"
+  },
+  {
+   "part": "Claws (2)",
+   "x": 46,
+   "y": 65,
+   "label": "Móng vuốt"
   }
  ],
  "Obtruder": [
   {
    "part": "Eye",
-   "x": 63,
-   "y": 52,
+   "x": 61,
+   "y": 55,
    "label": "Mắt"
+  },
+  {
+   "part": "Body",
+   "x": 61,
+   "y": 45,
+   "label": "Thân"
+  }
+ ],
+ "Voteless": [
+  {
+   "part": "Head",
+   "x": 49,
+   "y": 34,
+   "label": "Đầu"
+  },
+  {
+   "part": "Legs",
+   "x": 49,
+   "y": 75,
+   "label": "Chân"
+  }
+ ],
+ "Hive Lord": [
+  {
+   "part": "Mouth",
+   "x": 25,
+   "y": 20,
+   "label": "Miệng"
+  },
+  {
+   "part": "Inner Flesh (6)",
+   "x": 52,
+   "y": 70,
+   "label": "Thịt bên trong"
+  },
+  {
+   "part": "Dorsal Plate Armor (6)",
+   "x": 60,
+   "y": 40,
+   "label": "Giáp lưng"
   }
  ],
  "Spore Burst Bile Titan": [
   {
-   "part": "Lower Sac",
+   "part": "Head",
    "x": 50,
+   "y": 32,
+   "label": "Đầu"
+  },
+  {
+   "part": "Lower Sac",
+   "x": 47,
    "y": 45,
-   "label": "Túi bào tử dưới bụng"
+   "label": "Túi dưới bụng"
+  },
+  {
+   "part": "Underside",
+   "x": 49,
+   "y": 54,
+   "label": "Bụng dưới"
+  }
+ ],
+ "Bile Titan": [
+  {
+   "part": "Head",
+   "x": 63,
+   "y": 30,
+   "label": "Đầu"
+  },
+  {
+   "part": "Lower Sac",
+   "x": 42,
+   "y": 41,
+   "label": "Túi dưới bụng"
+  },
+  {
+   "part": "Underside",
+   "x": 50,
+   "y": 48,
+   "label": "Bụng dưới"
   }
  ],
  "Dragonroach": [
   {
    "part": "Wings (4)",
    "x": 25,
-   "y": 32,
+   "y": 37,
    "label": "Cánh"
+  },
+  {
+   "part": "Head",
+   "x": 63,
+   "y": 52,
+   "label": "Đầu"
+  },
+  {
+   "part": "Thorax Sac",
+   "x": 55,
+   "y": 56,
+   "label": "Túi ngực"
+  }
+ ],
+ "Impaler": [
+  {
+   "part": "Head",
+   "x": 42,
+   "y": 60,
+   "label": "Đầu"
+  },
+  {
+   "part": "Leg Flesh (4)",
+   "x": 20,
+   "y": 62,
+   "label": "Thịt chân"
   }
  ],
  "Charger Behemoth": [
   {
+   "part": "Head",
+   "x": 62,
+   "y": 52,
+   "label": "Đầu"
+  },
+  {
    "part": "Butt",
-   "x": 25,
-   "y": 40,
+   "x": 17,
+   "y": 42,
    "label": "Mông"
+  },
+  {
+   "part": "Leg Flesh (4)",
+   "x": 24,
+   "y": 70,
+   "label": "Thịt chân"
+  }
+ ],
+ "Charger": [
+  {
+   "part": "Head",
+   "x": 50,
+   "y": 40,
+   "label": "Đầu"
+  },
+  {
+   "part": "Leg Flesh (4)",
+   "x": 18,
+   "y": 65,
+   "label": "Thịt chân"
   }
  ],
  "Caustic Charger": [
   {
+   "part": "Head",
+   "x": 52,
+   "y": 47,
+   "label": "Đầu"
+  },
+  {
+   "part": "Leg Flesh (4)",
+   "x": 85,
+   "y": 58,
+   "label": "Thịt chân"
+  },
+  {
    "part": "Spore Flesh (6)",
-   "x": 40,
-   "y": 45,
+   "x": 38,
+   "y": 44,
    "label": "Bọc bào tử"
+  }
+ ],
+ "Rupture Charger": [
+  {
+   "part": "Butt",
+   "x": 40,
+   "y": 30,
+   "label": "Mông"
+  },
+  {
+   "part": "Leg Flesh (4)",
+   "x": 85,
+   "y": 55,
+   "label": "Thịt chân"
+  },
+  {
+   "part": "Head",
+   "x": 62,
+   "y": 65,
+   "label": "Đầu"
   }
  ],
  "Alpha Commander": [
   {
    "part": "Head",
    "x": 58,
-   "y": 30,
+   "y": 36,
    "label": "Đầu"
+  },
+  {
+   "part": "Claws (2)",
+   "x": 75,
+   "y": 52,
+   "label": "Càng"
+  },
+  {
+   "part": "Legs (4)",
+   "x": 25,
+   "y": 65,
+   "label": "Chân"
+  }
+ ],
+ "Brood Commander": [
+  {
+   "part": "Head",
+   "x": 62,
+   "y": 52,
+   "label": "Đầu"
+  },
+  {
+   "part": "Legs (4)",
+   "x": 20,
+   "y": 60,
+   "label": "Chân"
+  },
+  {
+   "part": "Claws (2)",
+   "x": 44,
+   "y": 58,
+   "label": "Càng"
+  }
+ ],
+ "Stalker": [
+  {
+   "part": "Head",
+   "x": 84,
+   "y": 44,
+   "label": "Đầu"
+  },
+  {
+   "part": "Underbelly",
+   "x": 55,
+   "y": 58,
+   "label": "Bụng dưới"
   }
  ],
  "Caustic Spewer": [
   {
+   "part": "Head",
+   "x": 76,
+   "y": 52,
+   "label": "Đầu"
+  },
+  {
+   "part": "Mouth",
+   "x": 80,
+   "y": 60,
+   "label": "Miệng"
+  },
+  {
    "part": "Butt",
    "x": 35,
-   "y": 52,
-   "label": "Mông (túi)"
+   "y": 50,
+   "label": "Mông"
+  }
+ ],
+ "Nursing Spewer": [
+  {
+   "part": "Head",
+   "x": 65,
+   "y": 48,
+   "label": "Đầu"
+  },
+  {
+   "part": "Mouth",
+   "x": 68,
+   "y": 55,
+   "label": "Miệng"
+  },
+  {
+   "part": "Butt",
+   "x": 28,
+   "y": 38,
+   "label": "Mông"
   }
  ],
  "Rupture Spewer": [
   {
+   "part": "Head",
+   "x": 80,
+   "y": 55,
+   "label": "Đầu"
+  },
+  {
+   "part": "Mouth",
+   "x": 85,
+   "y": 62,
+   "label": "Miệng"
+  },
+  {
    "part": "Butt",
-   "x": 50,
-   "y": 45,
-   "label": "Mông (túi)"
+   "x": 48,
+   "y": 43,
+   "label": "Mông"
   }
  ],
  "Noxious Spewer": [
   {
-   "part": "Butt",
-   "x": 40,
+   "part": "Head",
+   "x": 58,
    "y": 35,
-   "label": "Mông (túi)"
+   "label": "Đầu"
   },
   {
-   "part": "Head",
-   "x": 68,
+   "part": "Butt",
+   "x": 32,
+   "y": 35,
+   "label": "Mông"
+  },
+  {
+   "part": "Mouth",
+   "x": 66,
    "y": 55,
-   "label": "Đầu"
+   "label": "Miệng"
   }
  ],
  "Predator Stalker": [
   {
    "part": "Head",
    "x": 55,
-   "y": 42,
+   "y": 43,
    "label": "Đầu"
+  },
+  {
+   "part": "Underbelly",
+   "x": 55,
+   "y": 60,
+   "label": "Bụng dưới"
   }
  ],
  "Hive Guard": [
   {
    "part": "Claws (2)",
-   "x": 22,
-   "y": 55,
+   "x": 20,
+   "y": 53,
    "label": "Càng"
+  },
+  {
+   "part": "Head",
+   "x": 57,
+   "y": 48,
+   "label": "Đầu"
+  },
+  {
+   "part": "Front Legs (2)",
+   "x": 35,
+   "y": 60,
+   "label": "Chân trước"
   }
  ],
  "Caustic Warrior": [
   {
    "part": "Head",
-   "x": 47,
-   "y": 45,
+   "x": 63,
+   "y": 40,
    "label": "Đầu"
+  },
+  {
+   "part": "Legs(4)",
+   "x": 20,
+   "y": 60,
+   "label": "Chân"
   }
  ],
  "Alpha Warrior": [
   {
    "part": "Head",
-   "x": 48,
-   "y": 40,
+   "x": 50,
+   "y": 42,
    "label": "Đầu"
+  },
+  {
+   "part": "Legs (4)",
+   "x": 20,
+   "y": 60,
+   "label": "Chân"
   }
  ],
  "Spore Burst Warrior": [
@@ -439,77 +1279,133 @@
    "x": 48,
    "y": 48,
    "label": "Đầu"
+  },
+  {
+   "part": "Legs (4)",
+   "x": 18,
+   "y": 62,
+   "label": "Chân"
   }
  ],
  "Warrior": [
   {
    "part": "Head",
-   "x": 60,
-   "y": 38,
+   "x": 59,
+   "y": 40,
    "label": "Đầu"
+  },
+  {
+   "part": "Legs (4)",
+   "x": 10,
+   "y": 60,
+   "label": "Chân"
   }
  ],
  "Rupture Warrior": [
   {
    "part": "Legs (4)",
-   "x": 28,
-   "y": 62,
+   "x": 26,
+   "y": 61,
    "label": "Chân"
+  },
+  {
+   "part": "Head",
+   "x": 38,
+   "y": 36,
+   "label": "Đầu"
   }
  ],
  "Predator Hunter": [
   {
    "part": "Head",
-   "x": 55,
-   "y": 30,
+   "x": 45,
+   "y": 34,
    "label": "Đầu"
+  },
+  {
+   "part": "Legs (4)",
+   "x": 28,
+   "y": 60,
+   "label": "Chân"
   }
  ],
  "Spore Burst Hunter": [
   {
    "part": "Head",
-   "x": 78,
-   "y": 48,
+   "x": 76,
+   "y": 46,
    "label": "Đầu"
+  },
+  {
+   "part": "Legs (4)",
+   "x": 30,
+   "y": 58,
+   "label": "Chân"
+  }
+ ],
+ "Hunter": [
+  {
+   "part": "Head",
+   "x": 53,
+   "y": 35,
+   "label": "Đầu"
+  },
+  {
+   "part": "Legs (4)",
+   "x": 35,
+   "y": 60,
+   "label": "Chân"
   }
  ],
  "Scavenger": [
   {
    "part": "Head",
-   "x": 52,
-   "y": 47,
+   "x": 57,
+   "y": 55,
    "label": "Đầu"
   }
  ],
  "Caustic Spitter": [
   {
    "part": "Head",
-   "x": 77,
-   "y": 62,
+   "x": 60,
+   "y": 58,
    "label": "Đầu"
+  },
+  {
+   "part": "Limbs (6)",
+   "x": 40,
+   "y": 75,
+   "label": "Chân"
   }
  ],
  "Pouncer": [
   {
    "part": "Head",
-   "x": 40,
-   "y": 30,
+   "x": 48,
+   "y": 40,
    "label": "Đầu"
+  },
+  {
+   "part": "Limbs (6)",
+   "x": 25,
+   "y": 65,
+   "label": "Chân"
   }
  ],
  "Spore Burst Scavenger": [
   {
    "part": "Head",
    "x": 60,
-   "y": 45,
+   "y": 44,
    "label": "Đầu"
   }
  ],
  "Shrieker": [
   {
    "part": "Head",
-   "x": 58,
-   "y": 63,
+   "x": 57,
+   "y": 62,
    "label": "Đầu"
   },
   {
@@ -522,8 +1418,8 @@
  "Noxious Scavenger": [
   {
    "part": "Head",
-   "x": 75,
-   "y": 52,
+   "x": 57,
+   "y": 60,
    "label": "Đầu"
   }
  ]

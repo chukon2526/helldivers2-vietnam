@@ -370,37 +370,34 @@
  },
  "enemies": {
   "Vox Engine": {
-   "h": "865c0dea35",
-   "summary": "Cách hạ nhanh nhất là bắn nát cụm khe tản nhiệt (Vents) màu vàng ở phía sau rồi ném lựu đạn vào cửa sập (Hatches) để diệt ngay tức khắc. Nếu đánh trực diện, dùng vũ khí chống tăng hạng nặng hoặc gọi Orbital Railcannon Strike.",
+   "manual": true,
+   "summary": "Cỗ máy phát loa tuyên truyền, giáp dày phía trước. Vòng ra sau bắn nát cụm khe tản nhiệt để mở cửa sập, rồi ném lựu đạn vào là nổ tung. Đánh trực diện thì cần chống tăng hoặc Orbital Railcannon Strike.",
    "weak": [
-    {
-     "part": "Hatches (2)",
-     "label": "Cửa sập",
-     "how": "Mở ra sau khi phá cụm tản nhiệt, chỉ cần ném 1 quả lựu đạn vào trong là Vox Engine nổ tung ngay lập tức."
-    },
     {
      "part": "Vents (6)",
      "label": "Khe tản nhiệt",
-     "how": "Giáp nhẹ (av 1) và chỉ 300 máu; bắn nổ sẽ truyền thẳng lượng lớn sát thương vào thân chính và mở cửa sập."
+     "how": "Nằm phía sau, giáp mỏng, chỉ 300 máu. Bắn nổ thì truyền nhiều sát thương vào thân và làm lộ cửa sập."
     },
     {
-     "part": "Cannons (2)<!--Macro-Culverins-->",
-     "label": "Pháo chính",
-     "how": "Dùng vũ khí chống tăng như FAF-14 Spear hoặc hỏa lực hạng nặng phá hủy cả hai nòng pháo để tiêu diệt ngay lập tức."
+     "part": "Hatches (2)",
+     "label": "Cửa sập",
+     "how": "Mở ra sau khi phá khe tản nhiệt, ném 1 quả lựu đạn vào là Vox Engine nổ ngay."
     },
     {
-     "part": "Miniguns (2)<!--Hydrogen Duster Arrays-->",
+     "part": "Miniguns (2)",
      "label": "Súng minigun",
-     "how": "Chỉ có 300 máu giáp vừa (av 3), nên bắn rụng trước bằng súng xuyên giáp vừa để dễ dàng luồn ra sau lưng."
+     "how": "300 máu, cần súng xuyên giáp nặng. Bắn rụng trước để dễ luồn ra sau lưng."
+    },
+    {
+     "part": "Cannons (2)",
+     "label": "Pháo chính",
+     "how": "Phá cả hai nòng pháo bằng chống tăng như Spear là nó chết."
     }
    ],
    "parts": {
     "Main": "Thân chính",
     "Sarcophagus": "Khoang quan tài",
     "Torso": "Thân trên",
-    "Cannons (2)<!--Macro-Culverins-->": "Pháo chính",
-    "Missile Launchers (2)<!--Icarus Launchers-->": "Bệ phóng tên lửa",
-    "Miniguns (2)<!--Hydrogen Duster Arrays-->": "Súng minigun",
     "Speakers (2)": "Loa phát thanh",
     "Fog Lights (2)": "Đèn sương mù",
     "Torso Flaps (2)": "Tấm chắn thân",

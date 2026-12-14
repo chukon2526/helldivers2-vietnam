@@ -8,6 +8,11 @@ export default {
     ["Head Body", "Mắt (đầu)", "Phá là chết, cần chống tăng bắn thẳng vào. Mục tiêu nhỏ nên dọn gatling trước cho dễ ngắm."],
     ["Belly Panels (2)", "Tấm bụng", "Giáp mỏng hơn hẳn, phá là chết. Chui xuống gầm bắn bằng súng xuyên giáp nặng hoặc chống tăng."],
     ["Rear Engine Weakspot", "Động cơ sau", "Giáp mỏng nhất trên lưng, sát thương truyền thẳng vào thân."]]],
+  "Vox Engine": ["Cỗ máy phát loa tuyên truyền, giáp dày phía trước. Vòng ra sau bắn nát cụm khe tản nhiệt để mở cửa sập, rồi ném lựu đạn vào là nổ tung. Đánh trực diện thì cần chống tăng hoặc Orbital Railcannon Strike.", [
+    ["Vents (6)", "Khe tản nhiệt", "Nằm phía sau, giáp mỏng, chỉ 300 máu. Bắn nổ thì truyền nhiều sát thương vào thân và làm lộ cửa sập."],
+    ["Hatches (2)", "Cửa sập", "Mở ra sau khi phá khe tản nhiệt, ném 1 quả lựu đạn vào là Vox Engine nổ ngay."],
+    ["Miniguns (2)", "Súng minigun", "300 máu, cần súng xuyên giáp nặng. Bắn rụng trước để dễ luồn ra sau lưng."],
+    ["Cannons (2)", "Pháo chính", "Phá cả hai nòng pháo bằng chống tăng như Spear là nó chết."]]],
   "Annihilator Tank": ["Đừng đứng trước mũi pháo. Vòng ra sau, bắn tản nhiệt tháp pháo bằng Autocannon hoặc Anti-Materiel Rifle, hoặc một phát Spear, Recoilless vào thân.", [
     ["Turret Heatsink", "Tản nhiệt tháp pháo", "Giáp mỏng, nhận gấp đôi sát thương vào thân, phá là chết. Tháp quay chậm nên dễ vòng ra sau."],
     ["Engine Bay", "Khoang động cơ", "Nằm ở đuôi xe, nhận 150% sát thương, phá là chết."],

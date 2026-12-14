@@ -794,3 +794,4 @@ button.qt-foe.on .qt-foe-name { color: var(--accent); }
 .qt-to-weak b { display: block; font: 700 16px "Chakra Petch", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--fc); }
 .qt-to-weak small { color: var(--muted); font-size: 13px; }
 .qt-to-weak-arrow { margin-left: auto; font-size: 28px; color: var(--fc); line-height: 1; }
+.qt-nodot { font: 500 11.5px "Be Vietnam Pro", sans-serif; color: var(--muted); text-transform: none; letter-spacing: 0; }
