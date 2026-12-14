@@ -1246,3 +1246,10 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
 @keyframes lgDrift { to { background-position: 0 30px; } }
 @keyframes lgRoll { to { top: 105vh; } }
 @keyframes lgLoad { to { width: 100%; } }
+/* Cốt Truyện v3: nhãn thời gian nằm trên tiêu đề, mục lục hai dòng */
+.lore-ch > .lore-n { display: inline-block; margin-bottom: 8px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.lore-toc button { flex-direction: column; gap: 1px; }
+.lore-toc button span { min-width: 0; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
+.lore-chs > .lore-ch:first-child { border-left: 3px solid var(--lc); padding-left: 16px; }
+.lore-chs > .lore-ch:first-child p { font-size: 16px; }
+@media (max-width: 860px) { .lore-toc button { flex-direction: row; gap: 6px; } }

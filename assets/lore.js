@@ -22,8 +22,8 @@
   function section(s) {
     const m = s[mode] || {};
     const truth = mode === "intercepted";
-    let h = `<section class="lore-ch" id="${esc(s.id)}"><h3><span class="lore-n">${truth ? "0x" : ""}${esc(s.label)}</span>${esc(m.title)}</h3>`;
-    if (s.id === "lore-chien-tranh-2") h += `<figure class="lore-fig"><img src="${IMG.desert}" alt="Helldiver cắm cờ Siêu Trái Đất trên xác Terminid" loading="lazy" width="1400" height="700"></figure>`;
+    let h = `<section class="lore-ch" id="${esc(s.id)}"><div class="lore-n">${esc(s.label)}</div><h3>${esc(m.title)}</h3>`;
+    if (s.id === "nam-2184-tong-dong-vien") h += `<figure class="lore-fig"><img src="${IMG.desert}" alt="Helldiver cắm cờ Siêu Trái Đất trên xác Terminid" loading="lazy" width="1400" height="700"></figure>`;
     h += paras(m.paragraphs);
     const entries = s.entries || [];
     if (s.id === "lore-ba-phe") {
@@ -38,6 +38,8 @@
     return h + "</section>";
   }
 
+  const all = () => (D.prologue ? [D.prologue] : []).concat(D.sections || []);
+
   function render() {
     const M = D.modes[mode];
     const truth = mode === "intercepted";
@@ -47,12 +49,12 @@
       <p class="lore-sub">${esc(M.intro)}</p>
       <p class="lore-date">Cập nhật đến ${esc(D.inUniverseDate)}</p>
     </div></div>`;
-    const toc = `<nav class="lore-toc" aria-label="Mục lục">${D.sections.map((s) => `<button type="button" data-go="${esc(s.id)}"><span>${truth ? "0x" : ""}${esc(s.label)}</span>${esc((s[mode] || {}).title)}</button>`).join("")}</nav>`;
+    const toc = `<nav class="lore-toc" aria-label="Mục lục">${all().map((s) => `<button type="button" data-go="${esc(s.id)}"><span>${esc(s.label)}</span>${esc((s[mode] || {}).title)}</button>`).join("")}</nav>`;
     const toggle = truth
-      ? `<div class="lore-end"><button type="button" class="lore-back">${esc(M.toggleLabel)}</button><p>${esc(M.toggleHint)}</p></div>`
-      : `<div class="lore-end"><button type="button" class="lore-forbid"><span class="lore-forbid-btn" aria-hidden="true"></span><span class="lore-forbid-txt"><b>${esc(M.toggleLabel)}</b><small>${esc(M.toggleHint)}</small></span></button></div>`;
+      ? `<div class="lore-end"><button type="button" class="lore-back">${esc(M.toggleLabel)}</button>${M.toggleHint ? `<p>${esc(M.toggleHint)}</p>` : ""}</div>`
+      : `<div class="lore-end"><button type="button" class="lore-forbid"><span class="lore-forbid-btn" aria-hidden="true"></span><span class="lore-forbid-txt"><b>${esc(M.toggleLabel)}</b>${M.toggleHint ? `<small>${esc(M.toggleHint)}</small>` : ""}</span></button></div>`;
     const foot = `<p class="lore-foot">${esc(D.outOfUniverseNote)} Ảnh và phông chữ Automaton (Bot Speak): Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, dùng cho mục đích fan, phi thương mại.</p>`;
-    box.innerHTML = hero + `<div class="lore-main">${toc}<div class="lore-chs">${D.sections.map(section).join("")}${toggle}${foot}</div></div>`;
+    box.innerHTML = hero + `<div class="lore-main">${toc}<div class="lore-chs">${all().map(section).join("")}${toggle}${foot}</div></div>`;
   }
 
   function setMode(m) {
