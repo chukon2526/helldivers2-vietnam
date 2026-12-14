@@ -44,7 +44,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          WIKI_VI_MINUTES: "30"
+          WIKI_VI_MINUTES: "15"
+          WIKI_VI_MAX_CALLS: "6"
         run: node scripts/wiki-vi.mjs
 
       - name: Lưu và đẩy lên

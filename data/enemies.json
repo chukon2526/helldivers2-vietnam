@@ -272,7 +272,7 @@
      "fatal": false
     },
     {
-     "name": "Cannons (2)<!--Macro-Culverins-->",
+     "name": "Cannons (2)",
      "health": 3500,
      "av": 4,
      "durability": "70%",
@@ -280,7 +280,7 @@
      "fatal": true
     },
     {
-     "name": "Missile Launchers (2)<!--Icarus Launchers-->",
+     "name": "Missile Launchers (2)",
      "health": 1200,
      "av": 3,
      "durability": "60%",
@@ -288,7 +288,7 @@
      "fatal": false
     },
     {
-     "name": "Miniguns (2)<!--Hydrogen Duster Arrays-->",
+     "name": "Miniguns (2)",
      "health": 300,
      "av": 3,
      "durability": "100%",

@@ -112,7 +112,7 @@
     const meta = el("div", "qt-item-meta");
     if (it?.kind === "strat" && it.code) meta.append(codeKeys(it.code));
     if (it?.kind === "strat" && it.cooldown) meta.append(el("span", null, `Hồi ${it.cooldown}s`));
-    if (it?.kind === "weapon" && it.type) meta.append(el("span", null, it.type));
+    if (it?.kind === "weapon" && it.type) meta.append(el("span", null, ({ "Assault Rifle": "Súng trường tấn công", "Submachine Gun": "Tiểu liên", "Marksman Rifle": "Súng trường thiện xạ", Energy: "Năng lượng", Explosive: "Chất nổ", Special: "Đặc biệt", "Sniper Rifle": "Bắn tỉa", Pistol: "Súng lục", Melee: "Cận chiến" })[it.type] || it.type));
     if (meta.childNodes.length) body.append(meta);
     body.append(el("p", "qt-why", pick.why));
     if (ch?.note) body.append(el("p", "qt-chg-note " + ch.kind, `Bản vá ${ch.version}: ${ch.note}`));

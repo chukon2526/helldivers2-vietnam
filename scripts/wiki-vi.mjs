@@ -17,6 +17,8 @@ const save = () => writeFile(path, JSON.stringify(store, null, 1) + "\n");
 const hash = (s) => createHash("sha1").update(s).digest("hex").slice(0, 10);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const deadline = Date.now() + (+process.env.WIKI_VI_MINUTES || 20) * 60000;
+// Gói miễn phí giới hạn số lượt gọi mỗi ngày: mỗi lần chạy chỉ dùng tối đa chừng này lượt, chừa phần cho việc dịch bản tin.
+let calls = +process.env.WIKI_VI_MAX_CALLS || 6;
 
 async function gemini(system, user) {
   const model = process.env.GEMINI_MODEL || "gemini-flash-latest";
@@ -27,7 +29,7 @@ async function gemini(system, user) {
         generationConfig: { temperature: 0.3, responseMimeType: "application/json" } }),
     });
     if (res.ok) { const j = await res.json(); return JSON.parse(j.candidates[0].content.parts.map((p) => p.text).join("")); }
-    if ((res.status === 429 || res.status >= 500) && i < 4) { await sleep(25000 * (i + 1)); continue; }
+    if (res.status >= 500 && i < 3) { await sleep(20000 * (i + 1)); continue; }
     throw new Error(`Gemini HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
   }
 }
@@ -54,7 +56,7 @@ armor.armor.forEach((a) => addT(a.desc));
 enemies.enemies.forEach((e) => addT(e.desc));
 const todo = [...texts].filter((t) => !store.text[t]);
 console.log(`Mô tả cần dịch: ${todo.length}/${texts.size}`);
-for (let i = 0; i < todo.length && Date.now() < deadline; i += 40) {
+for (let i = 0; i < todo.length && Date.now() < deadline && calls-- > 0; i += 40) {
   const batch = todo.slice(i, i + 40);
   try {
     const r = await gemini(STYLE + `\nTrả về JSON: {"vi": ["...", ...]} — mảng cùng độ dài, cùng thứ tự với đầu vào. Đoạn chỉ là tên riêng thì giữ nguyên.`,
@@ -62,7 +64,7 @@ for (let i = 0; i < todo.length && Date.now() < deadline; i += 40) {
     if (Array.isArray(r.vi) && r.vi.length === batch.length) batch.forEach((t, k) => { if (r.vi[k]) store.text[t] = String(r.vi[k]).trim(); });
     else console.warn("Lô mô tả trả về sai độ dài, bỏ qua.");
     await save();
-  } catch (e) { console.warn("Lỗi dịch mô tả:", e.message); }
+  } catch (e) { console.warn("Lỗi dịch mô tả:", e.message.slice(0, 120)); if (/429/.test(e.message)) { calls = 0; break; } }
   await sleep(7000);
 }
 
@@ -74,24 +76,28 @@ const need = enemies.enemies.filter((e) => {
 });
 console.log(`Địch cần viết điểm yếu: ${need.length}/${enemies.enemies.length}`);
 const SYS_E = STYLE + `
-Từ bảng bộ phận (parts: name, health, av = mức giáp 0–6, toMain = % sát thương truyền vào máu chính, fatal = phá là chết) và mục chiến thuật trên wiki, viết phần "Điểm yếu" cho một loại địch.
-Trả về JSON: {"summary": "1–2 câu: cách hạ nhanh nhất", "weak": [{"part": "<tên bộ phận tiếng Anh y như trong parts>", "label": "tên bộ phận tiếng Việt ngắn", "how": "1 câu: bắn bằng gì, vì sao"}], "parts": {"<tên tiếng Anh>": "<tên tiếng Việt ngắn>"}}
+Với MỖI loại địch trong mảng đầu vào: từ bảng bộ phận (parts: name, health, av = mức giáp 0–6, toMain = % sát thương truyền vào máu chính, fatal = phá là chết) và mục chiến thuật trên wiki, viết phần "Điểm yếu".
+Trả về JSON: {"items": [{"name": "<tên địch y như đầu vào>", "summary": "1–2 câu: cách hạ nhanh nhất", "weak": [{"part": "<tên bộ phận tiếng Anh y như trong parts>", "label": "tên bộ phận tiếng Việt ngắn", "how": "1 câu: bắn bằng gì, vì sao"}], "parts": {"<tên tiếng Anh>": "<tên tiếng Việt ngắn>"}}]}
 - "weak": 1–4 điểm đáng nhắm nhất (giáp thấp, toMain cao, hoặc phá là chết), xếp theo mức hữu ích. Không bịa điều wiki không nói.
 - "parts": dịch tên MỌI bộ phận trong bảng (Main = Thân chính).`;
-for (const e of need) {
-  if (Date.now() > deadline) { console.log("Hết giờ, lượt sau làm tiếp."); break; }
+for (let i = 0; i < need.length; i += 6) {
+  if (Date.now() > deadline || calls-- <= 0) { console.log("Đủ lượt cho hôm nay, lần sau làm tiếp."); break; }
+  const batch = need.slice(i, i + 6);
   try {
-    const r = await gemini(SYS_E, JSON.stringify({ name: e.name, faction: e.faction, health: e.health, parts: e.parts, wiki: (src[e.name] || "").slice(0, 4500) }));
-    const names = new Set(e.parts.map((p) => p.name));
-    store.enemies[e.name] = {
-      h: e._h, summary: String(r.summary || "").trim(),
-      weak: (Array.isArray(r.weak) ? r.weak : []).filter((w) => w && w.label && w.how).slice(0, 4)
-        .map((w) => ({ part: names.has(w.part) ? w.part : null, label: String(w.label).trim(), how: String(w.how).trim() })),
-      parts: r.parts && typeof r.parts === "object" ? r.parts : {},
-    };
+    const r = await gemini(SYS_E, JSON.stringify(batch.map((e) => ({ name: e.name, faction: e.faction, health: e.health, parts: e.parts, wiki: (src[e.name] || "").slice(0, 3000) }))));
+    for (const it of Array.isArray(r.items) ? r.items : []) {
+      const e = batch.find((x) => x.name === it.name); if (!e) continue;
+      const names = new Set(e.parts.map((p) => p.name));
+      store.enemies[e.name] = {
+        h: e._h, summary: String(it.summary || "").trim(),
+        weak: (Array.isArray(it.weak) ? it.weak : []).filter((w) => w && w.label && w.how).slice(0, 4)
+          .map((w) => ({ part: names.has(w.part) ? w.part : null, label: String(w.label).trim(), how: String(w.how).trim() })),
+        parts: it.parts && typeof it.parts === "object" ? it.parts : {},
+      };
+    }
     await save();
-  } catch (err) { console.warn(e.name, err.message); }
-  await sleep(7000);
+  } catch (err) { console.warn("Lỗi viết điểm yếu:", err.message.slice(0, 120)); if (/429/.test(err.message)) break; }
+  await sleep(8000);
 }
 await save();
 console.log("Xong:", Object.keys(store.text).length, "mô tả,", Object.keys(store.enemies).length, "loại địch.");

@@ -19,7 +19,19 @@
     primary: "Vũ khí chính", secondary: "Vũ khí phụ", grenade: "Lựu đạn",
   };
   const vi = (s) => VI[s] || s;
-  const STAT = { damage: "Sát thương", capacity: "Băng đạn", recoil: "Độ giật", "fire rate": "Tốc độ bắn", spare: "Băng dự phòng", "armor penetration": "Xuyên giáp" };
+  const STAT = { damage: "Sát thương", capacity: "Băng đạn", recoil: "Độ giật", "fire rate": "Tốc độ bắn (phát/phút)", spare: "Băng dự phòng", "armor penetration": "Xuyên giáp",
+    "fire limit": "Giới hạn bắn", "damage (flechette)": "Sát thương (đạn phi tiêu)", "damage (stun)": "Sát thương (choáng)", "damage/sec": "Sát thương/giây",
+    "attack speed": "Tốc độ đánh", "stamina drain": "Tốn thể lực", penetration: "Xuyên giáp", "outer radius": "Bán kính nổ ngoài", "fuse time": "Thời gian kích nổ" };
+  // Tên bộ phận địch khi Gemini chưa dịch
+  const PART = [["Main", "Thân chính"], ["Head", "Đầu"], ["Helmet", "Mũ giáp"], ["Eyes?", "Mắt"], ["Faceplate", "Mặt nạ"], ["Mouth", "Miệng"], ["Torso Armor", "Giáp thân"], ["Torso", "Thân"],
+    ["Chest Armor", "Giáp ngực"], ["Stomach", "Bụng"], ["Underside|Underbelly", "Bụng dưới"], ["Inner Flesh", "Thịt bên trong"], ["Butt Armor", "Giáp mông"], ["Butt", "Mông"],
+    ["Rear Armor Plates", "Giáp lưng"], ["Pelvis", "Hông"], ["Hips?|Hip Joints", "Khớp hông"], ["Shoulders?|Pauldrons?", "Vai"], ["Upper Arms", "Bắp tay"], ["Forearms", "Cẳng tay"],
+    ["Arms?", "Tay"], ["Claws", "Càng"], ["Leg Armor", "Giáp chân"], ["Leg Flesh", "Thịt chân"], ["Legs?|Limbs", "Chân"], ["Wings?", "Cánh"], ["Tail", "Đuôi"], ["Spine", "Sống lưng"],
+    ["Heatsink", "Tản nhiệt"], ["Jetpack", "Ba lô phản lực"], ["Backpack", "Ba lô"], ["Shield Generator", "Máy phát khiên"], ["Shield", "Khiên"], ["Cockpit Weakspot", "Điểm yếu buồng lái"],
+    ["Cockpit", "Buồng lái"], ["Pilot", "Phi công"], ["Engine Bay", "Khoang động cơ"], ["Engine", "Động cơ"], ["Tracks", "Bánh xích"], ["Turret Heatsink", "Tản nhiệt tháp pháo"],
+    ["Turret", "Tháp pháo"], ["Hull", "Thân xe"], ["Fuselage", "Thân tàu"], ["Thrusters?", "Động cơ đẩy"], ["Vents", "Lỗ thông hơi"], ["Fuel Tanks?", "Bình nhiên liệu"], ["Sac", "Túi"],
+    ["Carapace", "Mai"], ["Rockets?|Rocket Pods|Launch Tubes|Missile Launchers", "Tên lửa"], ["Cannons?|Guns?|HMG|Miniguns", "Súng"], ["Spore Flesh", "Bọc bào tử"]];
+  const partVi = (n) => { const base = n.replace(/\s*\(.*?\)\s*$/, ""), cnt = (n.match(/\((\d+)\)/) || [])[1]; for (const [re, v] of PART) if (new RegExp(`^(?:${re})$`, "i").test(base)) return v + (cnt ? ` (${cnt})` : ""); return n; };
   const AV = ["Không giáp", "Giáp nhẹ", "Giáp vừa", "Giáp nặng", "Chống tăng I", "Chống tăng II", "Chống tăng III", "Chống tăng IV"];
 
   let D = null, loading = null;
@@ -37,7 +49,7 @@
     return loading;
   }
 
-  const img = (src, alt, cls) => { const i = el("img", cls); i.alt = alt || ""; i.loading = "lazy"; i.decoding = "async"; if (src) i.src = "assets/" + src; else i.classList.add("noimg"); return i; };
+  const img = (src, alt, cls) => { const i = el("img", cls); i.alt = alt || ""; i.loading = /hero|weak/.test(cls) ? "eager" : "lazy"; i.decoding = "async"; if (src) i.src = "assets/" + src; else i.classList.add("noimg"); return i; };
   const codeKeys = (code) => { const b = el("span", "qt-code"); for (const c of code) b.append(el("kbd", null, ARROW[c] || "?")); return b; };
   const kv = (rows) => { const t = el("dl", "wk-kv"); for (const [k, v] of rows) if (v != null && v !== "") { t.append(el("dt", null, k)); const dd = el("dd"); dd.append(v); t.append(dd); } return t; };
 
@@ -103,6 +115,25 @@
     },
   };
 
+  // Khi chưa có bản viết tay/Gemini: tự suy điểm yếu từ bảng bộ phận (giáp mỏng, phá là chết, nhận nhiều sát thương)
+  const NEED = (av) => av <= 1 ? "súng thường bắn xuyên được" : av === 2 ? "cần súng xuyên giáp vừa" : av === 3 ? "cần súng xuyên giáp nặng hoặc chất nổ" : "cần vũ khí chống tăng";
+  function autoWeak(e, spots) {
+    const parts = (e.parts || []).filter((p) => p.name !== "Main" && p.av != null && !/^0%$/.test(p.toMain || ""));
+    const pct = (p) => parseInt(p.toMain, 10) || 0;
+    const score = (p) => (p.fatal ? 3 : 0) + (5 - Math.min(p.av, 5)) + (pct(p) >= 150 ? 2 : 0);
+    const order = [...spots.map((s) => parts.find((p) => p.name === s.part)).filter(Boolean), ...parts.sort((a, b) => score(b) - score(a))];
+    const out = [];
+    for (const p of order) {
+      if (out.some((w) => w.part === p.name) || out.length >= 4) continue;
+      if (!spots.some((s) => s.part === p.name) && score(p) < 5) continue;
+      const bits = [NEED(p.av)];
+      if (p.fatal) bits.push("phá là chết");
+      if (pct(p) >= 150) bits.push(`nhận ${p.toMain} sát thương vào thân`);
+      const how = bits.join(", "); out.push({ part: p.name, label: partVi(p.name), how: how[0].toUpperCase() + how.slice(1) + "." });
+    }
+    return out;
+  }
+
   function enemyDetail(e, compact) {
     const v = D.vi.enemies[e.name] || {};
     const metaSpots = D.featured.get(e.name);
@@ -111,7 +142,7 @@
     fig.append(img(e.img, e.name, "qt-weak-img"));
     // Danh sách điểm yếu: ưu tiên bản soạn tay (meta), không thì dùng bản Gemini viết từ wiki.
     const list = metaSpots ? metaSpots.map((s) => ({ label: s.label, how: s.how, x: s.x, y: s.y }))
-      : (v.weak || []).map((w) => { const s = spots.find((p) => p.part && w.part && p.part === w.part) || spots.find((p) => norm(p.label) === norm(w.label)); return { ...w, x: s?.x, y: s?.y }; });
+      : (v.weak?.length ? v.weak : autoWeak(e, spots)).map((w) => { const s = spots.find((p) => p.part && w.part && p.part === w.part) || spots.find((p) => norm(p.label) === norm(w.label)); return { ...w, x: s?.x, y: s?.y }; });
     if (!metaSpots) for (const s of spots) if (!list.some((w) => w.x === s.x && w.y === s.y)) list.push({ label: s.label, how: "", x: s.x, y: s.y });
     const notes = el("ol", "qt-weak-notes");
     list.forEach((w, k) => {
@@ -150,7 +181,7 @@
       for (const p of e.parts) {
         const tr = el("tr");
         if (p.av != null && p.av <= 1 && p.fatal) tr.className = "soft";
-        tr.append(el("td", null, (v.parts && v.parts[p.name]) || p.name), el("td", null, p.health === "main" ? "dùng máu thân" : p.health != null ? nf.format(p.health) : "–"),
+        tr.append(el("td", null, (v.parts && v.parts[p.name]) || partVi(p.name)), el("td", null, p.health === "main" ? "dùng máu thân" : p.health != null ? nf.format(p.health) : "–"),
           el("td", "av av" + p.av, p.av != null ? AV[p.av] || "Cấp " + p.av : "–"), el("td", null, p.toMain || "–"), el("td", null, p.fatal ? "Có" : "Không"));
         tb.append(tr);
       }
