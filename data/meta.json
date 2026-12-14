@@ -2,12 +2,6 @@
  "patch": "7.2.1",
  "updated": "2026-12-14",
  "note": "Gợi ý do Helldivers 2 Vietnam tự soạn, tham khảo bảng xếp hạng cập nhật theo bản vá 7.2.1. Chơi được ở độ khó 7–10; món nào hợp tay thì cứ mang.",
- "refs": [
-  {
-   "name": "U.GG – bảng xếp hạng vũ khí & stratagem",
-   "url": "https://u.gg/hd2/tier-list/helldivers-2-primary-weapons-tier-list"
-  }
- ],
  "factions": {
   "Automaton": {
    "tagline": "Địch bắn xa, giáp dày, đi theo đội hình. Ưu tiên súng chính xác và vũ khí chống tăng, tận dụng chỗ nấp.",

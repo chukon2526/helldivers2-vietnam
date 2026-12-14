@@ -31,13 +31,36 @@ const plain = (s) => s
   .replace(/\{\{[^{}]*\}\}/g, "").replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, "$1")
   .replace(/<[^>]+>/g, " ").replace(/'{2,}/g, "").replace(/\s+/g, " ").trim();
 
+// Lấy chữ của một mục (== Tên ==) trong trang, bỏ bảng và template, giữ gạch đầu dòng.
+function section(src, name) {
+  const m = src.match(new RegExp(`^==\\s*${name}\\s*==\\s*$([\\s\\S]*?)(?=^==[^=]|(?![\\s\\S]))`, "m"));
+  if (!m) return "";
+  let t = m[1].replace(/\{\|[\s\S]*?\|\}/g, "").replace(/<gallery[\s\S]*?<\/gallery>/gi, "").replace(/<ref[\s\S]*?(<\/ref>|\/>)/gi, "");
+  t = t.replace(/\{\{Armor\|(\d+)[^}]*\}\}/gi, "armor $1").replace(/\{\{[^{}]*\}\}/g, "").replace(/\[\[(?:File|Image):[^\]]*\]\]/gi, "")
+    .replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, "$1").replace(/<[^>]+>/g, " ").replace(/'{2,}/g, "");
+  return t.split("\n").map((l) => l.replace(/[ \t]+/g, " ").trim()).filter(Boolean).join("\n").slice(0, 5000);
+}
+const src = {};
+// Bảng giải phẫu: {{Anatomy Row | part_name = … | health = … | av = … | durability = … | percent_to_main = … | fatal = …}}
+function anatomy(src0) {
+  const parts = [];
+  for (const m of src0.matchAll(/\{\{\s*Anatomy Row([\s\S]*?)\n\s*\}\}/g)) {
+    const f = (k) => { const r = m[1].match(new RegExp(`\\|\\s*${k}\\s*=\\s*([^\\n|]*)`)); return r ? r[1].replace(/<br\s*\/?>/gi, " ").replace(/\{\{[^}]*\}\}|\[\[|\]\]|'{2,}/g, "").replace(/\s+/g, " ").trim() : ""; };
+    const name = f("part_name"); if (!name) continue;
+    const num = (v) => { const x = v.match(/\d[\d,]*/); return x ? parseInt(x[0].replace(/,/g, ""), 10) : null; };
+    const hp = f("health");
+    parts.push({ name, health: /main/i.test(hp) ? "main" : num(hp), av: num(f("av")), durability: f("durability") || null, toMain: f("percent_to_main") && f("percent_to_main") !== "-" ? f("percent_to_main") : null, fatal: /^yes/i.test(f("fatal")) });
+  }
+  return parts;
+}
+
 const enemies = [];
 for (let i = 0; i < titles.length; i += 10) {
   const batch = titles.slice(i, i + 10);
   const res = await q({ action: "query", prop: "revisions|categories", rvprop: "content", rvslots: "main", cllimit: "max", titles: batch.join("|") });
   for (const p of res.query.pages) {
-    const src = p.revisions?.[0]?.slots?.main?.content || "";
-    const box = src.slice(src.indexOf("{{Infobox Enemy"));
+    const src0 = p.revisions?.[0]?.slots?.main?.content || "";
+    const box = src0.slice(src0.indexOf("{{Infobox Enemy"));
     if (!box) continue;
     // Trường "faction" có thể là nhánh phụ (Caustic Strain, Jet Brigade…): khi đó dựa vào danh mục của trang.
     const cats = (p.categories || []).map((c) => c.title.replace(/^Category:/, ""));
@@ -47,7 +70,9 @@ for (let i = 0; i < titles.length; i += 10) {
     const hm = field(box, "health").match(/\d[\d,.]*/); // số đầu tiên (có trang ghi nhiều mức máu)
     const health = hm ? parseInt(hm[0].replace(/[,.]/g, ""), 10) : null;
     const diff = parseInt(plain(field(box, "min_difficulty")), 10) || null;
-    enemies.push({ name: p.title, faction, health, minDifficulty: diff, desc: plain(field(box, "description")), image: field(box, "image").replace(/^File:/i, "") || null });
+    const parts = anatomy(src0);
+    src[p.title] = ["Tactical Information", "Strategy", "Tips"].map((n) => { const t = section(src0, n); return t ? `## ${n}\n${t}` : ""; }).filter(Boolean).join("\n\n");
+    enemies.push({ name: p.title, faction, health, minDifficulty: diff, desc: plain(field(box, "description")), parts, image: field(box, "image").replace(/^File:/i, "") || null });
   }
 }
 
@@ -85,3 +110,7 @@ const json = JSON.stringify(out, null, 1) + "\n";
 if (old === json) console.log("Dữ liệu địch không đổi.");
 else { await writeFile(path, json); console.log(`Đã cập nhật ${enemies.length} loại địch.`); }
 console.log(`Tải mới ${downloaded} ảnh địch.`);
+// Chữ gốc mục giải phẫu / chiến thuật cho bước dịch điểm yếu (không đưa lên web).
+await mkdir(join(root, "tmp"), { recursive: true });
+await writeFile(join(root, "tmp/enemy-src.json"), JSON.stringify(src, null, 1));
+console.log("Mẹo đánh có cho", Object.values(src).filter(Boolean).length, "/", enemies.length, "loại địch.");

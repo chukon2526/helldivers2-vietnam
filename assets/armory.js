@@ -203,11 +203,6 @@
     }
     det.append(list); en.append(det);
 
-    // Tham khảo
-    const refs = el("p", "qt-refs");
-    refs.append("Xem bảng xếp hạng đầy đủ: ");
-    for (const r of data.meta.refs || []) { const a = el("a", null, r.name + " ›"); a.href = r.url; a.target = "_blank"; a.rel = "noopener"; refs.append(a); }
-    body.append(refs);
 
     if (animate) { body.classList.remove("qt-in"); void body.offsetWidth; body.classList.add("qt-in"); }
   }

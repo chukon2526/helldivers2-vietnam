@@ -10,7 +10,25 @@
    "faction": "Automaton",
    "health": 18001,
    "minDifficulty": 1,
-   "desc": "Massive capital ships, these units act as command centers for Automaton ground forces"
+   "desc": "Massive capital ships, these units act as command centers for Automaton ground forces",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 18001,
+     "av": 10,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Hull",
+     "health": 18001,
+     "av": 10,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ]
   },
   {
    "name": "Factory Strider",
@@ -18,6 +36,208 @@
    "health": 10000,
    "minDifficulty": 4,
    "desc": "Massive Automaton quad-walker, armed with twin fusion gatling guns and a large burst-cannon. Capable of creating and deploying squads of Devastators.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 10000,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Stratagem Scrambler",
+     "health": 5000,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": false
+    },
+    {
+     "name": "Cannon Turret",
+     "health": 900,
+     "av": 5,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": false
+    },
+    {
+     "name": "Fusion Gatling Guns (2)",
+     "health": 300,
+     "av": 3,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": false
+    },
+    {
+     "name": "Head Armor",
+     "health": 1500,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Head Body",
+     "health": 2500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Neck Armor",
+     "health": 1500,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Neck",
+     "health": 2500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Front Top Armor",
+     "health": 2200,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Front Engine Weakspot",
+     "health": 2000,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Front Armor",
+     "health": 2200,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Side Armor (2)",
+     "health": 2200,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Engine Armor",
+     "health": 2200,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Engine Weakspot",
+     "health": 1500,
+     "av": 3,
+     "durability": "75%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Armor",
+     "health": 2200,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Leg Armor (8)",
+     "health": 1500,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Knee Armor (4)",
+     "health": 800,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Leg Assembly (4)",
+     "health": 1500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "40%",
+     "fatal": true
+    },
+    {
+     "name": "Belly Panels (2)",
+     "health": 1200,
+     "av": 3,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Head Body (Broken Head Armor)",
+     "health": 2500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Neck",
+     "health": 2500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Circuits Front (Broken Front Armor)",
+     "health": 1200,
+     "av": 3,
+     "durability": "100%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Side Circuits (2) (Broken Side Armor)",
+     "health": 1200,
+     "av": 3,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Rear Circuits (Broken Rear Armor)",
+     "health": 1200,
+     "av": 3,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Leg Assembly (4) (Broken Leg Armor)",
+     "health": 1500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "40%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/factory-strider.webp"
   },
   {
@@ -26,6 +246,120 @@
    "health": 9000,
    "minDifficulty": 7,
    "desc": "Massive Cyborg Mech equipped with heavy fusion cannons, a missile array, and gatling guns.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 9000,
+     "av": 5,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Sarcophagus",
+     "health": 7000,
+     "av": 5,
+     "durability": "60%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Torso",
+     "health": 9000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Cannons (2)<!--Macro-Culverins-->",
+     "health": 3500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Missile Launchers (2)<!--Icarus Launchers-->",
+     "health": 1200,
+     "av": 3,
+     "durability": "60%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Miniguns (2)<!--Hydrogen Duster Arrays-->",
+     "health": 300,
+     "av": 3,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": false
+    },
+    {
+     "name": "Speakers (2)",
+     "health": 800,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Fog Lights (2)",
+     "health": 50,
+     "av": 1,
+     "durability": "60%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Torso Flaps (2)",
+     "health": 500,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Vents (6)",
+     "health": 300,
+     "av": 1,
+     "durability": "60%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Hatches (2)",
+     "health": null,
+     "av": 0,
+     "durability": "-",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Undercarriage",
+     "health": 9000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Trackpod Latches (4)",
+     "health": 2000,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Tracks (4)",
+     "health": 3000,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "60%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/vox-engine.webp"
   },
   {
@@ -34,6 +368,72 @@
    "health": 4000,
    "minDifficulty": 3,
    "desc": "Tank-armored Automaton unit armed with fusion machine guns and a large cannon.",
+   "parts": [
+    {
+     "name": "Turret Main",
+     "health": 2100,
+     "av": 5,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Turret Front",
+     "health": "main",
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Turret Heatsink",
+     "health": 750,
+     "av": 3,
+     "durability": "100%",
+     "toMain": "200%",
+     "fatal": true
+    },
+    {
+     "name": "Hull Main",
+     "health": 4000,
+     "av": 5,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Hull Front",
+     "health": "main",
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Hull Sides (2)",
+     "health": "main",
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Engine Bay",
+     "health": 1500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "150%",
+     "fatal": true
+    },
+    {
+     "name": "Tracks (2)",
+     "health": 750,
+     "av": 3,
+     "durability": "80%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/annihilator-tank.webp"
   },
   {
@@ -42,6 +442,72 @@
    "health": 4000,
    "minDifficulty": 3,
    "desc": "Tank variant armed with a quad-linked heavy fusion cycler turret.",
+   "parts": [
+    {
+     "name": "Turret Main",
+     "health": 2100,
+     "av": 5,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Turret Front and Sides",
+     "health": "main",
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Turret Heatsink",
+     "health": 750,
+     "av": 3,
+     "durability": "100%",
+     "toMain": "200%",
+     "fatal": true
+    },
+    {
+     "name": "Hull Main",
+     "health": 4000,
+     "av": 5,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Hull Front",
+     "health": "main",
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Hull Side (2)",
+     "health": "main",
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Engine Bay",
+     "health": 1500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "150%",
+     "fatal": true
+    },
+    {
+     "name": "Tracks (2)",
+     "health": 750,
+     "av": 3,
+     "durability": "80%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/shredder-tank.webp"
   },
   {
@@ -50,6 +516,64 @@
    "health": 4000,
    "minDifficulty": 7,
    "desc": "Tank variant armed with a large missile array capable of direct & mortar fire.",
+   "parts": [
+    {
+     "name": "Turret Main",
+     "health": 2100,
+     "av": 5,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Launch Tubes",
+     "health": 1500,
+     "av": 3,
+     "durability": "100%",
+     "toMain": "150%",
+     "fatal": true
+    },
+    {
+     "name": "Hull Main",
+     "health": 4000,
+     "av": 5,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Hull Front",
+     "health": "main",
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Hull Sides (2)",
+     "health": "main",
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Engine Bay",
+     "health": 1500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "150%",
+     "fatal": true
+    },
+    {
+     "name": "Tracks (2)",
+     "health": 750,
+     "av": 3,
+     "durability": "80%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/barrager-tank.webp"
   },
   {
@@ -58,6 +582,32 @@
    "health": 3500,
    "minDifficulty": 1,
    "desc": "Unarmed Automaton ship that drops in fellow Automaton units in response to a Bot Drop flare.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 3500,
+     "av": 5,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Fuselage",
+     "health": "main",
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Thruster (4)",
+     "health": 1500,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "0%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/dropship.webp"
   },
   {
@@ -66,6 +616,88 @@
    "health": 3500,
    "minDifficulty": 6,
    "desc": "Heavily armored Automaton walker unit armed with Heavy Fusion Repeaters and explosive grenade launchers.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 3500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 3300,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "80%",
+     "fatal": true
+    },
+    {
+     "name": "Eyes (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "30%",
+     "fatal": true
+    },
+    {
+     "name": "Fusion Cannons (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "80%",
+     "toMain": null,
+     "fatal": false
+    },
+    {
+     "name": "Grenade Launchers (2)",
+     "health": 400,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Crotch",
+     "health": 1800,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Heatsink",
+     "health": 700,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "70%",
+     "fatal": true
+    },
+    {
+     "name": "Hip Joints (2)",
+     "health": 750,
+     "av": 3,
+     "durability": "80%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (2)",
+     "health": 1500,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "80%",
+     "fatal": true
+    },
+    {
+     "name": "Greaves (2)",
+     "health": 150,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/war-strider.webp"
   },
   {
@@ -74,6 +706,48 @@
    "health": 1800,
    "minDifficulty": 4,
    "desc": "Hulk variant equipped with a burst rocket launcher and fusion autocannon.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 1800,
+     "av": 4,
+     "durability": "60%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 250,
+     "av": 4,
+     "durability": "25%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Heatsink",
+     "health": 900,
+     "av": 1,
+     "durability": "60%",
+     "toMain": "60%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/hulk-bruiser.webp"
   },
   {
@@ -82,6 +756,48 @@
    "health": 1800,
    "minDifficulty": 4,
    "desc": "Hulk variant armed with a heavy flamethrower and large sawblade, specializing in close-quarters combat.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 1800,
+     "av": 4,
+     "durability": "60%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 250,
+     "av": 4,
+     "durability": "25%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Heatsink",
+     "health": 900,
+     "av": 1,
+     "durability": "60%",
+     "toMain": "60%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/hulk-scorcher.webp"
   },
   {
@@ -90,6 +806,48 @@
    "health": 1800,
    "minDifficulty": 3,
    "desc": "Large, heavily armored Automaton unit armed with dual rocket launchers.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 1800,
+     "av": 4,
+     "durability": "60%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 250,
+     "av": 4,
+     "durability": "25%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Heatsink",
+     "health": 900,
+     "av": 1,
+     "durability": "60%",
+     "toMain": "60%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/hulk-obliterator.webp"
   },
   {
@@ -98,6 +856,48 @@
    "health": 1800,
    "minDifficulty": 4,
    "desc": "Hulk variant equipped with a large flamethrower and incendiary grenade launcher.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 1800,
+     "av": 4,
+     "durability": "60%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 250,
+     "av": 4,
+     "durability": "25%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Heatsink",
+     "health": 900,
+     "av": 1,
+     "durability": "60%",
+     "toMain": "60%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/hulk-firebomber.webp"
   },
   {
@@ -106,6 +906,48 @@
    "health": 1800,
    "minDifficulty": 4,
    "desc": "A variant of the Hulk Bruiser equipped with a large jetpack, allowing them to leap great distances.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 1800,
+     "av": 4,
+     "durability": "60%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 250,
+     "av": 4,
+     "durability": "25%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Jetpack",
+     "health": 750,
+     "av": 3,
+     "durability": "70%",
+     "toMain": null,
+     "fatal": true
+    }
+   ],
    "img": "armory/e/jet-brigade-hulk-bruiser.webp"
   },
   {
@@ -114,6 +956,48 @@
    "health": 1800,
    "minDifficulty": 4,
    "desc": "A variant of the Hulk Scorcher equipped with a large jetpack, allowing them to leap great distances.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 1800,
+     "av": 4,
+     "durability": "60%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 250,
+     "av": 4,
+     "durability": "25%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Jetpack",
+     "health": 750,
+     "av": 3,
+     "durability": "70%",
+     "toMain": null,
+     "fatal": true
+    }
+   ],
    "img": "armory/e/jet-brigade-hulk-scorcher.webp"
   },
   {
@@ -122,6 +1006,40 @@
    "health": 1200,
    "minDifficulty": null,
    "desc": "Flying Automaton unit that circles the battlefield before descending in strafing runs using their dual Fusion Gatling Cannons.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 1200,
+     "av": 3,
+     "durability": "70%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Fuselage",
+     "health": 800,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Wings(2)",
+     "health": 300,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Tail",
+     "health": 500,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/autonomous-strafer.webp"
   },
   {
@@ -130,6 +1048,40 @@
    "health": 950,
    "minDifficulty": 5,
    "desc": "Medium-armored flying Automaton unit armed with fusion machine guns and rockets.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 950,
+     "av": 3,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Fuselage",
+     "health": "main",
+     "av": 3,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Front Thrusters (2)",
+     "health": 400,
+     "av": 3,
+     "durability": "85%",
+     "toMain": "0%",
+     "fatal": true
+    },
+    {
+     "name": "Rear Thrusters (2)",
+     "health": 400,
+     "av": 3,
+     "durability": "80%",
+     "toMain": "0%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/gunship.webp"
   },
   {
@@ -138,6 +1090,72 @@
    "health": 750,
    "minDifficulty": 2,
    "desc": "Medium-armored Automaton unit armed with fusion assault cannons.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 2,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 110,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 425,
+     "av": 3,
+     "durability": "30%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Shoulders (2)",
+     "health": 150,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "25%",
+     "fatal": false
+    },
+    {
+     "name": "Arms (2)",
+     "health": 260,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Stomach",
+     "health": 350,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Pelvis",
+     "health": 500,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 2,
+     "durability": "30%",
+     "toMain": "60%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/devastator.webp"
   },
   {
@@ -146,6 +1164,72 @@
    "health": 750,
    "minDifficulty": 2,
    "desc": "Durable Automaton unit armed with dual chainsaws that specialize in close-quarters combat.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 110,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Chest",
+     "health": 425,
+     "av": 2,
+     "durability": "40%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Stomach",
+     "health": 350,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Pelvis",
+     "health": 600,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    },
+    {
+     "name": "Shoulder (2)",
+     "health": 180,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Arm (2)",
+     "health": 260,
+     "av": 1,
+     "durability": "30%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Leg (2)",
+     "health": 750,
+     "av": 1,
+     "durability": "30%",
+     "toMain": "0%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/berserker.webp"
   },
   {
@@ -154,6 +1238,88 @@
    "health": 750,
    "minDifficulty": 1,
    "desc": "Devastator variant armed with fusion arm cannons and shoulder-mounted rocket launchers, capable of hitting Helldivers behind cover.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 2,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 110,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 425,
+     "av": 3,
+     "durability": "30%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Shoulders (2)",
+     "health": 150,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "25%",
+     "fatal": false
+    },
+    {
+     "name": "Arms (2)",
+     "health": 260,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Stomach",
+     "health": 350,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Pelvis",
+     "health": 500,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 2,
+     "durability": "30%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Rockets",
+     "health": 200,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Rocket Pods",
+     "health": 300,
+     "av": 1,
+     "durability": "100%",
+     "toMain": "30%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/rocket-devastator.webp"
   },
   {
@@ -162,6 +1328,88 @@
    "health": 750,
    "minDifficulty": 1,
    "desc": "Devastator variant armed with a fusion machine gun and a large shield, capable of suppressing Helldivers and blocking incoming fire.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 2,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 110,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 425,
+     "av": 3,
+     "durability": "30%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Shoulders (2)",
+     "health": 150,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "25%",
+     "fatal": false
+    },
+    {
+     "name": "Arms (2)",
+     "health": 260,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Stomach",
+     "health": 350,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Pelvis",
+     "health": 500,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 2,
+     "durability": "30%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Backpack",
+     "health": 600,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": true
+    },
+    {
+     "name": "Shield",
+     "health": 800,
+     "av": 4,
+     "durability": "70%",
+     "toMain": null,
+     "fatal": false
+    }
+   ],
    "img": "armory/e/heavy-devastator.webp"
   },
   {
@@ -170,6 +1418,80 @@
    "health": 750,
    "minDifficulty": 3,
    "desc": "Heavy Devastator variant with a slower-firing incendiary fusion machine gun.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 2,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 110,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 425,
+     "av": 3,
+     "durability": "30%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Shoulders (2)",
+     "health": 150,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "25%",
+     "fatal": false
+    },
+    {
+     "name": "Arms (2)",
+     "health": 260,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Stomach",
+     "health": 350,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Pelvis",
+     "health": 500,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 2,
+     "durability": "30%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Shield",
+     "health": null,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/incendiary-mg-devastator.webp"
   },
   {
@@ -178,6 +1500,80 @@
    "health": 750,
    "minDifficulty": 1,
    "desc": "Devastator variant armed with an incendiary fusion shotgun and a large shield, capable of suppressing Helldivers and blocking incoming fire.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 2,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 110,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 425,
+     "av": 3,
+     "durability": "30%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Shoulders (2)",
+     "health": 150,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "25%",
+     "fatal": false
+    },
+    {
+     "name": "Arms (2)",
+     "health": 260,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Stomach",
+     "health": 350,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Pelvis",
+     "health": 500,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 2,
+     "durability": "30%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Shield",
+     "health": 800,
+     "av": 4,
+     "durability": "70%",
+     "toMain": null,
+     "fatal": false
+    }
+   ],
    "img": "armory/e/conflagration-devastator.webp"
   },
   {
@@ -186,6 +1582,80 @@
    "health": 750,
    "minDifficulty": null,
    "desc": "Devastator variant equipped with a jetpack for leaping large distances.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 2,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 110,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 425,
+     "av": 3,
+     "durability": "30%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Shoulders (2)",
+     "health": 150,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "25%",
+     "fatal": false
+    },
+    {
+     "name": "Arms (2)",
+     "health": 260,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Stomach",
+     "health": 350,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Pelvis",
+     "health": 500,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (2)",
+     "health": 500,
+     "av": 2,
+     "durability": "30%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Jetpack",
+     "health": 300,
+     "av": 2,
+     "durability": "20%",
+     "toMain": null,
+     "fatal": false
+    }
+   ],
    "img": "armory/e/jet-brigade-devastator.webp"
   },
   {
@@ -194,6 +1664,72 @@
    "health": 750,
    "minDifficulty": 1,
    "desc": "Cybernetically enhanced human soldiers equipped with a heavy shotgun and \"techno-martial arts.\"",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 1,
+     "durability": "20%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 150,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso Circuits",
+     "health": 1200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Pauldron",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Upper Arms (2)",
+     "health": 300,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Forearms (2)",
+     "health": 300,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "75%",
+     "fatal": false
+    },
+    {
+     "name": "Pelvis and Left Leg",
+     "health": 1400,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Right Leg",
+     "health": 1400,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "75%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/radical.webp"
   },
   {
@@ -202,6 +1738,88 @@
    "health": 750,
    "minDifficulty": 1,
    "desc": "Cyborg field commanders, able to take direct command of their Automaton underlings.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 1,
+     "durability": "20%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Helmet",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Head",
+     "health": 150,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso Armor",
+     "health": 300,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Torso",
+     "health": 1200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Pauldrons (2)",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Upper Arms (2)",
+     "health": 300,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "80%",
+     "fatal": false
+    },
+    {
+     "name": "Forearms (2)",
+     "health": 300,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "75%",
+     "fatal": false
+    },
+    {
+     "name": "Pelvis and Left Leg",
+     "health": 1400,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Right Leg",
+     "health": 1400,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "75%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/agitator.webp"
   },
   {
@@ -210,6 +1828,104 @@
    "health": 500,
    "minDifficulty": 3,
    "desc": "Armored Automaton recon walker, armed with a heavy fusion repeater and manned by a single Trooper shielded from small arms fire from the front.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 500,
+     "av": 4,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Pilot",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Front Plate",
+     "health": 350,
+     "av": 4,
+     "durability": "40%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "HMG",
+     "health": 300,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Turret System",
+     "health": 300,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Waist",
+     "health": 300,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (2)",
+     "health": 400,
+     "av": 2,
+     "durability": "75%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/scout-strider.webp"
   },
   {
@@ -218,6 +1934,72 @@
    "health": 500,
    "minDifficulty": 8,
    "desc": "A reinforced variant of the Scout Strider armed with rockets and armor surrounding the entire pilot.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 500,
+     "av": 4,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Faceplate",
+     "health": 400,
+     "av": 4,
+     "durability": "40%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "HMG",
+     "health": 300,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Rocket Rails (2)",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": false
+    },
+    {
+     "name": "Rockets (4)",
+     "health": 100,
+     "av": 2,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Turret System",
+     "health": 300,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Waist",
+     "health": 300,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (2)",
+     "health": 400,
+     "av": 2,
+     "durability": "75%",
+     "toMain": "50%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/reinforced-scout-strider.webp"
   },
   {
@@ -226,6 +2008,80 @@
    "health": 420,
    "minDifficulty": 1,
    "desc": "Quick and aggressive cybernetically-enhanced canines specialized in mauling their enemies to death.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 420,
+     "av": 0,
+     "durability": "40%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 150,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Spine",
+     "health": 420,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Torso",
+     "health": 300,
+     "av": 1,
+     "durability": "10%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Shoulders(2)",
+     "health": 20,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Forelegs(2)",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Hips(2)",
+     "health": 20,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Hind Legs(2)",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Tail",
+     "health": 10,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/cyborg-hound.webp"
   },
   {
@@ -234,6 +2090,48 @@
    "health": 125,
    "minDifficulty": 1,
    "desc": "Light Automaton unit armed with a fusion SMG and explosive grenades.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/trooper.webp"
   },
   {
@@ -242,6 +2140,48 @@
    "health": 125,
    "minDifficulty": 1,
    "desc": "Light Automaton squad leader armed with a sidearm and heat blade for versatile offensive options.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 1,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 65,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/commissar.webp"
   },
   {
@@ -250,6 +2190,56 @@
    "health": 125,
    "minDifficulty": 1,
    "desc": "Light Automaton unit armed with twin heated blades that specializes in close-quarters combat.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": "main",
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Left Arm",
+     "health": 85,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Right Arm",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Leg (2)",
+     "health": 90,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/brawler.webp"
   },
   {
@@ -257,7 +2247,65 @@
    "faction": "Automaton",
    "health": 125,
    "minDifficulty": 2,
-   "desc": "Reinforced Automaton unit armed with a fusion machine gun, explosive grenades, and a volatile backpack with a tendency to explode."
+   "desc": "Reinforced Automaton unit armed with a fusion machine gun, explosive grenades, and a volatile backpack with a tendency to explode.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Backpack Main",
+     "health": 10,
+     "av": 2,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Backpack",
+     "health": 50,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    }
+   ]
   },
   {
    "name": "Rocket Raider",
@@ -265,6 +2313,56 @@
    "health": 125,
    "minDifficulty": 2,
    "desc": "Light Automaton unit armed with a rocket launcher.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Left Arm",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Right Arm",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/rocket-raider.webp"
   },
   {
@@ -273,6 +2371,48 @@
    "health": 125,
    "minDifficulty": 5,
    "desc": "Reinforced Automaton unit armed with a fusion rifle and explosive grenades.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/marauder.webp"
   },
   {
@@ -281,6 +2421,56 @@
    "health": 125,
    "minDifficulty": 1,
    "desc": "Light Automaton unit armed with a fusion pistol, a blade, and a jetpack.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    },
+    {
+     "name": "Jetpack",
+     "health": 50,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/assault-raider.webp"
   },
   {
@@ -289,6 +2479,48 @@
    "health": 125,
    "minDifficulty": 1,
    "desc": "Light Automaton unit armed with a specialized rocket launcher.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/incendiary-rocket-raider.webp"
   },
   {
@@ -297,6 +2529,56 @@
    "health": 125,
    "minDifficulty": 1,
    "desc": "Commissar variant equipped with a jetpack for leaping large distances.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 1,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 65,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    },
+    {
+     "name": "Jetpack",
+     "health": 50,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/jet-brigade-commissar.webp"
   },
   {
@@ -304,7 +2586,57 @@
    "faction": "Automaton",
    "health": 125,
    "minDifficulty": 2,
-   "desc": "MG Raider variant equipped with a jetpack for leaping large distances."
+   "desc": "MG Raider variant equipped with a jetpack for leaping large distances.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    },
+    {
+     "name": "Jetpack",
+     "health": 50,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    }
+   ]
   },
   {
    "name": "Jet Brigade Trooper",
@@ -312,6 +2644,56 @@
    "health": 125,
    "minDifficulty": 3,
    "desc": "Trooper variant equipped with a jetpack for leaping large distances.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    },
+    {
+     "name": "Jetpack",
+     "health": 50,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/jet-brigade-trooper.webp"
   },
   {
@@ -320,6 +2702,64 @@
    "health": null,
    "minDifficulty": 1,
    "desc": "Reinforced Automaton unit equipped with a flamethrower and a backpack-mounted fuel tank.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 125,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (2)",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 90,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "65%",
+     "fatal": true
+    },
+    {
+     "name": "Fuel Tanks Main",
+     "health": 10,
+     "av": 2,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Fuel Tanks",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/pyro-trooper.webp"
   },
   {
@@ -328,6 +2768,32 @@
    "health": 18001,
    "minDifficulty": 1,
    "desc": "Unarmed host ships, these units act as command centers for Illuminate ground forces.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 18001,
+     "av": 10,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Port",
+     "health": 1500,
+     "av": 10,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Shield",
+     "health": 10000,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/illuminate-overship.webp"
   },
   {
@@ -336,6 +2802,120 @@
    "health": 15000,
    "minDifficulty": 8,
    "desc": "Tank-armored flying Illuminate unit, armed with large beam cannons and bomb bays.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 15000,
+     "av": 4,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Turrets (4)",
+     "health": 1500,
+     "av": 4,
+     "durability": "85%",
+     "toMain": null,
+     "fatal": false
+    },
+    {
+     "name": "Front Vertebra",
+     "health": 7000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Front Fins (2)",
+     "health": 5500,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Warp Disc",
+     "health": 3000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Forward-Middle Vertebra",
+     "health": 5500,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Forward-Middle Fins (2)",
+     "health": 5000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Rearward-Middle Vertebra",
+     "health": 5500,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Rearward-Middle Fins (2)",
+     "health": 3900,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Vertebra",
+     "health": 5000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Fins (2)",
+     "health": 3000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Tail",
+     "health": 3900,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Internals",
+     "health": 15000,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Damaged Rearward- Middle Vertebra",
+     "health": 5500,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/leviathan.webp"
   },
   {
@@ -344,6 +2924,64 @@
    "health": 6000,
    "minDifficulty": 4,
    "desc": "Ungainly flesh amalgamations that wield massive metallic clubs and are capable of regenerating tissue damage.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 6000,
+     "av": 1,
+     "durability": "70%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Helmet",
+     "health": 300,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Head",
+     "health": 300,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso",
+     "health": 6000,
+     "av": 1,
+     "durability": "70%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Arms (2)",
+     "health": 2000,
+     "av": 1,
+     "durability": "70%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Pelvis",
+     "health": 4000,
+     "av": 1,
+     "durability": "60%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 4000,
+     "av": 1,
+     "durability": "60%",
+     "toMain": "100%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/crusher.webp"
   },
   {
@@ -352,6 +2990,48 @@
    "health": 5000,
    "minDifficulty": 1,
    "desc": "An amalgamation of Voteless corpses, this large Illuminate unit specializes in close-quarters combat and charges at Helldivers to attack.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 5000,
+     "av": 0,
+     "durability": "40%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head Chunks (6)",
+     "health": 400,
+     "av": 0,
+     "durability": "25%",
+     "toMain": "150%",
+     "fatal": false
+    },
+    {
+     "name": "Stomach Chunks (2)",
+     "health": 400,
+     "av": 0,
+     "durability": "40%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Arms (4)",
+     "health": 200,
+     "av": 0,
+     "durability": "40%",
+     "toMain": "25%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 400,
+     "av": 0,
+     "durability": "40%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/fleshmob.webp"
   },
   {
@@ -360,6 +3040,72 @@
    "health": 3500,
    "minDifficulty": 1,
    "desc": "Transport aircraft used for deploying reinforcements for the Illuminate.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 3500,
+     "av": 5,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Beamer",
+     "health": 1000,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Frontal Fuselage (2)",
+     "health": 1000,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Fuselage (2)",
+     "health": 1000,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Engine",
+     "health": "main",
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Stern (2)",
+     "health": 1000,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Bow",
+     "health": 1000,
+     "av": 5,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Shield",
+     "health": 2500,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/warp-ship.webp"
   },
   {
@@ -368,6 +3114,176 @@
    "health": 3000,
    "minDifficulty": 3,
    "desc": "Massive autonomous tripod with an energy shield and a large laser weapon. Can also use arc weaponry in close quarters.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 3000,
+     "av": 4,
+     "durability": "70%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Eye",
+     "health": 350,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "120%",
+     "fatal": false
+    },
+    {
+     "name": "Shield Generators (3)",
+     "health": 350,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "10%",
+     "fatal": false
+    },
+    {
+     "name": "Chassis",
+     "health": 2000,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Carapace (2)",
+     "health": 800,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Carapace Weakspots (2)",
+     "health": 500,
+     "av": 1,
+     "durability": "80%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Left Hip Joint",
+     "health": 1000,
+     "av": 3,
+     "durability": "70%",
+     "toMain": "45%",
+     "fatal": true
+    },
+    {
+     "name": "Right & Middle Hip Joints (2)",
+     "health": 1000,
+     "av": 3,
+     "durability": "70%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Left Upper Thigh Armor",
+     "health": 600,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Right & Middle Upper Thigh Armor (2)",
+     "health": 900,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Lower Thigh Armor (3)",
+     "health": 900,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Shin armor (3)",
+     "health": 900,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Left Foot Armor",
+     "health": 900,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Right & Middle Foot Armor (2)",
+     "health": 900,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Exposed Leg Internals",
+     "health": 1000,
+     "av": 3,
+     "durability": "25%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Shield",
+     "health": 1500,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": false
+    },
+    {
+     "name": "Damaged Chassis",
+     "health": 2000,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Internals (2)",
+     "health": 800,
+     "av": 2,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Right & Left Upper Leg Internals (3)",
+     "health": 1000,
+     "av": 3,
+     "durability": "25%",
+     "toMain": "45%",
+     "fatal": true
+    },
+    {
+     "name": "Middle Upper Leg Internals",
+     "health": 1000,
+     "av": 3,
+     "durability": "25%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Lower Leg Internals (3)",
+     "health": 1000,
+     "av": 3,
+     "durability": "25%",
+     "toMain": "60%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/harvester.webp"
   },
   {
@@ -376,6 +3292,152 @@
    "health": 3000,
    "minDifficulty": 4,
    "desc": "A piloted Illuminate war machine, with arm-like appendages.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 3000,
+     "av": 3,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 300,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Chassis",
+     "health": 1600,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Carapace (2)",
+     "health": 400,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Internals (2)",
+     "health": 600,
+     "av": 1,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Shield",
+     "health": 1300,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Pilot",
+     "health": 700,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": true
+    },
+    {
+     "name": "Cockpit",
+     "health": 1600,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Cockpit Weakspot",
+     "health": 800,
+     "av": 1,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Shoulders (2)",
+     "health": 800,
+     "av": 2,
+     "durability": "50%",
+     "toMain": "75%",
+     "fatal": false
+    },
+    {
+     "name": "Upper Arms (2)",
+     "health": 800,
+     "av": 2,
+     "durability": "50%",
+     "toMain": "75%",
+     "fatal": false
+    },
+    {
+     "name": "Lower Arms (2)",
+     "health": 800,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Arm Weakspots (2)",
+     "health": 800,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Hips (2)",
+     "health": 1600,
+     "av": 2,
+     "durability": "50%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Rear Hip",
+     "health": 1600,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Upper Legs (2)",
+     "health": 1600,
+     "av": 2,
+     "durability": "50%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Lower Legs (2)",
+     "health": 1600,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Rear Leg",
+     "health": 1600,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "75%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/veracitor.webp"
   },
   {
@@ -384,6 +3446,168 @@
    "health": 2500,
    "minDifficulty": 4,
    "desc": "A piloted Illuminate war machine, with plasma guns and increased armor.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 2500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Shield Generator",
+     "health": 50,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Chassis",
+     "health": 1600,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Carapace (2)",
+     "health": 400,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Weakspot",
+     "health": 800,
+     "av": 1,
+     "durability": "80%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Shield",
+     "health": 1300,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Pilot",
+     "health": 700,
+     "av": 2,
+     "durability": "50%",
+     "toMain": "0%",
+     "fatal": true
+    },
+    {
+     "name": "Cockpit",
+     "health": 1200,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Cockpit Weakspot",
+     "health": 800,
+     "av": 1,
+     "durability": "80%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Shoulder Armor (2)",
+     "health": 200,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Arm Armor (2)",
+     "health": 200,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Arms (2)",
+     "health": 1600,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Guns (2)",
+     "health": 800,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Gun Weakspots (2)",
+     "health": 800,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    },
+    {
+     "name": "Leg Armor (6)",
+     "health": 200,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Hips (3)",
+     "health": 800,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (3)",
+     "health": 800,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Internals (2)",
+     "health": 800,
+     "av": 2,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Arms (Broken Armor) (2)",
+     "health": 1600,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (Broken Armor) (3)",
+     "health": 800,
+     "av": 3,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/gatekeeper.webp"
   },
   {
@@ -392,6 +3616,24 @@
    "health": 800,
    "minDifficulty": null,
    "desc": "Flying Illuminate unit that deploys strafing runs against Helldivers, dealing massive damage over a large area.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 800,
+     "av": 3,
+     "durability": "70%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Gun Ports",
+     "health": "main",
+     "av": 3,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/stingray.webp"
   },
   {
@@ -400,6 +3642,56 @@
    "health": 600,
    "minDifficulty": 1,
    "desc": "Flying drone equipped with arc weaponry and the ability to call for reinforcements.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 600,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Body",
+     "health": 400,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Eye",
+     "health": 300,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Upper Fin",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Lower Fin",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Side Fins (2)",
+     "health": 150,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/watcher.webp"
   },
   {
@@ -408,6 +3700,88 @@
    "health": 600,
    "minDifficulty": 1,
    "desc": "Elite unit equipped with an energy shield and a deadly lance capable of launching an explosive projectile, usually accompanies hordes of Voteless.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 600,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 150,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Chest Armor",
+     "health": 150,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Crotch Armor",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Limb Armor (8)",
+     "health": 100,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Torso",
+     "health": 600,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Right Arm",
+     "health": 300,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Left Arm",
+     "health": 300,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": "main",
+     "av": 0,
+     "durability": "0%",
+     "toMain": "70%",
+     "fatal": false
+    },
+    {
+     "name": "Shield",
+     "health": 1500,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "0%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/overseer.webp"
   },
   {
@@ -416,6 +3790,88 @@
    "health": 600,
    "minDifficulty": 3,
    "desc": "Elite unit equipped with a large plasma cannon, capable of direct & mortar fire, usually accompanies hordes of Voteless.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 600,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 150,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Backpack",
+     "health": 300,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Chest Armor",
+     "health": 150,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Crotch Armor",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Limb Armor",
+     "health": 100,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Torso",
+     "health": 600,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Right Arm",
+     "health": 300,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Left Arm",
+     "health": 300,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": "main",
+     "av": 0,
+     "durability": "0%",
+     "toMain": "70%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/crescent-overseer.webp"
   },
   {
@@ -424,6 +3880,88 @@
    "health": 450,
    "minDifficulty": 3,
    "desc": "Elite unit equipped with automatic plasma rifles and jet-packs, usually accompanies hordes of Voteless.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 450,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Jetpack",
+     "health": 300,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Chest Armor",
+     "health": 150,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Crotch Armor",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Limb Armor",
+     "health": 100,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Torso",
+     "health": 400,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Right Arm",
+     "health": 250,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Left Arm",
+     "health": 250,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": "main",
+     "av": 0,
+     "durability": "0%",
+     "toMain": "70%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/elevated-overseer.webp"
   },
   {
@@ -432,6 +3970,48 @@
    "health": 450,
    "minDifficulty": 1,
    "desc": "Former Super Earth citizens twisted beyond recognition into ravenous predators as violent as they are nimble.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 450,
+     "av": 1,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 100,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Arms (4)",
+     "health": 50,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Claws (2)",
+     "health": 200,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (2)",
+     "health": 450,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/wretch.webp"
   },
   {
@@ -440,6 +4020,48 @@
    "health": 400,
    "minDifficulty": 1,
    "desc": "Swarming drones that fire plasma projectiles and travel in groups. A variation of the watcher.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 400,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Body",
+     "health": 400,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Eye",
+     "health": 300,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Vertical Fins (2)",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Lateral Fins (2)",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/obtruder.webp"
   },
   {
@@ -448,6 +4070,128 @@
    "health": 100,
    "minDifficulty": 1,
    "desc": "An Agile skirmisher unit that attacks in hordes.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 100,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Upper Arms (2)",
+     "health": 50,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    },
+    {
+     "name": "Forearms (2)",
+     "health": 50,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Legs",
+     "health": 80,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": true
+    },
+    {
+     "name": "Main",
+     "health": 130,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 50,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Upper Arms (2)",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    },
+    {
+     "name": "Forearms (2)",
+     "health": 50,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Legs",
+     "health": 80,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": true
+    },
+    {
+     "name": "Main",
+     "health": 160,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 60,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Upper Arms (2)",
+     "health": 80,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    },
+    {
+     "name": "Forearms (2)",
+     "health": 65,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    },
+    {
+     "name": "Legs",
+     "health": 80,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/voteless.webp"
   },
   {
@@ -456,6 +4200,168 @@
    "health": 150000,
    "minDifficulty": 7,
    "desc": "Gigantic Terminid capable of traversing underground, expelling bile and crushing targets with its body weight.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 150000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Crown",
+     "health": 150000,
+     "av": 10,
+     "durability": "0%",
+     "toMain": "25%",
+     "fatal": false
+    },
+    {
+     "name": "Jaws",
+     "health": 150000,
+     "av": 6,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Mandibles (2)",
+     "health": 10000,
+     "av": 6,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Mouth",
+     "health": 150000,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Dorsal Plate Armor (6)",
+     "health": 15000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "10%",
+     "fatal": false
+    },
+    {
+     "name": "Sterna Plate Armor (6)",
+     "health": 15000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "10%",
+     "fatal": false
+    },
+    {
+     "name": "Lower Sterna Plate Armor",
+     "health": 20000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "10%",
+     "fatal": false
+    },
+    {
+     "name": "Inner Flesh (6)",
+     "health": 150000,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Fins (14)",
+     "health": 5000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "25%",
+     "fatal": false
+    },
+    {
+     "name": "Main",
+     "health": 150000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Crown",
+     "health": 150000,
+     "av": 10,
+     "durability": "0%",
+     "toMain": "25%",
+     "fatal": false
+    },
+    {
+     "name": "Jaws",
+     "health": 150000,
+     "av": 6,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Mandibles (2)",
+     "health": 10000,
+     "av": 6,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Mouth",
+     "health": 150000,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Dorsal Plate Armor (6)",
+     "health": 15000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "10%",
+     "fatal": false
+    },
+    {
+     "name": "Sterna Plate Armor (6)",
+     "health": 15000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "10%",
+     "fatal": false
+    },
+    {
+     "name": "Lower Sterna Plate Armor",
+     "health": 20000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "10%",
+     "fatal": false
+    },
+    {
+     "name": "Inner Flesh (6)",
+     "health": 150000,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Fins (14)",
+     "health": 5000,
+     "av": 5,
+     "durability": "0%",
+     "toMain": "25%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/hive-lord.webp"
   },
   {
@@ -464,6 +4370,104 @@
    "health": 7000,
    "minDifficulty": 5,
    "desc": "A mutated variant of the Bile Titan with a potent bile spew capable of buffing nearby enemies.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 7000,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 2500,
+     "av": 4,
+     "durability": "95%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso Armor (2)",
+     "health": 1500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Inner Flesh",
+     "health": "main",
+     "av": 0,
+     "durability": "70%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Butt Armor",
+     "health": 3500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Upper Sac",
+     "health": 1000,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Lower Sac",
+     "health": 1000,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Underside",
+     "health": 4000,
+     "av": 2,
+     "durability": "80%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 1000,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Leg Armor (12)",
+     "health": 1000,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Front Left Leg Flesh",
+     "health": 2000,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Leg Flesh (3)",
+     "health": 2000,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/spore-burst-bile-titan.webp"
   },
   {
@@ -472,6 +4476,104 @@
    "health": 6500,
    "minDifficulty": 4,
    "desc": "Massive Terminid with a potent bile attack, stomp attacks, and heavy armor.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 6500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 1500,
+     "av": 4,
+     "durability": "95%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Torso Armor (2)",
+     "health": 1500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Inner Flesh",
+     "health": "main",
+     "av": 0,
+     "durability": "70%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Butt Armor",
+     "health": 3500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Upper Sac",
+     "health": 750,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Lower Sac",
+     "health": 750,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Underside",
+     "health": 4000,
+     "av": 2,
+     "durability": "80%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 1000,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Leg Armor (12)",
+     "health": 1000,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Front Left Leg Flesh",
+     "health": 2000,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Leg Flesh (3)",
+     "health": 2000,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/bile-titan.webp"
   },
   {
@@ -480,6 +4582,96 @@
    "health": 6500,
    "minDifficulty": 5,
    "desc": "Massive flying Terminid with a potent fire breath attack and heavy armor.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 6500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 1500,
+     "av": 4,
+     "durability": "95%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Carapace (2)",
+     "health": 1500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Claws (2)",
+     "health": 1000,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Wings (4)",
+     "health": 1500,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "30%",
+     "fatal": true
+    },
+    {
+     "name": "Thorax Sac",
+     "health": 750,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Abdomen Sac",
+     "health": 750,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Thorax Innards",
+     "health": 3000,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Abdomen Innards",
+     "health": "main",
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Abdomen Armor",
+     "health": 3500,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Leg Armor (12)",
+     "health": 1000,
+     "av": 4,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/dragonroach.webp"
   },
   {
@@ -488,6 +4680,104 @@
    "health": 4000,
    "minDifficulty": 5,
    "desc": "Heavily armored Terminid that uses large, bladed tentacles to disrupt Helldiver movements.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 4000,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 1250,
+     "av": 1,
+     "durability": "75%",
+     "toMain": "150%",
+     "fatal": true
+    },
+    {
+     "name": "Tentacle Armor (3)",
+     "health": "main",
+     "av": 4,
+     "durability": "75%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Tentacle Flesh (3)",
+     "health": 500,
+     "av": 1,
+     "durability": "70%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Crest Armor",
+     "health": 1000,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "75%",
+     "fatal": false
+    },
+    {
+     "name": "Torso Armor (2)",
+     "health": 1000,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "75%",
+     "fatal": false
+    },
+    {
+     "name": "Inner Flesh",
+     "health": "main",
+     "av": 0,
+     "durability": "90%",
+     "toMain": "150%",
+     "fatal": true
+    },
+    {
+     "name": "Underside",
+     "health": "main",
+     "av": 2,
+     "durability": "100%",
+     "toMain": "150%",
+     "fatal": true
+    },
+    {
+     "name": "Rear Armor Plates",
+     "health": 1000,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "75%",
+     "fatal": false
+    },
+    {
+     "name": "Butt",
+     "health": 1100,
+     "av": 1,
+     "durability": "85%",
+     "toMain": "140%",
+     "fatal": false
+    },
+    {
+     "name": "Leg Armor (4)",
+     "health": 1000,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Leg Flesh (4)",
+     "health": 1000,
+     "av": 0,
+     "durability": "70%",
+     "toMain": "50%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/impaler.webp"
   },
   {
@@ -496,6 +4786,96 @@
    "health": 3000,
    "minDifficulty": 3,
    "desc": "A Charger variant with even more durable armor.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 3000,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 1600,
+     "av": 4,
+     "durability": "100%",
+     "toMain": "70%",
+     "fatal": true
+    },
+    {
+     "name": "Torso Armor (2)",
+     "health": 1000,
+     "av": 4,
+     "durability": "85%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Inner Flesh",
+     "health": "main",
+     "av": 1,
+     "durability": "30%",
+     "toMain": "300%",
+     "fatal": true
+    },
+    {
+     "name": "Underside",
+     "health": "main",
+     "av": 2,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Rear Armor Plates",
+     "health": 2200,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Butt",
+     "health": 950,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "70%",
+     "fatal": false
+    },
+    {
+     "name": "Front Leg Armor (2)",
+     "health": 1000,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "60%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Leg Armor (2)",
+     "health": 1000,
+     "av": 4,
+     "durability": "80%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Leg Flesh (4)",
+     "health": 800,
+     "av": 2,
+     "durability": "70%",
+     "toMain": "50%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/charger-behemoth.webp"
   },
   {
@@ -504,6 +4884,96 @@
    "health": 2400,
    "minDifficulty": 4,
    "desc": "Fast-moving Terminid specialized in charging attacks. Covered head to claw in heavy armor.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 2400,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 1200,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "70%",
+     "fatal": true
+    },
+    {
+     "name": "Torso Armor (2)",
+     "health": 800,
+     "av": 4,
+     "durability": "85%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Inner Flesh",
+     "health": "main",
+     "av": 1,
+     "durability": "30%",
+     "toMain": "300%",
+     "fatal": true
+    },
+    {
+     "name": "Underside",
+     "health": "main",
+     "av": 2,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Rear Armor Plates",
+     "health": 2200,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Butt",
+     "health": 950,
+     "av": 0,
+     "durability": "80%",
+     "toMain": "150%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "70%",
+     "fatal": false
+    },
+    {
+     "name": "Front Leg Armor (2)",
+     "health": 800,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "60%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Leg Armor (2)",
+     "health": 800,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Leg Flesh (4)",
+     "health": 800,
+     "av": 2,
+     "durability": "70%",
+     "toMain": "50%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/charger.webp"
   },
   {
@@ -512,6 +4982,104 @@
    "health": 2400,
    "minDifficulty": 6,
    "desc": "A Charger variant that creates a thick fog and a massive explosion on death.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 2400,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 1200,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "70%",
+     "fatal": true
+    },
+    {
+     "name": "Torso Armor (2)",
+     "health": 800,
+     "av": 4,
+     "durability": "85%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Inner Flesh",
+     "health": "main",
+     "av": 1,
+     "durability": "100%",
+     "toMain": "300%",
+     "fatal": true
+    },
+    {
+     "name": "Underside",
+     "health": "main",
+     "av": 2,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Rear Armor Plates",
+     "health": 2200,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Butt",
+     "health": 950,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "150%",
+     "fatal": false
+    },
+    {
+     "name": "Spore Flesh (6)",
+     "health": 500,
+     "av": 1,
+     "durability": "100%",
+     "toMain": "20%",
+     "fatal": false
+    },
+    {
+     "name": "Claws (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "70%",
+     "fatal": false
+    },
+    {
+     "name": "Front Leg Armor (2)",
+     "health": 800,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "60%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Leg Armor (2)",
+     "health": 800,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Leg Flesh (4)",
+     "health": 800,
+     "av": 2,
+     "durability": "70%",
+     "toMain": "50%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/caustic-charger.webp"
   },
   {
@@ -520,6 +5088,104 @@
    "health": 2400,
    "minDifficulty": null,
    "desc": "A burrowing variant of the Charger.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 2400,
+     "av": 4,
+     "durability": "100%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 1200,
+     "av": 5,
+     "durability": "75%",
+     "toMain": "70%",
+     "fatal": true
+    },
+    {
+     "name": "Torso Armor (2)",
+     "health": 800,
+     "av": 4,
+     "durability": "85%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Inner Flesh",
+     "health": "main",
+     "av": 1,
+     "durability": "30%",
+     "toMain": "300%",
+     "fatal": true
+    },
+    {
+     "name": "Rear Armor Plates",
+     "health": 2200,
+     "av": 4,
+     "durability": "75%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Butt",
+     "health": 950,
+     "av": 0,
+     "durability": "80%",
+     "toMain": "150%",
+     "fatal": false
+    },
+    {
+     "name": "Underside",
+     "health": "main",
+     "av": 2,
+     "durability": "100%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 500,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "70%",
+     "fatal": false
+    },
+    {
+     "name": "Frontal Tarsal Plate Armor (2)",
+     "health": 800,
+     "av": 5,
+     "durability": "70%",
+     "toMain": "60%",
+     "fatal": false
+    },
+    {
+     "name": "Front Leg Armor (2)",
+     "health": 800,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "60%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Leg Armor (2)",
+     "health": 800,
+     "av": 4,
+     "durability": "70%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Leg Flesh (4)",
+     "health": 800,
+     "av": 2,
+     "durability": "70%",
+     "toMain": "50%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/rupture-charger.webp"
   },
   {
@@ -528,6 +5194,40 @@
    "health": 1000,
    "minDifficulty": 8,
    "desc": "A heavier variant of the Brood Commander, capable of calling in Alpha Warriors.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 1000,
+     "av": 2,
+     "durability": "70%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 250,
+     "av": 2,
+     "durability": "70%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 200,
+     "av": 2,
+     "durability": "50%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (4)",
+     "health": 200,
+     "av": 1,
+     "durability": "50%",
+     "toMain": "60%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/alpha-commander.webp"
   },
   {
@@ -536,6 +5236,40 @@
    "health": 800,
    "minDifficulty": 1,
    "desc": "Leadership-class Terminid capable of coordinating attacks and deploying reinforcements.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 800,
+     "av": 2,
+     "durability": "60%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 200,
+     "av": 2,
+     "durability": "60%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 200,
+     "av": 2,
+     "durability": "50%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Legs (4)",
+     "health": 170,
+     "av": 1,
+     "durability": "40%",
+     "toMain": "60%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/brood-commander.webp"
   },
   {
@@ -544,6 +5278,64 @@
    "health": 800,
    "minDifficulty": 4,
    "desc": "A specialized Terminid capable of turning partially invisible and ambushing Helldivers. Spawns from Stalker Lairs.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 800,
+     "av": 1,
+     "durability": "50%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 175,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Body Armor",
+     "health": "main",
+     "av": 2,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Underbelly",
+     "health": "main",
+     "av": 1,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": "main",
+     "av": 1,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (4)",
+     "health": "main",
+     "av": 1,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Wings",
+     "health": 125,
+     "av": 0,
+     "durability": "50%",
+     "toMain": "30%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/stalker.webp"
   },
   {
@@ -552,6 +5344,64 @@
    "health": 750,
    "minDifficulty": 3,
    "desc": "An armored variant of the Nursing Spewer capable of launching Bile mortars.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 2,
+     "durability": "50%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 300,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Mouth",
+     "health": 250,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Spinal Plates",
+     "health": 500,
+     "av": 2,
+     "durability": "80%",
+     "toMain": "20%",
+     "fatal": true
+    },
+    {
+     "name": "Butt",
+     "health": 750,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Front Legs (2)",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Legs (2)",
+     "health": 250,
+     "av": 2,
+     "durability": "30%",
+     "toMain": "50%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/caustic-spewer.webp"
   },
   {
@@ -560,6 +5410,64 @@
    "health": 750,
    "minDifficulty": 3,
    "desc": "A sluggish, medium armored Terminid that can spew corrosive bile over a wide area.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 2,
+     "durability": "50%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 300,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Mouth",
+     "health": 250,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Spinal Plates",
+     "health": 500,
+     "av": 2,
+     "durability": "80%",
+     "toMain": "20%",
+     "fatal": true
+    },
+    {
+     "name": "Butt",
+     "health": 750,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Front Legs (2)",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Legs (2)",
+     "health": 250,
+     "av": 2,
+     "durability": "30%",
+     "toMain": "50%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/nursing-spewer.webp"
   },
   {
@@ -568,6 +5476,64 @@
    "health": 750,
    "minDifficulty": 6,
    "desc": "A burrowing variant of the Caustic Spewer.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 2,
+     "durability": "50%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 300,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Mouth",
+     "health": 250,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Spinal Plates",
+     "health": 500,
+     "av": 2,
+     "durability": "80%",
+     "toMain": "20%",
+     "fatal": true
+    },
+    {
+     "name": "Butt",
+     "health": 750,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Front Legs (2)",
+     "health": 200,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Legs (2)",
+     "health": 250,
+     "av": 2,
+     "durability": "30%",
+     "toMain": "50%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/rupture-spewer.webp"
   },
   {
@@ -576,6 +5542,64 @@
    "health": 750,
    "minDifficulty": 5,
    "desc": "A variant of the Nursing Spewer which shoots slowing webs.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 750,
+     "av": 2,
+     "durability": "50%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 300,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Mouth",
+     "health": 250,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Spinal Plates",
+     "health": 500,
+     "av": 2,
+     "durability": "80%",
+     "toMain": "20%",
+     "fatal": true
+    },
+    {
+     "name": "Butt",
+     "health": 750,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "60%",
+     "fatal": true
+    },
+    {
+     "name": "Front Legs (2)",
+     "health": 200,
+     "av": 2,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Legs (2)",
+     "health": 250,
+     "av": 2,
+     "durability": "30%",
+     "toMain": "50%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/noxious-spewer.webp"
   },
   {
@@ -584,6 +5608,72 @@
    "health": 650,
    "minDifficulty": 4,
    "desc": "A mutated, more aggressive variant of the Stalker that is unable to cloak but spawns as a regular part of patrols.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 650,
+     "av": 1,
+     "durability": "50%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 175,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Body Armor",
+     "health": "main",
+     "av": 2,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Underbelly",
+     "health": "main",
+     "av": 1,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 200,
+     "av": 1,
+     "durability": "50%",
+     "toMain": "70%",
+     "fatal": false
+    },
+    {
+     "name": "Left Legs (2)",
+     "health": 200,
+     "av": 1,
+     "durability": "50%",
+     "toMain": "100%",
+     "fatal": false
+    },
+    {
+     "name": "Right Legs (2)",
+     "health": 200,
+     "av": 1,
+     "durability": "50%",
+     "toMain": "70%",
+     "fatal": false
+    },
+    {
+     "name": "Wings",
+     "health": 125,
+     "av": 0,
+     "durability": "50%",
+     "toMain": "30%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/predator-stalker.webp"
   },
   {
@@ -592,6 +5682,56 @@
    "health": 500,
    "minDifficulty": 2,
    "desc": "A variant of the Warrior with medium armor covering its head and legs.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 500,
+     "av": 2,
+     "durability": "30%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 250,
+     "av": 3,
+     "durability": "35%",
+     "toMain": "75%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 100,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "25%",
+     "fatal": true
+    },
+    {
+     "name": "Frontal Tarsal Plate Armor (2)",
+     "health": 125,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "45%",
+     "fatal": false
+    },
+    {
+     "name": "Front Legs (2)",
+     "health": 125,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "45%",
+     "fatal": false
+    },
+    {
+     "name": "Rear Legs (2)",
+     "health": 125,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "35%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/hive-guard.webp"
   },
   {
@@ -600,6 +5740,40 @@
    "health": 325,
    "minDifficulty": 2,
    "desc": "A mutated variant of the Warrior that explodes upon death.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 325,
+     "av": 1,
+     "durability": "20%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 150,
+     "av": 1,
+     "durability": "20%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 100,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    },
+    {
+     "name": "Legs(4)",
+     "health": 100,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/caustic-warrior.webp"
   },
   {
@@ -608,6 +5782,40 @@
    "health": 325,
    "minDifficulty": 8,
    "desc": "A faster and deadlier variant of the Warrior. Spawned by Alpha Commanders.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 325,
+     "av": 1,
+     "durability": "20%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 150,
+     "av": 1,
+     "durability": "20%",
+     "toMain": "50%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 100,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (4)",
+     "health": 100,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/alpha-warrior.webp"
   },
   {
@@ -616,6 +5824,40 @@
    "health": 325,
    "minDifficulty": 2,
    "desc": "A mutated variant of the Warrior that explodes into a deadly spore cloud upon death.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 325,
+     "av": 1,
+     "durability": "50%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 150,
+     "av": 1,
+     "durability": "40%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 100,
+     "av": 1,
+     "durability": "25%",
+     "toMain": "40%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (4)",
+     "health": 100,
+     "av": 1,
+     "durability": "35%",
+     "toMain": "40%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/spore-burst-warrior.webp"
   },
   {
@@ -624,6 +5866,40 @@
    "health": 250,
    "minDifficulty": 1,
    "desc": "Medium sized Terminid adept in close-quarters combat.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 250,
+     "av": 1,
+     "durability": "20%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 110,
+     "av": 1,
+     "durability": "20%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 75,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (4)",
+     "health": 75,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/warrior.webp"
   },
   {
@@ -632,6 +5908,40 @@
    "health": 250,
    "minDifficulty": 6,
    "desc": "A burrowing variant of the Warrior.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 250,
+     "av": 1,
+     "durability": "20%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 110,
+     "av": 3,
+     "durability": "20%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 75,
+     "av": 3,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (4)",
+     "health": 100,
+     "av": 1,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/rupture-warrior.webp"
   },
   {
@@ -640,6 +5950,48 @@
    "health": 175,
    "minDifficulty": 2,
    "desc": "A mutated variant of the Hunter that is significantly more aggressive, capable of cloaking, and can spew bile.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 175,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 60,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (4)",
+     "health": 60,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Wings (2)",
+     "health": 20,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/predator-hunter.webp"
   },
   {
@@ -648,6 +6000,48 @@
    "health": 160,
    "minDifficulty": 2,
    "desc": "A mutated variant of the Hunter that explodes into a deadly spore cloud upon death.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 160,
+     "av": 0,
+     "durability": "35%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 60,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (4)",
+     "health": 60,
+     "av": 0,
+     "durability": "25%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Wings (2)",
+     "health": 20,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/spore-burst-hunter.webp"
   },
   {
@@ -656,6 +6050,48 @@
    "health": 130,
    "minDifficulty": 2,
    "desc": "Stealthy Terminids engaging in ambush tactics, able to leap great distances and slow Helldivers with their tongue.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 130,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 40,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Claws (2)",
+     "health": 45,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    },
+    {
+     "name": "Legs (4)",
+     "health": 45,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "50%",
+     "fatal": false
+    },
+    {
+     "name": "Wings (2)",
+     "health": 20,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/hunter.webp"
   },
   {
@@ -664,6 +6100,32 @@
    "health": 60,
    "minDifficulty": 1,
    "desc": "The lowliest of Terminids, slow and weak, but capable of attracting nearby bug breaches.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 60,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 20,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Limbs (6)",
+     "health": 30,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/scavenger.webp"
   },
   {
@@ -672,6 +6134,32 @@
    "health": 60,
    "minDifficulty": 1,
    "desc": "One of the smallest Terminids, but still deadly with its ranged acid spit.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 60,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 20,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Limbs (6)",
+     "health": 30,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/caustic-spitter.webp"
   },
   {
@@ -680,6 +6168,32 @@
    "health": 60,
    "minDifficulty": 2,
    "desc": "Agile Terminids that are able to leap great distances to attack Helldivers.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 60,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 20,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Limbs (6)",
+     "health": 30,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/pouncer.webp"
   },
   {
@@ -688,6 +6202,32 @@
    "health": 60,
    "minDifficulty": 2,
    "desc": "A mutated variant of the Scavenger that explodes into a deadly spore cloud upon death.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 60,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 20,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Limbs (6)",
+     "health": 30,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/spore-burst-scavenger.webp"
   },
   {
@@ -696,6 +6236,40 @@
    "health": null,
    "minDifficulty": 4,
    "desc": "Flying Terminids specialized in hit-and-run tactics.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 80,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 30,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Limbs",
+     "health": 30,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "40%",
+     "fatal": false
+    },
+    {
+     "name": "Wings (2)",
+     "health": 20,
+     "av": 0,
+     "durability": "100%",
+     "toMain": "30%",
+     "fatal": true
+    }
+   ],
    "img": "armory/e/shrieker.webp"
   },
   {
@@ -704,6 +6278,32 @@
    "health": null,
    "minDifficulty": 1,
    "desc": "A mutated variant of the Scavenger that possesses the ability to bite, inflicting slowing poison.",
+   "parts": [
+    {
+     "name": "Main",
+     "health": 60,
+     "av": 0,
+     "durability": "0%",
+     "toMain": null,
+     "fatal": true
+    },
+    {
+     "name": "Head",
+     "health": 20,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "100%",
+     "fatal": true
+    },
+    {
+     "name": "Limbs (6)",
+     "health": 30,
+     "av": 0,
+     "durability": "0%",
+     "toMain": "30%",
+     "fatal": false
+    }
+   ],
    "img": "armory/e/noxious-scavenger.webp"
   }
  ]

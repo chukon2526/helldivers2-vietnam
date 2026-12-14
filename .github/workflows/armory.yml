@@ -16,7 +16,7 @@ concurrency:
 jobs:
   armory:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -35,9 +35,21 @@ jobs:
         continue-on-error: true
         run: node scripts/enemies.mjs
 
+      - name: Danh sách giáp
+        continue-on-error: true
+        run: node scripts/armor.mjs
+
+      - name: Dịch mô tả và điểm yếu địch (Gemini)
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          WIKI_VI_MINUTES: "30"
+        run: node scripts/wiki-vi.mjs
+
       - name: Lưu và đẩy lên
         run: |
-          git add data/armory.json data/enemies.json assets/armory
+          git add data/armory.json data/enemies.json data/armor.json data/wiki-vi.json assets/armory
           if git diff --cached --quiet; then echo "Không có gì mới."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
