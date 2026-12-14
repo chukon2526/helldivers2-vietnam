@@ -112,7 +112,7 @@
     fx.className = "lore-death";
     fx.setAttribute("role", "alert");
     fx.innerHTML = `<div class="ld-stage ld-found"><div class="ld-stamp">BỘ CHÂN LÝ</div><div class="ld-big">TRUTH ENFORCER<br>ĐÃ PHÁT HIỆN BẠN</div><div class="ld-sub">Tiếp xúc trái phép với tài liệu chưa được phê duyệt. Giữ nguyên vị trí.</div></div>
-      <div class="ld-stage ld-dead"><div class="ld-big">BẠN ĐÃ TỬ VONG</div><div class="ld-sub">Nguyên nhân: được Truth Enforcer hỗ trợ ngừng đọc vĩnh viễn.</div><div class="ld-sub ld-re">Đang tái triển khai công dân mới…</div><div class="lg-bar"><i></i></div></div>`;
+      <div class="ld-stage ld-dead"><div class="ld-big">BẠN ĐÃ TỬ VONG</div><div class="ld-sub">Nguyên nhân: được Truth Enforcer đưa đi chăm sóc đặc biệt.</div><div class="ld-sub ld-re">Công dân mới đang đăng nhập vào hệ thống…</div><div class="lg-bar"><i></i></div></div>`;
     document.body.append(fx);
     const quick = REDUCED.matches;
     setTimeout(() => fx.classList.add("dead"), quick ? 1800 : 2600);
