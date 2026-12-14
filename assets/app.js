@@ -931,7 +931,8 @@
 
   // ---------- Views ----------
   function route() {
-    const id = (location.hash || "#tong-quan").slice(1);
+    // "#wiki/vu-khi/ar-23-liberator" → trang "wiki" (phần sau dấu / do tab đó tự xử lý)
+    const id = (location.hash || "#tong-quan").slice(1).split("/")[0];
     const views = document.querySelectorAll(".view");
     const target = document.getElementById(id) && document.getElementById(id).classList.contains("view") ? id : "tong-quan";
     const prev = [...views].find((v) => !v.hidden);

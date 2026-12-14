@@ -1,4 +1,4 @@
-// Tab "Wiki": tra cứu giáp, vũ khí, stratagem, booster, địch. Bấm một món để xem chi tiết.
+// Tab "Wiki": tra cứu giáp, vũ khí, stratagem, booster, địch. Trang đầu → danh sách chia nhóm → trang riêng từng món (#wiki/<mục>/<tên>).
 // Dữ liệu: armory.json (Helldivers Hub, MIT), armor.json + enemies.json (Helldivers Wiki, CC BY-NC-SA),
 // wiki-vi.json (bản dịch Gemini), spots.json + meta.json (chấm điểm yếu trên ảnh địch).
 (() => {
@@ -32,10 +32,10 @@
     ["Turret", "Tháp pháo"], ["Hull", "Thân xe"], ["Fuselage", "Thân tàu"], ["Thrusters?", "Động cơ đẩy"], ["Vents", "Lỗ thông hơi"], ["Fuel Tanks?", "Bình nhiên liệu"], ["Sac", "Túi"],
     ["Carapace", "Mai"], ["Rockets?|Rocket Pods|Launch Tubes|Missile Launchers", "Tên lửa"], ["Cannons?|Guns?|HMG|Miniguns", "Súng"], ["Spore Flesh", "Bọc bào tử"]];
   const partVi = (n) => { const base = n.replace(/\s*\(.*?\)\s*$/, ""), cnt = (n.match(/\((\d+)\)/) || [])[1]; for (const [re, v] of PART) if (new RegExp(`^(?:${re})$`, "i").test(base)) return v + (cnt ? ` (${cnt})` : ""); return n; };
-  const AV = ["Không giáp", "Giáp nhẹ", "Giáp vừa", "Giáp nặng", "Chống tăng I", "Chống tăng II", "Chống tăng III", "Chống tăng IV"];
+  // Thang giáp/xuyên giáp của game (0–10)
+  const AV = ["Không giáp", "Rất nhẹ", "Nhẹ", "Vừa", "Nặng", "Chống tăng I", "Chống tăng II", "Chống tăng III", "Chống tăng IV", "Chống tăng V", "Chống tăng VI"];
 
   let D = null, loading = null;
-  const state = { cat: null, q: "", f: "all" };
   const T = (s) => (s && D.vi.text[s]) || s || "";
 
   function load() {
@@ -54,66 +54,71 @@
   const kv = (rows) => { const t = el("dl", "wk-kv"); for (const [k, v] of rows) if (v != null && v !== "") { t.append(el("dt", null, k)); const dd = el("dd"); dd.append(v); t.append(dd); } return t; };
 
   // ---------- Danh mục ----------
+  // Đường dẫn: #wiki → trang đầu; #wiki/<mục> → danh sách; #wiki/<mục>/<tên> → trang riêng của một món.
+  const fold = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d");
+  const slug = (s) => fold(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  // Mức xuyên giáp của súng (thang của game: 2 nhẹ, 3 vừa, 4 nặng, 5+ chống tăng). Lựu đạn có số sẵn.
+  const apOf = (w) => {
+    if (w.slot === "grenade" && w.stats?.penetration != null) return +w.stats.penetration;
+    const t = w.traits || [];
+    if (t.includes("Anti-Tank")) return 6; if (t.includes("Heavy Armor Penetrating")) return 4;
+    if (t.includes("Medium Armor Penetrating")) return 3; if (t.includes("Light Armor Penetrating")) return 2; return null;
+  };
+  const mainAv = (e) => (e.parts || []).find((p) => p.name === "Main")?.av ?? null;
+  // Giáp mỏng nhất trong các bộ phận "phá là chết" (kể cả thân chính)
+  // (bỏ qua bộ phận chỉ lộ ra sau khi vỡ giáp: thịt bên trong, ruột, "Broken…", "Damaged…")
+  const HIDDEN = /Inner Flesh|Internals|Innards|\(Broken|Exposed|Damaged/i;
+  const weakAv = (e) => { const f = (e.parts || []).filter((p) => p.fatal && p.av != null && p.health !== null && !HIDDEN.test(p.name)); return f.length ? Math.min(...f.map((p) => p.av)) : mainAv(e); };
+  // Sát thương/giây chỉ có nghĩa với súng bắn liên tục (băng đạn từ 3 viên); súng một phát thì bỏ qua
+  const dps = (w) => w.stats?.damage && w.stats?.["fire rate"] && !(w.stats.capacity >= 0 && w.stats.capacity < 3) ? Math.round((w.stats.damage * w.stats["fire rate"]) / 60) : null;
+  const WTYPE = (w) => w.slot === "grenade" ? "Lựu đạn" : vi(w.type) || vi(w.slot);
+  const DIFFN = (e) => e.minDifficulty ? "cấp " + e.minDifficulty + "+" : "";
+
   const CATS = {
-    armor: {
-      title: "Giáp", icon: "defense", items: () => D.armor,
-      filters: () => [["all", "Tất cả"], ["Light", "Nhẹ"], ["Medium", "Vừa"], ["Heavy", "Nặng"]],
-      match: (a, f) => f === "all" || a.type === f,
+    giap: {
+      title: "Giáp", desc: "Mọi bộ giáp, passive đi kèm và chỉ số giáp, tốc độ, hồi thể lực.", icon: "defense",
+      items: () => D.armor, name: (a) => a.name, img: (a) => a.img, shape: "tall",
+      groups: () => [["Light", "Giáp nhẹ"], ["Medium", "Giáp vừa"], ["Heavy", "Giáp nặng"]], groupOf: (a) => a.type,
       text: (a) => a.name + " " + (a.passive || ""),
-      card: (a) => [img(a.img, a.name, "wk-img tall"), a.name, `${vi(a.type)} · ${a.passive || "–"}`],
-      detail: (a) => {
-        const p = a.passive && D.passives.get(norm(a.passive));
-        const body = el("div", "wk-detail-body");
-        body.append(kv([["Loại", "Giáp " + vi(a.type).toLowerCase()], ["Chỉ số giáp", a.armor], ["Tốc độ", a.speed], ["Hồi thể lực", a.stamina], ["Nguồn", a.source]]));
-        if (a.passive) { const b = el("div", "wk-box"); b.append(el("b", null, "Passive: " + a.passive)); if (p) b.append(el("p", null, T(p.desc))); body.append(b); }
-        if (a.desc) body.append(el("p", "wk-quote", "“" + T(a.desc) + "”"));
-        return [img(a.img, a.name, "wk-hero tall"), body];
-      },
+      sorts: [["name", "Tên"], ["armor", "Chỉ số giáp"], ["speed", "Tốc độ"], ["stamina", "Hồi thể lực"]], sortVal: (a, k) => a[k],
+      badge: (a) => vi(a.type)[0], sub: (a) => "Giáp " + vi(a.type).toLowerCase(), mini: (a) => [["Giáp", a.armor], ["Tốc độ", a.speed], ["Thể lực", a.stamina]],
+      extra: (a) => a.passive || "",
     },
-    weapons: {
-      title: "Vũ khí", icon: "liberation", items: () => [...D.armory.primaries, ...D.armory.secondaries, ...D.armory.grenades],
-      filters: () => [["all", "Tất cả"], ["primary", "Chính"], ["secondary", "Phụ"], ["grenade", "Lựu đạn"]],
-      match: (w, f) => f === "all" || w.slot === f,
+    "vu-khi": {
+      title: "Vũ khí", desc: "Vũ khí chính, phụ và lựu đạn: sát thương, xuyên giáp, băng đạn, tốc độ bắn.", icon: "liberation",
+      items: () => [...D.armory.primaries, ...D.armory.secondaries, ...D.armory.grenades], name: (w) => w.name, img: (w) => w.img, shape: "wide",
+      groups: () => [["primary", "Vũ khí chính"], ["secondary", "Vũ khí phụ"], ["grenade", "Lựu đạn"]], groupOf: (w) => w.slot,
       text: (w) => w.name + " " + w.type + " " + (w.traits || []).join(" "),
-      card: (w) => [img(w.img, w.name, "wk-img wide"), w.name, `${vi(w.slot)} · ${vi(w.type)}`],
-      detail: (w) => {
-        const body = el("div", "wk-detail-body");
-        body.append(kv([["Nhóm", vi(w.slot)], ["Loại", vi(w.type)], ["Warbond", w.warbond && w.warbond !== "None" ? w.warbond : "Có sẵn"],
-          ...Object.entries(w.stats || {}).map(([k, v]) => [STAT[k] || k, typeof v === "number" ? nf.format(v) : v])]));
-        if (w.traits?.length) { const t = el("div", "wk-tags"); w.traits.forEach((x) => t.append(el("span", null, T(x)))); body.append(t); }
-        return [img(w.img, w.name, "wk-hero wide"), body];
-      },
+      sorts: [["name", "Tên"], ["damage", "Sát thương"], ["dps", "Sát thương/giây"], ["capacity", "Băng đạn"], ["fire rate", "Tốc độ bắn"]],
+      sortVal: (w, k) => k === "dps" ? dps(w) : w.stats?.[k],
+      ap: true, badge: (w) => apOf(w) ?? "?", sub: (w) => WTYPE(w),
+      mini: (w) => w.slot === "grenade" ? [["Sát thương", w.stats?.damage], ["Bán kính", w.stats?.["outer radius"]]]
+        : [["Sát thương", w.stats?.damage], ["Đạn", w.stats?.capacity < 0 ? "∞" : w.stats?.capacity], ["Phát/ph", w.stats?.["fire rate"]]],
     },
-    stratagems: {
-      title: "Stratagem", icon: "medal", items: () => D.armory.stratagems,
-      filters: () => [["all", "Tất cả"], ...[...new Set(D.armory.stratagems.map((s) => s.group))].map((g) => [g, vi(g)])],
-      match: (s, f) => f === "all" || s.group === f,
-      text: (s) => s.full + " " + s.group,
-      card: (s) => { const c = el("div", "wk-sub"); c.append(vi(s.group) + " · "); if (s.code) c.append(codeKeys(s.code)); return [img(s.icon, s.full, "wk-img icon"), s.full, c]; },
-      detail: (s) => {
-        const body = el("div", "wk-detail-body");
-        body.append(kv([["Nhóm", vi(s.group)], ["Mã gọi", s.code ? codeKeys(s.code) : null], ["Thời gian gọi", s.callIn != null ? s.callIn + " giây" : null],
-          ["Hồi", s.cooldown != null ? s.cooldown + " giây" : null], ["Số lần dùng", s.uses > 0 ? s.uses : "Không giới hạn"], ["Nguồn", s.source]]));
-        if (s.desc) body.append(el("p", null, T(s.desc)));
-        return [img(s.icon, s.full, "wk-hero icon"), body];
-      },
+    stratagem: {
+      title: "Stratagem", desc: "Mã gọi, thời gian hồi, thời gian gọi và số lần dùng của mọi stratagem.", icon: "medal",
+      items: () => D.armory.stratagems, name: (s) => s.full, img: (s) => s.icon, shape: "icon", compact: true,
+      groups: () => [...new Set(D.armory.stratagems.map((s) => s.group))].map((g) => [g, vi(g)]), groupOf: (s) => s.group,
+      text: (s) => s.full + " " + s.group, sorts: [["name", "Tên"], ["cooldown", "Hồi"], ["callIn", "Thời gian gọi"]], sortVal: (s, k) => s[k],
     },
-    boosters: {
-      title: "Booster", icon: "helldiver", items: () => D.armory.boosters,
-      filters: () => [["all", "Tất cả"]], match: () => true, text: (b) => b.name,
-      card: (b) => [img(b.icon, b.name, "wk-img icon"), b.name, b.source || ""],
-      detail: (b) => { const body = el("div", "wk-detail-body"); body.append(el("p", null, T(b.effect)), kv([["Nguồn", b.source]])); return [img(b.icon, b.name, "wk-hero icon"), body]; },
+    booster: {
+      title: "Booster", desc: "Tác dụng của từng booster cho cả đội.", icon: "helldiver",
+      items: () => D.armory.boosters, name: (b) => b.name, img: (b) => b.icon, shape: "icon", compact: true,
+      groups: () => [["all", "Booster"]], groupOf: () => "all", text: (b) => b.name + " " + T(b.effect), sorts: [["name", "Tên"]], sortVal: () => 0,
     },
-    enemies: {
-      title: "Địch", icon: "faction-automaton", items: () => D.enemies,
-      filters: () => [["all", "Tất cả"], ...Object.entries(FAC).map(([k, v]) => [k, v[0]])],
-      match: (e, f) => f === "all" || e.faction === f,
-      text: (e) => e.name,
-      card: (e) => [img(e.img, e.name, "wk-img square"), e.name, `${FAC[e.faction][0]}${e.health ? " · " + nf.format(e.health) + " máu" : ""}${e.minDifficulty ? " · cấp " + e.minDifficulty + "+" : ""}`],
-      color: (e) => FAC[e.faction][1],
-      detail: enemyDetail,
+    dich: {
+      title: "Địch", desc: "Máu, giáp, điểm yếu và bảng bộ phận của mọi loại địch ở 3 phe.", icon: "faction-automaton",
+      items: () => D.enemies, name: (e) => e.name, img: (e) => e.img, shape: "square",
+      groups: () => Object.entries(FAC).map(([k, v]) => [k, v[0]]), groupOf: (e) => e.faction,
+      text: (e) => e.name, sorts: [["name", "Tên"], ["health", "Máu"], ["minDifficulty", "Cấp xuất hiện"]], sortVal: (e, k) => e[k],
+      color: (e) => FAC[e.faction][1], badge: (e) => mainAv(e) ?? "?", sub: (e) => FAC[e.faction][0] + (DIFFN(e) ? " · " + DIFFN(e) : ""),
+      mini: (e) => [["Máu", e.health ? nf.format(e.health) : null], ["Giáp", mainAv(e) != null ? AV[mainAv(e)] : null]],
     },
   };
+  const findBy = (cat, s) => CATS[cat].items().find((x) => slug(CATS[cat].name(x)) === s);
+  const href = (cat, x) => `#wiki/${cat}` + (x ? "/" + slug(CATS[cat].name(x)) : "");
+  // Tên mục cũ (giữ cho openWiki cũ)
+  const OLD = { armor: "giap", weapons: "vu-khi", stratagems: "stratagem", boosters: "booster", enemies: "dich" };
 
   // Khi chưa có bản viết tay/Gemini: tự suy điểm yếu từ bảng bộ phận (giáp mỏng, phá là chết, nhận nhiều sát thương)
   const NEED = (av) => av <= 1 ? "súng thường bắn xuyên được" : av === 2 ? "cần súng xuyên giáp vừa" : av === 3 ? "cần súng xuyên giáp nặng hoặc chất nổ" : "cần vũ khí chống tăng";
@@ -193,83 +198,300 @@
   }
 
   // ---------- Vẽ ----------
-  function renderHome() {
-    const box = $("#wk-body"); box.replaceChildren();
-    const grid = el("div", "wk-home");
-    for (const [id, c] of Object.entries(CATS)) {
-      const b = el("button", "wk-tile"); b.type = "button";
-      const ic = el("span", "ico"); ic.style.setProperty("--ico", `url("icons/${c.icon}.svg")`);
-      b.append(ic, el("span", "wk-tile-n", nf.format(c.items().length)), el("span", "wk-tile-t", c.title));
-      b.onclick = () => open(id);
-      grid.append(b);
+  const ico = (name, cls) => { const i = el("span", "ico" + (cls ? " " + cls : "")); i.style.setProperty("--ico", `url("icons/${name}.svg")`); return i; };
+  const link = (h, cls, text) => { const a = el("a", cls, text); a.href = h; return a; };
+  const crumbs = (list) => { const n = el("nav", "wk2-crumbs"); list.forEach(([t, h], i) => { if (i) n.append(el("span", "sep", "/")); n.append(h ? link(h, null, t) : el("span", null, t)); }); return n; };
+  const lists = {}; // trạng thái lọc của từng danh sách
+  const ls = (cat) => (lists[cat] ||= { q: "", f: "all", sort: "name", ap: "all", passive: "all" });
+
+  function hero({ cr, kicker, title, desc, stats, img, shape, color, tags }) {
+    const h = el("section", "wk2-hero"); if (color) h.style.setProperty("--fc", color);
+    const t = el("div", "wk2-hero-t");
+    if (cr) t.append(crumbs(cr));
+    if (kicker) t.append(el("div", "wk2-kicker", kicker));
+    t.append(el("h2", "wk2-title", title));
+    if (tags?.length) { const g = el("div", "wk2-tags"); tags.forEach((x) => g.append(typeof x === "string" ? el("span", null, x) : x)); t.append(g); }
+    if (desc) t.append(el("p", "wk2-desc", desc));
+    if (stats?.length) { const s = el("div", "wk2-stats"); for (const [k, v] of stats) { const c = el("div"); c.append(el("small", null, k), el("b", null, v)); s.append(c); } t.append(s); }
+    h.append(t);
+    if (img) { const f = el("div", "wk2-hero-img " + (shape || "")); f.append(imgTag(img, title, "")); h.append(f); }
+    return h;
+  }
+  const imgTag = (src, alt, cls) => { const i = el("img", cls); i.alt = alt || ""; i.decoding = "async"; if (src) i.src = "assets/" + src; else i.classList.add("noimg"); return i; };
+
+  // Ô tìm chung trên trang đầu: tìm trong mọi mục
+  function globalSearch() {
+    const wrap = el("div", "wk2-gsearch");
+    const inp = el("input", "wk-search"); inp.type = "search"; inp.placeholder = "Tìm giáp, súng, stratagem, booster, địch…";
+    const out = el("div", "wk2-gresults"); out.hidden = true;
+    inp.oninput = () => {
+      const q = fold(inp.value).replace(/[^a-z0-9]/g, "");
+      out.replaceChildren(); out.hidden = !q;
+      if (!q) return;
+      let n = 0;
+      for (const [cat, c] of Object.entries(CATS)) for (const x of c.items()) {
+        if (n >= 30) break;
+        if (!fold(c.text(x)).replace(/[^a-z0-9]/g, "").includes(q)) continue;
+        const a = link(href(cat, x), "wk2-gres"); a.append(imgTag(c.img(x), "", "wk2-gres-img " + c.shape), el("span", "wk2-gres-name", c.name(x)), el("small", null, c.title));
+        out.append(a); n++;
+      }
+      if (!n) out.append(el("p", "muted", "Không tìm thấy gì."));
+    };
+    wrap.append(inp, out);
+    return wrap;
+  }
+
+  function renderHome(box) {
+    const heroArmor = D.armor.find((a) => /^B-01/.test(a.name)) || D.armor[0];
+    box.append(hero({
+      kicker: "Bộ Quốc Phòng · Hồ sơ quân trang", title: "Wiki",
+      desc: "Mọi bộ giáp, vũ khí, stratagem, booster và kẻ địch trong Helldivers 2, kèm những con số cần biết trước khi nhảy xuống.",
+      stats: Object.values(CATS).map((c) => [c.title, nf.format(c.items().length)]), img: heroArmor?.img, shape: "tall",
+    }));
+    box.lastChild.querySelector(".wk2-hero-t").append(globalSearch());
+    const grid = el("div", "wk2-home");
+    const sample = { giap: heroArmor?.img, "vu-khi": D.armory.primaries.find((w) => /Liberator$/.test(w.name))?.img, stratagem: D.armory.stratagems.find((s) => /Railcannon/.test(s.full))?.icon,
+      booster: D.armory.boosters[0]?.icon, dich: D.enemies.find((e) => e.name === "Bile Titan")?.img };
+    for (const [cat, c] of Object.entries(CATS)) {
+      const card = el("article", "wk2-tile " + cat);
+      const t = el("div", "wk2-tile-t");
+      t.append(el("div", "wk2-kicker", nf.format(c.items().length) + " " + c.title.toLowerCase()), el("h3", null, c.title), el("p", null, c.desc), link(href(cat), "wk2-open", "Mở " + c.title.toLowerCase() + " ›"));
+      const im = el("div", "wk2-tile-img " + c.shape); im.append(imgTag(sample[cat], "", ""));
+      const chips = el("div", "wk2-tile-chips");
+      const gs = c.groups(); if (gs.length > 1) for (const [g, label] of gs) {
+        const n = c.items().filter((x) => c.groupOf(x) === g).length;
+        const a = link(href(cat), "wk2-chip"); a.append(label + " ", el("b", null, n)); a.onclick = () => { ls(cat).f = g; }; chips.append(a);
+      }
+      const cover = link(href(cat), "wk2-tile-cover"); cover.setAttribute("aria-label", "Mở " + c.title);
+      card.append(cover, t, im, chips);
+      grid.append(card);
     }
     box.append(grid);
   }
 
-  function renderList() {
-    const c = CATS[state.cat];
-    const box = $("#wk-body"); box.replaceChildren();
-    const bar = el("div", "wk-bar");
-    const back = el("button", "wk-back", "‹ Wiki"); back.type = "button"; back.onclick = () => { state.cat = null; renderHome(); };
-    const h = el("h3", "wk-cat", c.title);
-    const search = el("input", "wk-search"); search.type = "search"; search.placeholder = "Tìm theo tên…"; search.value = state.q;
-    bar.append(back, h, search);
-    const chips = el("div", "wk-chips");
-    for (const [k, label] of c.filters()) {
-      const ch = el("button", "chip" + (state.f === k ? " active" : ""), label); ch.type = "button";
-      ch.onclick = () => { state.f = k; renderList(); };
-      chips.append(ch);
+  function cardFor(cat, x, i) {
+    const c = CATS[cat];
+    const a = link(href(cat, x), "wk2-card" + (c.compact ? " compact" : "") + " " + c.shape);
+    a.style.setProperty("--i", Math.min(i, 24));
+    if (c.color) a.style.setProperty("--fc", c.color(x));
+    if (c.compact) {
+      a.append(imgTag(c.img(x), "", "wk2-card-icon"));
+      const t = el("div", "wk2-card-t"); t.append(el("div", "wk2-card-name", c.name(x)));
+      if (cat === "stratagem") { const m = el("div", "wk2-card-sub"); if (x.code) m.append(codeKeys(x.code)); if (x.cooldown != null) m.append(el("span", "wk2-cd", "⏱ " + fmtSec(x.cooldown))); t.append(m); }
+      else t.append(el("div", "wk2-card-sub clamp", T(x.effect)));
+      a.append(t); return a;
     }
-    const grid = el("div", "wk-grid");
-    const count = el("p", "wk-count");
-    const draw = () => {
-      grid.replaceChildren();
-      const q = norm(state.q);
-      const items = c.items().filter((x) => c.match(x, state.f) && (!q || norm(c.text(x)).includes(q)));
-      count.textContent = `${items.length} kết quả`;
-      items.forEach((x, i) => {
-        const [im, name, sub] = c.card(x);
-        const card = el("button", "wk-card"); card.type = "button"; card.style.setProperty("--i", Math.min(i, 30));
-        if (c.color) card.style.setProperty("--fc", c.color(x));
-        const t = el("div", "wk-card-t"); t.append(el("div", "wk-card-name", name));
-        const s = typeof sub === "string" ? el("div", "wk-sub", sub) : sub; t.append(s);
-        card.append(im, t);
-        card.onclick = () => showDetail(c, x);
-        grid.append(card);
-      });
+    const f = el("div", "wk2-card-img"); f.append(imgTag(c.img(x), "", ""));
+    if (c.badge) { const b = el("span", "wk2-badge" + (cat === "vu-khi" || cat === "dich" ? " ap" + c.badge(x) : ""), String(c.badge(x))); b.title = cat === "vu-khi" ? "Mức xuyên giáp" : cat === "dich" ? "Mức giáp thân" : "Loại giáp"; f.append(b); }
+    const t = el("div", "wk2-card-t");
+    t.append(el("div", "wk2-card-kicker", c.sub(x)), el("div", "wk2-card-name", c.name(x)));
+    const m = el("div", "wk2-mini"); for (const [k, v] of c.mini(x)) if (v != null && v !== "") { const s = el("span"); s.append(el("small", null, k), " " + (typeof v === "number" ? nf.format(v) : v)); m.append(s); }
+    t.append(m);
+    if (c.extra?.(x)) t.append(el("div", "wk2-card-extra", c.extra(x)));
+    a.append(f, t);
+    return a;
+  }
+  const fmtSec = (s) => s >= 60 ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}` : s + " giây";
+
+  function renderList(box, cat) {
+    const c = CATS[cat], st = ls(cat);
+    const groups = c.groups();
+    box.append(hero({ cr: [["Wiki", "#wiki"], [c.title]], kicker: "Hồ sơ quân trang", title: c.title, desc: c.desc,
+      stats: [["Tất cả", nf.format(c.items().length)], ...(groups.length > 1 ? groups.map(([g, l]) => [l, nf.format(c.items().filter((x) => c.groupOf(x) === g).length)]) : [])] }));
+    const bar = el("div", "wk2-bar");
+    const search = el("input", "wk-search"); search.type = "search"; search.placeholder = "Tìm trong " + c.title.toLowerCase() + "…"; search.value = st.q;
+    bar.append(search);
+    const sel = (opts, val, on, label) => { const s = el("select", "wk2-select"); s.setAttribute("aria-label", label); for (const [k, v] of opts) { const o = el("option", null, v); o.value = k; s.append(o); } s.value = val; s.onchange = () => on(s.value); bar.append(s); return s; };
+    if (c.ap) sel([["all", "Mọi mức xuyên"], ["2", "Xuyên giáp nhẹ (2)"], ["3", "Xuyên giáp vừa (3)"], ["4", "Xuyên giáp nặng (4)"], ["5", "Chống tăng (5+)"]], st.ap, (v) => { st.ap = v; draw(); }, "Lọc mức xuyên giáp");
+    if (cat === "giap") sel([["all", "Mọi passive"], ...[...new Set(D.armor.map((a) => a.passive).filter(Boolean))].sort().map((p) => [p, p])], st.passive, (v) => { st.passive = v; draw(); }, "Lọc passive");
+    if (c.sorts.length > 1) sel(c.sorts.map(([k, v]) => [k, "Xếp theo: " + v]), st.sort, (v) => { st.sort = v; draw(); }, "Sắp xếp");
+    const chips = el("div", "wk-chips wk2-chips");
+    const body = el("div");
+    const drawChips = () => {
+      chips.replaceChildren();
+      if (groups.length < 2) return;
+      for (const [g, label] of [["all", "Tất cả"], ...groups]) {
+        const n = g === "all" ? c.items().length : c.items().filter((x) => c.groupOf(x) === g).length;
+        const ch = el("button", "chip" + (st.f === g ? " active" : "")); ch.type = "button"; ch.append(label + " ", el("small", null, n));
+        ch.onclick = () => { st.f = g; drawChips(); draw(); }; chips.append(ch);
+      }
     };
-    search.oninput = () => { state.q = search.value; draw(); };
-    box.append(bar, chips, count, grid);
-    draw();
+    const draw = () => {
+      body.replaceChildren();
+      const q = fold(st.q).replace(/[^a-z0-9]/g, "");
+      let items = c.items().filter((x) => (!q || fold(c.text(x)).replace(/[^a-z0-9]/g, "").includes(q)));
+      if (c.ap && st.ap !== "all") items = items.filter((w) => { const a = apOf(w); return a != null && (st.ap === "5" ? a >= 5 : a === +st.ap); });
+      if (cat === "giap" && st.passive !== "all") items = items.filter((a) => a.passive === st.passive);
+      const dir = st.sort === "name" ? 1 : -1;
+      items = [...items].sort((a, b) => st.sort === "name" ? c.name(a).localeCompare(c.name(b)) : dir * ((c.sortVal(a, st.sort) ?? -1) - (c.sortVal(b, st.sort) ?? -1)));
+      let i = 0, total = 0;
+      for (const [g, label] of groups) {
+        if (st.f !== "all" && st.f !== g) continue;
+        const list = items.filter((x) => c.groupOf(x) === g);
+        if (!list.length) continue;
+        total += list.length;
+        const sec = el("section", "wk2-sec");
+        const h = el("h3", "wk2-sec-h", label); h.append(el("small", null, nf.format(list.length)));
+        const grid = el("div", "wk2-grid " + (c.compact ? "compact" : c.shape));
+        for (const x of list) grid.append(cardFor(cat, x, i++));
+        sec.append(h, grid); body.append(sec);
+      }
+      if (!total) body.append(el("p", "muted wk2-empty", "Không có món nào khớp."));
+    };
+    search.oninput = () => { st.q = search.value; draw(); };
+    box.append(bar, chips, body);
+    drawChips(); draw();
   }
 
-  function showDetail(c, x) {
-    const dlg = $("#wk-dialog");
-    const inner = $("#wk-dialog-body"); inner.replaceChildren();
-    const name = x.full || x.name;
-    $("#wk-dialog-title").textContent = name;
-    dlg.style.setProperty("--fc", c.color ? c.color(x) : "var(--accent)");
-    const [hero, body] = c.detail(x);
-    const g = el("div", "wk-detail"); g.append(hero, body); inner.append(g);
-    if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
+  // ---------- Trang chi tiết ----------
+  const panel = (kicker, title, cls) => { const p = el("section", "wk2-panel" + (cls ? " " + cls : "")); const h = el("header"); if (kicker) h.append(el("small", null, kicker)); h.append(el("h3", null, title)); p.append(h); return p; };
+  function bars(rows) {
+    const t = el("div", "wk2-bars");
+    for (const [label, val, max, shown] of rows) {
+      if (val == null || val === "") continue;
+      const r = el("div", "wk2-barrow"); r.append(el("span", "k", label));
+      const b = el("span", "wk2-bar"); if (max) { const pct = Math.max(4, Math.min(100, (val / max) * 100)); b.style.setProperty("--p", pct + "%"); } else b.classList.add("none");
+      r.append(b, el("b", "v", shown ?? (typeof val === "number" ? nf.format(val) : val)));
+      t.append(r);
+    }
+    return t;
+  }
+  const kvRows = (rows) => { const t = el("dl", "wk2-kv"); for (const [k, v] of rows) if (v != null && v !== "") { t.append(el("dt", null, k)); const d = el("dd"); d.append(v); t.append(d); } return t; };
+  const maxOf = (list, f) => Math.max(1, ...list.map(f).filter((v) => typeof v === "number"));
+  const enemyChip = (e, cls) => { const a = link(href("dich", e), "wk2-echip" + (cls ? " " + cls : "")); a.style.setProperty("--fc", FAC[e.faction][1]); a.append(imgTag(e.img, "", ""), el("span", null, e.name)); return a; };
+
+  // Thang xuyên giáp 0–10: đủ sát thương / giảm sát thương / nảy đạn
+  function apScale(ap) {
+    const s = el("div", "wk2-apscale");
+    for (let i = 0; i <= 10; i++) {
+      const c = el("div", "wk2-ap " + (ap == null ? "" : ap > i ? "full" : ap === i ? "half" : "none") + (ap === i ? " cur" : ""));
+      c.append(el("b", null, i), el("small", null, AV[i]));
+      s.append(c);
+    }
+    const lg = el("div", "wk2-aplegend"); lg.append(el("span", "full", "Đủ sát thương"), el("span", "half", "Giảm sát thương"), el("span", "none", "Nảy đạn"));
+    const w = el("div"); w.append(s, lg); return w;
   }
 
-  function open(cat, filter) { state.cat = cat; state.q = ""; state.f = filter || "all"; renderList(); window.scrollTo({ top: 0 }); }
+  function weaponDetail(box, w) {
+    const ap = apOf(w), same = CATS["vu-khi"].items().filter((x) => x.slot === w.slot);
+    const traits = (w.traits || []).filter((t) => !/Penetrating|^Anti-Tank$/.test(t)).map((t) => T(t));
+    box.append(hero({ cr: [["Wiki", "#wiki"], ["Vũ khí", "#wiki/vu-khi"], [vi(w.slot)], [w.name]], kicker: `${vi(w.slot)} · ${WTYPE(w)}`, title: w.name,
+      tags: [ap != null ? `Xuyên giáp: ${AV[ap]} (${ap})` : "Xuyên giáp: chưa rõ", ...traits], img: w.img, shape: "wide" }));
+    const grid = el("div", "wk2-dgrid");
+    const spec = panel("Sổ tay chiến trường", "Thông số");
+    const s = w.stats || {};
+    const rows = w.slot === "grenade"
+      ? [["Sát thương", s.damage, maxOf(same, (x) => x.stats?.damage)], ["Bán kính nổ", s["outer radius"], maxOf(same, (x) => x.stats?.["outer radius"]), s["outer radius"] != null ? s["outer radius"] + " m" : null], ["Thời gian kích nổ", s["fuse time"], maxOf(same, (x) => x.stats?.["fuse time"]), s["fuse time"] != null ? s["fuse time"] + " giây" : null]]
+      : [["Sát thương", s.damage, maxOf(same, (x) => x.stats?.damage)], ["Băng đạn", s.capacity < 0 ? "Vô hạn" : s.capacity, s.capacity < 0 ? null : maxOf(same, (x) => x.stats?.capacity)], ["Tốc độ bắn", s["fire rate"], maxOf(same, (x) => x.stats?.["fire rate"]), s["fire rate"] != null ? nf.format(s["fire rate"]) + " phát/ph" : null],
+        ["Sát thương/giây", dps(w), maxOf(same, dps)], ["Độ giật", s.recoil, maxOf(same, (x) => x.stats?.recoil)]];
+    for (const [k, v] of Object.entries(s)) if (!["damage", "capacity", "fire rate", "recoil", "outer radius", "fuse time", "penetration"].includes(k)) rows.push([STAT[k] || k, v, null]);
+    spec.append(bars(rows), kvRows([["Xuyên giáp", ap != null ? `${AV[ap]} (${ap})` : "Chưa rõ"], ["Warbond", w.warbond && w.warbond !== "None" ? w.warbond : "Có sẵn từ đầu"]]));
+    spec.append(el("p", "wk2-note", "Thanh dài ngắn so với các " + vi(w.slot).toLowerCase() + " khác."));
+    grid.append(spec);
+    // Địch bắn được
+    const side = panel("Xuyên giáp", "Bắn thủng được gì");
+    side.append(apScale(ap));
+    if (ap == null) side.append(el("p", "wk2-note", "Dữ liệu chưa ghi mức xuyên giáp của món này (thường là súng nổ, lửa hoặc điện)."));
+    else {
+      const full = [], weak = [], none = [];
+      for (const e of D.enemies) { const m = mainAv(e), k = weakAv(e); if (m != null && ap > m) full.push(e); else if (k != null && ap > k) weak.push(e); else none.push(e); }
+      const grp = (title, list, cls) => {
+        if (!list.length) return;
+        const b = el("div", "wk2-egroup " + cls); b.append(el("h4", null, `${title} · ${list.length}`));
+        for (const [f, v] of Object.entries(FAC)) { const l = list.filter((e) => e.faction === f); if (!l.length) continue; const row = el("div", "wk2-erow"); row.append(el("small", null, v[0])); l.sort((a, b) => (a.health || 0) - (b.health || 0)).forEach((e) => row.append(enemyChip(e))); b.append(row); }
+        side.append(b);
+      };
+      grp("Bắn thẳng vào thân", full, "full"); grp("Chỉ xuyên được điểm yếu", weak, "weak");
+      side.append(el("p", "wk2-note", `Không xuyên được ${none.length} loại địch còn lại, phải dùng vũ khí hỗ trợ hoặc stratagem. Tính theo giáp trong bảng bộ phận của Helldivers Wiki.`));
+    }
+    grid.append(side);
+    box.append(grid);
+  }
 
-  // Cho tab Quân Trang dùng chung thẻ điểm yếu địch
+  function stratDetail(box, s) {
+    box.append(hero({ cr: [["Wiki", "#wiki"], ["Stratagem", "#wiki/stratagem"], [vi(s.group)], [s.full]], kicker: vi(s.group), title: s.full, img: s.icon, shape: "icon",
+      tags: s.code ? [codeKeys(s.code)] : [] }));
+    const grid = el("div", "wk2-dgrid");
+    const p = panel("Hồ sơ", "Thông số");
+    const same = D.armory.stratagems;
+    p.append(bars([["Thời gian gọi", s.callIn, maxOf(same, (x) => x.callIn), s.callIn != null ? s.callIn + " giây" : null], ["Hồi", s.cooldown, maxOf(same, (x) => x.cooldown), s.cooldown != null ? fmtSec(s.cooldown) : null]]),
+      kvRows([["Mã gọi", s.code ? codeKeys(s.code) : null], ["Số lần dùng", s.uses > 0 ? s.uses : "Không giới hạn"], ["Mở khóa", s.source]]));
+    grid.append(p);
+    const d = panel("Bộ Chân Lý chứng nhận", "Mô tả");
+    if (s.desc) d.append(el("p", "wk2-text", T(s.desc)));
+    const more = D.armory.stratagems.filter((x) => x.group === s.group && x !== s);
+    if (more.length) { d.append(el("h4", "wk2-subh", "Cùng nhóm " + vi(s.group))); const g = el("div", "wk2-links"); more.forEach((x) => { const a = link(href("stratagem", x), "wk2-mlink"); a.append(imgTag(x.icon, "", ""), el("span", null, x.full)); g.append(a); }); d.append(g); }
+    grid.append(d);
+    box.append(grid);
+  }
+
+  function armorDetail(box, a) {
+    const p = a.passive && D.passives.get(norm(a.passive));
+    box.append(hero({ cr: [["Wiki", "#wiki"], ["Giáp", "#wiki/giap"], ["Giáp " + vi(a.type).toLowerCase()], [a.name]], kicker: "Giáp " + vi(a.type).toLowerCase(), title: a.name, img: a.img, shape: "tall",
+      tags: a.passive ? ["Passive: " + a.passive] : [] }));
+    const grid = el("div", "wk2-dgrid");
+    const sp = panel("Sổ tay chiến trường", "Thông số");
+    sp.append(bars([["Chỉ số giáp", a.armor, maxOf(D.armor, (x) => x.armor)], ["Tốc độ", a.speed, maxOf(D.armor, (x) => x.speed)], ["Hồi thể lực", a.stamina, maxOf(D.armor, (x) => x.stamina)]]),
+      kvRows([["Loại", "Giáp " + vi(a.type).toLowerCase()], ["Nguồn", a.source ? a.source.replace(/^\[\[/, "") : null]]));
+    if (a.desc) sp.append(el("p", "wk2-quote", "“" + T(a.desc).replace(/\[\[|\]\]/g, "") + "”"));
+    grid.append(sp);
+    const pp = panel("Passive", a.passive || "Không có passive");
+    if (p) pp.append(el("p", "wk2-text", T(p.desc)));
+    const same = D.armor.filter((x) => x.passive === a.passive && x !== a);
+    if (same.length) { pp.append(el("h4", "wk2-subh", "Giáp cùng passive")); const g = el("div", "wk2-links"); same.forEach((x) => { const l = link(href("giap", x), "wk2-mlink tall"); l.append(imgTag(x.img, "", ""), el("span", null, x.name)); g.append(l); }); pp.append(g); }
+    grid.append(pp);
+    box.append(grid);
+  }
+
+  function boosterDetail(box, b) {
+    box.append(hero({ cr: [["Wiki", "#wiki"], ["Booster", "#wiki/booster"], [b.name]], kicker: "Booster", title: b.name, img: b.icon, shape: "icon" }));
+    const p = panel("Tác dụng", "Booster này làm gì");
+    p.append(el("p", "wk2-text", T(b.effect)), kvRows([["Mở khóa", b.source]]));
+    const grid = el("div", "wk2-dgrid one"); grid.append(p); box.append(grid);
+  }
+
+  function enemyPage(box, e) {
+    const m = mainAv(e), k = weakAv(e);
+    box.append(hero({ cr: [["Wiki", "#wiki"], ["Địch", "#wiki/dich"], [FAC[e.faction][0]], [e.name]], kicker: FAC[e.faction][0], title: e.name, color: FAC[e.faction][1],
+      tags: [e.health ? "Máu " + nf.format(e.health) : null, m != null ? "Giáp thân: " + AV[m] : null, DIFFN(e) ? "Xuất hiện từ " + DIFFN(e) : null].filter(Boolean) }));
+    const [fig, body] = enemyDetail(e, false);
+    const grid = el("div", "wk2-dgrid enemy");
+    const left = panel("Ảnh chỉ điểm", "Bắn vào đâu"); left.append(fig);
+    const right = panel("Hồ sơ địch", "Điểm yếu & bộ phận"); right.append(body);
+    grid.append(left, right);
+    // Vũ khí cá nhân xuyên được điểm yếu (đủ sát thương), xếp theo sát thương/giây
+    const guns = [...D.armory.primaries, ...D.armory.secondaries].filter((w) => w.type !== "Melee" && apOf(w) != null && k != null && apOf(w) > k).sort((a, b) => (a.slot === b.slot ? 0 : a.slot === "primary" ? -1 : 1) || apOf(b) - apOf(a) || (b.stats?.damage || 0) - (a.stats?.damage || 0)).slice(0, 12);
+    const g = panel("Bộ Chỉ Huy gợi ý", "Vũ khí cá nhân xuyên được điểm yếu", "wide");
+    if (k != null) g.append(el("p", "wk2-note", `Điểm yếu mỏng nhất: ${AV[k]} (${k}). Cần súng xuyên từ mức ${k + 1} trở lên để ăn đủ sát thương${m != null && m !== k ? `; bắn thẳng vào thân cần mức ${m + 1}+` : ""}.`));
+    if (guns.length) { const l = el("div", "wk2-links"); guns.forEach((w) => { const a = link(href("vu-khi", w), "wk2-mlink wide"); a.append(imgTag(w.img, "", ""), el("span", null, w.name), el("small", null, `${vi(w.slot)} · xuyên ${apOf(w)}${w.stats?.damage ? " · " + nf.format(w.stats.damage) + " sát thương" : ""}`)); l.append(a); }); g.append(l); }
+    else g.append(el("p", "wk2-text", "Súng chính và súng phụ đều không xuyên nổi. Mang vũ khí hỗ trợ chống tăng (Recoilless, Quasar, EAT, Spear…) hoặc dùng stratagem tấn công."));
+    grid.append(g);
+    box.append(grid);
+  }
+
+  // ---------- Điều hướng ----------
+  async function render() {
+    const parts = (location.hash || "").slice(1).split("/");
+    if (parts[0] !== "wiki") return;
+    const box = $("#wk-body");
+    try { await load(); } catch { box.replaceChildren(el("p", "muted", "Không tải được dữ liệu Wiki. Thử tải lại trang.")); return; }
+    box.replaceChildren();
+    const cat = CATS[parts[1]] ? parts[1] : null;
+    if (!cat) renderHome(box);
+    else if (!parts[2]) renderList(box, cat);
+    else {
+      const x = findBy(cat, decodeURIComponent(parts[2]));
+      if (!x) { box.append(hero({ cr: [["Wiki", "#wiki"], [CATS[cat].title, href(cat)]], title: "Không tìm thấy", desc: "Món này không có trong dữ liệu (có thể đã đổi tên)." })); }
+      else ({ giap: armorDetail, "vu-khi": weaponDetail, stratagem: stratDetail, booster: boosterDetail, dich: enemyPage })[cat](box, x);
+    }
+    box.classList.remove("wk2-in"); void box.offsetWidth; box.classList.add("wk2-in");
+  }
+
+  // Cho tab Quân Trang / Điểm Yếu dùng chung thẻ điểm yếu địch
   window.HD2Wiki = { load, enemies: () => D.enemies, enemyCard: (name) => { const e = D.enemies.find((x) => x.name === name); return e ? enemyDetail(e, true) : null; } };
+  // Cho tab khác mở thẳng một mục Wiki
+  window.openWiki = (cat, filter) => { const c = OLD[cat] || cat; if (filter) ls(c).f = filter; location.hash = "#wiki/" + c; };
 
-  // Cho tab khác mở thẳng một mục Wiki (vd: Quân Trang → tất cả địch phe Automaton)
-  window.openWiki = async (cat, filter) => { location.hash = "#wiki"; await load(); open(cat, filter); };
-
-  let shown = false;
-  async function onRoute() {
-    if ((location.hash || "").slice(1) !== "wiki") return;
-    try { await load(); if (!shown) { shown = true; if (!state.cat) renderHome(); } }
-    catch { $("#wk-body").replaceChildren(el("p", "muted", "Không tải được dữ liệu Wiki. Thử tải lại trang.")); }
-  }
-  $("#wk-dialog-close").onclick = () => $("#wk-dialog").close();
-  $("#wk-dialog").addEventListener("click", (ev) => { if (ev.target.id === "wk-dialog") ev.target.close(); });
-  window.addEventListener("hashchange", onRoute);
-  onRoute();
+  window.addEventListener("hashchange", render);
+  render();
 })();

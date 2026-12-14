@@ -891,3 +891,153 @@ button.qt-foe.on .qt-foe-name { color: var(--accent); }
   .qb-facs .qt-fac { min-width: 0; font-size: 11px; letter-spacing: .03em; gap: 4px; padding: 8px 4px; }
   .qb-facs .qt-fac .ico { display: none; }
 }
+
+/* ---------- Wiki (bản làm lại) ---------- */
+#wk-body.wk2-in > * { animation: itemIn .45s cubic-bezier(.2,.8,.2,1) both; }
+.wk2-hero { --fc: var(--accent); position: relative; z-index: 5; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 20px; align-items: center; min-height: 260px; padding: 26px 30px; margin-bottom: 16px;
+  background: linear-gradient(100deg, #12161b 35%, rgba(18,22,27,.6)), repeating-linear-gradient(-45deg, #161b21 0 10px, #13171c 10px 20px); border: 1px solid var(--line); overflow: visible; }
+.wk2-hero::before, .wk2-hero::after { content: ""; position: absolute; width: 18px; height: 18px; border: 2px solid var(--fc); opacity: .8; }
+.wk2-hero::before { top: 8px; left: 8px; border-right: 0; border-bottom: 0; }
+.wk2-hero::after { bottom: 8px; right: 8px; border-left: 0; border-top: 0; }
+.wk2-hero-t { min-width: 0; position: relative; z-index: 1; }
+.wk2-crumbs { display: flex; flex-wrap: wrap; gap: 6px; font: 600 12px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+.wk2-crumbs a { color: var(--muted); text-decoration: none; } .wk2-crumbs a:hover { color: var(--accent); }
+.wk2-crumbs span:last-child { color: var(--text); } .wk2-crumbs .sep { opacity: .5; }
+.wk2-kicker { font: 700 12px "Chakra Petch", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--fc); }
+.wk2-title { margin: 4px 0 8px; font: 700 clamp(30px, 5vw, 54px)/1.05 "Chakra Petch", sans-serif; letter-spacing: .03em; text-transform: uppercase; color: var(--text); overflow-wrap: anywhere; }
+.wk2-desc { margin: 0 0 14px; color: #c7cdd4; max-width: 60ch; line-height: 1.55; }
+.wk2-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 12px; }
+.wk2-tags > span { border: 1px solid var(--line); background: #0c0f12; padding: 4px 10px; font: 600 12.5px "Be Vietnam Pro", sans-serif; }
+.wk2-tags .qt-code kbd { width: 28px; height: 28px; font-size: 16px; }
+.wk2-stats { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 6px 0 14px; }
+.wk2-stats > div { border-left: 2px solid var(--fc); padding-left: 10px; }
+.wk2-stats small { display: block; font: 600 11px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.wk2-stats b { font: 700 24px/1.1 "Chakra Petch", sans-serif; }
+.wk2-hero-img { justify-self: end; width: 100%; max-width: 380px; display: grid; place-items: center; }
+.wk2-hero-img img { width: 100%; max-height: 300px; object-fit: contain; filter: drop-shadow(0 10px 30px rgba(0,0,0,.6)); }
+.wk2-hero-img.icon img { max-width: 150px; padding: 18px; background: #0c0f12; border: 1px solid var(--line); }
+.wk2-gsearch { position: relative; max-width: 560px; }
+.wk2-gsearch .wk-search { width: 100%; max-width: none; margin: 0; padding: 11px 14px; }
+.wk2-gresults { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 30; max-height: 360px; overflow: auto; background: var(--panel); border: 1px solid var(--accent); box-shadow: 0 12px 30px rgba(0,0,0,.6); }
+.wk2-gres { display: grid; grid-template-columns: 52px 1fr auto; align-items: center; gap: 10px; padding: 6px 10px; color: var(--text); text-decoration: none; border-bottom: 1px solid #20262e; }
+.wk2-gres:hover { background: rgba(255,225,0,.07); }
+.wk2-gres-img { width: 52px; height: 36px; object-fit: contain; }
+.wk2-gres-name { font: 600 13.5px "Chakra Petch", sans-serif; }
+.wk2-gres small { color: var(--muted); font-size: 12px; }
+.wk2-gresults .muted { padding: 10px; margin: 0; }
+
+.wk2-home { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.wk2-tile { position: relative; display: grid; grid-template-columns: 1fr 42%; grid-template-rows: 1fr auto; min-height: 220px; background: linear-gradient(135deg, #1a1f26, var(--panel)); border: 1px solid var(--line); overflow: hidden; transition: border-color .2s, transform .2s; }
+.wk2-tile:hover { border-color: var(--accent); transform: translateY(-3px); }
+.wk2-tile-cover { position: absolute; inset: 0; z-index: 1; }
+.wk2-tile-t { padding: 18px 20px 10px; position: relative; z-index: 2; pointer-events: none; }
+.wk2-tile-t h3 { margin: 4px 0 6px; font: 700 30px/1 "Chakra Petch", sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+.wk2-tile-t p { margin: 0 0 14px; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
+.wk2-open { font: 700 13px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); text-decoration: none; pointer-events: auto; }
+.wk2-tile-img { grid-row: 1 / 3; grid-column: 2; display: grid; place-items: center; padding: 12px; background: radial-gradient(circle at 50% 55%, rgba(255,225,0,.08), transparent 70%); }
+.wk2-tile-img img { width: 100%; max-height: 190px; object-fit: contain; filter: drop-shadow(0 8px 20px rgba(0,0,0,.6)); }
+.wk2-tile-img.icon img { max-width: 110px; }
+.wk2-tile-chips { grid-column: 1; display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 20px 16px; position: relative; z-index: 2; border-top: 1px solid #20262e; }
+.wk2-chip { font: 600 12px "Be Vietnam Pro", sans-serif; color: var(--muted); text-decoration: none; border: 1px solid var(--line); background: #0c0f12; padding: 3px 9px; }
+.wk2-chip b { color: var(--text); } .wk2-chip:hover { color: var(--accent); border-color: var(--accent); }
+
+.wk2-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.wk2-bar .wk-search { margin: 0; flex: 1 1 280px; max-width: none; }
+.wk2-select { background: #0c0f12; border: 1px solid var(--line); color: var(--text); padding: 8px 10px; font: 13.5px "Be Vietnam Pro", sans-serif; }
+.wk2-select:focus { outline: none; border-color: var(--accent); }
+.wk2-chips { margin-bottom: 6px; }
+.wk2-chips .chip small { opacity: .7; margin-left: 2px; }
+.wk2-sec { margin-top: 18px; }
+.wk2-sec-h { display: flex; align-items: baseline; gap: 10px; margin: 0 0 10px; padding-left: 10px; border-left: 4px solid var(--accent); font: 700 17px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.wk2-sec-h small { font: 600 12px "Chakra Petch", sans-serif; color: var(--muted); letter-spacing: .1em; }
+.wk2-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+.wk2-grid.tall { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.wk2-grid.compact { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.wk2-empty { padding: 20px; text-align: center; border: 1px dashed var(--line); }
+.wk2-card { --fc: var(--accent); display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); color: var(--text); text-decoration: none; transition: border-color .15s, transform .15s; animation: itemIn .35s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i, 0) * .015s); min-width: 0; }
+.wk2-card:hover { border-color: var(--fc); transform: translateY(-2px); }
+.wk2-card-img { position: relative; display: grid; place-items: center; aspect-ratio: 16 / 9; padding: 12px; background: repeating-linear-gradient(-45deg, #15191e 0 8px, #12161a 8px 16px); border-bottom: 1px solid var(--line); }
+.wk2-card.tall .wk2-card-img { aspect-ratio: 4 / 5; padding: 6px; }
+.wk2-card.square .wk2-card-img { aspect-ratio: 4 / 3; background: radial-gradient(circle at 50% 60%, color-mix(in srgb, var(--fc) 16%, #0c0f12), #0a0c0f 72%); }
+.wk2-card-img img { width: 100%; height: 100%; object-fit: contain; }
+.wk2-badge { position: absolute; top: 6px; right: 6px; min-width: 24px; height: 24px; display: grid; place-items: center; padding: 0 5px; font: 700 13px "Chakra Petch", sans-serif; background: #0c0f12; border: 1px solid var(--muted); color: var(--text); }
+.wk2-badge.ap0, .wk2-badge.ap1 { border-color: #7fd0ff; color: #7fd0ff; } .wk2-badge.ap2 { border-color: #d9dee4; }
+.wk2-badge.ap3 { border-color: #ffd36b; color: #ffd36b; } .wk2-badge.ap4 { border-color: #ff9f5a; color: #ff9f5a; }
+.wk2-badge.ap5, .wk2-badge.ap6, .wk2-badge.ap7, .wk2-badge.ap8, .wk2-badge.ap9, .wk2-badge.ap10 { border-color: #ff6b6b; color: #ff6b6b; }
+.wk2-card-t { padding: 9px 11px 11px; display: grid; gap: 3px; min-width: 0; }
+.wk2-card-kicker { font: 600 10.5px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--fc); }
+.wk2-card-name { font: 700 14.5px/1.25 "Chakra Petch", sans-serif; letter-spacing: .02em; text-transform: uppercase; overflow-wrap: anywhere; }
+.wk2-mini { display: flex; flex-wrap: wrap; gap: 2px 12px; font: 600 12.5px "Be Vietnam Pro", sans-serif; margin-top: 2px; }
+.wk2-mini small { color: var(--muted); font-weight: 500; }
+.wk2-card-extra { font-size: 12px; color: var(--muted); }
+.wk2-card.compact { flex-direction: row; align-items: center; gap: 12px; padding: 10px; }
+.wk2-card-icon { width: 48px; height: 48px; flex: none; object-fit: contain; padding: 3px; background: #0c0f12; border: 1px solid var(--line); }
+.wk2-card.compact .wk2-card-t { padding: 0; }
+.wk2-card-sub { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 12.5px; color: var(--muted); }
+.wk2-card-sub .qt-code kbd { width: 16px; height: 16px; font-size: 10px; }
+.wk2-card-sub.clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.wk2-cd { white-space: nowrap; }
+
+.wk2-dgrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+.wk2-dgrid.one { grid-template-columns: minmax(0, 720px); }
+.wk2-dgrid.enemy { grid-template-columns: minmax(260px, 420px) minmax(0, 1fr); }
+.wk2-panel { background: var(--panel); border: 1px solid var(--line); padding: 0 16px 14px; min-width: 0; }
+.wk2-panel.wide { grid-column: 1 / -1; }
+.wk2-panel > header { margin: 0 -16px 12px; padding: 10px 16px; border-bottom: 1px solid var(--line); background: repeating-linear-gradient(-45deg, #1a1f25 0 8px, #171b21 8px 16px); border-left: 3px solid var(--accent); }
+.wk2-panel > header small { display: block; font: 600 10.5px "Chakra Petch", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.wk2-panel > header h3 { margin: 0; font: 700 16px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.wk2-bars { display: grid; gap: 2px; margin-bottom: 10px; }
+.wk2-barrow { display: grid; grid-template-columns: minmax(110px, 34%) 1fr auto; align-items: center; gap: 12px; padding: 7px 0; border-bottom: 1px solid #20262e; }
+.wk2-barrow .k { font: 600 12px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.wk2-barrow .v { font: 700 14px "Chakra Petch", sans-serif; white-space: nowrap; text-align: right; }
+.wk2-bar { height: 8px; background: repeating-linear-gradient(90deg, #2a3038 0 calc(10% - 3px), transparent calc(10% - 3px) 10%); position: relative; }
+.wk2-bar::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, var(--accent) 0 calc(10% - 3px), transparent calc(10% - 3px) 10%); clip-path: inset(0 calc(100% - var(--p, 0%)) 0 0); }
+.wk2-bar.none { background: none; }
+.wk2-kv { display: grid; grid-template-columns: max-content 1fr; gap: 7px 16px; margin: 8px 0 0; font-size: 14px; }
+.wk2-kv dt { color: var(--muted); } .wk2-kv dd { margin: 0; font-weight: 600; }
+.wk2-note { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; line-height: 1.5; }
+.wk2-text { font-size: 14.5px; line-height: 1.6; margin: 0 0 8px; }
+.wk2-quote { color: var(--muted); font-style: italic; font-size: 14px; line-height: 1.55; margin: 12px 0 0; }
+.wk2-subh { font: 700 13px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin: 14px 0 8px; }
+.wk2-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px; }
+.wk2-mlink { display: grid; grid-template-columns: 40px 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; padding: 6px 8px; background: #0c0f12; border: 1px solid var(--line); color: var(--text); text-decoration: none; font: 600 12.5px "Chakra Petch", sans-serif; }
+.wk2-mlink:hover { border-color: var(--accent); }
+.wk2-mlink img { grid-row: span 2; width: 40px; height: 40px; object-fit: contain; }
+.wk2-mlink.wide { grid-template-columns: 70px 1fr; } .wk2-mlink.wide img { width: 70px; height: 34px; }
+.wk2-mlink small { color: var(--muted); font: 500 11.5px "Be Vietnam Pro", sans-serif; }
+.wk2-apscale { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 3px; }
+.wk2-ap { text-align: center; padding: 6px 2px; background: #0c0f12; border-top: 4px solid #2a3038; }
+.wk2-ap b { display: block; font: 700 15px "Chakra Petch", sans-serif; }
+.wk2-ap small { display: block; font-size: 9.5px; line-height: 1.2; color: var(--muted); }
+.wk2-ap.full { border-top-color: #44d67f; } .wk2-ap.half { border-top-color: #ffb02e; } .wk2-ap.none b { color: var(--muted); }
+.wk2-ap.cur { outline: 1px solid var(--accent); }
+.wk2-aplegend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted); margin: 8px 0 4px; }
+.wk2-aplegend span::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 5px; vertical-align: -1px; }
+.wk2-aplegend .full::before { background: #44d67f; } .wk2-aplegend .half::before { background: #ffb02e; } .wk2-aplegend .none::before { background: #2a3038; }
+.wk2-egroup { margin-top: 14px; }
+.wk2-egroup h4 { margin: 0 0 6px; font: 700 13px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.wk2-egroup.full h4 { color: #44d67f; } .wk2-egroup.weak h4 { color: #ffb02e; }
+.wk2-erow { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-bottom: 6px; }
+.wk2-erow > small { width: 100%; font: 600 11px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.wk2-echip { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px 2px 2px; background: #0c0f12; border: 1px solid var(--line); border-left: 2px solid var(--fc); color: var(--text); text-decoration: none; font-size: 12px; }
+.wk2-echip:hover { border-color: var(--fc); }
+.wk2-echip img { width: 22px; height: 22px; object-fit: contain; }
+.wk2-dgrid.enemy .qt-weak-fig { max-width: 420px; }
+.wk-parts .av8, .wk-parts .av9, .wk-parts .av10 { color: #ff6b6b; }
+@media (max-width: 900px) {
+  .wk2-hero { grid-template-columns: 1fr; padding: 20px; }
+  .wk2-hero-img { justify-self: center; max-width: 260px; order: -1; }
+  .wk2-hero-img img { max-height: 200px; }
+  .wk2-home { grid-template-columns: 1fr; }
+  .wk2-dgrid, .wk2-dgrid.enemy { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .wk2-tile { grid-template-columns: 1fr 36%; min-height: 0; }
+  .wk2-tile-t h3 { font-size: 24px; }
+  .wk2-grid, .wk2-grid.tall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wk2-grid.compact { grid-template-columns: 1fr; }
+  .wk2-apscale { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .wk2-barrow { grid-template-columns: 90px 1fr auto; gap: 8px; }
+  .wk2-stats b { font-size: 20px; }
+}
+.wk2-home > .wk2-tile:last-child:nth-child(odd) { grid-column: 1 / -1; grid-template-columns: 1fr 30%; }
