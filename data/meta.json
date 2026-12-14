@@ -3,121 +3,759 @@
  "updated": "2026-12-14",
  "note": "Gợi ý do Helldivers 2 Vietnam tự soạn, tham khảo bảng xếp hạng cập nhật theo bản vá 7.2.1. Chơi được ở độ khó 7–10; món nào hợp tay thì cứ mang.",
  "refs": [
-  { "name": "U.GG – bảng xếp hạng vũ khí & stratagem", "url": "https://u.gg/hd2/tier-list/helldivers-2-primary-weapons-tier-list" }
+  {
+   "name": "U.GG – bảng xếp hạng vũ khí & stratagem",
+   "url": "https://u.gg/hd2/tier-list/helldivers-2-primary-weapons-tier-list"
+  }
  ],
  "factions": {
   "Automaton": {
    "tagline": "Địch bắn xa, giáp dày, đi theo đội hình. Ưu tiên súng chính xác và vũ khí chống tăng, tận dụng chỗ nấp.",
    "picks": [
-    { "slot": "support", "name": "AC-8 Autocannon", "why": "Đa năng nhất: hạ Devastator, Scout Strider, Gunship (bắn động cơ) và phá Fabricator từ xa." },
-    { "slot": "support", "name": "GR-8 Recoilless Rifle", "why": "Một phát hạ Hulk vào mắt đỏ, Tank vào tản nhiệt sau lưng, Gunship. Cần ba lô đạn riêng." },
-    { "slot": "support", "name": "40-K Meltagun", "why": "Xuyên giáp chống tăng, nung chảy Hulk và Tank ở tầm gần." },
-    { "slot": "eagle", "name": "Eagle 500kg Bomb", "why": "Xóa sổ Hulk, Tank, cả cụm Fabricator chỉ với một quả." },
-    { "slot": "eagle", "name": "Eagle Airstrike", "why": "Dọn đội hình và phá công sự; có 2–3 lượt mỗi lần nạp." },
-    { "slot": "orbital", "name": "Orbital Precision Strike", "why": "Hồi nhanh, chính xác: phá Fabricator, Tank, điểm nóng." },
-    { "slot": "orbital", "name": "Orbital Laser", "why": "Tự dò và quét sạch cả căn cứ nhỏ; hồi lâu nên giữ cho lúc nguy." },
-    { "slot": "sentry", "name": "A/MLS-4X Rocket Sentry", "why": "Tự bắn tên lửa vào Devastator, Hulk; kéo lửa giúp đội." },
-    { "slot": "sentry", "name": "E/MG-101 HMG Emplacement", "why": "Ụ súng máy hạng nặng giữ chốt rất chắc khi phòng thủ." },
-    { "slot": "backpack", "name": "B-1 Supply Pack", "why": "Tiếp đạn và stim cho cả đội, đánh lâu không lo cạn." },
-    { "slot": "backpack", "name": "LIFT-182 Warp Pack", "why": "Dịch chuyển xuyên vật cản để thoát vây; nhớ để quả cầu hồi màu tím." },
-    { "slot": "primary", "name": "R-36 Eruptor", "why": "Đạn nổ xuyên giáp nặng: hạ Devastator, phá Fabricator từ xa." },
-    { "slot": "primary", "name": "CB-9 Exploding Crossbow", "why": "Nổ lan, phá được Fabricator và dọn nhóm Trooper." },
-    { "slot": "primary", "name": "PLAS-101 Purifier", "why": "Sạc đạn plasma nổ, mạnh ở mọi tầm." },
-    { "slot": "primary", "name": "R-72 Censor", "why": "Bắn tỉa chính xác vào đầu Devastator, rất hợp đánh bot." },
-    { "slot": "secondary", "name": "GP-31 Ultimatum", "why": "Một phát chống tăng cứu nguy: hạ Hulk, phá Fabricator." },
-    { "slot": "secondary", "name": "P/40-K Bolt Pistol", "why": "Súng phụ mạnh, xuyên giáp tốt cho mọi tình huống." },
-    { "slot": "grenade", "name": "G-123 Thermite", "why": "Dính vào Hulk, Tank và đốt xuyên giáp chống tăng." },
-    { "slot": "grenade", "name": "TED-63 Dynamite", "why": "Sát thương nổ lớn, phá Fabricator và nhóm địch." }
+    {
+     "slot": "support",
+     "name": "AC-8 Autocannon",
+     "why": "Đa năng nhất: hạ Devastator, Scout Strider, Gunship (bắn động cơ) và phá Fabricator từ xa."
+    },
+    {
+     "slot": "support",
+     "name": "GR-8 Recoilless Rifle",
+     "why": "Một phát hạ Hulk vào mắt đỏ, Tank vào tản nhiệt sau lưng, Gunship. Cần ba lô đạn riêng."
+    },
+    {
+     "slot": "support",
+     "name": "40-K Meltagun",
+     "why": "Xuyên giáp chống tăng, nung chảy Hulk và Tank ở tầm gần."
+    },
+    {
+     "slot": "eagle",
+     "name": "Eagle 500kg Bomb",
+     "why": "Xóa sổ Hulk, Tank, cả cụm Fabricator chỉ với một quả."
+    },
+    {
+     "slot": "eagle",
+     "name": "Eagle Airstrike",
+     "why": "Dọn đội hình và phá công sự; có 2–3 lượt mỗi lần nạp."
+    },
+    {
+     "slot": "orbital",
+     "name": "Orbital Precision Strike",
+     "why": "Hồi nhanh, chính xác: phá Fabricator, Tank, điểm nóng."
+    },
+    {
+     "slot": "orbital",
+     "name": "Orbital Laser",
+     "why": "Tự dò và quét sạch cả căn cứ nhỏ; hồi lâu nên giữ cho lúc nguy."
+    },
+    {
+     "slot": "sentry",
+     "name": "A/MLS-4X Rocket Sentry",
+     "why": "Tự bắn tên lửa vào Devastator, Hulk; kéo lửa giúp đội."
+    },
+    {
+     "slot": "sentry",
+     "name": "E/MG-101 HMG Emplacement",
+     "why": "Ụ súng máy hạng nặng giữ chốt rất chắc khi phòng thủ."
+    },
+    {
+     "slot": "backpack",
+     "name": "B-1 Supply Pack",
+     "why": "Tiếp đạn và stim cho cả đội, đánh lâu không lo cạn."
+    },
+    {
+     "slot": "backpack",
+     "name": "LIFT-182 Warp Pack",
+     "why": "Dịch chuyển xuyên vật cản để thoát vây; nhớ để quả cầu hồi màu tím."
+    },
+    {
+     "slot": "primary",
+     "name": "R-36 Eruptor",
+     "why": "Đạn nổ xuyên giáp nặng: hạ Devastator, phá Fabricator từ xa."
+    },
+    {
+     "slot": "primary",
+     "name": "CB-9 Exploding Crossbow",
+     "why": "Nổ lan, phá được Fabricator và dọn nhóm Trooper."
+    },
+    {
+     "slot": "primary",
+     "name": "PLAS-101 Purifier",
+     "why": "Sạc đạn plasma nổ, mạnh ở mọi tầm."
+    },
+    {
+     "slot": "primary",
+     "name": "R-72 Censor",
+     "why": "Bắn tỉa chính xác vào đầu Devastator, rất hợp đánh bot."
+    },
+    {
+     "slot": "secondary",
+     "name": "GP-31 Ultimatum",
+     "why": "Một phát chống tăng cứu nguy: hạ Hulk, phá Fabricator."
+    },
+    {
+     "slot": "secondary",
+     "name": "P/40-K Bolt Pistol",
+     "why": "Súng phụ mạnh, xuyên giáp tốt cho mọi tình huống."
+    },
+    {
+     "slot": "grenade",
+     "name": "G-123 Thermite",
+     "why": "Dính vào Hulk, Tank và đốt xuyên giáp chống tăng."
+    },
+    {
+     "slot": "grenade",
+     "name": "TED-63 Dynamite",
+     "why": "Sát thương nổ lớn, phá Fabricator và nhóm địch."
+    }
    ],
    "loadouts": [
-    { "name": "Diệt tăng", "items": ["GR-8 Recoilless Rifle", "Eagle 500kg Bomb", "Orbital Precision Strike", "A/MLS-4X Rocket Sentry", "R-72 Censor", "GP-31 Ultimatum", "G-123 Thermite"], "note": "Lo Hulk, Tank, Gunship cho đội; đồng đội giữ chân bộ binh." },
-    { "name": "Đa năng", "items": ["AC-8 Autocannon", "Eagle Airstrike", "Orbital Laser", "B-1 Supply Pack", "R-36 Eruptor", "P/40-K Bolt Pistol", "TED-63 Dynamite"], "note": "Bắn được hầu hết mọi thứ, hợp chơi ngẫu nhiên." }
+    {
+     "name": "Diệt tăng",
+     "items": [
+      "GR-8 Recoilless Rifle",
+      "Eagle 500kg Bomb",
+      "Orbital Precision Strike",
+      "A/MLS-4X Rocket Sentry",
+      "R-72 Censor",
+      "GP-31 Ultimatum",
+      "G-123 Thermite"
+     ],
+     "note": "Lo Hulk, Tank, Gunship cho đội; đồng đội giữ chân bộ binh."
+    },
+    {
+     "name": "Đa năng",
+     "items": [
+      "AC-8 Autocannon",
+      "Eagle Airstrike",
+      "Orbital Laser",
+      "B-1 Supply Pack",
+      "R-36 Eruptor",
+      "P/40-K Bolt Pistol",
+      "TED-63 Dynamite"
+     ],
+     "note": "Bắn được hầu hết mọi thứ, hợp chơi ngẫu nhiên."
+    }
    ],
    "enemies": [
-    { "name": "Hulk Bruiser", "tip": "Bắn vào mắt đỏ phía trước bằng súng chống tăng, hoặc đánh vào tản nhiệt sau lưng." },
-    { "name": "Devastator", "tip": "Ngắm vào đầu; súng giáp trung bình trở lên hạ nhanh. Heavy Devastator có khiên, vòng sang sườn." },
-    { "name": "Annihilator Tank", "tip": "Bắn tản nhiệt sau tháp pháo; 500kg hoặc Precision Strike hạ ngay." },
-    { "name": "Factory Strider", "tip": "Phá hai súng dưới bụng trước, rồi bắn mắt/bụng bằng chống tăng hoặc ném Thermite vào chân." },
-    { "name": "Gunship", "tip": "Bắn hai động cơ bằng Autocannon hoặc Recoilless; phá Gunship Facility sớm." },
-    { "name": "Scout Strider", "tip": "Bắn người lái hoặc chân; lựu đạn, súng nổ hạ nhanh." },
-    { "name": "Berserker", "tip": "Ngắm vào bụng hoặc đầu, giữ khoảng cách; súng bắn nhanh xử gọn." }
+    {
+     "name": "Hulk Bruiser",
+     "tip": "Bắn vào mắt đỏ phía trước bằng súng chống tăng, hoặc đánh vào tản nhiệt sau lưng.",
+     "spots": [
+      {
+       "x": 36,
+       "y": 26,
+       "label": "Mắt đỏ",
+       "how": "Điểm chí mạng: 1 phát chống tăng (Recoilless, EAT, Quasar) là gục."
+      },
+      {
+       "x": 10,
+       "y": 47,
+       "label": "Tay vũ khí",
+       "how": "Bắn gãy tay để tước súng hoặc lửa của nó."
+      }
+     ]
+    },
+    {
+     "name": "Devastator",
+     "tip": "Ngắm vào đầu; súng giáp trung bình trở lên hạ nhanh. Heavy Devastator có khiên, vòng sang sườn.",
+     "spots": [
+      {
+       "x": 40,
+       "y": 17,
+       "label": "Đầu",
+       "how": "Ngắm đầu: súng giáp trung bình trở lên hạ trong 1–2 phát."
+      },
+      {
+       "x": 17,
+       "y": 27,
+       "label": "Tay súng",
+       "how": "Phá tay súng để nó ngừng xả đạn."
+      }
+     ]
+    },
+    {
+     "name": "Annihilator Tank",
+     "tip": "Bắn tản nhiệt sau tháp pháo; 500kg hoặc Precision Strike hạ ngay.",
+     "spots": [
+      {
+       "x": 80,
+       "y": 42,
+       "label": "Tản nhiệt sau tháp",
+       "how": "Điểm yếu chính: chống tăng hoặc súng giáp nặng bắn vào đây."
+      },
+      {
+       "x": 26,
+       "y": 56,
+       "label": "Thân trước",
+       "how": "Giáp chống tăng rất dày, bắn vào đây phí đạn."
+      }
+     ]
+    },
+    {
+     "name": "Factory Strider",
+     "tip": "Phá hai súng dưới bụng trước, rồi bắn mắt/bụng bằng chống tăng hoặc ném Thermite vào chân.",
+     "spots": [
+      {
+       "x": 56,
+       "y": 13,
+       "label": "Mắt (đầu)",
+       "how": "Chống tăng vào mắt gây sát thương lớn nhất."
+      },
+      {
+       "x": 16,
+       "y": 46,
+       "label": "Súng dưới cằm",
+       "how": "Phá hai súng này trước để bớt bị xả đạn."
+      },
+      {
+       "x": 58,
+       "y": 60,
+       "label": "Bụng",
+       "how": "Chui xuống bụng bắn lên, hoặc ném Thermite."
+      }
+     ]
+    },
+    {
+     "name": "Gunship",
+     "tip": "Bắn hai động cơ bằng Autocannon hoặc Recoilless; phá Gunship Facility sớm.",
+     "spots": [
+      {
+       "x": 60,
+       "y": 47,
+       "label": "Động cơ",
+       "how": "Phá 1 động cơ là rơi: Autocannon, Recoilless, AMR."
+      },
+      {
+       "x": 88,
+       "y": 43,
+       "label": "Động cơ",
+       "how": "Động cơ nào cũng được, bắn cái gần nhất."
+      }
+     ]
+    },
+    {
+     "name": "Scout Strider",
+     "tip": "Bắn người lái hoặc chân; lựu đạn, súng nổ hạ nhanh.",
+     "spots": [
+      {
+       "x": 55,
+       "y": 10,
+       "label": "Người lái",
+       "how": "Bắn người lái là hạ luôn, súng thường cũng được."
+      },
+      {
+       "x": 76,
+       "y": 24,
+       "label": "Tấm chắn trước",
+       "how": "Chặn đạn nhẹ: vòng sang bên hoặc ra sau."
+      },
+      {
+       "x": 37,
+       "y": 68,
+       "label": "Chân",
+       "how": "Lựu đạn hoặc súng nổ vào chân làm nó ngã."
+      }
+     ]
+    },
+    {
+     "name": "Berserker",
+     "tip": "Ngắm vào bụng hoặc đầu, giữ khoảng cách; súng bắn nhanh xử gọn.",
+     "spots": [
+      {
+       "x": 52,
+       "y": 30,
+       "label": "Mặt",
+       "how": "Ngắm mặt hạ nhanh nhất."
+      },
+      {
+       "x": 50,
+       "y": 48,
+       "label": "Bụng",
+       "how": "Phần dễ xuyên, xả đạn liên tục khi nó lao tới."
+      }
+     ]
+    }
    ]
   },
   "Terminids": {
    "tagline": "Địch đông, lao vào cận chiến, có Charger và Bile Titan giáp nặng. Cần sức dọn quân và vài phát chống tăng.",
    "picks": [
-    { "slot": "support", "name": "GR-8 Recoilless Rifle", "why": "Hạ Charger và Bile Titan vào đầu trong 1–2 phát." },
-    { "slot": "support", "name": "EAT-17 Expendable Anti-tank", "why": "Hồi nhanh, gọi xuống 2 khẩu, không cần ba lô; hợp đi cùng ba lô khác." },
-    { "slot": "support", "name": "B/FLAM-80 Cremator", "why": "Đốt sạch cả bầy bọ nhỏ và vừa." },
-    { "slot": "support", "name": "AC-8 Autocannon", "why": "Đóng hang bọ từ xa, hạ Hive Guard, Spewer; đa năng." },
-    { "slot": "eagle", "name": "Eagle Airstrike", "why": "Đóng nhiều hang bọ một lúc, dọn bầy đông." },
-    { "slot": "eagle", "name": "Eagle 500kg Bomb", "why": "Ném trúng là Bile Titan hay Charger đều ngã." },
-    { "slot": "eagle", "name": "Eagle Cluster Bomb", "why": "Rải bom chùm dọn đàn bọ nhỏ đuổi theo." },
-    { "slot": "orbital", "name": "Orbital Gas Strike", "why": "Hồi nhanh, đám khí độc giết và làm bọ đánh nhau." },
-    { "slot": "orbital", "name": "Orbital Airburst Strike", "why": "Nổ trên không dọn sạch bầy bọ đông." },
-    { "slot": "orbital", "name": "Orbital Gatling Barrage", "why": "Hồi rất nhanh, quét bọ nhỏ ở hang và tổ." },
-    { "slot": "sentry", "name": "A/MG-43 Machine Gun Sentry", "why": "Hồi nhanh, xả đạn giữ chân bầy bọ." },
-    { "slot": "sentry", "name": "A/ARC-3 Tesla Tower", "why": "Giật điện cả đàn bọ lao tới; đặt xa đồng đội." },
-    { "slot": "backpack", "name": "AX/FLAM-75 Hot Dog", "why": "Chó máy phun lửa tự dọn bọ bám theo." },
-    { "slot": "backpack", "name": "LIFT-182 Warp Pack", "why": "Thoát vây khi bị Hunter, Pouncer quây." },
-    { "slot": "primary", "name": "AR-2 Coyote", "why": "Đạn cháy, bắn nhanh, giật thấp: cực mạnh với bọ." },
-    { "slot": "primary", "name": "R-36 Eruptor", "why": "Đóng hang bọ từ xa, hạ Hive Guard, Spewer." },
-    { "slot": "primary", "name": "PLAS-101 Purifier", "why": "Plasma nổ dọn bầy và cả bọ vừa." },
-    { "slot": "primary", "name": "SG-97 Sweeper", "why": "Shotgun dọn bọ ập vào tầm gần." },
-    { "slot": "secondary", "name": "GP-31 Grenade Pistol", "why": "Đóng hang bọ mà không tốn lựu đạn." },
-    { "slot": "secondary", "name": "P/40-K Bolt Pistol", "why": "Mạnh và xuyên giáp ổn cho mọi tình huống." },
-    { "slot": "grenade", "name": "G-123 Thermite", "why": "Ném vào Charger, Bile Titan để đốt xuyên giáp." },
-    { "slot": "grenade", "name": "G-13 Incendiary Impact", "why": "Nổ ngay khi chạm, vừa đóng hang vừa đốt bầy." }
+    {
+     "slot": "support",
+     "name": "GR-8 Recoilless Rifle",
+     "why": "Hạ Charger và Bile Titan vào đầu trong 1–2 phát."
+    },
+    {
+     "slot": "support",
+     "name": "EAT-17 Expendable Anti-tank",
+     "why": "Hồi nhanh, gọi xuống 2 khẩu, không cần ba lô; hợp đi cùng ba lô khác."
+    },
+    {
+     "slot": "support",
+     "name": "B/FLAM-80 Cremator",
+     "why": "Đốt sạch cả bầy bọ nhỏ và vừa."
+    },
+    {
+     "slot": "support",
+     "name": "AC-8 Autocannon",
+     "why": "Đóng hang bọ từ xa, hạ Hive Guard, Spewer; đa năng."
+    },
+    {
+     "slot": "eagle",
+     "name": "Eagle Airstrike",
+     "why": "Đóng nhiều hang bọ một lúc, dọn bầy đông."
+    },
+    {
+     "slot": "eagle",
+     "name": "Eagle 500kg Bomb",
+     "why": "Ném trúng là Bile Titan hay Charger đều ngã."
+    },
+    {
+     "slot": "eagle",
+     "name": "Eagle Cluster Bomb",
+     "why": "Rải bom chùm dọn đàn bọ nhỏ đuổi theo."
+    },
+    {
+     "slot": "orbital",
+     "name": "Orbital Gas Strike",
+     "why": "Hồi nhanh, đám khí độc giết và làm bọ đánh nhau."
+    },
+    {
+     "slot": "orbital",
+     "name": "Orbital Airburst Strike",
+     "why": "Nổ trên không dọn sạch bầy bọ đông."
+    },
+    {
+     "slot": "orbital",
+     "name": "Orbital Gatling Barrage",
+     "why": "Hồi rất nhanh, quét bọ nhỏ ở hang và tổ."
+    },
+    {
+     "slot": "sentry",
+     "name": "A/MG-43 Machine Gun Sentry",
+     "why": "Hồi nhanh, xả đạn giữ chân bầy bọ."
+    },
+    {
+     "slot": "sentry",
+     "name": "A/ARC-3 Tesla Tower",
+     "why": "Giật điện cả đàn bọ lao tới; đặt xa đồng đội."
+    },
+    {
+     "slot": "backpack",
+     "name": "AX/FLAM-75 Hot Dog",
+     "why": "Chó máy phun lửa tự dọn bọ bám theo."
+    },
+    {
+     "slot": "backpack",
+     "name": "LIFT-182 Warp Pack",
+     "why": "Thoát vây khi bị Hunter, Pouncer quây."
+    },
+    {
+     "slot": "primary",
+     "name": "AR-2 Coyote",
+     "why": "Đạn cháy, bắn nhanh, giật thấp: cực mạnh với bọ."
+    },
+    {
+     "slot": "primary",
+     "name": "R-36 Eruptor",
+     "why": "Đóng hang bọ từ xa, hạ Hive Guard, Spewer."
+    },
+    {
+     "slot": "primary",
+     "name": "PLAS-101 Purifier",
+     "why": "Plasma nổ dọn bầy và cả bọ vừa."
+    },
+    {
+     "slot": "primary",
+     "name": "SG-97 Sweeper",
+     "why": "Shotgun dọn bọ ập vào tầm gần."
+    },
+    {
+     "slot": "secondary",
+     "name": "GP-31 Grenade Pistol",
+     "why": "Đóng hang bọ mà không tốn lựu đạn."
+    },
+    {
+     "slot": "secondary",
+     "name": "P/40-K Bolt Pistol",
+     "why": "Mạnh và xuyên giáp ổn cho mọi tình huống."
+    },
+    {
+     "slot": "grenade",
+     "name": "G-123 Thermite",
+     "why": "Ném vào Charger, Bile Titan để đốt xuyên giáp."
+    },
+    {
+     "slot": "grenade",
+     "name": "G-13 Incendiary Impact",
+     "why": "Nổ ngay khi chạm, vừa đóng hang vừa đốt bầy."
+    }
    ],
    "loadouts": [
-    { "name": "Diệt tăng", "items": ["GR-8 Recoilless Rifle", "Eagle 500kg Bomb", "Orbital Gas Strike", "A/MG-43 Machine Gun Sentry", "R-36 Eruptor", "GP-31 Grenade Pistol", "G-123 Thermite"], "note": "Chuyên hạ Charger, Bile Titan, Impaler." },
-    { "name": "Dọn bầy", "items": ["B/FLAM-80 Cremator", "Eagle Cluster Bomb", "Orbital Airburst Strike", "AX/FLAM-75 Hot Dog", "AR-2 Coyote", "GP-31 Grenade Pistol", "G-13 Incendiary Impact"], "note": "Giữ đội không bị bầy bọ nhỏ nhấn chìm." }
+    {
+     "name": "Diệt tăng",
+     "items": [
+      "GR-8 Recoilless Rifle",
+      "Eagle 500kg Bomb",
+      "Orbital Gas Strike",
+      "A/MG-43 Machine Gun Sentry",
+      "R-36 Eruptor",
+      "GP-31 Grenade Pistol",
+      "G-123 Thermite"
+     ],
+     "note": "Chuyên hạ Charger, Bile Titan, Impaler."
+    },
+    {
+     "name": "Dọn bầy",
+     "items": [
+      "B/FLAM-80 Cremator",
+      "Eagle Cluster Bomb",
+      "Orbital Airburst Strike",
+      "AX/FLAM-75 Hot Dog",
+      "AR-2 Coyote",
+      "GP-31 Grenade Pistol",
+      "G-13 Incendiary Impact"
+     ],
+     "note": "Giữ đội không bị bầy bọ nhỏ nhấn chìm."
+    }
    ],
    "enemies": [
-    { "name": "Charger", "tip": "Né sang bên khi nó lao; bắn chống tăng vào đầu, hoặc phá giáp chân sau rồi bắn phần thịt." },
-    { "name": "Bile Titan", "tip": "Recoilless hoặc 500kg vào đầu; bắn túi axit dưới bụng cũng gây sát thương lớn." },
-    { "name": "Impaler", "tip": "Bắn vào mặt khi nó ngẩng lên; chống tăng hoặc Thermite hạ nhanh." },
-    { "name": "Stalker", "tip": "Tàng hình, đánh cận chiến. Tìm và phá tổ Stalker để chúng ngừng xuất hiện." },
-    { "name": "Hunter", "tip": "Nhảy vồ theo bầy; dùng shotgun hoặc súng bắn nhanh, đừng để bị quây." },
-    { "name": "Nursing Spewer", "tip": "Bắn túi phình ở bụng (Spewer nào cũng vậy); súng giáp trung bình trở lên hạ nhanh." },
-    { "name": "Hive Lord", "tip": "Trùm khổng lồ (rất nhiều máu): cả đội dồn chống tăng và Orbital Laser." }
+    {
+     "name": "Charger",
+     "tip": "Né sang bên khi nó lao; bắn chống tăng vào đầu, hoặc phá giáp chân sau rồi bắn phần thịt.",
+     "spots": [
+      {
+       "x": 55,
+       "y": 42,
+       "label": "Đầu",
+       "how": "Giáp nặng: chỉ vũ khí chống tăng mới xuyên."
+      },
+      {
+       "x": 26,
+       "y": 63,
+       "label": "Chân trước",
+       "how": "Phá lớp giáp chân rồi bắn phần thịt lộ ra."
+      }
+     ]
+    },
+    {
+     "name": "Bile Titan",
+     "tip": "Recoilless hoặc 500kg vào đầu; bắn túi axit dưới bụng cũng gây sát thương lớn.",
+     "spots": [
+      {
+       "x": 61,
+       "y": 25,
+       "label": "Đầu",
+       "how": "Recoilless hoặc EAT vào đầu: khoảng 2 phát."
+      },
+      {
+       "x": 42,
+       "y": 45,
+       "label": "Túi axit dưới bụng",
+       "how": "Bắn vỡ túi gây sát thương lớn, súng thường cũng làm được."
+      }
+     ]
+    },
+    {
+     "name": "Impaler",
+     "tip": "Bắn vào mặt khi nó ngẩng lên; chống tăng hoặc Thermite hạ nhanh.",
+     "spots": [
+      {
+       "x": 30,
+       "y": 58,
+       "label": "Mặt",
+       "how": "Bắn khi nó ngẩng mặt lên, chống tăng hoặc Thermite."
+      },
+      {
+       "x": 62,
+       "y": 38,
+       "label": "Mai lưng",
+       "how": "Giáp rất dày, đừng phí đạn vào đây."
+      }
+     ]
+    },
+    {
+     "name": "Stalker",
+     "tip": "Tàng hình, đánh cận chiến. Tìm và phá tổ Stalker để chúng ngừng xuất hiện.",
+     "spots": [
+      {
+       "x": 80,
+       "y": 44,
+       "label": "Đầu",
+       "how": "Bắn đầu ngay khi nó hiện hình."
+      },
+      {
+       "x": 45,
+       "y": 52,
+       "label": "Thân",
+       "how": "Súng bắn nhanh, shotgun xử gọn ở tầm gần."
+      }
+     ]
+    },
+    {
+     "name": "Hunter",
+     "tip": "Nhảy vồ theo bầy; dùng shotgun hoặc súng bắn nhanh, đừng để bị quây.",
+     "spots": [
+      {
+       "x": 63,
+       "y": 35,
+       "label": "Đầu",
+       "how": "Một loạt vào đầu là gục; đừng để bị quây."
+      }
+     ]
+    },
+    {
+     "name": "Nursing Spewer",
+     "tip": "Bắn túi phình ở bụng (Spewer nào cũng vậy); súng giáp trung bình trở lên hạ nhanh.",
+     "spots": [
+      {
+       "x": 28,
+       "y": 35,
+       "label": "Túi phình",
+       "how": "Bắn vỡ túi, hạ rất nhanh."
+      },
+      {
+       "x": 66,
+       "y": 47,
+       "label": "Đầu",
+       "how": "Súng giáp trung bình bắn vào đầu."
+      }
+     ]
+    },
+    {
+     "name": "Hive Lord",
+     "tip": "Trùm khổng lồ (rất nhiều máu): cả đội dồn chống tăng và Orbital Laser.",
+     "spots": [
+      {
+       "x": 22,
+       "y": 22,
+       "label": "Đầu (phát sáng xanh)",
+       "how": "Cả đội dồn chống tăng và Orbital Laser vào đầu."
+      },
+      {
+       "x": 60,
+       "y": 62,
+       "label": "Thân",
+       "how": "Giáp dày, nhiều máu, bắn thân rất chậm."
+      }
+     ]
+    }
    ]
   },
   "Illuminate": {
    "tagline": "Bầy Voteless đông kéo theo Overseer, Harvester có khiên. Cần sức dọn quân lớn và cách phá khiên.",
    "picks": [
-    { "slot": "support", "name": "AC-8 Autocannon", "why": "Phá khiên Harvester rồi bắn khớp chân, dọn Overseer." },
-    { "slot": "support", "name": "RL-77 Airburst Rocket Launcher", "why": "Tên lửa nổ chùm dọn bầy Voteless và Stingray." },
-    { "slot": "support", "name": "M-105 Stalwart", "why": "Súng máy nhẹ, nạp nhanh, xả không ngừng vào bầy Voteless." },
-    { "slot": "support", "name": "B/FLAM-80 Cremator", "why": "Đốt cả bầy Voteless và Fleshmob." },
-    { "slot": "eagle", "name": "Eagle Strafing Run", "why": "Hồi nhanh, nhiều lượt, quét thẳng một hàng địch." },
-    { "slot": "eagle", "name": "Eagle Napalm Airstrike", "why": "Thảm lửa chặn đường bầy Voteless." },
-    { "slot": "orbital", "name": "Orbital Precision Strike", "why": "Phá Warp Ship đã hạ cánh và các mục tiêu lớn." },
-    { "slot": "orbital", "name": "Orbital Laser", "why": "Tự quét sạch Overseer, Harvester trong vùng." },
-    { "slot": "sentry", "name": "A/G-16 Gatling Sentry", "why": "Xả đạn dọn bầy Voteless rất nhanh." },
-    { "slot": "sentry", "name": "A/MG-43 Machine Gun Sentry", "why": "Hồi nhanh, giữ chân bầy đông." },
-    { "slot": "backpack", "name": "AX/AR-23 \"Guard Dog\"", "why": "Chó máy tự bắn Voteless bám theo." },
-    { "slot": "backpack", "name": "B-1 Supply Pack", "why": "Đánh bầy đông rất tốn đạn, ba lô đạn cứu cả đội." },
-    { "slot": "primary", "name": "AR-2 Coyote", "why": "Đạn cháy bắn nhanh, dọn Voteless cực tốt." },
-    { "slot": "primary", "name": "PLAS-101 Purifier", "why": "Plasma nổ hạ Overseer và cả nhóm." },
-    { "slot": "primary", "name": "SG-8P Punisher Plasma", "why": "Nổ lan dọn Voteless tầm gần và vừa." },
-    { "slot": "secondary", "name": "LAS-58 Talon", "why": "Súng laser không cần thay đạn, dọn lẻ tẻ rất tiện." },
-    { "slot": "secondary", "name": "P-72 Crisper", "why": "Súng phun lửa cầm tay đốt bầy áp sát." },
-    { "slot": "grenade", "name": "G-4 Gas", "why": "Khí độc làm bầy Voteless chậm và chết dần." },
-    { "slot": "grenade", "name": "G-123 Thermite", "why": "Đốt Harvester, Fleshmob và các mục tiêu dày máu." }
+    {
+     "slot": "support",
+     "name": "AC-8 Autocannon",
+     "why": "Phá khiên Harvester rồi bắn khớp chân, dọn Overseer."
+    },
+    {
+     "slot": "support",
+     "name": "RL-77 Airburst Rocket Launcher",
+     "why": "Tên lửa nổ chùm dọn bầy Voteless và Stingray."
+    },
+    {
+     "slot": "support",
+     "name": "M-105 Stalwart",
+     "why": "Súng máy nhẹ, nạp nhanh, xả không ngừng vào bầy Voteless."
+    },
+    {
+     "slot": "support",
+     "name": "B/FLAM-80 Cremator",
+     "why": "Đốt cả bầy Voteless và Fleshmob."
+    },
+    {
+     "slot": "eagle",
+     "name": "Eagle Strafing Run",
+     "why": "Hồi nhanh, nhiều lượt, quét thẳng một hàng địch."
+    },
+    {
+     "slot": "eagle",
+     "name": "Eagle Napalm Airstrike",
+     "why": "Thảm lửa chặn đường bầy Voteless."
+    },
+    {
+     "slot": "orbital",
+     "name": "Orbital Precision Strike",
+     "why": "Phá Warp Ship đã hạ cánh và các mục tiêu lớn."
+    },
+    {
+     "slot": "orbital",
+     "name": "Orbital Laser",
+     "why": "Tự quét sạch Overseer, Harvester trong vùng."
+    },
+    {
+     "slot": "sentry",
+     "name": "A/G-16 Gatling Sentry",
+     "why": "Xả đạn dọn bầy Voteless rất nhanh."
+    },
+    {
+     "slot": "sentry",
+     "name": "A/MG-43 Machine Gun Sentry",
+     "why": "Hồi nhanh, giữ chân bầy đông."
+    },
+    {
+     "slot": "backpack",
+     "name": "AX/AR-23 \"Guard Dog\"",
+     "why": "Chó máy tự bắn Voteless bám theo."
+    },
+    {
+     "slot": "backpack",
+     "name": "B-1 Supply Pack",
+     "why": "Đánh bầy đông rất tốn đạn, ba lô đạn cứu cả đội."
+    },
+    {
+     "slot": "primary",
+     "name": "AR-2 Coyote",
+     "why": "Đạn cháy bắn nhanh, dọn Voteless cực tốt."
+    },
+    {
+     "slot": "primary",
+     "name": "PLAS-101 Purifier",
+     "why": "Plasma nổ hạ Overseer và cả nhóm."
+    },
+    {
+     "slot": "primary",
+     "name": "SG-8P Punisher Plasma",
+     "why": "Nổ lan dọn Voteless tầm gần và vừa."
+    },
+    {
+     "slot": "secondary",
+     "name": "LAS-58 Talon",
+     "why": "Súng laser không cần thay đạn, dọn lẻ tẻ rất tiện."
+    },
+    {
+     "slot": "secondary",
+     "name": "P-72 Crisper",
+     "why": "Súng phun lửa cầm tay đốt bầy áp sát."
+    },
+    {
+     "slot": "grenade",
+     "name": "G-4 Gas",
+     "why": "Khí độc làm bầy Voteless chậm và chết dần."
+    },
+    {
+     "slot": "grenade",
+     "name": "G-123 Thermite",
+     "why": "Đốt Harvester, Fleshmob và các mục tiêu dày máu."
+    }
    ],
    "loadouts": [
-    { "name": "Dọn bầy", "items": ["M-105 Stalwart", "Eagle Strafing Run", "Orbital Precision Strike", "A/G-16 Gatling Sentry", "AR-2 Coyote", "LAS-58 Talon", "G-4 Gas"], "note": "Không để bầy Voteless áp sát đội." },
-    { "name": "Phá khiên", "items": ["AC-8 Autocannon", "Eagle Napalm Airstrike", "Orbital Laser", "B-1 Supply Pack", "PLAS-101 Purifier", "P-72 Crisper", "G-123 Thermite"], "note": "Lo Harvester, Overseer và Warp Ship." }
+    {
+     "name": "Dọn bầy",
+     "items": [
+      "M-105 Stalwart",
+      "Eagle Strafing Run",
+      "Orbital Precision Strike",
+      "A/G-16 Gatling Sentry",
+      "AR-2 Coyote",
+      "LAS-58 Talon",
+      "G-4 Gas"
+     ],
+     "note": "Không để bầy Voteless áp sát đội."
+    },
+    {
+     "name": "Phá khiên",
+     "items": [
+      "AC-8 Autocannon",
+      "Eagle Napalm Airstrike",
+      "Orbital Laser",
+      "B-1 Supply Pack",
+      "PLAS-101 Purifier",
+      "P-72 Crisper",
+      "G-123 Thermite"
+     ],
+     "note": "Lo Harvester, Overseer và Warp Ship."
+    }
    ],
    "enemies": [
-    { "name": "Harvester", "tip": "Phá khiên trước (súng bắn nhanh hoặc nổ), rồi bắn khớp chân hay mắt bằng chống tăng." },
-    { "name": "Overseer", "tip": "Bắn đầu hoặc phần thân không giáp; súng nổ và plasma xử gọn." },
-    { "name": "Watcher", "tip": "Hạ ngay khi thấy, trước khi nó gọi thêm quân." },
-    { "name": "Fleshmob", "tip": "Khối thịt khổng lồ lao tới: lửa, nổ và chống tăng dồn vào." },
-    { "name": "Voteless", "tip": "Đông nhưng yếu: súng máy, lửa, khí độc dọn sạch." },
-    { "name": "Leviathan", "tip": "Tàu bay khổng lồ bắn từ xa: ẩn nấp, di chuyển liên tục, đừng đứng lộ." },
-    { "name": "Stingray", "tip": "Máy bay bắn phá theo đường thẳng: né ngang, bắn bằng súng nổ hoặc tên lửa." }
+    {
+     "name": "Harvester",
+     "tip": "Phá khiên trước (súng bắn nhanh hoặc nổ), rồi bắn khớp chân hay mắt bằng chống tăng.",
+     "spots": [
+      {
+       "x": 58,
+       "y": 15,
+       "label": "Mắt (thân)",
+       "how": "Phá khiên trước, rồi chống tăng vào mắt."
+      },
+      {
+       "x": 25,
+       "y": 48,
+       "label": "Khớp chân",
+       "how": "Bắn gãy khớp chân để quật ngã nó."
+      }
+     ]
+    },
+    {
+     "name": "Overseer",
+     "tip": "Bắn đầu hoặc phần thân không giáp; súng nổ và plasma xử gọn.",
+     "spots": [
+      {
+       "x": 55,
+       "y": 33,
+       "label": "Đầu",
+       "how": "Ngắm đầu, súng nổ và plasma hạ nhanh."
+      },
+      {
+       "x": 53,
+       "y": 52,
+       "label": "Thân",
+       "how": "Có giáp, cần súng giáp trung bình."
+      }
+     ]
+    },
+    {
+     "name": "Watcher",
+     "tip": "Hạ ngay khi thấy, trước khi nó gọi thêm quân.",
+     "spots": [
+      {
+       "x": 34,
+       "y": 45,
+       "label": "Mắt",
+       "how": "Hạ ngay trước khi nó gọi thêm quân."
+      }
+     ]
+    },
+    {
+     "name": "Fleshmob",
+     "tip": "Khối thịt khổng lồ lao tới: lửa, nổ và chống tăng dồn vào."
+    },
+    {
+     "name": "Voteless",
+     "tip": "Đông nhưng yếu: súng máy, lửa, khí độc dọn sạch.",
+     "spots": [
+      {
+       "x": 11,
+       "y": 32,
+       "label": "Đầu",
+       "how": "Một phát vào đầu là gục; dọn bằng súng máy, lửa."
+      }
+     ]
+    },
+    {
+     "name": "Leviathan",
+     "tip": "Tàu bay khổng lồ bắn từ xa: ẩn nấp, di chuyển liên tục, đừng đứng lộ."
+    },
+    {
+     "name": "Stingray",
+     "tip": "Máy bay bắn phá theo đường thẳng: né ngang, bắn bằng súng nổ hoặc tên lửa.",
+     "spots": [
+      {
+       "x": 27,
+       "y": 64,
+       "label": "Động cơ",
+       "how": "Súng nổ hoặc tên lửa bắn vào lúc nó bay thẳng."
+      },
+      {
+       "x": 83,
+       "y": 55,
+       "label": "Động cơ",
+       "how": "Né ngang đường bắn rồi phản công."
+      }
+     ]
+    }
    ]
   }
  }

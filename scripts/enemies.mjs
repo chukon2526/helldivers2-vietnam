@@ -57,7 +57,7 @@ if (sharp) {
   const need = enemies.filter((e) => e.image);
   for (let i = 0; i < need.length; i += 40) {
     const batch = need.slice(i, i + 40);
-    const info = await q({ action: "query", prop: "imageinfo", iiprop: "url", iiurlwidth: "240", titles: batch.map((e) => "File:" + e.image).join("|") });
+    const info = await q({ action: "query", prop: "imageinfo", iiprop: "url", iiurlwidth: "560", titles: batch.map((e) => "File:" + e.image).join("|") });
     const byTitle = new Map(info.query.pages.map((p) => [p.title.replace(/^File:/, "").replace(/_/g, " "), p.imageinfo?.[0]?.thumburl || p.imageinfo?.[0]?.url]));
     for (const e of batch) {
       const url = byTitle.get(e.image.replace(/_/g, " "));
@@ -68,7 +68,7 @@ if (sharp) {
       const r = await fetch(url, { headers: UA });
       if (!r.ok) continue;
       await mkdir(dirname(out), { recursive: true });
-      await sharp(Buffer.from(await r.arrayBuffer())).resize({ width: 200, height: 200, fit: "inside", withoutEnlargement: true }).webp({ quality: 80 }).toFile(out);
+      await sharp(Buffer.from(await r.arrayBuffer())).resize({ width: 480, height: 480, fit: "inside", withoutEnlargement: true }).webp({ quality: 80 }).toFile(out);
       e.img = rel; downloaded++;
     }
   }

@@ -160,20 +160,36 @@
       }
     }
 
-    // Biết địch
-    const en = sec("Biết địch", "Con nào nguy hiểm, đánh vào đâu");
-    const eGrid = el("div", "qt-enemies");
+    // Điểm yếu địch: ảnh to, chấm đánh số chỉ vào từng điểm yếu, chú thích bên cạnh
+    const en = sec("Điểm yếu địch", "Rê chuột hoặc chạm vào từng điểm để xem cách đánh");
+    const eGrid = el("div", "qt-weak-grid");
     for (const t of fm.enemies) {
       const e = data.foes.get(norm(t.name));
-      const c = el("article", "qt-enemy");
-      c.append(img(e?.img, t.name, "qt-enemy-img"));
-      const b = el("div", "qt-item-body");
-      b.append(el("div", "qt-item-name", t.name));
+      const c = el("article", "qt-weak");
+      const fig = el("div", "qt-weak-fig");
+      fig.append(img(e?.img, t.name, "qt-weak-img"));
+      const notes = el("ol", "qt-weak-notes");
+      (t.spots || []).forEach((sp, k) => {
+        const dot = el("button", "qt-spot", String(k + 1));
+        dot.type = "button"; dot.style.left = sp.x + "%"; dot.style.top = sp.y + "%";
+        dot.setAttribute("aria-label", `${sp.label}: ${sp.how}`);
+        const tip = el("span", "qt-spot-tip"); tip.append(el("b", null, sp.label), el("span", null, sp.how));
+        dot.append(tip);
+        const li = el("li"); li.append(el("b", null, sp.label), el("span", null, sp.how));
+        const on = () => { dot.classList.add("on"); li.classList.add("on"); }, off = () => { dot.classList.remove("on"); li.classList.remove("on"); };
+        for (const n of [dot, li]) { n.addEventListener("mouseenter", on); n.addEventListener("mouseleave", off); }
+        dot.addEventListener("click", () => { const was = dot.classList.contains("on"); fig.querySelectorAll(".qt-spot.on").forEach((d) => d.classList.remove("on")); notes.querySelectorAll("li.on").forEach((x) => x.classList.remove("on")); if (!was) on(); });
+        fig.append(dot); notes.append(li);
+      });
+      const b = el("div", "qt-weak-body");
+      b.append(el("div", "qt-weak-name", t.name));
       const m = el("div", "qt-item-meta");
       if (e?.health) m.append(el("span", null, "Máu " + nf.format(e.health)));
       if (e?.minDifficulty) m.append(el("span", null, "Từ độ khó " + e.minDifficulty));
-      b.append(m, el("p", "qt-why", t.tip));
-      c.append(b); eGrid.append(c);
+      b.append(m);
+      if (notes.childNodes.length) b.append(notes);
+      b.append(el("p", "qt-why", t.tip));
+      c.append(fig, b); eGrid.append(c);
     }
     en.append(eGrid);
     const all = data.enemies.filter((e) => e.faction === faction);
