@@ -1,6 +1,6 @@
 // Bảng Quân Trang Cộng Đồng (trong tab Quân Trang): tự ráp bộ, đăng lên bảng chung, thích, gửi link, chép về sửa, báo cáo.
 // Trang quản lý: mở ?quanly#quan-trang, nhập mật khẩu ADMIN_KEY.
-// Máy chủ: worker/index.js (/api/*). Ảnh: giáp từ Helldivers Wiki, icon từ Helldivers Hub (có sẵn trong web).
+// Máy chủ: worker/index.js (/api/*). Không có ô xác minh chống robot; có bẫy vô hình #qb-hp. Ảnh: giáp từ Helldivers Wiki, icon từ Helldivers Hub (có sẵn trong web).
 (() => {
   "use strict";
   const $ = (s, r = document) => r.querySelector(s);
@@ -8,9 +8,6 @@
   const fold = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d");
   const V = (document.currentScript?.src.match(/\?v=(\d+)/) || [])[1] || "";
   const get = (p) => fetch(p + (V ? "?v=" + V : ""), { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(p); return r.json(); });
-  const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
-  // Mã công khai của ô chống robot. Trên máy dùng mã thử của Cloudflare (luôn cho qua).
-  const SITE_KEY = LOCAL ? "1x00000000000000000000AA" : "0x4AAAAAAGuuwB7XnIdQakXc";
   const ARROW = { w: "↑", s: "↓", a: "←", d: "→" };
   const FAC = { Automaton: ["Automaton", "var(--automaton)", "faction-automaton"], Terminids: ["Terminid", "var(--terminids)", "faction-terminids"], Illuminate: ["Illuminate", "var(--illuminate)", "faction-illuminate"] };
   const DIFF = { "": "Mọi cấp", "1-4": "Cấp 1–4", "5-7": "Cấp 5–7", "8-10": "Cấp 8–10" };
@@ -156,24 +153,9 @@
   }
 
   // ---------- Khung tự ráp ----------
-  let draft = null, token = null, tsWidget = null, tsLoading = null;
+  let draft = null, opened = 0;
   const emptyDraft = () => ({ faction: store.get("qt-faction", "Automaton") in FAC ? store.get("qt-faction", "Automaton") : "Automaton", diff: "", name: "", nick: store.get("qb-nick", ""), note: "",
     items: { strat: [null, null, null, null], primary: null, secondary: null, grenade: null, armor: null, booster: null } });
-
-  function loadTurnstile() {
-    if (window.turnstile) return Promise.resolve();
-    if (!tsLoading) tsLoading = new Promise((ok, no) => { const s = el("script"); s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"; s.async = true; s.onload = ok; s.onerror = no; document.head.append(s); });
-    return tsLoading;
-  }
-  async function mountTurnstile() {
-    token = null;
-    const box = $("#qb-ts"); box.replaceChildren();
-    try {
-      await loadTurnstile();
-      if (tsWidget != null) { try { window.turnstile.remove(tsWidget); } catch {} }
-      tsWidget = window.turnstile.render(box, { sitekey: SITE_KEY, theme: "dark", language: "vi", callback: (t) => { token = t; }, "expired-callback": () => { token = null; }, "error-callback": () => { token = null; } });
-    } catch { box.append(el("p", "muted", "Không tải được ô chống robot. Kiểm tra mạng rồi mở lại.")); }
-  }
 
   function openEditor(from) {
     draft = emptyDraft();
@@ -183,7 +165,8 @@
       draft.items = { ...from.items, strat: [...from.items.strat] };
     }
     $("#qb-msg").textContent = "";
-    load().then(() => { renderEditor(); const d = $("#qb-edit"); d.showModal ? d.showModal() : d.setAttribute("open", ""); mountTurnstile(); });
+    opened = Date.now(); $("#qb-hp").value = "";
+    load().then(() => { renderEditor(); const d = $("#qb-edit"); d.showModal ? d.showModal() : d.setAttribute("open", ""); });
   }
 
   function slotBtn(slot, idx, label) {
@@ -278,16 +261,15 @@
     if (miss.length) { msg.textContent = "Còn thiếu: " + miss.join(", ") + "."; return; }
     if (draft.name.trim().length < 3) { msg.textContent = "Đặt tên bộ (ít nhất 3 ký tự)."; return; }
     if (draft.nick.trim().length < 2) { msg.textContent = "Nhập biệt danh (ít nhất 2 ký tự)."; return; }
-    if (!token) { msg.textContent = "Đợi ô chống robot hiện dấu tick xanh rồi bấm lại."; return; }
     post.disabled = true; msg.className = "qb-msg"; msg.textContent = "Đang đăng…";
     try {
-      const r = await api("/builds", { method: "POST", body: JSON.stringify({ ...draft, token }) });
+      const r = await api("/builds", { method: "POST", body: JSON.stringify({ ...draft, opened, website: $("#qb-hp").value }) });
       store.set("qb-nick", draft.nick.trim());
       $("#qb-edit").close();
       toast("Đăng xong! Bộ của mày đã lên bảng.");
       board.sort = "new"; board.faction = ""; renderChips(); await loadBoard(true);
       copyLinkLater(r.id);
-    } catch (e) { msg.className = "qb-msg err"; msg.textContent = e.message; mountTurnstile(); }
+    } catch (e) { msg.className = "qb-msg err"; msg.textContent = e.message; }
     finally { post.disabled = false; }
   }
   function copyLinkLater(id) { const t = $("#qb-list .qb-card"); if (t) t.classList.add("fresh"); setTimeout(() => toast("Bấm \"Gửi link\" trên thẻ để khoe anh em."), 2800); void id; }

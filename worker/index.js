@@ -1,6 +1,7 @@
 // "Người trực quầy" của Bảng Quân Trang Cộng Đồng, chạy trên Cloudflare Workers.
 // Mọi đường dẫn /api/* đi qua đây; phần còn lại là web tĩnh (env.ASSETS) như cũ.
-// Cơ sở dữ liệu: D1 "hd2vn-builds" (env.DB). Mã bí mật: TURNSTILE_SECRET, ADMIN_KEY (cất trong Secrets của Worker).
+// Cơ sở dữ liệu: D1 "hd2vn-builds" (env.DB). Mã bí mật: ADMIN_KEY (cất trong Secrets của Worker), dùng cho trang quản lý.
+// Không dùng ô xác minh chống robot (người dùng chọn bỏ): chống phá bằng giới hạn bài/ngày, lọc chữ, chặn link, bẫy vô hình, báo cáo.
 
 const LIMIT_POSTS_PER_DAY = 5;      // mỗi mạng (IP) đăng tối đa
 const LIMIT_LIKES_PER_DAY = 200;    // chống bấm thích hàng loạt
@@ -73,16 +74,6 @@ async function checkItems(it, env, origin) {
   return out;
 }
 
-async function turnstileOk(token, req, env) {
-  if (!env.TURNSTILE_SECRET) return false;
-  const body = new FormData();
-  body.append("secret", env.TURNSTILE_SECRET);
-  body.append("response", String(token || ""));
-  const ip = req.headers.get("cf-connecting-ip"); if (ip) body.append("remoteip", ip);
-  const r = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body }).then((x) => x.json()).catch(() => ({}));
-  return !!r.success;
-}
-
 const pub = (b) => ({ id: b.id, created: b.created, faction: b.faction, diff: b.diff, name: b.name, nick: b.nick, note: b.note, items: JSON.parse(b.items), likes: b.likes, week: b.week ?? undefined });
 const isAdmin = (req, env) => !!env.ADMIN_KEY && req.headers.get("x-admin-key") === env.ADMIN_KEY;
 
@@ -94,7 +85,7 @@ async function api(req, env, url) {
   const now = Date.now();
 
   // Kiểm tra cấu hình (không bao giờ trả mã ra ngoài)
-  if (path === "/api/health") return json({ db: true, turnstile: !!env.TURNSTILE_SECRET, admin: !!env.ADMIN_KEY });
+  if (path === "/api/health") return json({ db: true, admin: !!env.ADMIN_KEY });
 
   // Danh sách
   if (path === "/api/builds" && m === "GET") {
@@ -123,8 +114,8 @@ async function api(req, env, url) {
     const ip = await ipHash(req, env);
     const posted = await db.prepare("SELECT COUNT(*) AS n FROM builds WHERE ip = ? AND created > ?").bind(ip, now - DAY).first();
     if (posted.n >= LIMIT_POSTS_PER_DAY) return err(`Mỗi ngày chỉ đăng được ${LIMIT_POSTS_PER_DAY} bộ. Mai quay lại nhé!`, 429);
-    if (!env.TURNSTILE_SECRET) return err("Bảng chưa mở đăng bài: máy chủ chưa cài mã chống robot (TURNSTILE_SECRET). Báo quản lý nhé.", 503);
-    if (!(await turnstileOk(body.token, req, env))) return err("Chưa qua bước kiểm tra chống robot, thử lại nhé.", 403);
+    // Bẫy vô hình: người thật không thấy ô "website" nên để trống; máy tự động hay điền bừa. Mở khung dưới 4 giây đã đăng cũng coi là máy.
+    if (body.website || (+body.opened && now - +body.opened < 4000)) return err("Đăng nhanh quá, thử lại sau vài giây nhé.", 400);
     const items = await checkItems(body.items, env, url.origin);
     if (!items) return err("Bộ quân trang chưa đủ hoặc có món không hợp lệ (cần 4 stratagem khác nhau, đủ súng, lựu đạn, giáp, booster).");
     const faction = FACTIONS.includes(body.faction) ? body.faction : null;
