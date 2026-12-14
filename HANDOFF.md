@@ -1,0 +1,66 @@
+# Bàn giao phiên làm việc (14/12/2026)
+
+Tài liệu tóm tắt toàn bộ phiên làm việc đầu tiên giữa người dùng và Claude, để phiên mới làm tiếp. Quy ước chung xem `CLAUDE.md`.
+
+## 1. Đã làm xong
+
+### Hạ tầng
+- Web tĩnh, đẩy lên GitHub (`chukon2526/helldivers2-vietnam`), chạy trên **Cloudflare Workers**. Trước đó dùng GitHub Pages rồi bỏ. Thử Cloudflare Pages nhưng thôi.
+- Link: **https://helldivers2vn.io.vn** (tên miền .io.vn mua ở iNET, đã eKYC, nameserver Cloudflare) và https://helldivers2-vietnam.hd2vn.workers.dev. Link cũ `…alekdevincent.workers.dev` đã chết.
+- Gắn `?v=` vào CSS/JS để trình duyệt không giữ bản cũ.
+- Dịch tự động bằng **Gemini miễn phí** (không dùng Claude Pro vì người dùng không muốn tốn hạn mức). Dịch 2 bước: dịch rồi biên tập, có bản dịch mẫu và mục "Viết như người Việt viết" trong `TRANSLATE.md`.
+
+### Giao diện chung
+- Tên trang "Helldivers 2 Vietnam", dòng phụ "FOR SUPER EARTH", logo và favicon **đầu lâu vàng**.
+- Màn hình chờ: các dòng "Thiết lập liên lạc với Bộ Chỉ Huy / Giải mật thông tin / Đang tải giao diện tác chiến / Đăng nhập vào hệ thống", dòng cuối "For Super Earth · For Democracy".
+- Header có ảnh Super Earth nhìn từ quỹ đạo, mờ dần từ phía logo. Chữ "Trực tiếp" và giờ SEST nằm góc phải, nút ⓘ "Giới thiệu & nguồn".
+- Tab có icon, thứ tự hiện tại: **Tổng Quan · Bản Tin · Mặt Trận · Quân Trang · Wiki**. Nút "Gửi link cho đồng đội". Vạch vàng dưới tab trượt khi chuyển tab, trang hiện dần lên.
+- Dòng chữ chạy (ticker) tin nhanh dưới header.
+
+### Tổng Quan
+- Màn rộng vừa một màn hình, các cột tự cuộn bên trong (`body.fit`). Màn ≥1560px có 4 cột: Quân Số + Thống Kê | Mặt Trận Nóng Nhất | Mệnh Lệnh | Chiến dịch.
+- Khung Mệnh Lệnh kiểu trong game: đồng hồ "Còn lại" trong thanh tiêu đề, mục tiêu có thanh %, "Kết quả dự kiến", phần thưởng.
+- Khung "Chiến dịch đang diễn ra" lấy từ Episode API chính thức (`episodes.json`), Gemini dịch.
+- Nút Strohmann News (logo vẽ lại bằng code) dẫn sang Bản Tin.
+- Hiệu ứng: số người chơi đếm lên, thanh tiến độ chạy từ 0 kèm vệt sáng, quét radar ở tiêu đề MO, thẻ hành tinh nhấc lên khi rê chuột.
+
+### Mặt Trận / Bản Tin
+- Thẻ hành tinh có ảnh phong cảnh theo biome (23 ảnh từ wiki), icon phe/hiểm họa gốc của game (wiki), chip hiểm họa, "Địch đang đổ bộ", tốc độ %/giờ đo trên trình duyệt.
+- Bản Tin: ảnh bìa do người dùng thiết kế (`assets/news/`), chọn theo loại tin. "Tư vấn chiến thuật" là tên mới của Strategic Advisory.
+
+### Quân Trang (tab mới)
+- Khung bản vá: bản vá Steam mới nhất (hiện là 8.0.1) kèm tóm tắt tiếng Việt. Cảnh báo gợi ý soạn theo **bản 7.2.1**. Nhãn ▲ buff / ▼ nerf / ◆ đổi / ★ mới gắn lên món bị chỉnh.
+- 3 phe: tagline, 2 loadout mẫu, stratagem nên mang (có mã ↑↓←→), vũ khí cá nhân.
+- Mục "Điểm yếu địch": 7 con nổi bật mỗi phe, ảnh to, **chấm đỏ đánh số** trên ảnh, chú thích khi rê chuột hoặc chạm.
+- "Xem tất cả N loại địch": bấm thì mở ra, chia nhóm **Giáp nhẹ → vừa → nặng → chống tăng** (theo AV của bộ phận Main, hoặc máu ≥2000 thì vào nhóm nặng). Bấm từng con thì mở thẻ điểm yếu ngay bên dưới.
+- Đã **bỏ link U.GG** theo yêu cầu.
+
+### Wiki (tab mới, bố cục tham khảo DiversHub)
+- Trang đầu có 5 ô: 117 Giáp, 107 Vũ khí, 94 Stratagem, 19 Booster, 88 Địch. Danh sách có tìm kiếm và bộ lọc. Bấm vào món thì mở hộp chi tiết.
+- Chi tiết địch: ảnh có chấm, điểm yếu, **bảng bộ phận** (máu, mức giáp tô màu, % truyền vào thân, phá là chết). Lấy từ Anatomy Table của wiki.
+- Điểm yếu: 19 con soạn tay trong `meta.json`, 57 con có chấm trong `spots.json`. Cách đánh do Gemini viết (`wiki-vi.json`). Con nào chưa có thì **tự suy từ bảng bộ phận** (`autoWeak` trong `wiki.js`).
+- 367/367 mô tả đã có tiếng Việt. Chỉ số súng, loại vũ khí, tên bộ phận cũng đã Việt hóa.
+
+## 2. Đang dở / chờ người dùng chốt
+
+1. **Tab "Điểm Yếu" riêng**: có người góp ý mục Điểm yếu ở Quân Trang bị hẹp. Đề xuất đã gửi, **chờ "bắt đầu làm"**:
+   - Tab giữa Quân Trang và Wiki, có nút chọn phe và ô tìm tên.
+   - Mọi con hiện sẵn thẻ to, chia nhóm nhẹ → chống tăng (thanh nhóm dính trên đầu khi cuộn), 2–3 thẻ một hàng.
+   - Quân Trang bỏ mục Điểm yếu, thay bằng nút dẫn sang tab mới.
+2. **Số "nhảy nhảy" như Companion**: đề xuất, **chờ chốt**:
+   - (1) Mọi con số lăn khi cập nhật, lóe xanh/đỏ.
+   - (2) % giải phóng tự nhích từng giây theo tốc độ đo được.
+   - (3) Tùy chọn: Cloudflare Worker trung chuyển, hỏi API mỗi 30 giây và dịch tin mới sau 1–2 phút bằng Cron Trigger (gói free đủ dùng).
+3. **Gemini viết điểm yếu**: lúc bàn giao mới 1/88 con có bản Gemini (hết hạn mức ngày 14/12). Lịch hằng ngày tự viết tiếp, khoảng 3 ngày xong. Muốn nhanh thì chạy tay `gh workflow run armory.yml` sau 15:00.
+4. **Duyệt nội dung**: người dùng (đang chơi) cần duyệt gợi ý meta trong `meta.json` (soạn theo 7.2.1, game đã lên 8.0.x) và vị trí chấm điểm yếu. Một số chấm đặt theo phỏng đoán: Vox Engine, Rocket Devastator, Charger Behemoth, Hive Guard, Brood Commander. Các con không có chấm: Fleet Carrier, MG Raider, Jet Brigade MG Raider (không có ảnh), Leviathan, Fleshmob, Warp Ship, Illuminate Overship, Veracitor, Gatekeeper, Crescent Overseer, Rupture Charger, Brood Commander.
+5. **Góp ý bản dịch chiến dịch**: người dùng từng nói sẽ góp ý thêm phần dịch "Chiến dịch đang diễn ra".
+
+## 3. Ý tưởng để sau (chỉ mới bàn)
+- Vote cộng đồng: "anh em VN đang mang gì" (Cloudflare D1/KV, chống spam).
+- Trò tập bấm stratagem có bảng xếp hạng VN.
+
+## 4. Lưu ý kỹ thuật
+- Lỗi từng gặp: `.bar-fill` phải là `overflow: hidden` (không thêm `position: relative`), nếu không thì thanh tiến độ mất phần màu.
+- `route()` trong `app.js` lấy hash làm id của view. Wiki giữ trạng thái bên trong, không dùng hash con. `window.openWiki(cat, filter)` và `window.HD2Wiki.enemyCard(name)` được dùng chung giữa các tab.
+- Trình duyệt kiểm thử: mở tab đúng cổng localhost:5173; ảnh lazy trong hộp chi tiết đã chuyển sang eager.
+- Script tạo ảnh cần `sharp` trong `.tools/` (không commit).
