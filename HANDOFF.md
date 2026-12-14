@@ -70,3 +70,11 @@ Tài liệu tóm tắt toàn bộ phiên làm việc đầu tiên giữa ngườ
 - `route()` trong `app.js` lấy phần hash trước dấu "/" làm id của view; Wiki dùng đường dẫn con `#wiki/<mục>/<tên>`. `window.openWiki(cat, filter)` và `window.HD2Wiki.enemyCard(name)` được dùng chung giữa các tab.
 - Trình duyệt kiểm thử: mở tab đúng cổng localhost:5173; ảnh lazy trong hộp chi tiết đã chuyển sang eager.
 - Script tạo ảnh cần `sharp` trong `.tools/` (không commit).
+
+
+## Tab Cốt Truyện (14/12/2026)
+- `#cot-truyen`, file `assets/lore.js` + CSS `.lore*`, icon `assets/icons/lore.svg`. 7 chương, mỗi chương có bản tuyên truyền (PROP, kèm "Giải thích cho tân binh") và bản Automaton (TRUTH) viết song song.
+- Áp phích Helldiver chào là SVG tự vẽ trong `poster()`, không dùng ảnh game.
+- "Kì thị" chỉ nhắm vào 3 phe địch trong game, không đụng nhóm người ngoài đời (đã thống nhất với người dùng).
+- Biên niên chỉ ghi mốc chắc chắn: Malevelon Creek, Meridia, Illuminate trở lại, trận bảo vệ Siêu Trái Đất. Thêm mốc mới: sửa mảng `events` ở cả PROP và TRUTH.
+- Điện thoại: thanh tab 7 mục được thu gọn (CSS cuối file) để nút ☕ và gửi link không tràn.
