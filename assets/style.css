@@ -1253,3 +1253,23 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
 .lore-chs > .lore-ch:first-child { border-left: 3px solid var(--lc); padding-left: 16px; }
 .lore-chs > .lore-ch:first-child p { font-size: 16px; }
 @media (max-width: 860px) { .lore-toc button { flex-direction: row; gap: 6px; } }
+/* Cốt Truyện v4: phần Nhập môn dùng chung, ô giải thích nhiều đoạn */
+.lore-guide { background: var(--panel); border: 1px solid var(--line); border-top: 3px solid #3fb6ff; padding: 18px 20px; }
+.lore-guide > .lore-n { background: #3fb6ff; }
+.lore-guide h4 { font: 800 15px "Montserrat", sans-serif; text-transform: uppercase; margin: 18px 0 10px; color: #fff; }
+.lore-guide b { color: #fff; }
+.lore.truth .lore-guide { background: #0d0d10; border-color: #2a2a30; border-top-color: #3fb6ff; font-family: "Be Vietnam Pro", sans-serif; }
+.lore.truth .lore-guide p, .lore.truth .lore-guide h3 { font-family: "Be Vietnam Pro", sans-serif; color: #dfe4ea; text-shadow: none; }
+.lore.truth .lore-guide h3 { font-family: "Montserrat", sans-serif; }
+.lore-facs4 { grid-template-columns: repeat(2, 1fr); }
+.lore-k { display: block; font: 700 11px "Chakra Petch", sans-serif !important; letter-spacing: .1em; text-transform: uppercase; color: var(--fc) !important; margin-bottom: 2px; }
+.lore-note p { margin: 0 0 6px !important; font-size: 14px !important; color: inherit !important; }
+.lore-note p:last-child { margin-bottom: 0 !important; }
+.lore.truth .lore-note { background: rgba(63,182,255,.07); border-left-color: #3fb6ff; color: #cfe8ff; font-family: "Be Vietnam Pro", sans-serif; }
+.lore.truth .lore-note > span { color: #3fb6ff; }
+.lore.truth .lore-note p { font-family: "Be Vietnam Pro", sans-serif !important; }
+.lore-chs > .lore-ch:first-child { border-left: 0; padding-left: 20px; }
+.lore-chs > .lore-ch:first-child p { font-size: inherit; }
+.lore-pro { border-left: 3px solid var(--lc); padding-left: 16px; }
+.lore-pro > p { font-size: 16px; }
+@media (max-width: 860px) { .lore-facs4 { grid-template-columns: 1fr; } }

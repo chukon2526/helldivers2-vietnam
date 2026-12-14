@@ -12,7 +12,15 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   let D = null, mode = "official", busy = false;
 
-  const paras = (arr) => (arr || []).map((p) => `<p>${esc(p)}</p>`).join("");
+  const md = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+  const paras = (arr) => (arr || []).map((p) => `<p>${md(p)}</p>`).join("");
+  const FAC4 = (n) => (/terminid|bug/i.test(n) ? ["terminids", "faction-terminids"] : /automaton/i.test(n) ? ["automaton", "faction-automaton"] : /illuminate/i.test(n) ? ["illuminate", "faction-illuminate"] : ["muted", ""]);
+  function guide(g) {
+    let h = `<section class="lore-ch lore-guide" id="lore-nhap-mon"><div class="lore-n">Nhập môn</div><h3>${esc(g.title)}</h3>${paras(g.paragraphs)}`;
+    if (g.factions) h += `<h4>${esc(g.factionsTitle)}</h4><div class="lore-facs lore-facs4">${g.factions.map((f) => { const [c, ic] = FAC4(f.name); return `<div class="lore-fac" style="--fc:var(--${c})"><div class="lore-fac-h">${ic ? `<span class="ico" style="--ico:url(&quot;icons/${ic}.svg&quot;)" aria-hidden="true"></span>` : ""}${esc(f.name)}</div><p><b class="lore-k">Họ là ai?</b> ${md(f.who)}</p><p><b class="lore-k">Vì sao xuất hiện ở phần 2?</b> ${md(f.why)}</p></div>`; }).join("")}</div>`;
+    if (g.modesExplanation) h += `<h4>${esc(g.modesTitle)}</h4><p>${md(g.modesExplanation)}</p>`;
+    return h + srcs(g.sourceIds) + "</section>";
+  }
   function srcs(ids) {
     const list = (ids || []).map((id) => D.sources[id]).filter(Boolean);
     if (!list.length) return "";
@@ -22,7 +30,7 @@
   function section(s) {
     const m = s[mode] || {};
     const truth = mode === "intercepted";
-    let h = `<section class="lore-ch" id="${esc(s.id)}"><div class="lore-n">${esc(s.label)}</div><h3>${esc(m.title)}</h3>`;
+    let h = `<section class="lore-ch${s === D.prologue ? " lore-pro" : ""}" id="${esc(s.id)}"><div class="lore-n">${esc(s.label)}</div><h3>${esc(m.title)}</h3>`;
     if (s.id === "nam-2184-tong-dong-vien") h += `<figure class="lore-fig"><img src="${IMG.desert}" alt="Helldiver cắm cờ Siêu Trái Đất trên xác Terminid" loading="lazy" width="1400" height="700"></figure>`;
     h += paras(m.paragraphs);
     const entries = s.entries || [];
@@ -33,7 +41,8 @@
     } else if (entries.length) {
       h += `<ol class="lore-time">${entries.map((e) => { const x = e[mode] || {}; return `<li><span class="lore-when">${esc(e.label)}</span><b>${esc(x.title)}</b>${paras(x.paragraphs)}${srcs(e.sourceIds)}</li>`; }).join("")}</ol>`;
     }
-    if (!truth && m.rookieNote) h += `<aside class="lore-note"><span>Giải thích cho tân binh</span>${esc(m.rookieNote)}</aside>`;
+    if (s.readerNote) h += `<aside class="lore-note"><span>${esc(s.readerNote.title || "Giải thích cho người mới")}</span>${paras(s.readerNote.paragraphs)}</aside>`;
+    else if (!truth && m.rookieNote) h += `<aside class="lore-note"><span>Giải thích cho tân binh</span>${md(m.rookieNote)}</aside>`;
     h += srcs(s.sourceIds);
     return h + "</section>";
   }
@@ -49,12 +58,12 @@
       <p class="lore-sub">${esc(M.intro)}</p>
       <p class="lore-date">Cập nhật đến ${esc(D.inUniverseDate)}</p>
     </div></div>`;
-    const toc = `<nav class="lore-toc" aria-label="Mục lục">${all().map((s) => `<button type="button" data-go="${esc(s.id)}"><span>${esc(s.label)}</span>${esc((s[mode] || {}).title)}</button>`).join("")}</nav>`;
+    const toc = `<nav class="lore-toc" aria-label="Mục lục">${D.readerGuide ? `<button type="button" data-go="lore-nhap-mon"><span>Nhập môn</span>${esc(D.readerGuide.title)}</button>` : ""}${all().map((s) => `<button type="button" data-go="${esc(s.id)}"><span>${esc(s.label)}</span>${esc((s[mode] || {}).title)}</button>`).join("")}</nav>`;
     const toggle = truth
       ? `<div class="lore-end"><button type="button" class="lore-back">${esc(M.toggleLabel)}</button>${M.toggleHint ? `<p>${esc(M.toggleHint)}</p>` : ""}</div>`
       : `<div class="lore-end"><button type="button" class="lore-forbid"><span class="lore-forbid-btn" aria-hidden="true"></span><span class="lore-forbid-txt"><b>${esc(M.toggleLabel)}</b>${M.toggleHint ? `<small>${esc(M.toggleHint)}</small>` : ""}</span></button></div>`;
     const foot = `<p class="lore-foot">${esc(D.outOfUniverseNote)} Ảnh và phông chữ Automaton (Bot Speak): Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, dùng cho mục đích fan, phi thương mại.</p>`;
-    box.innerHTML = hero + `<div class="lore-main">${toc}<div class="lore-chs">${all().map(section).join("")}${toggle}${foot}</div></div>`;
+    box.innerHTML = hero + `<div class="lore-main">${toc}<div class="lore-chs">${D.readerGuide ? guide(D.readerGuide) : ""}${all().map(section).join("")}${toggle}${foot}</div></div>`;
   }
 
   function setMode(m) {
