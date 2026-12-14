@@ -6,7 +6,7 @@
    "title": "Wings of Annihilation: 8.0.1",
    "date": "2026-12-10T13:00:43.000Z",
    "url": "https://store.steampowered.com/news/app/553850/view/1851729137114402",
-   "summary": null,
+   "summary": "Bản cập nhật 8.0.1 tập trung khắc phục một số lỗi kỹ thuật và sự cố nhiệm vụ trong Helldivers 2. Bản vá đã xử lý lỗi văng game khi chuyển tab trong Control Center và loại bỏ chướng ngại vô hình gây chết người ở nhiệm vụ Take Down Fleet Carriers. Ngoài ra, sự cố không thể cuộn trang trong Warbond Chemical Agents cũng đã được sửa đổi.",
    "changes": []
   },
   {
@@ -15,8 +15,74 @@
    "title": "Wings of Annihilation: 8.0.0",
    "date": "2026-12-08T10:00:25.000Z",
    "url": "https://store.steampowered.com/news/app/553850/view/1851095567590636",
-   "summary": null,
-   "changes": []
+   "summary": "Bản cập nhật 8.0.0 mang đến cuộc xâm lăng bất ngờ từ hạm đội Automaton với nhiều kẻ thù và nhiệm vụ mới ở cả trên không lẫn dưới mặt đất. Hệ thống thành phố lớn (megacities) được đại tu mở rộng, bổ sung tính năng tiện ích Combat Belt và loạt minigame thao tác terminal mới. Bên cạnh việc tối ưu hiệu năng và sửa nhiều lỗi crash, bản vá còn đem lại nhiều điều chỉnh cân bằng đáng chú ý cho vũ khí, stratagem và loại bỏ hiệu ứng làm chậm của gas đối với Helldivers.",
+   "changes": [
+    {
+     "item": "G-20 Halt",
+     "kind": "buff",
+     "note": "Bổ sung thêm các phụ kiện Half Choke, Full Choke và Duckbill Choke vào tiến trình nâng cấp vũ khí."
+    },
+    {
+     "item": "P-4 Senator",
+     "kind": "buff",
+     "note": "Tăng tổng lượng đạn mang theo từ 40 lên 42 viên để chia đều cho mỗi lần nạp 6 viên."
+    },
+    {
+     "item": "EAT-700 Expendable Napalm",
+     "kind": "buff",
+     "note": "Giảm thời gian hồi chiêu từ 140 giây xuống còn 100 giây."
+    },
+    {
+     "item": "CQC-9 Defoliation Tool",
+     "kind": "buff",
+     "note": "Tăng sát thương bền (durable damage) từ 225 lên 325."
+    },
+    {
+     "item": "Breaching Hammer",
+     "kind": "buff",
+     "note": "Tăng bán kính nổ bên trong từ 0.5m lên 1.5m."
+    },
+    {
+     "item": "M-102 Gunner FRV",
+     "kind": "buff",
+     "note": "Tăng băng đạn dự phòng từ 4 lên 5, đồng thời giảm độ giật ngang từ 15 xuống 10 và độ giật dọc từ 22.5/30 xuống còn 15."
+    },
+    {
+     "item": "Orbital Laser",
+     "kind": "change",
+     "note": "Ưu tiên nhắm mục tiêu vào Automaton Tank và Hulk hơn là Scout Strider."
+    },
+    {
+     "item": "Orbital Railcannon",
+     "kind": "change",
+     "note": "Ưu tiên nhắm mục tiêu vào Automaton Tank và Hulk hơn là Scout Strider."
+    },
+    {
+     "item": "LIFT-850 Jump Pack",
+     "kind": "buff",
+     "note": "Có thể kích hoạt và sử dụng bình thường khi đang cầm các vật phẩm hai tay."
+    },
+    {
+     "item": "LIFT-860 Hover Pack",
+     "kind": "buff",
+     "note": "Có thể kích hoạt và sử dụng bình thường khi đang cầm các vật phẩm hai tay."
+    },
+    {
+     "item": "LIFT-182 Warp Pack",
+     "kind": "buff",
+     "note": "Có thể kích hoạt và sử dụng bình thường khi đang cầm các vật phẩm hai tay."
+    },
+    {
+     "item": "Melta Mines",
+     "kind": "change",
+     "note": "Helldivers khi đi vào bãi mìn sẽ không còn đá văng Melta Mines ra xa."
+    },
+    {
+     "item": "Breakthrough Exosuit",
+     "kind": "nerf",
+     "note": "Giờ đây phải nhận sát thương từ Thermite Grenades và bị ảnh hưởng bởi các hiệu ứng gas, stun, fire."
+    }
+   ]
   },
   {
    "gid": "1849192144178073",
@@ -24,7 +90,7 @@
    "title": "Devoid of Liberty: 7.2.3",
    "date": "2026-11-11T10:20:10.000Z",
    "url": "https://store.steampowered.com/news/app/553850/view/1849192144178073",
-   "summary": null,
+   "summary": "Bản hotfix 7.2.3 tập trung xử lý các sự cố crash game và sửa các lỗi phát sinh trong hang động tại Hive World. Các lỗi gây crash khi nhận hiệu ứng độc/khí ga hoặc khi thoát game đều đã được khắc phục. Ngoài ra, bản cập nhật cũng khôi phục khả năng hoạt động của một số bản mod ngoại trang và sửa lỗi lửa không cháy trong hang.",
    "changes": []
   },
   {
@@ -33,8 +99,24 @@
    "title": "Devoid of Liberty: 7.2.2",
    "date": "2026-10-29T10:00:06.000Z",
    "url": "https://store.steampowered.com/news/app/553850/view/1847920302234123",
-   "summary": null,
-   "changes": []
+   "summary": "Bản cập nhật 7.2.2 tập trung cân bằng và điều chỉnh thông số cho một số vũ khí như AMW-20 APEX và SG-22 BUSHWACKER. Nhà phát triển cũng sửa lại thông tin hiển thị độ xuyên giáp chính xác cho AMW-20 APEX và LAS-44 NOVA. Ngoài ra, bản vá còn khắc phục một số lỗi crash game hiếm gặp khi khởi động và dựng hình trên PC cũng như Xbox.",
+   "changes": [
+    {
+     "item": "AMW-20 APEX",
+     "kind": "buff",
+     "note": "Tăng sức phá hủy lên 30, giảm caliber từ 60 xuống 20 giúp giảm hao hụt sát thương theo khoảng cách và sửa hiển thị xuyên giáp thành Anti-Tank."
+    },
+    {
+     "item": "LAS-44 NOVA",
+     "kind": "change",
+     "note": "Sửa lại thông tin hiển thị độ xuyên giáp trong kho vũ khí chính xác là Anti-Tank."
+    },
+    {
+     "item": "SG-22 BUSHWACKER",
+     "kind": "buff",
+     "note": "Tăng sát thương từ 405 lên 486 và sát thương bền bỉ (durable damage) từ 108 lên 135."
+    }
+   ]
   }
  ]
 }
