@@ -66,6 +66,6 @@ Tài liệu tóm tắt toàn bộ phiên làm việc đầu tiên giữa ngườ
 
 ## 4. Lưu ý kỹ thuật
 - Lỗi từng gặp: `.bar-fill` phải là `overflow: hidden` (không thêm `position: relative`), nếu không thì thanh tiến độ mất phần màu.
-- `route()` trong `app.js` lấy hash làm id của view. Wiki giữ trạng thái bên trong, không dùng hash con. `window.openWiki(cat, filter)` và `window.HD2Wiki.enemyCard(name)` được dùng chung giữa các tab.
+- `route()` trong `app.js` lấy phần hash trước dấu "/" làm id của view; Wiki dùng đường dẫn con `#wiki/<mục>/<tên>`. `window.openWiki(cat, filter)` và `window.HD2Wiki.enemyCard(name)` được dùng chung giữa các tab.
 - Trình duyệt kiểm thử: mở tab đúng cổng localhost:5173; ảnh lazy trong hộp chi tiết đã chuyển sang eager.
 - Script tạo ảnh cần `sharp` trong `.tools/` (không commit).
