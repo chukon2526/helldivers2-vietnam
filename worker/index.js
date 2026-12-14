@@ -121,10 +121,9 @@ async function api(req, env, url) {
     const faction = FACTIONS.includes(body.faction) ? body.faction : null;
     if (!faction) return err("Chọn phe cho bộ quân trang.");
     const diff = DIFFS.includes(body.diff) ? body.diff : "";
-    const name = clean(body.name, 40), nick = clean(body.nick, 20), note = cleanNote(body.note, 300);
+    const name = clean(body.name, 40), nick = clean(body.nick, 20) /* không còn ô biệt danh, giữ cột cho bài cũ */, note = cleanNote(body.note, 300);
     if (name.length < 3) return err("Tên bộ cần ít nhất 3 ký tự.");
-    if (nick.length < 2) return err("Biệt danh cần ít nhất 2 ký tự.");
-    if ([name, nick, note].some(isBad)) return err("Tên, biệt danh hoặc ghi chú có chữ không phù hợp. Sửa lại giúp nhé.");
+    if ([name, nick, note].some(isBad)) return err("Tên hoặc ghi chú có chữ không phù hợp. Sửa lại giúp nhé.");
     if (/https?:\/\/|www\.|\.com\b|discord\.gg/i.test(name + " " + nick + " " + note)) return err("Không được chèn đường link vào bài.");
     const id = newId();
     await db.prepare("INSERT INTO builds (id, created, faction, diff, name, nick, note, items, ip) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)")

@@ -75,7 +75,9 @@
     const meta = el("div", "qb-meta");
     const fi = el("span", "ico"); fi.style.setProperty("--ico", `url("icons/${f[2]}.svg")`);
     const fb = el("span", "qb-fac"); fb.append(fi, f[0]);
-    meta.append(fb, el("span", null, DIFF[b.diff] || "Mọi cấp"), el("span", null, "bởi " + b.nick), el("span", "muted", ago(b.created)));
+    meta.append(fb, el("span", null, DIFF[b.diff] || "Mọi cấp"));
+    if (b.nick) meta.append(el("span", null, "bởi " + b.nick));
+    meta.append(el("span", "muted", ago(b.created)));
     main.append(meta);
     const st = el("div", "qb-strats");
     for (const n of b.items.strat) {
@@ -154,14 +156,14 @@
 
   // ---------- Khung tự ráp ----------
   let draft = null, opened = 0;
-  const emptyDraft = () => ({ faction: store.get("qt-faction", "Automaton") in FAC ? store.get("qt-faction", "Automaton") : "Automaton", diff: "", name: "", nick: store.get("qb-nick", ""), note: "",
+  const emptyDraft = () => ({ faction: store.get("qt-faction", "Automaton") in FAC ? store.get("qt-faction", "Automaton") : "Automaton", diff: "", name: "", note: "",
     items: { strat: [null, null, null, null], primary: null, secondary: null, grenade: null, armor: null, booster: null } });
 
   function openEditor(from) {
     draft = emptyDraft();
     if (from) {
       draft.faction = from.faction; draft.diff = from.diff || ""; draft.note = from.note || "";
-      draft.name = from.name ? (from.nick && from.nick !== draft.nick ? from.name : from.name).slice(0, 40) : "";
+      draft.name = (from.name || "").slice(0, 40);
       draft.items = { ...from.items, strat: [...from.items.strat] };
     }
     $("#qb-msg").textContent = "";
@@ -210,7 +212,7 @@
       row.append(lab, inp); return row;
     };
     const words = el("div", "qb-words");
-    words.append(txt("Tên bộ", "name", 40, "VD: Diệt bot cấp 10 không cần chống tăng"), txt("Biệt danh của mày", "nick", 20, "Tên hiện trên bảng"),
+    words.append(txt("Tên bộ", "name", 40, "VD: Diệt bot cấp 10 không cần chống tăng"),
       txt("Ghi chú", "note", 300, "Dùng thế nào, đánh con gì, phối hợp với đội ra sao…", true));
     f.append(facRow, diffRow, slots, words);
     body.append(f);
@@ -260,11 +262,9 @@
     msg.className = "qb-msg err";
     if (miss.length) { msg.textContent = "Còn thiếu: " + miss.join(", ") + "."; return; }
     if (draft.name.trim().length < 3) { msg.textContent = "Đặt tên bộ (ít nhất 3 ký tự)."; return; }
-    if (draft.nick.trim().length < 2) { msg.textContent = "Nhập biệt danh (ít nhất 2 ký tự)."; return; }
     post.disabled = true; msg.className = "qb-msg"; msg.textContent = "Đang đăng…";
     try {
       const r = await api("/builds", { method: "POST", body: JSON.stringify({ ...draft, opened, website: $("#qb-hp").value }) });
-      store.set("qb-nick", draft.nick.trim());
       $("#qb-edit").close();
       toast("Đăng xong! Bộ của mày đã lên bảng.");
       board.sort = "new"; board.faction = ""; renderChips(); await loadBoard(true);
@@ -294,7 +294,7 @@
     const list = el("div", "qb-grid");
     bar.append(pw, show, go); box.append(bar, list);
     const act = async (b, action, node) => {
-      if (action === "delete" && !confirm(`Xóa hẳn bộ "${b.name}" của ${b.nick}? Không lấy lại được.`)) return;
+      if (action === "delete" && !confirm(`Xóa hẳn bộ "${b.name}"? Không lấy lại được.`)) return;
       try { await api(`/admin/builds/${b.id}`, { method: "POST", headers: { "x-admin-key": pw.value }, body: JSON.stringify({ action }) }); toast("Xong."); if (action === "delete") node.remove(); else run(); }
       catch (e) { toast(e.message); }
     };
