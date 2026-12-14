@@ -13,3 +13,6 @@ TRANSLATE.md
 .tools
 CLAUDE.md
 HANDOFF.md
+worker
+.dev.vars
+.dev.vars.*

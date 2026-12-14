@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&family=Montserrat:wght@500;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=202612141447">
+  <link rel="stylesheet" href="assets/style.css?v=202612141519">
 </head>
 <body>
   <div id="boot" role="status" aria-live="polite">
@@ -120,6 +120,16 @@
       <div id="qt-patch"></div>
       <div id="qt-factions" class="qt-factions" role="tablist" aria-label="Chọn phe"></div>
       <div id="qt-body"><div class="skeleton"></div></div>
+      <section id="qb" class="qb">
+        <div class="qb-head">
+          <h3 class="qt-h">Anh em đang mang gì <small>Bộ quân trang do cộng đồng tự ráp</small></h3>
+          <button id="qb-new" class="btn qb-new" type="button">+ Tự ráp quân trang</button>
+        </div>
+        <div class="qb-bar"><div id="qb-fac" class="chips" role="group" aria-label="Lọc phe"></div><div id="qb-sort" class="chips" role="group" aria-label="Sắp xếp"></div></div>
+        <div id="qb-list" class="qb-grid"></div>
+        <button id="qb-more" class="btn" type="button" hidden>Xem thêm</button>
+        <div id="qb-admin" class="qb-admin" hidden></div>
+      </section>
       <p id="qt-credits" class="qt-credits"></p>
     </section>
 
@@ -144,6 +154,24 @@
     </section>
   </main>
 
+  <dialog id="qb-edit" class="about wk-dialog qb-dialog" aria-labelledby="qb-edit-title">
+    <div class="about-head"><h2 id="qb-edit-title">Tự ráp quân trang</h2><button class="about-x" aria-label="Đóng">✕</button></div>
+    <div class="about-body">
+      <div id="qb-edit-body"></div>
+      <div id="qb-picker" hidden></div>
+      <div id="qb-foot" class="qb-send">
+        <div id="qb-ts" class="qb-ts"></div>
+        <p id="qb-msg" class="qb-msg"></p>
+        <button class="btn qb-post" type="button">Đăng lên bảng</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="qb-view" class="about wk-dialog qb-dialog" aria-labelledby="qb-view-title">
+    <div class="about-head"><h2 id="qb-view-title">Bộ quân trang</h2><button class="about-x" aria-label="Đóng">✕</button></div>
+    <div id="qb-view-body" class="about-body"></div>
+  </dialog>
+
   <dialog id="wk-dialog" class="about wk-dialog" aria-labelledby="wk-dialog-title">
     <div class="about-head"><h2 id="wk-dialog-title"></h2><button id="wk-dialog-close" class="about-x" aria-label="Đóng">✕</button></div>
     <div id="wk-dialog-body" class="about-body"></div>
@@ -161,9 +189,10 @@
     </div>
   </dialog>
 
-  <script src="assets/app.js?v=202612141447"></script>
-  <script src="assets/wiki.js?v=202612141447"></script>
-  <script src="assets/weak.js?v=202612141447"></script>
-  <script src="assets/armory.js?v=202612141447"></script>
+  <script src="assets/app.js?v=202612141519"></script>
+  <script src="assets/wiki.js?v=202612141519"></script>
+  <script src="assets/weak.js?v=202612141519"></script>
+  <script src="assets/builds.js?v=202612141519"></script>
+  <script src="assets/armory.js?v=202612141519"></script>
 </body>
 </html>

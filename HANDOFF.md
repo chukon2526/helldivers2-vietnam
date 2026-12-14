@@ -56,8 +56,9 @@ Tài liệu tóm tắt toàn bộ phiên làm việc đầu tiên giữa ngườ
    - (2) % giải phóng tự nhích từng giây theo tốc độ đo được.
    - (3) Tùy chọn: Cloudflare Worker trung chuyển, hỏi API mỗi 30 giây và dịch tin mới sau 1–2 phút bằng Cron Trigger (gói free đủ dùng).
 2. **Duyệt nội dung**: người dùng (đang chơi) cần duyệt gợi ý meta trong `meta.json` (soạn theo 7.2.1, game đã lên 8.0.x) và chấm điểm yếu. Ảnh tối hoặc góc khó nên chấm còn hơi đoán: Factory Strider, Vox Engine, Fleshmob, Leviathan, Crescent Overseer, Impaler, Rupture Charger, Hive Lord. Không có ảnh: Fleet Carrier, MG Raider, Jet Brigade MG Raider.
-3. **Rework tab Wiki**: người dùng muốn làm lại tab Wiki, **bàn trước rồi mới làm**.
-4. **Góp ý bản dịch chiến dịch**: người dùng từng nói sẽ góp ý thêm phần dịch "Chiến dịch đang diễn ra".
+3. **Bảng Quân Trang Cộng Đồng (đã làm xong và đẩy lên 14/12; chờ người dùng cất Secrets lúc chạy rồi kiểm tra `/api/health`)**: trong tab Quân Trang, người dùng tự ráp bộ (4 stratagem, chính, phụ, lựu đạn, giáp, booster, phe, cấp độ khó tùy chọn, tên, ghi chú ≤300 chữ, biệt danh), đăng lên bảng chung, lọc phe, xếp Mới nhất / Thích nhiều trong tuần, 👍 mỗi máy 1 lần, Gửi link, Chép về sửa, Báo cáo; trang quản lý có mật khẩu để xóa. Chỉ dùng ảnh có sẵn (giáp từ wiki, icon Helldivers Hub), không cho tải ảnh lên. Chống phá: Turnstile, 5 bài/ngày/máy, lọc chữ bậy, báo cáo nhiều thì tự ẩn. Hạ tầng: Worker (thêm `main` vào `wrangler.jsonc`) + D1. **D1 đã tạo: tên `hd2vn-builds`, database_id `62062582-a47c-4285-98f3-1586bc33179c`.** **Turnstile site key: `0x4AAAAAAGuuwB7XnIdQakXc`** (công khai, tên miền helldivers2vn.io.vn + helldivers2-vietnam.hd2vn.workers.dev). Secret `TURNSTILE_SECRET` và `ADMIN_KEY`: người dùng tự dán vào Secrets của Worker, không gửi Claude. Thử trên máy dùng mã thử của Cloudflare. Nút "Tải ảnh" để đợt sau.
+4. **Rework tab Wiki**: người dùng muốn làm lại tab Wiki, **bàn trước rồi mới làm**.
+5. **Góp ý bản dịch chiến dịch**: người dùng từng nói sẽ góp ý thêm phần dịch "Chiến dịch đang diễn ra".
 
 ## 3. Ý tưởng để sau (chỉ mới bàn)
 - Vote cộng đồng: "anh em VN đang mang gì" (Cloudflare D1/KV, chống spam).

@@ -1,0 +1,197 @@
+// "Người trực quầy" của Bảng Quân Trang Cộng Đồng, chạy trên Cloudflare Workers.
+// Mọi đường dẫn /api/* đi qua đây; phần còn lại là web tĩnh (env.ASSETS) như cũ.
+// Cơ sở dữ liệu: D1 "hd2vn-builds" (env.DB). Mã bí mật: TURNSTILE_SECRET, ADMIN_KEY (cất trong Secrets của Worker).
+
+const LIMIT_POSTS_PER_DAY = 5;      // mỗi mạng (IP) đăng tối đa
+const LIMIT_LIKES_PER_DAY = 200;    // chống bấm thích hàng loạt
+const HIDE_AFTER_REPORTS = 3;       // bị báo cáo từ chừng này máy thì tự ẩn chờ duyệt
+const DAY = 86400000, WEEK = 7 * DAY;
+const FACTIONS = ["Automaton", "Terminids", "Illuminate"];
+const DIFFS = ["", "1-4", "5-7", "8-10"];
+
+// Chữ bậy: so trên chữ đã bỏ dấu, bỏ khoảng trắng/ký tự đặc biệt
+// Chỉ chặn từ chắc chắn bậy; bỏ các từ trùng chữ thường khi bỏ dấu (lớn, các, buổi, ngủ…)
+const BAD = ["djt", "dmm", "dcm", "dkm", "dmcs", "vcl", "vkl", "du ma", "dume", "dit me", "dit con", "occho", "oc cho", "con cac", "cai lon",
+  "fuck", "shit", "bitch", "cunt", "dick", "pussy", "nigger", "nigga", "faggot", "retard", "porn", "sex"];
+const fold = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d");
+const BAD_WORD = new RegExp(`(^|[^a-z0-9])(${BAD.map((w) => w.replace(/ /g, "[^a-z0-9]*")).join("|")})(?=$|[^a-z0-9])`);
+const BAD_JOIN = ["fuck", "shit", "bitch", "nigger", "faggot", "dumame", "ditme", "dcmm", "occho"];
+const isBad = (s) => { const f = fold(s); const j = f.replace(/[^a-z0-9]/g, ""); return BAD_WORD.test(f) || BAD_JOIN.some((w) => j.includes(w)); };
+
+const json = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...extra } });
+const err = (msg, status = 400) => json({ error: msg }, status);
+const clean = (s, max) => String(s ?? "").replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim().slice(0, max);
+const cleanNote = (s, max) => String(s ?? "").replace(/\r/g, "").replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, " ").replace(/\n{3,}/g, "\n\n").trim().slice(0, max);
+
+async function sha(s) {
+  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return [...new Uint8Array(b)].slice(0, 12).map((x) => x.toString(16).padStart(2, "0")).join("");
+}
+// Không lưu IP thật: chỉ lưu dấu băm có muối (muối = ADMIN_KEY), đủ để đếm giới hạn.
+const ipHash = (req, env) => sha((req.headers.get("cf-connecting-ip") || "local") + "|" + (env.ADMIN_KEY || "hd2vn"));
+const newId = () => { const a = crypto.getRandomValues(new Uint8Array(6)); return [...a].map((x) => "abcdefghijkmnpqrstuvwxyz23456789"[x % 32]).join(""); };
+
+let ready = false;
+async function setup(db) {
+  if (ready) return;
+  await db.batch([
+    db.prepare(`CREATE TABLE IF NOT EXISTS builds (id TEXT PRIMARY KEY, created INTEGER NOT NULL, faction TEXT NOT NULL, diff TEXT NOT NULL DEFAULT '',
+      name TEXT NOT NULL, nick TEXT NOT NULL, note TEXT NOT NULL DEFAULT '', items TEXT NOT NULL, likes INTEGER NOT NULL DEFAULT 0,
+      reports INTEGER NOT NULL DEFAULT 0, hidden INTEGER NOT NULL DEFAULT 0, ip TEXT NOT NULL DEFAULT '')`),
+    db.prepare(`CREATE INDEX IF NOT EXISTS builds_new ON builds (hidden, created DESC)`),
+    db.prepare(`CREATE TABLE IF NOT EXISTS likes (build_id TEXT NOT NULL, device TEXT NOT NULL, ip TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (build_id, device))`),
+    db.prepare(`CREATE INDEX IF NOT EXISTS likes_time ON likes (created)`),
+    db.prepare(`CREATE TABLE IF NOT EXISTS reports (build_id TEXT NOT NULL, device TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (build_id, device))`),
+  ]);
+  ready = true;
+}
+
+// Danh mục hợp lệ lấy từ chính file dữ liệu của web, để không ai gửi tên đồ bịa
+let catalog = null;
+async function getCatalog(env, origin) {
+  if (catalog) return catalog;
+  const load = (p) => env.ASSETS.fetch(new Request(origin + p)).then((r) => r.json());
+  const [a, ar] = await Promise.all([load("/data/armory.json"), load("/data/armor.json")]);
+  catalog = {
+    primary: new Set(a.primaries.map((x) => x.name)), secondary: new Set(a.secondaries.map((x) => x.name)), grenade: new Set(a.grenades.map((x) => x.name)),
+    strat: new Set(a.stratagems.map((x) => x.full)), booster: new Set(a.boosters.map((x) => x.name)), armor: new Set(ar.armor.map((x) => x.name)),
+  };
+  return catalog;
+}
+
+async function checkItems(it, env, origin) {
+  const c = await getCatalog(env, origin);
+  if (!it || typeof it !== "object") return null;
+  const strat = Array.isArray(it.strat) ? it.strat.slice(0, 4).map(String) : [];
+  if (strat.length !== 4 || new Set(strat).size !== 4 || !strat.every((s) => c.strat.has(s))) return null;
+  const out = { strat };
+  for (const k of ["primary", "secondary", "grenade", "armor", "booster"]) {
+    const v = String(it[k] || "");
+    if (!c[k].has(v)) return null;
+    out[k] = v;
+  }
+  return out;
+}
+
+async function turnstileOk(token, req, env) {
+  if (!env.TURNSTILE_SECRET) return false;
+  const body = new FormData();
+  body.append("secret", env.TURNSTILE_SECRET);
+  body.append("response", String(token || ""));
+  const ip = req.headers.get("cf-connecting-ip"); if (ip) body.append("remoteip", ip);
+  const r = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body }).then((x) => x.json()).catch(() => ({}));
+  return !!r.success;
+}
+
+const pub = (b) => ({ id: b.id, created: b.created, faction: b.faction, diff: b.diff, name: b.name, nick: b.nick, note: b.note, items: JSON.parse(b.items), likes: b.likes, week: b.week ?? undefined });
+const isAdmin = (req, env) => !!env.ADMIN_KEY && req.headers.get("x-admin-key") === env.ADMIN_KEY;
+
+async function api(req, env, url) {
+  const db = env.DB; if (!db) return err("Chưa nối cơ sở dữ liệu", 503);
+  await setup(db);
+  const path = url.pathname.replace(/\/+$/, "");
+  const m = req.method;
+  const now = Date.now();
+
+  // Kiểm tra cấu hình (không bao giờ trả mã ra ngoài)
+  if (path === "/api/health") return json({ db: true, turnstile: !!env.TURNSTILE_SECRET, admin: !!env.ADMIN_KEY });
+
+  // Danh sách
+  if (path === "/api/builds" && m === "GET") {
+    const fac = url.searchParams.get("faction"), sort = url.searchParams.get("sort") === "top" ? "top" : "new";
+    const page = Math.max(0, Math.min(50, +url.searchParams.get("page") || 0)), size = 12;
+    const where = ["hidden = 0"], args = [];
+    if (FACTIONS.includes(fac)) { where.push("faction = ?"); args.push(fac); }
+    const sql = sort === "top"
+      ? `SELECT b.*, (SELECT COUNT(*) FROM likes l WHERE l.build_id = b.id AND l.created > ?) AS week FROM builds b WHERE ${where.join(" AND ")} ORDER BY week DESC, likes DESC, created DESC LIMIT ? OFFSET ?`
+      : `SELECT * FROM builds WHERE ${where.join(" AND ")} ORDER BY created DESC LIMIT ? OFFSET ?`;
+    const params = sort === "top" ? [now - WEEK, ...args, size + 1, page * size] : [...args, size + 1, page * size];
+    const { results } = await db.prepare(sql).bind(...params).all();
+    return json({ items: results.slice(0, size).map(pub), more: results.length > size });
+  }
+
+  // Một bộ
+  let mm = path.match(/^\/api\/builds\/([a-z0-9]{6,12})$/);
+  if (mm && m === "GET") {
+    const b = await db.prepare("SELECT * FROM builds WHERE id = ? AND hidden = 0").bind(mm[1]).first();
+    return b ? json(pub(b)) : err("Không tìm thấy bộ quân trang này (có thể đã bị xóa).", 404);
+  }
+
+  // Đăng bài
+  if (path === "/api/builds" && m === "POST") {
+    let body; try { body = await req.json(); } catch { return err("Dữ liệu gửi lên bị lỗi."); }
+    const ip = await ipHash(req, env);
+    const posted = await db.prepare("SELECT COUNT(*) AS n FROM builds WHERE ip = ? AND created > ?").bind(ip, now - DAY).first();
+    if (posted.n >= LIMIT_POSTS_PER_DAY) return err(`Mỗi ngày chỉ đăng được ${LIMIT_POSTS_PER_DAY} bộ. Mai quay lại nhé!`, 429);
+    if (!(await turnstileOk(body.token, req, env))) return err("Chưa qua bước kiểm tra chống robot, thử lại nhé.", 403);
+    const items = await checkItems(body.items, env, url.origin);
+    if (!items) return err("Bộ quân trang chưa đủ hoặc có món không hợp lệ (cần 4 stratagem khác nhau, đủ súng, lựu đạn, giáp, booster).");
+    const faction = FACTIONS.includes(body.faction) ? body.faction : null;
+    if (!faction) return err("Chọn phe cho bộ quân trang.");
+    const diff = DIFFS.includes(body.diff) ? body.diff : "";
+    const name = clean(body.name, 40), nick = clean(body.nick, 20), note = cleanNote(body.note, 300);
+    if (name.length < 3) return err("Tên bộ cần ít nhất 3 ký tự.");
+    if (nick.length < 2) return err("Biệt danh cần ít nhất 2 ký tự.");
+    if ([name, nick, note].some(isBad)) return err("Tên, biệt danh hoặc ghi chú có chữ không phù hợp. Sửa lại giúp nhé.");
+    if (/https?:\/\/|www\.|\.com\b|discord\.gg/i.test(name + " " + nick + " " + note)) return err("Không được chèn đường link vào bài.");
+    const id = newId();
+    await db.prepare("INSERT INTO builds (id, created, faction, diff, name, nick, note, items, ip) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)")
+      .bind(id, now, faction, diff, name, nick, note, JSON.stringify(items), ip).run();
+    return json({ id }, 201);
+  }
+
+  // Thích / báo cáo
+  mm = path.match(/^\/api\/builds\/([a-z0-9]{6,12})\/(like|report)$/);
+  if (mm && m === "POST") {
+    const [, id, act] = mm;
+    let body = {}; try { body = await req.json(); } catch {}
+    const device = clean(body.device, 40);
+    if (!/^[a-z0-9-]{10,40}$/i.test(device)) return err("Thiếu mã máy.");
+    const b = await db.prepare("SELECT id, likes, reports FROM builds WHERE id = ? AND hidden = 0").bind(id).first();
+    if (!b) return err("Không tìm thấy bộ quân trang này.", 404);
+    if (act === "like") {
+      const ip = await ipHash(req, env);
+      const n = await db.prepare("SELECT COUNT(*) AS n FROM likes WHERE ip = ? AND created > ?").bind(ip, now - DAY).first();
+      if (n.n >= LIMIT_LIKES_PER_DAY) return err("Bấm thích nhiều quá rồi, mai tiếp nhé.", 429);
+      const r = await db.prepare("INSERT OR IGNORE INTO likes (build_id, device, ip, created) VALUES (?, ?, ?, ?)").bind(id, device, ip, now).run();
+      if (r.meta.changes) await db.prepare("UPDATE builds SET likes = likes + 1 WHERE id = ?").bind(id).run();
+      return json({ likes: b.likes + (r.meta.changes ? 1 : 0), liked: true });
+    }
+    const r = await db.prepare("INSERT OR IGNORE INTO reports (build_id, device, created) VALUES (?, ?, ?)").bind(id, device, now).run();
+    if (r.meta.changes) await db.prepare("UPDATE builds SET reports = reports + 1, hidden = CASE WHEN reports + 1 >= ? THEN 1 ELSE hidden END WHERE id = ?").bind(HIDE_AFTER_REPORTS, id).run();
+    return json({ ok: true });
+  }
+
+  // Quản lý (cần ADMIN_KEY)
+  if (path.startsWith("/api/admin/")) {
+    if (!isAdmin(req, env)) return err("Sai mật khẩu quản lý.", 401);
+    if (path === "/api/admin/builds" && m === "GET") {
+      const only = url.searchParams.get("show");
+      const where = only === "hidden" ? "WHERE hidden = 1" : only === "reported" ? "WHERE reports > 0" : "";
+      const { results } = await db.prepare(`SELECT * FROM builds ${where} ORDER BY created DESC LIMIT 100`).all();
+      return json({ items: results.map((b) => ({ ...pub(b), reports: b.reports, hidden: !!b.hidden })) });
+    }
+    mm = path.match(/^\/api\/admin\/builds\/([a-z0-9]{6,12})$/);
+    if (mm && m === "POST") {
+      let body = {}; try { body = await req.json(); } catch {}
+      const id = mm[1];
+      if (body.action === "delete") await db.batch([db.prepare("DELETE FROM builds WHERE id = ?").bind(id), db.prepare("DELETE FROM likes WHERE build_id = ?").bind(id), db.prepare("DELETE FROM reports WHERE build_id = ?").bind(id)]);
+      else if (body.action === "hide") await db.prepare("UPDATE builds SET hidden = 1 WHERE id = ?").bind(id).run();
+      else if (body.action === "show") await db.batch([db.prepare("UPDATE builds SET hidden = 0, reports = 0 WHERE id = ?").bind(id), db.prepare("DELETE FROM reports WHERE build_id = ?").bind(id)]);
+      else return err("Không rõ thao tác.");
+      return json({ ok: true });
+    }
+  }
+  return err("Không có đường dẫn này.", 404);
+}
+
+export default {
+  async fetch(req, env) {
+    const url = new URL(req.url);
+    if (url.pathname.startsWith("/api/")) {
+      try { return await api(req, env, url); }
+      catch (e) { console.error(e); return err("Máy chủ gặp lỗi, thử lại sau.", 500); }
+    }
+    return env.ASSETS.fetch(req);
+  },
+};

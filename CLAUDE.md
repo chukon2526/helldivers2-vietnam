@@ -13,6 +13,7 @@ Trang fan tiếng Việt (không chính thức) cho Helldivers 2: Major Order, m
 - Web tĩnh thuần HTML/CSS/JS, không framework, không bước build: `index.html`, `assets/app.js` (Tổng Quan, Bản Tin, Mặt Trận, đồng hồ, tab), `assets/armory.js` (tab Quân Trang), `assets/weak.js` (tab Điểm Yếu, dùng chung thẻ địch của wiki.js), `assets/wiki.js` (tab Wiki), `assets/style.css`.
 - Dữ liệu trực tiếp: trình duyệt gọi API cộng đồng `https://api.helldivers2.dev/api/v1` (header `X-Super-Client`/`X-Super-Contact` = `helldivers2-vietnam`, không bao giờ ghi email người dùng). Mệnh Lệnh/mặt trận 60 giây, bản tin/thống kê 5 phút.
 - Dữ liệu tĩnh trong `data/`: `translations.json` (bản dịch tin/MO), `episodes.json` (chiến dịch), `armory.json` (Helldivers Hub, MIT), `armor.json` + `enemies.json` (Helldivers Wiki, CC BY-NC-SA), `wiki-vi.json` (bản dịch Gemini cho Wiki; cách đánh địch do Claude viết tay trong `scripts/weak-src/`, gộp bằng `scripts/weak-merge.mjs`, có `manual: true` nên Gemini không ghi đè), `meta.json` (gợi ý meta tự soạn + chấm điểm yếu 19 con nổi bật), `spots.json` (chấm điểm yếu các con còn lại), `patch.json` (tóm tắt bản vá Steam).
+- Bảng Quân Trang Cộng Đồng (trong tab Quân Trang): `assets/builds.js` (giao diện) + `worker/index.js` (Worker xử lý `/api/*`, còn lại trả web tĩnh qua `env.ASSETS`) + D1 `hd2vn-builds` (binding `DB`, bảng tự tạo ở lần gọi đầu). Secrets lúc chạy: `TURNSTILE_SECRET`, `ADMIN_KEY` (người dùng tự cất trong Settings → Variables and Secrets của Worker; KHÔNG phải khung Build). Kiểm tra: `/api/health`. Trang quản lý: `/?quanly#quan-trang`. Chạy thử có cả Worker + D1 giả lập: preview "chien-bao-worker" (cổng 8787, đọc `.dev.vars` chứa mã thử, không commit).
 - Triển khai: **Cloudflare Workers** (kết nối Git): mỗi lần push lên `main` tự đưa lên web sau ~1 phút. `.assetsignore` chặn file không phải web (scripts, tmp, .github, .tools, *.md…).
 - Tên miền `helldivers2vn.io.vn` mua ở iNET, nameserver trỏ về Cloudflare.
 
@@ -25,7 +26,7 @@ Trang fan tiếng Việt (không chính thức) cho Helldivers 2: Major Order, m
 - Sửa CSS/JS thì **tăng số phiên bản** `?v=YYYYMMDDHHmm` trong `index.html`: `sed -i -E "s/\?v=[0-9]+/?v=$(date +%Y%m%d%H%M)/g" index.html`.
 - Đẩy lên: `git add -A; git commit; git pull --rebase --autostash; git push` (bot GitHub cũng commit lên `main`). Commit kết thúc bằng dòng `Co-Authored-By` theo hướng dẫn hệ thống.
 - Đang có lượt Actions chạy mà sửa cùng file `data/*.json` thì đợi nó xong rồi mới đẩy, tránh xung đột.
-- Xem thử trên máy: `node scripts/serve.mjs` (cổng 5173) hoặc preview "chien-bao".
+- Xem thử trên máy: `node scripts/serve.mjs` (cổng 5173) hoặc preview "chien-bao" (chỉ web tĩnh); cần thử bảng quân trang thì dùng preview "chien-bao-worker" (wrangler trong `.tools`: `npm i --no-save --prefix .tools sharp wrangler@4`, cài chung kẻo npm xóa mất cái kia).
 - Tên súng, giáp, stratagem, địch, warbond giữ nguyên tiếng Anh. Phần chữ còn lại viết tiếng Việt tự nhiên. Thuật ngữ trong `TRANSLATE.md` (vd Strategic Advisory = Tư Vấn Chiến Thuật, Ministry of Truth = Bộ Chân Lý).
 
 ## Giới hạn đã chốt

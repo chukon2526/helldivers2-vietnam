@@ -1,8 +1,18 @@
-// Cấu hình cho Cloudflare Workers: chỉ phục vụ web tĩnh trong thư mục này.
+// Cấu hình cho Cloudflare Workers.
+// - Web tĩnh: mọi file trong thư mục này (trừ những gì .assetsignore chặn).
+// - /api/*: chạy worker/index.js (Bảng Quân Trang Cộng Đồng), lưu vào D1 "hd2vn-builds".
+// Mã bí mật TURNSTILE_SECRET, ADMIN_KEY cất trong Settings → Variables and Secrets của Worker (không ghi vào đây).
 {
   "name": "helldivers2-vietnam",
   "compatibility_date": "2026-12-01",
+  "main": "worker/index.js",
   "assets": {
-    "directory": "./"
-  }
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "hd2vn-builds", "database_id": "62062582-a47c-4285-98f3-1586bc33179c" }
+  ],
+  "observability": { "enabled": true }
 }
