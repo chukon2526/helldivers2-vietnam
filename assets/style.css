@@ -535,3 +535,58 @@ body.fit main.wrap { padding-top: 12px; padding-bottom: 12px; }
 .share-btn .ico { width: 14px; height: 14px; }
 .share-btn.ok { color: #6fdc8c; border-color: #6fdc8c; }
 @media (max-width: 760px) { .share-label { display: none; } .share-btn { padding: 5px 8px; } .tabs a .ico { display: none; } }
+
+/* ===== Hiệu ứng chuyển tab ===== */
+.tabs { position: relative; }
+.tabs a.active { border-bottom-color: transparent; }
+.tab-ink { position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: var(--accent); box-shadow: 0 0 10px rgba(255,225,0,.7); transition: transform .35s cubic-bezier(.2,.8,.2,1), width .35s cubic-bezier(.2,.8,.2,1); pointer-events: none; }
+.tabs a { transition: color .2s; }
+
+@keyframes viewIn { from { opacity: 0; transform: translateY(14px); filter: blur(2px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes itemIn { from { opacity: 0; transform: translateY(18px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes barGrow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes scanIn { from { transform: translateY(-100%); opacity: .9; } to { transform: translateY(100%); opacity: 0; } }
+
+.view.enter > .section-title, .view.enter .news-banner { animation: viewIn .45s cubic-bezier(.2,.8,.2,1) both; }
+/* Tổng Quan: các khung lần lượt hiện lên */
+.view.enter .ov-left, .view.enter .ov-mid, .view.enter .ov-right > * { animation: itemIn .55s cubic-bezier(.2,.8,.2,1) both; }
+.view.enter .ov-mid { animation-delay: .08s; }
+.view.enter .ov-right > :nth-child(1) { animation-delay: .14s; }
+.view.enter .ov-right > :nth-child(2) { animation-delay: .2s; }
+.view.enter .ov-right > :nth-child(3) { animation-delay: .26s; }
+/* Thẻ hành tinh, thẻ tin xuất hiện so le */
+.view.enter .pcard { animation: itemIn .5s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(.12s + var(--i, 0) * .05s); }
+.view.enter .ncard, .view.enter #news-featured { animation: itemIn .5s cubic-bezier(.2,.8,.2,1) both; }
+.view.enter .ncard:nth-child(2) { animation-delay: .05s; } .view.enter .ncard:nth-child(3) { animation-delay: .1s; }
+.view.enter .ncard:nth-child(4) { animation-delay: .15s; } .view.enter .ncard:nth-child(n+5) { animation-delay: .2s; }
+/* Thanh tiến độ chạy từ 0 */
+.view.enter .bar-fill { transform-origin: left center; animation: barGrow .9s .25s cubic-bezier(.2,.8,.2,1) both; }
+/* Vòng tròn quân số xoay vào */
+.view.enter #ov-donut { animation: viewIn .6s .15s both; }
+#ov-donut { transition: transform .4s; }
+.panel:hover #ov-donut { transform: rotate(8deg) scale(1.03); }
+
+/* ===== Hiệu ứng trên Tổng Quan ===== */
+/* Thẻ hành tinh nhấc lên khi rê chuột */
+.pcard { transition: transform .2s, box-shadow .2s; }
+.pcard:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(0,0,0,.5), 0 0 0 1px rgba(255,225,0,.35), 0 0 18px rgba(255,225,0,.18); }
+.pcard .scene img, .pcard .scene { transition: background-size .5s, transform .5s; }
+/* Vạch quét sáng chạy dọc khung Mệnh Lệnh */
+#mo-list .mo-head { position: relative; overflow: hidden; }
+#mo-list .mo-head::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 100%; background: linear-gradient(180deg, transparent, rgba(255,255,255,.12), transparent); animation: scanIn 4s 1s ease-in-out infinite; pointer-events: none; }
+/* Thanh tiến độ có ánh sáng chạy */
+.bar-fill { position: relative; overflow: hidden; }
+.bar-fill::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgba(255,255,255,.28), transparent); transform: translateX(-100%); animation: shine 3.2s ease-in-out infinite; }
+@keyframes shine { 0%, 55% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+/* Nút Strohmann lóe sáng khi rê chuột */
+.sn-banner { position: relative; overflow: hidden; transition: transform .2s, box-shadow .2s; }
+.sn-banner::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -50%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.14), transparent); transform: skewX(-18deg); transition: left .6s; pointer-events: none; }
+.sn-banner:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(214,70,170,.25); }
+.sn-banner:hover::after { left: 120%; }
+/* Nhãn "Địch đang đổ bộ" nhấp nháy */
+.scene .alert { animation: alertPulse 1.6s ease-in-out infinite; }
+@keyframes alertPulse { 50% { opacity: .55; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

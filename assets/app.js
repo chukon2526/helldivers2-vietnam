@@ -612,9 +612,24 @@
       .map((c) => state.planets.get(c.planet.index) || c.planet)
       .filter((p) => planetInfo(p).kind !== "safe");
   }
+  // Số chạy từ giá trị cũ (hoặc 0) tới giá trị mới
+  const REDUCED = matchMedia("(prefers-reduced-motion: reduce)");
+  function countTo(node, to, ms = 1100) {
+    const from = Number(node.dataset.n || 0);
+    node.dataset.n = to;
+    if (REDUCED.matches || from === to) { node.textContent = fmt(to); return; }
+    const t0 = performance.now();
+    const step = (t) => {
+      const k = Math.min(1, (t - t0) / ms), e = 1 - Math.pow(1 - k, 3);
+      node.textContent = fmt(from + (to - from) * e);
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
   function renderOverview() {
     const total = totalPlayers();
-    $("#ov-players").textContent = total ? fmt(total) : "–";
+    if (total) countTo($("#ov-players"), total); else $("#ov-players").textContent = "–";
 
     // Người chơi theo phe
     const by = { Terminids: 0, Automaton: 0, Illuminate: 0 };
@@ -671,7 +686,7 @@
 
     // Mặt trận nóng nhất
     const hot = $("#ov-hot"); hot.replaceChildren();
-    frontItems().sort((a, b) => planetInfo(b).players - planetInfo(a).players).slice(0, 8).forEach((p) => hot.append(planetCard(p)));
+    frontItems().sort((a, b) => planetInfo(b).players - planetInfo(a).players).slice(0, 8).forEach((p, i) => { const c = planetCard(p); c.style.setProperty("--i", i); hot.append(c); });
     if (!hot.children.length) hot.append(el("div", "skeleton"));
   }
 
@@ -859,7 +874,7 @@
         box.querySelectorAll("[data-step]").forEach((li) => li.classList.add("ok"));
         box.style.setProperty("--boot", "100%");
         const wait = quick ? 150 : Math.max(0, 700 - (Date.now() - t0)); // đủ lâu để thấy hoạt ảnh, không bắt chờ thêm
-        setTimeout(() => { box.classList.add("out"); setTimeout(() => box.remove(), 450); }, wait);
+        setTimeout(() => { box.classList.add("out"); playEnter(document.querySelector(".view:not([hidden])")); setTimeout(() => box.remove(), 450); }, wait);
       },
     };
     return self;
@@ -919,12 +934,31 @@
     const id = (location.hash || "#tong-quan").slice(1);
     const views = document.querySelectorAll(".view");
     const target = document.getElementById(id) && document.getElementById(id).classList.contains("view") ? id : "tong-quan";
+    const prev = [...views].find((v) => !v.hidden);
     views.forEach((v) => { v.hidden = v.id !== target; });
     document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("active", a.dataset.view === target));
+    moveTabInk();
+    if (!prev || prev.id !== target) playEnter(document.getElementById(target));
     // Máy tính đủ rộng: Tổng Quan vừa khít một màn hình, từng cột tự cuộn bên trong.
     document.body.classList.toggle("fit", target === "tong-quan" && FIT_MQ.matches);
     window.scrollTo({ top: 0 });
   }
+  // Hiệu ứng: vạch chân tab trượt theo tab đang chọn, trang mới hiện dần lên
+  function moveTabInk() {
+    const nav = $(".tabs"), a = nav && nav.querySelector("a.active");
+    let ink = nav && nav.querySelector(".tab-ink");
+    if (!nav || !a) return;
+    if (!ink) { ink = el("span", "tab-ink"); nav.append(ink); }
+    ink.style.width = a.offsetWidth + "px";
+    ink.style.transform = `translateX(${a.offsetLeft - nav.offsetLeft}px)`;
+  }
+  function playEnter(view) {
+    if (!view || REDUCED.matches) return;
+    view.classList.remove("enter"); void view.offsetWidth; view.classList.add("enter");
+    clearTimeout(view._enterT); view._enterT = setTimeout(() => view.classList.remove("enter"), 1400);
+  }
+  window.addEventListener("resize", () => moveTabInk());
+  document.fonts?.ready.then(moveTabInk);
   const FIT_MQ = window.matchMedia("(min-width: 1181px) and (min-height: 620px)");
   FIT_MQ.addEventListener?.("change", route);
   window.addEventListener("hashchange", route);
