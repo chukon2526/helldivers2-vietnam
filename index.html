@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&family=Montserrat:wght@500;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=202612141954">
+  <link rel="stylesheet" href="assets/style.css?v=202612142000">
 </head>
 <body>
   <div id="boot" role="status" aria-live="polite">
@@ -39,6 +39,7 @@
           <span class="brand-sub">FOR SUPER EARTH</span>
         </span>
       </a>
+      <button id="donate-btn" class="donate-btn" type="button" title="Ủng hộ trang"><span aria-hidden="true">☕</span><span class="donate-label">Ủng hộ/Donate tại đây</span></button>
       <div class="status">
         <div class="status-row"><span class="live-dot" id="live-dot"></span><span id="status-text">Đang kết nối…</span></div>
         <div class="status-row sest" id="sest">SEST --:--:--</div>
@@ -53,6 +54,7 @@
       <a href="#quan-trang" data-view="quan-trang"><span class="ico" style="--ico:url(&quot;icons/defense.svg&quot;)" aria-hidden="true"></span>Quân Trang</a>
       <a href="#diem-yeu" data-view="diem-yeu"><span class="ico" style="--ico:url(&quot;icons/target.svg&quot;)" aria-hidden="true"></span>Điểm Yếu</a>
       <a href="#wiki" data-view="wiki"><span class="ico" style="--ico:url(&quot;icons/helldiver.svg&quot;)" aria-hidden="true"></span>Wiki</a>
+      <button class="donate-btn donate-m" type="button" title="Ủng hộ trang" aria-label="Ủng hộ/Donate"><span aria-hidden="true">☕</span></button>
       <button id="share-btn" class="share-btn" type="button" title="Sao chép link trang để gửi đồng đội"><span class="ico" style="--ico:url(&quot;icons/helldiver.svg&quot;)" aria-hidden="true"></span><span class="share-label">Gửi link cho đồng đội</span></button>
     </nav>
   </header>
@@ -171,6 +173,15 @@
     <div id="qb-view-body" class="about-body"></div>
   </dialog>
 
+  <dialog id="donate" class="about donate" aria-labelledby="donate-title">
+    <div class="about-head"><h2 id="donate-title">☕ Ủng hộ Helldivers 2 Vietnam</h2><button id="donate-close" class="about-x" aria-label="Đóng">✕</button></div>
+    <div class="about-body donate-body">
+      <p>Trang làm vì đam mê, <strong>không quảng cáo</strong>. Tiền donate dùng để <strong>duy trì website</strong>.</p>
+      <img class="donate-qr" src="assets/donate-qr.webp" alt="Mã QR nhận tiền ủng hộ" width="560" height="747" loading="lazy">
+      <p class="donate-hint">Quét bằng app ngân hàng, ZaloPay hoặc MoMo. Số tiền tùy tâm.</p>
+    </div>
+  </dialog>
+
   <dialog id="about" class="about" aria-labelledby="about-title">
     <div class="about-head"><h2 id="about-title">Giới thiệu &amp; nguồn</h2><button id="about-close" class="about-x" aria-label="Đóng">✕</button></div>
     <div class="about-body">
@@ -183,10 +194,10 @@
     </div>
   </dialog>
 
-  <script src="assets/app.js?v=202612141954"></script>
-  <script src="assets/wiki.js?v=202612141954"></script>
-  <script src="assets/weak.js?v=202612141954"></script>
-  <script src="assets/builds.js?v=202612141954"></script>
-  <script src="assets/armory.js?v=202612141954"></script>
+  <script src="assets/app.js?v=202612142000"></script>
+  <script src="assets/wiki.js?v=202612142000"></script>
+  <script src="assets/weak.js?v=202612142000"></script>
+  <script src="assets/builds.js?v=202612142000"></script>
+  <script src="assets/armory.js?v=202612142000"></script>
 </body>
 </html>

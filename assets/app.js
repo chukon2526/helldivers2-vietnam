@@ -980,6 +980,11 @@
   };
   $("#about-close").onclick = () => about.close ? about.close() : about.removeAttribute("open");
   about.addEventListener("click", (e) => { if (e.target === about) about.close(); });
+  // Nút ủng hộ cạnh logo: mở khung có ảnh QR
+  const donate = $("#donate");
+  document.querySelectorAll(".donate-btn").forEach((b) => (b.onclick = () => donate.showModal ? donate.showModal() : donate.setAttribute("open", "")));
+  $("#donate-close").onclick = () => donate.close ? donate.close() : donate.removeAttribute("open");
+  donate.addEventListener("click", (e) => { if (e.target === donate) donate.close(); });
   route();
 
   $("#news-more").onclick = () => { state.shownNews += NEWS_PAGE; renderNews(); };
