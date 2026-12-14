@@ -519,8 +519,8 @@ body.fit main.wrap { padding-top: 12px; padding-bottom: 12px; }
 .topbar-inner { position: relative; isolation: isolate; }
 .topbar-inner > :not(.hdr-art) { position: relative; z-index: 1; }
 .hdr-art { position: absolute; inset: 0; z-index: 0; pointer-events: none;
-  background: var(--hdr-img, url("biomes/scorched-moor.jpg")) center 40% / cover no-repeat;
-  opacity: .6;
+  background: var(--hdr-img, url("header/super-earth.jpg")) 60% 35% / cover no-repeat;
+  opacity: .75;
   -webkit-mask-image: linear-gradient(90deg, transparent 0, transparent 14%, #000 42%, #000 68%, transparent 92%);
           mask-image: linear-gradient(90deg, transparent 0, transparent 14%, #000 42%, #000 68%, transparent 92%); }
 .hdr-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,12,15,.15), rgba(10,12,15,.55)); }
