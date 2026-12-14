@@ -123,6 +123,7 @@ async function api(req, env, url) {
     const ip = await ipHash(req, env);
     const posted = await db.prepare("SELECT COUNT(*) AS n FROM builds WHERE ip = ? AND created > ?").bind(ip, now - DAY).first();
     if (posted.n >= LIMIT_POSTS_PER_DAY) return err(`Mỗi ngày chỉ đăng được ${LIMIT_POSTS_PER_DAY} bộ. Mai quay lại nhé!`, 429);
+    if (!env.TURNSTILE_SECRET) return err("Bảng chưa mở đăng bài: máy chủ chưa cài mã chống robot (TURNSTILE_SECRET). Báo quản lý nhé.", 503);
     if (!(await turnstileOk(body.token, req, env))) return err("Chưa qua bước kiểm tra chống robot, thử lại nhé.", 403);
     const items = await checkItems(body.items, env, url.origin);
     if (!items) return err("Bộ quân trang chưa đủ hoặc có món không hợp lệ (cần 4 stratagem khác nhau, đủ súng, lựu đạn, giáp, booster).");
