@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:36:15.172Z",
+  "updated": "2026-12-14T16:58:01.495Z",
   "entries": {
     "ph:3705693027:title": {
       "en": "STEEL SIEGE",
@@ -100,6 +100,10 @@
     "ep:1323445768:desc": {
       "en": "Surging Voteless populations on key planets have triggered an emergency joint Helldiver and SEAF campaign. The Ministry of Truth views it as an opportunity to support SEAF with preemptive mental health treatments to prevent Illuminate mind control. Fight the Illuminate and their baseless propaganda.",
       "vi": "Lượng Voteless tăng đột biến trên các hành tinh then chốt buộc Helldivers và SEAF phải mở chiến dịch phối hợp khẩn cấp. Bộ Chân Lý xem đây là thời cơ hỗ trợ SEAF bằng các liệu pháp tinh thần đón đầu nhằm ngăn chặn thuật thao túng tâm trí của Illuminate. Hãy chiến đấu, đập tan Illuminate cùng luận điệu tuyên truyền vô căn cứ của chúng!"
+    },
+    "dispatch:4017": {
+      "en": "<i=3>THE 77TH VOLUNTEERS</i>\n\nFreshly cleared of their neural implants, soldiers of the <i=1>77th Mobile Infantry Corps</i> have requested to join the Helldivers on <i=1>DUMA TYR</i>. High Command has approved the request. The Ministry of Truth confirms the 77th's enthusiasm is entirely their own.\n\n<i=1>Heavy SEAF Presence</i> is now active on <i=1>TARSH</i>.",
+      "vi": "<i=3>QUÂN TÌNH NGUYỆN ĐOÀN 77</i>\n\nVừa hoàn tất đợt cấy ghép thần kinh, các binh sĩ thuộc <i=1>Quân đoàn Bộ binh Cơ động số 77</i> đã xin sát cánh cùng Helldivers tại <i=1>DUMA TYR</i>. Bộ Tư Lệnh Tối Cao đã phê chuẩn yêu cầu. Bộ Chân Lý khẳng định tinh thần hăng hái của Quân đoàn 77 hoàn toàn xuất phát từ chính bản thân họ.\n\n<i=1>Lực lượng SEAF đông đảo</i> hiện đã được triển khai tại <i=1>TARSH</i>."
     },
     "dispatch:4016": {
       "en": "<i=3>STRATEGIC ADVISORY</i>\n\nAll Helldivers should factor the following advisory into their strategic decision-making:\n\nEnemy forces stage their attacks on our planets from an originating planet. Liberating the originating planet will end the enemy attack immediately.\n\nIn the current operational context, liberating <i=1>VERNEN WELLS</i> would end the current Automaton attacks upon both <i=1>AESIR PASS</i> and <i=1>TARSH</i>.",
