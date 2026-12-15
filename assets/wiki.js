@@ -177,7 +177,7 @@
       const li = el("li"); const lb = el("b", null, w.label); if (w.x == null && list.some((k) => k.x != null)) lb.append(el("small", "qt-nodot", " · không thấy trên ảnh")); li.append(lb, el("span", null, w.how || ""));
       notes.append(li);
       if (w.x == null) return;
-      const dot = el("button", "qt-spot", String(k + 1)); dot.type = "button"; dot.style.left = w.x + "%"; dot.style.top = w.y + "%";
+      const dot = el("button", "qt-spot", String(k + 1)); dot.type = "button"; dot.style.left = w.x + "%"; dot.style.top = w.y + "%"; if (w.x < 35) dot.classList.add("tip-l"); else if (w.x > 65) dot.classList.add("tip-r");
       const tip = el("span", "qt-spot-tip"); tip.append(el("b", null, w.label)); if (w.how) tip.append(el("span", null, w.how)); dot.append(tip);
       const on = () => { dot.classList.add("on"); li.classList.add("on"); }, off = () => { dot.classList.remove("on"); li.classList.remove("on"); };
       for (const n of [dot, li]) { n.addEventListener("mouseenter", on); n.addEventListener("mouseleave", off); }

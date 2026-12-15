@@ -1327,3 +1327,28 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
 .lf-a { color: var(--automaton) !important; font-weight: 700; }
 .lf-c { color: #ff8f6b !important; font-weight: 700; }
 .lf-i { color: var(--illuminate) !important; font-weight: 700; }
+
+/* ===== Sửa bố cục theo cỡ màn (15/12) ===== */
+/* Chú thích chấm điểm yếu: chấm sát mép trái/phải thì chú thích mọc vào trong, không lòi ra ngoài màn */
+.qt-spot.tip-l .qt-spot-tip { left: -6px; transform: none; }
+.qt-spot.tip-r .qt-spot-tip { left: auto; right: -6px; transform: none; }
+.qt-spot-tip { max-width: min(200px, 60vw); }
+/* Nút chọn phe: 3 cột luôn vừa màn hẹp */
+.qt-factions { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.qt-fac { min-width: 0; }
+@media (max-width: 420px) { .qt-fac { letter-spacing: .02em; font-size: 12px; gap: 4px; } .qt-fac .ico { width: 16px; height: 16px; } }
+/* Thanh tab máy tính bảng: 7 tab + nút gửi link không còn tràn */
+@media (max-width: 1240px) { .share-label { display: none; } .share-btn { padding: 5px 8px; } }
+@media (max-width: 980px) { .tabs a .ico { display: none; } .tabs a { padding-left: 9px; padding-right: 9px; } }
+/* Màn rộng: Strohmann News chỉ cao vừa nội dung, phần dưới dành cho Mệnh Lệnh và Chiến dịch */
+@media (min-width: 1560px) { body.fit .ov-right { grid-template-rows: auto minmax(0, 1fr); } }
+/* Màn 2K/4K (không phóng to trong máy): phóng cả trang cho chữ và khung không bé tí */
+@media (min-width: 2300px) { html { --z: 1.2; } }
+@media (min-width: 2700px) { html { --z: 1.4; } }
+@media (min-width: 3200px) { html { --z: 1.65; } }
+@media (min-width: 3600px) { html { --z: 1.9; } }
+@media (min-width: 2300px) {
+  html { zoom: var(--z); }
+  /* khi phóng, 100vh bị nhân theo; chia lại để Tổng Quan vẫn vừa khít một màn */
+  body.fit { height: calc(100vh / var(--z)); height: calc(100dvh / var(--z)); }
+}
