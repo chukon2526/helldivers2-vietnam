@@ -27,7 +27,7 @@ Trang fan tiếng Việt (không chính thức) cho Helldivers 2: Major Order, m
 - Đẩy lên: `git add -A; git commit; git pull --rebase --autostash; git push` (bot GitHub cũng commit lên `main`). Commit kết thúc bằng dòng `Co-Authored-By` theo hướng dẫn hệ thống.
 - Đang có lượt Actions chạy mà sửa cùng file `data/*.json` thì đợi nó xong rồi mới đẩy, tránh xung đột.
 - Xem thử trên máy: `node scripts/serve.mjs` (cổng 5173) hoặc preview "chien-bao" (chỉ web tĩnh); cần thử bảng quân trang thì dùng preview "chien-bao-worker" (wrangler trong `.tools`: `npm i --no-save --prefix .tools sharp wrangler@4`, cài chung kẻo npm xóa mất cái kia).
-- Tên súng, giáp, stratagem, địch, warbond giữ nguyên tiếng Anh. Phần chữ còn lại viết tiếng Việt tự nhiên. Thuật ngữ trong `TRANSLATE.md` (vd Strategic Advisory = Tư Vấn Chiến Thuật, Ministry of Truth = Bộ Chân Lý).
+- Tên súng, giáp, stratagem, địch, warbond giữ nguyên tiếng Anh. Phần chữ còn lại viết tiếng Việt tự nhiên. Thuật ngữ trong `GLOSSARY.md` (bảng đầy đủ, máy dịch đọc kèm) và `TRANSLATE.md` (vd Strategic Advisory = Tư Vấn Chiến Thuật, Ministry of Truth = Bộ Chân Lý).
 
 ## Giới hạn đã chốt
 - Không chép ảnh, code, chữ của helldiverscompanion.com, DiversHub, U.GG. Không đọc tự động (scrape) U.GG/DiversHub. Không moi dữ liệu từ file game.

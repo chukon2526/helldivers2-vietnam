@@ -49,6 +49,8 @@ Tên chiến dịch, tên giai đoạn: dịch thành cụm ngắn, có lực, n
 
 ## Bảng thuật ngữ
 
+Bảng đầy đủ nằm ở `GLOSSARY.md` (máy dịch đọc kèm mỗi lượt). Bảng dưới chỉ là bản tóm tắt; khác nhau thì làm theo `GLOSSARY.md`.
+
 | Tiếng Anh | Tiếng Việt |
 |---|---|
 | Major Order | Mệnh Lệnh Tối Cao |
@@ -56,7 +58,7 @@ Tên chiến dịch, tên giai đoạn: dịch thành cụm ngắn, có lực, n
 | Major Order Won / Failed | Mệnh Lệnh Tối Cao Hoàn Thành / Thất Bại |
 | Personal Order | Mệnh Lệnh Cá Nhân |
 | Strategic Advisory | Tư Vấn Chiến Thuật |
-| Helldivers / Helldiver | giữ nguyên |
+| Helldivers / Helldiver | Helldiver (không thêm "s"; số nhiều: "các Helldiver") |
 | Super Earth | Siêu Trái Đất |
 | Managed Democracy | Dân Chủ Có Quản Lý |
 | Liberty / Freedom / Democracy | Tự Do / Tự Do / Dân Chủ |

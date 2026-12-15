@@ -51,7 +51,9 @@ const items = JSON.parse(await readFile(pendingPath, "utf8"));
 const todo = items.filter((x) => !x.vi);
 if (!todo.length) { console.log("Không có gì cần dịch."); process.exit(0); }
 
-const guide = await readFile(join(root, "TRANSLATE.md"), "utf8");
+// Hướng dẫn dịch + bảng thuật ngữ đầy đủ (GLOSSARY.md thắng nếu hai file khác nhau)
+const glossary = await readFile(join(root, "GLOSSARY.md"), "utf8").catch(() => "");
+const guide = (await readFile(join(root, "TRANSLATE.md"), "utf8")) + (glossary ? "\n\n===== BẢNG THUẬT NGỮ ĐẦY ĐỦ (ưu tiên bảng này) =====\n" + glossary : "");
 
 // Bản dịch mẫu (đã được duyệt) để Gemini bắt chước giọng văn.
 const tr = JSON.parse(await readFile(join(root, "data/translations.json"), "utf8"));
