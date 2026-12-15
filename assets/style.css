@@ -1363,3 +1363,10 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
 .qt-spot.side-l { left: 6%; }
 .qt-spot.side-r { left: 94%; }
 .qt-spot-tip { display: none; }
+
+/* Bộ đếm người đang xem trên header */
+.status-row.online { gap: 5px; color: #9aa3ad; }
+.status-row.online b { color: var(--accent); font: 700 13px "Chakra Petch", sans-serif; font-variant-numeric: tabular-nums; }
+.online-eye { font-size: 11px; opacity: .8; }
+.online-short { display: none; }
+@media (max-width: 720px) { .online-full { display: none; } .online-short { display: inline; } }

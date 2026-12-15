@@ -43,6 +43,8 @@ async function setup(db) {
     db.prepare(`CREATE TABLE IF NOT EXISTS likes (build_id TEXT NOT NULL, device TEXT NOT NULL, ip TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (build_id, device))`),
     db.prepare(`CREATE INDEX IF NOT EXISTS likes_time ON likes (created)`),
     db.prepare(`CREATE TABLE IF NOT EXISTS reports (build_id TEXT NOT NULL, device TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (build_id, device))`),
+    db.prepare(`CREATE TABLE IF NOT EXISTS online (id TEXT PRIMARY KEY, seen INTEGER NOT NULL)`),
+    db.prepare(`CREATE INDEX IF NOT EXISTS online_seen ON online (seen)`),
   ]);
   ready = true;
 }
@@ -86,6 +88,20 @@ async function api(req, env, url) {
 
   // Kiểm tra cấu hình (không bao giờ trả mã ra ngoài)
   if (path === "/api/health") return json({ db: true, admin: !!env.ADMIN_KEY });
+
+  // Đếm người đang xem: trình duyệt báo danh ~2 phút/lần bằng một mã ngẫu nhiên (không lưu IP).
+  // Đếm số mã báo danh trong 3 phút gần nhất. Thỉnh thoảng dọn mã cũ.
+  if (path === "/api/online" && m === "POST") {
+    const body = await req.json().catch(() => ({}));
+    const id = String(body.id || "");
+    if (!/^[a-z0-9]{8,32}$/.test(id)) return err("Mã không hợp lệ.", 400);
+    const stmts = [db.prepare(`INSERT INTO online (id, seen) VALUES (?, ?) ON CONFLICT(id) DO UPDATE SET seen = excluded.seen`).bind(id, now)];
+    if (Math.random() < 0.05) stmts.push(db.prepare(`DELETE FROM online WHERE seen < ?`).bind(now - 15 * 60 * 1000));
+    stmts.push(db.prepare(`SELECT COUNT(*) AS n FROM online WHERE seen > ?`).bind(now - 3 * 60 * 1000));
+    const res = await db.batch(stmts);
+    const n = res[res.length - 1].results[0]?.n || 1;
+    return json({ n });
+  }
 
   // Danh sách
   if (path === "/api/builds" && m === "GET") {
