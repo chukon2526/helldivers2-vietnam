@@ -72,6 +72,14 @@
           "id": 3393180897,
           "title": "ACQUISITION DENIAL",
           "intro": "Declassified intel has uncovered the enemy's true target: Automaton fleets are advancing on Emeria to breach Maximum Security City, <i=1>New Aspiration</i>, and claim the doorway to central space.\n\nConcurrently, grim reports from fallen worlds <i=1>BEKVAM III</i> and <i=1>VERNEN WELLS</i> confirm a horrifying truth: Cyborg Hounds are actively hunting survivors to harvest human biomass for bioprocessors.\n\nHelldivers are ordered to either <i=1>hold DUMA TYR or TARSH</i> to impede the path to Emeria and secure use of the <i=1>Eagle Napalm Airstrike Stratagem</i> for 48 hours, or <i=1>liberate VERNEN WELLS</i> to save citizens from being reformed into Cyborg appendages and wielded against Freedom, granting the <i=1>Hot Dog Stratagem</i> for 48 hours.",
+          "outroTitle": "SUCCESS",
+          "outro": "In a flawless execution of tactical brilliance, the Helldivers achieved an incredible double victory. \n\nEmeria remains free from invasion, and countless citizens have been saved from being reformed into Cyborg parts and other instruments of Tyranny. Those freed eagerly volunteered for 110-hour foundry work weeks to pay off their rescue's fuel cost, and to express gratitude for avoiding being processed by enemies of Freedom.\n\nThe Helldivers' ingenuity earns fleetwide access to both the <i=1>Eagle Napalm Airstrike</i> and <i=1>HOT DOG Stratagems</i> for 48 hours. Though the enemy's momentum is stalled, surviving Automaton war fleets are regrouping for a final, desperate assault.",
+          "status": 2
+        },
+        {
+          "id": 2913960947,
+          "title": "UNYIELDING STAND",
+          "intro": "Though Helldiver defenses crippled enemy logistics, surviving <i=1>Automaton</i> war fleets have gathered for a damaged, frantic assault against <i=1>Emeria</i>.\n\nThe enemy seeks to dismantle the Maximum Security City, <i=1>New Aspiration</i>, to shatter the Federation's resolve, and gain a stronghold perilously close to Super Earth. There may have been strategic losses, but the Federation will yield no further ground. The bleeding stops today.\n\nHelldivers are ordered to both <i=1>hold Emeria</i> as an unyielding fortress of Liberty, and to <i=1>complete 9,000,000 Missions</i> on worlds unlawfully stolen by the socialist machine menace, to destroy the enemy armada and decisively end their biomass harvesting operations.",
           "outroTitle": "",
           "outro": "",
           "status": 0
