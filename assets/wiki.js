@@ -173,18 +173,45 @@
       : (v.weak?.length ? v.weak : autoWeak(e, spots)).map((w) => { const s = spots.find((p) => p.part && w.part && p.part === w.part); return { ...w, x: s?.x, y: s?.y }; });
     if (!metaSpots) for (const s of spots) if (!list.some((w) => w.x === s.x && w.y === s.y)) list.push({ label: s.label, how: "", x: s.x, y: s.y });
     const notes = el("ol", "qt-weak-notes");
+    const pins = [];
     list.forEach((w, k) => {
       const li = el("li"); const lb = el("b", null, w.label); if (w.x == null && list.some((k) => k.x != null)) lb.append(el("small", "qt-nodot", " · không thấy trên ảnh")); li.append(lb, el("span", null, w.how || ""));
       notes.append(li);
       if (w.x == null) return;
-      const dot = el("button", "qt-spot", String(k + 1)); dot.type = "button"; dot.style.left = w.x + "%"; dot.style.top = w.y + "%"; if (w.x < 35) dot.classList.add("tip-l"); else if (w.x > 65) dot.classList.add("tip-r");
-      const tip = el("span", "qt-spot-tip"); tip.append(el("b", null, w.label)); if (w.how) tip.append(el("span", null, w.how)); dot.append(tip);
-      const on = () => { dot.classList.add("on"); li.classList.add("on"); }, off = () => { dot.classList.remove("on"); li.classList.remove("on"); };
-      for (const n of [dot, li]) { n.addEventListener("mouseenter", on); n.addEventListener("mouseleave", off); }
-      // Chạm trên điện thoại: bật chấm này, tắt các chấm khác cùng ảnh; chạm lại để tắt
-      dot.addEventListener("click", () => { const was = dot.classList.contains("on"); fig.querySelectorAll(".qt-spot.on").forEach((d) => d.classList.remove("on")); notes.querySelectorAll("li.on").forEach((x) => x.classList.remove("on")); if (!was) on(); });
-      fig.append(dot);
+      pins.push({ k, w, li });
     });
+    // Chấm điểm yếu kiểu chú thích: vòng tròn rỗng nhỏ đúng chỗ bộ phận, đường kẻ mảnh dẫn ra số ở mép ảnh,
+    // để không che mặt / đặc điểm của địch. Số dồn về mép gần nhất, cùng mép thì giãn ra cho khỏi chồng nhau.
+    if (pins.length) {
+      const NS = "http://www.w3.org/2000/svg";
+      const svg = document.createElementNS(NS, "svg"); svg.setAttribute("class", "qt-lines"); svg.setAttribute("viewBox", "0 0 100 100"); svg.setAttribute("preserveAspectRatio", "none"); svg.setAttribute("aria-hidden", "true");
+      fig.append(svg);
+      for (const side of ["l", "r"]) {
+        const g = pins.filter((p) => (side === "l") === (p.w.x < 50)).sort((a, b) => a.w.y - b.w.y);
+        const GAP = 11; let prev = -99;
+        g.forEach((p) => { p.ly = Math.max(p.w.y, prev + GAP); prev = p.ly; });
+        const over = g.length ? g[g.length - 1].ly - 94 : 0; // tràn đáy thì đẩy cả nhóm lên
+        if (over > 0) g.forEach((p) => { p.ly = Math.max(6, p.ly - over); });
+        g.forEach((p) => { p.side = side; });
+      }
+      for (const p of pins) {
+        const { k, w, li } = p, lx = p.side === "l" ? 6 : 94;
+        const line = document.createElementNS(NS, "polyline");
+        const ex = p.side === "l" ? lx + 4 : lx - 4;
+        line.setAttribute("points", `${ex},${p.ly} ${(ex + w.x) / 2},${p.ly} ${w.x},${w.y}`);
+        line.setAttribute("vector-effect", "non-scaling-stroke");
+        svg.append(line);
+        const ring = el("span", "qt-ring"); ring.style.left = w.x + "%"; ring.style.top = w.y + "%";
+        const dot = el("button", "qt-spot side-" + p.side, String(k + 1)); dot.type = "button"; dot.style.top = p.ly + "%";
+        dot.setAttribute("aria-label", (k + 1) + ". " + w.label);
+        const on = () => { dot.classList.add("on"); ring.classList.add("on"); line.classList.add("on"); li.classList.add("on"); };
+        const off = () => { dot.classList.remove("on"); ring.classList.remove("on"); line.classList.remove("on"); li.classList.remove("on"); };
+        for (const n of [dot, li]) { n.addEventListener("mouseenter", on); n.addEventListener("mouseleave", off); }
+        // Chạm trên điện thoại: bật chấm này, tắt các chấm khác cùng ảnh; chạm lại để tắt
+        dot.addEventListener("click", () => { const was = dot.classList.contains("on"); fig.querySelectorAll(".on").forEach((d) => d.classList.remove("on")); notes.querySelectorAll("li.on").forEach((x) => x.classList.remove("on")); if (!was) on(); });
+        fig.append(ring, dot);
+      }
+    }
     const body = el("div", "wk-detail-body");
     if (compact) {
       // Giống thẻ "Điểm yếu địch" ở Quân Trang: tên, máu, cấp, danh sách điểm yếu, mẹo

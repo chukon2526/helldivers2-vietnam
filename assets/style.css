@@ -1352,3 +1352,14 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
   /* khi phóng, 100vh bị nhân theo; chia lại để Tổng Quan vẫn vừa khít một màn */
   body.fit { height: calc(100vh / var(--z)); height: calc(100dvh / var(--z)); }
 }
+
+/* ===== Chấm điểm yếu kiểu chú thích (15/12): vòng rỗng + đường mảnh + số ở mép ảnh, không che mặt địch ===== */
+.qt-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 1; }
+.qt-lines polyline { fill: none; stroke: rgba(255,255,255,.55); stroke-width: 1; transition: stroke .15s; }
+.qt-lines polyline.on { stroke: var(--accent); stroke-width: 1.5; }
+.qt-ring { position: absolute; width: 12px; height: 12px; transform: translate(-50%, -50%); border-radius: 50%; border: 1.5px solid rgba(255,255,255,.9); background: transparent; box-shadow: 0 0 0 1px rgba(0,0,0,.55), 0 0 6px rgba(232,50,43,.6); pointer-events: none; z-index: 2; transition: border-color .15s, transform .15s; }
+.qt-ring.on { border-color: var(--accent); transform: translate(-50%, -50%) scale(1.35); box-shadow: 0 0 0 1px rgba(0,0,0,.6), 0 0 8px rgba(255,225,0,.7); }
+.qt-spot { width: 20px; height: 20px; font-size: 11px; border-width: 1.5px; animation: none; box-shadow: 0 1px 4px rgba(0,0,0,.6); z-index: 3; }
+.qt-spot.side-l { left: 6%; }
+.qt-spot.side-r { left: 94%; }
+.qt-spot-tip { display: none; }
