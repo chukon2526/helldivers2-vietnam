@@ -90,14 +90,16 @@ async function api(req, env, url) {
   if (path === "/api/health") return json({ db: true, admin: !!env.ADMIN_KEY });
 
   // Đếm người đang xem: trình duyệt báo danh ~2 phút/lần bằng một mã ngẫu nhiên (không lưu IP).
-  // Đếm số mã báo danh trong 3 phút gần nhất. Thỉnh thoảng dọn mã cũ.
+  // Đếm số mã báo danh trong 100 giây gần nhất (trình duyệt báo 45 giây/lần, tắt hoặc ẩn trang thì báo rời đi). Thỉnh thoảng dọn mã cũ.
   if (path === "/api/online" && m === "POST") {
     const body = await req.json().catch(() => ({}));
     const id = String(body.id || "");
     if (!/^[a-z0-9]{8,32}$/.test(id)) return err("Mã không hợp lệ.", 400);
+    // Tắt / ẩn trang: xóa ngay mã này cho số giảm liền
+    if (body.leave) { await db.prepare(`DELETE FROM online WHERE id = ?`).bind(id).run(); return json({ ok: true }); }
     const stmts = [db.prepare(`INSERT INTO online (id, seen) VALUES (?, ?) ON CONFLICT(id) DO UPDATE SET seen = excluded.seen`).bind(id, now)];
     if (Math.random() < 0.05) stmts.push(db.prepare(`DELETE FROM online WHERE seen < ?`).bind(now - 15 * 60 * 1000));
-    stmts.push(db.prepare(`SELECT COUNT(*) AS n FROM online WHERE seen > ?`).bind(now - 3 * 60 * 1000));
+    stmts.push(db.prepare(`SELECT COUNT(*) AS n FROM online WHERE seen > ?`).bind(now - 100 * 1000));
     const res = await db.batch(stmts);
     const n = res[res.length - 1].results[0]?.n || 1;
     return json({ n });

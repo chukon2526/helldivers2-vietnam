@@ -1,6 +1,6 @@
 // Đếm người đang xem trên header: "37 Helldivers đang truy cập vào hệ thống".
-// Mỗi trình duyệt có một mã ngẫu nhiên (không gắn với người dùng), báo danh lên /api/online khoảng 2 phút/lần,
-// chỉ khi trang đang hiện trên màn hình. Lỗi hoặc quá tải thì dòng đếm tự ẩn.
+// Mỗi trình duyệt có một mã ngẫu nhiên (không gắn với người dùng), báo danh lên /api/online 45 giây/lần
+// khi trang đang hiện; tắt trang hoặc chuyển tab thì báo rời đi để số giảm ngay. Lỗi hoặc quá tải thì dòng đếm tự ẩn.
 (() => {
   const box = document.getElementById("online");
   const num = document.getElementById("online-n");
@@ -13,7 +13,7 @@
     id = [...a].map((x) => "abcdefghijklmnopqrstuvwxyz0123456789"[x % 36]).join("");
     try { localStorage.setItem(KEY, id); } catch {}
   }
-  const EVERY = 120000;
+  const EVERY = 45000;
   let last = 0, timer = null, fails = 0;
   const fmt = new Intl.NumberFormat("vi-VN");
 
@@ -33,8 +33,19 @@
   }
   function schedule() { clearInterval(timer); timer = setInterval(ping, EVERY); }
 
+  // Báo rời đi ngay khi tắt trang / chuyển tab, để số người giảm liền thay vì chờ hết hạn
+  let gone = false;
+  function leave() {
+    if (gone) return; gone = true;
+    const body = JSON.stringify({ id, leave: true });
+    if (!(navigator.sendBeacon && navigator.sendBeacon("/api/online", new Blob([body], { type: "application/json" }))))
+      fetch("/api/online", { method: "POST", headers: { "content-type": "application/json" }, body, keepalive: true }).catch(() => {});
+  }
   document.addEventListener("visibilitychange", () => {
-    if (!document.hidden && Date.now() - last > EVERY / 2) ping();
+    if (document.hidden) leave();
+    else { gone = false; ping(); }
   });
+  window.addEventListener("pagehide", leave);
+  window.addEventListener("pageshow", (e) => { if (e.persisted) { gone = false; ping(); } });
   ping(); schedule();
 })();
