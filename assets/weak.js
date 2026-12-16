@@ -302,8 +302,8 @@
     weakWrap.append(el("b", "dm-h", "🎯 Nên bắn vào đâu"), weakList);
     // Bảng mọi bộ phận
     const allWrap = el("details", "dm-all");
-    allWrap.open = matchMedia("(min-width: 901px)").matches;
-    const sumEl = el("summary", null, "Tất cả bộ phận");
+    allWrap.open = true;
+    const sumEl = el("summary", null, "Bảng sát thương từng bộ phận");
     const tableWrap = el("div", "dm-table-wrap");
     const table = el("table", "dm-table");
     tableWrap.append(table); allWrap.append(sumEl, tableWrap);
@@ -381,12 +381,15 @@
     foot.append(el("p", "dm-est", "Số liệu ước tính từ sát thương phát chính và độ xuyên giáp. Chưa tính nổ lan, cháy, độc, độ bền bộ phận, khoảng cách."), calcLink);
 
     const right = el("div", "dm-right");
-    right.append(pick, weakWrap);
+    // Cột phải dành trọn cho máy tính sát thương: chọn súng + bảng mọi bộ phận. Thẻ "Nên bắn vào đâu" nằm dưới ảnh bên trái.
+    right.append(pick, legend, allWrap);
+    const left = el("div", "dm-left");
+    left.append(viewer, weakWrap);
     const grid = el("div", "dm-grid");
-    grid.append(viewer, right);
+    grid.append(left, right);
     box.append(head);
     if (summary) box.append(summary);
-    box.append(grid, legend, allWrap, foot);
+    box.append(grid, foot);
     cur = { e };
     draw();
     overview();
