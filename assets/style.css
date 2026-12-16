@@ -1536,3 +1536,45 @@ body.dm-lock { overflow: hidden; }
   .dm-wthumb { width: 76px; height: 52px; }
 }
 @media (prefers-reduced-motion: reduce) { .dy-modal[open] { animation: none; } }
+/* Pop up v2: ảnh nhỏ lại cho nét, khung thông tin bộ phận, chọn súng bằng lưới ảnh */
+.dm-grid { grid-template-columns: minmax(0, 400px) minmax(0, 1fr); }
+.dm-pinfo { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border-top: 1px solid var(--line); }
+.dm-pi { background: #0a0d11; padding: 7px 10px; display: flex; flex-direction: column; gap: 1px; }
+.dm-pi small { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; }
+.dm-pi b { font: 700 14px "Chakra Petch", sans-serif; color: #fff; }
+.dm-pi.dim b { color: #cfd6de; }
+.dm-pi.bad b { color: #ff8a80; }
+.dm-pi.res { grid-column: 1 / -1; }
+.dm-pi.res.full b { color: #6fdc8c; } .dm-pi.res.half b { color: var(--accent); } .dm-pi.res.bounce b { color: #ff6b6b; }
+.dm-cat { width: 100%; margin-bottom: 10px; }
+.dm-wgrid { max-height: 300px; overflow-y: auto; padding-right: 4px; scrollbar-width: thin; scrollbar-color: #3a434e transparent; }
+.dm-wempty { color: var(--muted); font-size: 13px; margin: 4px 0; }
+.dm-wgroup { font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 8px 0 6px; }
+.dm-wgroup:first-child { margin-top: 0; }
+.dm-wrow { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 6px; }
+.dm-wbtn { all: unset; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 4px; background: #0a0d11; border: 1px solid var(--line); text-align: center; transition: border-color .12s, background .12s; }
+.dm-wbtn:hover, .dm-wbtn:focus-visible { border-color: #5a6470; background: #121821; }
+.dm-wbtn.active { border-color: var(--accent); background: rgba(255,225,0,.08); box-shadow: inset 0 0 0 1px var(--accent); }
+.dm-wimg { width: 100%; height: 40px; display: grid; place-items: center; }
+.dm-wimg img { max-width: 92%; max-height: 40px; object-fit: contain; }
+.dm-wimg.big { width: 88px; height: 48px; flex: none; }
+.dm-wimg.big img { max-height: 48px; }
+.dm-wname { font: 700 11.5px/1.15 "Chakra Petch", sans-serif; color: var(--text); }
+.dm-wap { font-size: 10.5px; color: var(--muted); }
+.dm-winfo { display: flex; align-items: center; gap: 10px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.dm-winfo > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.dm-winfo b { font: 700 14px "Chakra Petch", sans-serif; color: #fff; }
+.dm-winfo small { color: var(--muted); font-size: 12px; }
+@media (max-width: 900px) {
+  .dm-grid { grid-template-columns: 1fr; }
+  .dm-viewer { max-width: 420px; width: 100%; margin: 0 auto; }
+  .dm-wrow { grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); }
+}
+.dm-stage.part { aspect-ratio: 3 / 2; }
+@media (max-width: 900px) { .dm-stage.part { aspect-ratio: 3 / 2; } }
+@media (max-width: 900px) {
+  .dm-viewer { position: static; }
+  .dm-pinfo { grid-template-columns: 1fr 1fr 1fr; }
+  .dm-pi { padding: 5px 8px; }
+  .dm-pi b { font-size: 13px; }
+}

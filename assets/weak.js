@@ -45,17 +45,25 @@
     const [parts, ws, armory] = await Promise.all([get("data/parts.json", { enemies: {} }), get("data/weapon-stats.json", { weapons: {} }), get("data/armory.json", null)]);
     const weapons = [];
     const CAT = { primary: "Súng chính", secondary: "Súng phụ", grenade: "Lựu đạn", support: "Vũ khí hỗ trợ" };
+    const TYPE_VI = { "Assault Rifle": "Súng trường tấn công", "Submachine Gun": "Tiểu liên", "Marksman Rifle": "Súng trường thiện xạ", "Sniper Rifle": "Bắn tỉa",
+      Shotgun: "Shotgun", Energy: "Năng lượng", Explosive: "Chất nổ", Special: "Đặc biệt", Pistol: "Súng lục", Melee: "Cận chiến" };
+    const grenGroup = (g) => { const t = g.traits || []; return t.includes("Anti-Tank") ? "Chống tăng" : t.includes("Incendiary") ? "Gây cháy" : t.some((x) => /Caustic|Gas/i.test(x)) || /Gas/i.test(g.name) ? "Khí độc" : t.some((x) => /Stun|Arc/i.test(x)) ? "Choáng & điện" : "Nổ"; };
     const fromArmory = (w, cat) => {
       const st = ws.weapons[w.name];
-      if (st) return { name: w.name, cat, ...st };
+      const extraInfo = { img: w.img, group: cat === "grenade" ? grenGroup(w) : TYPE_VI[w.type] || w.type || "Khác" };
+      if (st) return { name: w.name, cat, ...st, ...extraInfo };
       const ap = (AP_TRAIT.find(([re]) => (w.traits || []).some((t) => re.test(t))) || [0, w.stats?.penetration ?? 2])[1];
-      return w.stats?.damage ? { name: w.name, cat, damage: w.stats.damage, ap, rpm: w.stats["fire rate"] || null, cap: w.stats.capacity || null } : null;
+      return w.stats?.damage ? { name: w.name, cat, damage: w.stats.damage, ap, rpm: w.stats["fire rate"] || null, cap: w.stats.capacity || null, ...extraInfo } : null;
     };
     if (armory) {
       for (const w of armory.primaries) { const x = fromArmory(w, "primary"); if (x) weapons.push(x); }
       for (const w of armory.secondaries) { const x = fromArmory(w, "secondary"); if (x) weapons.push(x); }
       for (const w of armory.grenades) { const x = fromArmory(w, "grenade"); if (x) weapons.push(x); }
-      for (const s of armory.stratagems.filter((s) => s.group === "Support Weapons")) { const st = ws.weapons[s.full]; if (st) weapons.push({ name: s.full, cat: "support", ...st }); }
+      for (const s of armory.stratagems.filter((s) => s.group === "Support Weapons")) {
+        const st = ws.weapons[s.full]; if (!st) continue;
+        const group = st.ap >= 6 ? "Chống tăng" : /machine gun|stalwart|gatling|minigun/i.test(s.full) ? "Súng máy" : /rifle|railgun/i.test(s.full) ? "Súng trường" : "Đặc biệt";
+        weapons.push({ name: s.full, cat: "support", ...st, img: s.icon, group, short: s.name });
+      }
     }
     extra = { parts: parts.enemies || {}, weapons, CAT };
     return extra;
@@ -187,7 +195,24 @@
     const cap = el("div", "dm-cap");
     const views = el("div", "dm-views");
     capBar.append(cap, views);
-    viewer.append(stage, capBar);
+    const pinfo = el("div", "dm-pinfo");
+    viewer.append(stage, capBar, pinfo);
+    // Khung thông tin dưới ảnh: chỉ số bộ phận đang xem (hoặc cả con khi ở tổng quan)
+    const info = (name) => {
+      pinfo.replaceChildren();
+      const row = (k, val, cls) => { const d = el("div", "dm-pi" + (cls ? " " + cls : "")); d.append(el("small", null, k), el("b", null, val)); pinfo.append(d); };
+      const p = name ? partsByName.get(name) : main;
+      if (!p) { row("Máu", e.health ? nf.format(e.health) : "–"); return; }
+      row("Máu", p.health === "main" || p.health == null ? "Dùng máu thân" : nf.format(p.health));
+      if (p.av != null) row("Giáp", `${p.av} · ${window.HD2Wiki.AV[p.av] || ""}`);
+      if (name && p.durability) row("Độ bền", p.durability, "dim");
+      if (name && p.toMain) row("Truyền sát thương vào thân", p.toMain, "dim");
+      row("Phá là chết", p.fatal ? "Có ☠" : "Không", p.fatal ? "bad" : "dim");
+      if (!name) row("Số bộ phận", String((e.parts || []).length), "dim");
+      const w = extra.weapons.find((x) => x.name === (typeof wSel === "string" ? wSel : "")) || null;
+      const c = w && calc(w, p, mainHealth);
+      if (c) row(w.short || w.name, c.state === "bounce" ? "Nảy đạn" : `${c.hits ?? "–"} phát` + (c.time != null && c.time >= 0.05 ? ` · ${c.time.toFixed(1).replace(".", ",")} giây` : ""), "res " + c.state);
+    };
     let locked = null; // bộ phận đang được bấm giữ
     const overview = () => {
       stage.replaceChildren();
@@ -197,6 +222,7 @@
       cap.replaceChildren(el("b", null, "Tổng quan"), el("span", null, weakParts.size ? " · vòng tròn đỏ là điểm yếu" : ""));
       views.replaceChildren();
       mark(null);
+      info(null);
     };
     const mark = (name) => box.querySelectorAll("[data-part]").forEach((n) => n.classList.toggle("on", n.dataset.part === name));
     const showPart = (name, view) => {
@@ -205,6 +231,7 @@
       views.replaceChildren();
       const ov = el("button", "dm-vbtn", "Tổng quan"); ov.type = "button"; ov.onclick = () => { locked = null; overview(); }; views.append(ov);
       cap.replaceChildren(el("b", null, partName(name)), weakParts.has(name) ? el("span", "dm-tag", "ĐIỂM YẾU") : document.createTextNode(""));
+      info(name);
       if (!set) { stage.classList.add("part"); stage.replaceChildren(el("p", "dm-noimg", "Chưa có ảnh tô sáng cho bộ phận này.")); return; }
       const keys = viewKeys(set);
       const vw = view && set[view] ? view : keys[0];
@@ -226,24 +253,41 @@
       node.addEventListener("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); node.click(); } });
     };
 
-    // Chọn súng
+    // Chọn súng: ô chọn loại → lưới ảnh súng chia theo kiểu (súng trường, tiểu liên, thiện xạ…) → bấm một khẩu
+    let wSel = localStorage.getItem("dy-weapon") || "";
+    if (!extra.weapons.some((w) => w.name === wSel)) wSel = "";
     const pick = el("div", "dm-pick");
-    const selCat = el("select", "wk-sel"); selCat.setAttribute("aria-label", "Loại vũ khí");
-    const selW = el("select", "wk-sel dm-wsel"); selW.setAttribute("aria-label", "Chọn súng");
-    selCat.append(new Option("Loại vũ khí…", ""));
+    const selCat = el("select", "wk-sel dm-cat"); selCat.setAttribute("aria-label", "Loại vũ khí");
+    selCat.append(new Option("Chọn loại vũ khí…", ""));
     for (const [k, t] of Object.entries(extra.CAT)) selCat.append(new Option(t, k));
-    const savedObj = extra.weapons.find((w) => w.name === (localStorage.getItem("dy-weapon") || ""));
-    if (savedObj) selCat.value = savedObj.cat;
+    selCat.value = extra.weapons.find((w) => w.name === wSel)?.cat || localStorage.getItem("dy-wcat") || "";
+    const wGrid = el("div", "dm-wgrid");
+    const wInfo = el("div", "dm-winfo");
     const fillW = () => {
-      selW.replaceChildren(new Option(selCat.value ? "Chọn súng…" : "—", ""));
-      for (const w of extra.weapons.filter((w) => w.cat === selCat.value).sort((a, b) => a.name.localeCompare(b.name))) selW.append(new Option(`${w.name} · xuyên ${w.ap}`, w.name));
-      selW.disabled = !selCat.value;
+      wGrid.replaceChildren();
+      const list = extra.weapons.filter((w) => w.cat === selCat.value);
+      if (!list.length) { wGrid.append(el("p", "dm-wempty", "Chọn loại vũ khí ở trên để hiện danh sách súng.")); return; }
+      const groups = new Map();
+      for (const w of list.sort((a, b) => a.name.localeCompare(b.name))) { if (!groups.has(w.group)) groups.set(w.group, []); groups.get(w.group).push(w); }
+      const GORDER = ["Súng trường tấn công", "Tiểu liên", "Súng trường thiện xạ", "Bắn tỉa", "Shotgun", "Năng lượng", "Chất nổ", "Súng lục", "Cận chiến", "Nổ", "Gây cháy", "Khí độc", "Choáng & điện", "Chống tăng", "Súng máy", "Súng trường", "Đặc biệt"];
+      const gi = (g) => { const i = GORDER.indexOf(g); return i < 0 ? 99 : i; };
+      for (const [g, ws] of [...groups].sort((a, b) => gi(a[0]) - gi(b[0]))) {
+        wGrid.append(el("div", "dm-wgroup", `${g} · ${ws.length}`));
+        const row = el("div", "dm-wrow");
+        for (const w of ws) {
+          const b = el("button", "dm-wbtn" + (w.name === wSel ? " active" : ""));
+          b.type = "button"; b.title = `${w.name} · sát thương ${nf.format(w.damage)} · xuyên giáp ${w.ap}`;
+          const ib = el("span", "dm-wimg");
+          if (w.img) { const im = el("img"); im.src = src(w.img); im.alt = ""; im.loading = "lazy"; ib.append(im); }
+          b.append(ib, el("span", "dm-wname", w.short || w.name.replace(/^[A-Z]+(?:\/[A-Z]+)?-\d+[A-Z]*\s+/, "")), el("span", "dm-wap", "Xuyên " + w.ap));
+          b.onclick = () => { wSel = w.name === wSel ? "" : w.name; localStorage.setItem("dy-weapon", wSel); fillW(); draw(); };
+          row.append(b);
+        }
+        wGrid.append(row);
+      }
     };
-    fillW();
-    if (savedObj) selW.value = savedObj.name;
-    const wInfo = el("small", "dm-winfo");
-    const pickRow = el("div", "dm-pick-row"); pickRow.append(selCat, selW);
-    pick.append(el("b", "dm-h", "🔫 Súng của bạn"), pickRow, wInfo);
+    selCat.onchange = () => { localStorage.setItem("dy-wcat", selCat.value); fillW(); };
+    pick.append(el("b", "dm-h", "🔫 Tính sát thương với vũ khí bạn sử dụng"), selCat, wGrid, wInfo);
 
     const resLine = (c) => {
       if (!c) return null;
@@ -265,8 +309,14 @@
     tableWrap.append(table); allWrap.append(sumEl, tableWrap);
 
     const draw = () => {
-      const w = extra.weapons.find((x) => x.name === selW.value) || null;
-      wInfo.textContent = w ? `Sát thương ${nf.format(w.damage)} · xuyên giáp ${w.ap}` + (w.rpm ? ` · ${nf.format(w.rpm)} phát/phút` : "") : "Chọn súng để xem cần mấy phát cho từng chỗ.";
+      const w = extra.weapons.find((x) => x.name === wSel) || null;
+      wInfo.replaceChildren();
+      if (w) {
+        const ib = el("span", "dm-wimg big"); if (w.img) { const im = el("img"); im.src = src(w.img); im.alt = ""; ib.append(im); }
+        const t = el("div"); t.append(el("b", null, w.name), el("small", null, `Sát thương ${nf.format(w.damage)} · xuyên giáp ${w.ap} (${window.HD2Wiki.AV[w.ap] || ""})` + (w.rpm ? ` · ${nf.format(w.rpm)} phát/phút` : "")));
+        const clr = el("button", "dm-vbtn", "Bỏ chọn"); clr.type = "button"; clr.onclick = () => { wSel = ""; localStorage.removeItem("dy-weapon"); fillW(); draw(); };
+        wInfo.append(ib, t, clr);
+      } else wInfo.append(el("small", null, "Chọn một khẩu để xem cần mấy phát cho từng bộ phận."));
       // thẻ điểm yếu
       weakList.replaceChildren();
       const order = [...(v.weak || []).map((x) => x.part).filter((n) => partsByName.has(n)), ...[...weakParts].filter((n) => !how.has(n))];
@@ -319,9 +369,9 @@
       }
       table.append(tb);
       mark(locked?.name ?? null);
+      if (typeof restore === "function") info(locked?.name ?? null);
     };
-    selCat.onchange = () => { fillW(); localStorage.removeItem("dy-weapon"); draw(); };
-    selW.onchange = () => { localStorage.setItem("dy-weapon", selW.value); draw(); };
+    fillW();
 
     const legend = el("p", "dm-legend");
     legend.innerHTML = '<span class="g">●</span> xuyên đủ &nbsp; <span class="y">●</span> bằng giáp, giảm còn ~65% &nbsp; <span class="r">●</span> nảy đạn &nbsp; ☠ phá là chết &nbsp; ◉ có ảnh tô sáng · Rê chuột hoặc bấm vào bộ phận để xem ảnh';
