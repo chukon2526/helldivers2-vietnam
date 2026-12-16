@@ -134,7 +134,7 @@
         Sentry: "Tháp pháo tự động bắn địch trong tầm.", Vehicle: "Phương tiện và bộ giáp Exo." }[g] || ""]),
       tab: (s) => s.group, sub: (s) => SHIP.includes(s.source) ? s.source : "Warbond", subOrder: [...SHIP, "Warbond"] },
     booster: { tabs: [["all", "Booster", "Booster áp dụng cho cả đội, mỗi người mang một cái."]], tab: () => "all", sub: (b) => b.source === "Helldivers Mobilize!" ? "Helldivers Mobilize!" : "Warbond khác", subOrder: ["Helldivers Mobilize!", "Warbond khác"] },
-    dich: { tabs: Object.entries(FAC).map(([k, v]) => [k, v[0], { Automaton: "Quân đoàn robot: bắn xa, giáp dày, nhiều điểm yếu tản nhiệt sau lưng.", Terminids: "Bầy bọ: đông, lao vào cận chiến, con lớn có giáp nặng.", Illuminate: "Người ngoài hành tinh: khiên năng lượng, phi thuyền và lính Voteless đông như kiến." }[k]]),
+    dich: { tabs: Object.entries(FAC).map(([k, v]) => [k, v[0], { Automaton: "Quân đoàn robot: bắn xa, giáp dày, nhiều điểm yếu tản nhiệt sau lưng.", Terminids: "Bầy bọ: đông, lao vào cận chiến, con lớn có giáp nặng.", Illuminate: "Người ngoài hành tinh: khiên năng lượng, phi thuyền và Lũ Phi Dân Chủ (Voteless) đông như kiến." }[k]]),
       tab: (e) => e.faction, sub: TIER, subOrder: ["Giáp nhẹ", "Giáp vừa", "Giáp nặng", "Chống tăng"] },
   };
   const findBy = (cat, s) => CATS[cat].items().find((x) => slug(CATS[cat].name(x)) === s);
