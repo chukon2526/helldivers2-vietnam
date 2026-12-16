@@ -28,7 +28,8 @@
      "toMain": "100%",
      "fatal": false
     }
-   ]
+   ],
+   "img": "armory/e/fleet-carrier.webp"
   },
   {
    "name": "Factory Strider",
@@ -2305,7 +2306,8 @@
      "toMain": "65%",
      "fatal": true
     }
-   ]
+   ],
+   "img": "armory/e/mg-raider.webp"
   },
   {
    "name": "Rocket Raider",
@@ -2636,7 +2638,8 @@
      "toMain": "100%",
      "fatal": true
     }
-   ]
+   ],
+   "img": "armory/e/jet-brigade-mg-raider.webp"
   },
   {
    "name": "Jet Brigade Trooper",
