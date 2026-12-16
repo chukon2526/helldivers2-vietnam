@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&family=Montserrat:wght@500;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=202612162034">
+  <link rel="stylesheet" href="assets/style.css?v=202612170339">
   <script>
     // Màn 2K/4K để 100%: phóng cả trang cho chữ không bé tí. Người xem tự zoom trình duyệt (Ctrl +/−) thì để nguyên.
     (function () {
@@ -158,8 +158,9 @@
         <p id="dy-count" class="wk-count"></p>
         <input id="dy-search" class="wk-search" type="search" placeholder="Tìm tên địch (cả 3 phe)…" aria-label="Tìm tên địch">
       </div>
-      <p class="hint">Vòng tròn nhỏ trên ảnh là chỗ cần nhắm, đường kẻ dẫn ra số tương ứng trong danh sách. Rê chuột hoặc chạm vào số để làm nổi bật. Vị trí do nhóm tự đặt, có thể lệch một chút.</p>
+      <p id="dy-hint" class="hint">Bấm vào một con để xem ảnh tô sáng từng bộ phận, máu, giáp và tính sát thương theo súng bạn chọn.</p>
       <div id="dy-body"><div class="skeleton"></div></div>
+      <div id="dy-detail" hidden></div>
     </section>
 
     <!-- ============ WIKI ============ -->
@@ -209,18 +210,18 @@
       <p>Ảnh minh họa bản tin do nhóm Helldivers 2 Vietnam thiết kế, có dùng hình ảnh từ Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment.</p>
       <p>Ảnh phong cảnh hành tinh: ảnh chụp từ Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, lấy từ <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki (wiki.gg)</a>, dùng cho mục đích fan, phi thương mại.</p>
       <p>Quân Trang và Wiki: danh mục vũ khí, stratagem và icon từ <a href="https://github.com/damiascus/helldivers-hub-loadout-data" target="_blank" rel="noopener">Helldivers Hub loadout data</a> (giấy phép MIT, © 2024 damiascus); thông tin địch và ảnh từ <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki</a> (CC BY-NC-SA 4.0); tóm tắt bản vá từ patch notes chính thức trên Steam. Gợi ý meta do nhóm tự soạn.</p>
-      <p>Điểm Yếu: cách đánh từng loại địch do Helldivers 2 Vietnam viết lại từ mục chiến thuật trên <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki</a>.</p>
+      <p>Điểm Yếu: cách đánh từng loại địch do Helldivers 2 Vietnam viết lại từ mục chiến thuật trên <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki</a>. Ảnh tô sáng từng bộ phận và chỉ số sát thương súng lấy từ <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki</a> (CC BY-NC-SA 4.0); bộ ảnh bộ phận do tác giả <a href="https://helldivers-calculator.netlify.app/" target="_blank" rel="noopener">Helldivers 2 Damage Calculator</a> (Lord_Johnsun) gom lại và cho phép dùng. Cảm ơn!</p>
       <p>Cốt Truyện: nội dung do cộng đồng biên soạn dựa trên sự kiện trong game, <a href="https://helldivers.wiki.gg/" target="_blank" rel="noopener">Helldivers Wiki</a> và <a href="https://blog.playstation.com/tag/helldivers-2/" target="_blank" rel="noopener">PlayStation Blog</a>. Ảnh minh họa và phông chữ Automaton (Bot Speak): Helldivers 2 © Arrowhead Game Studios / Sony Interactive Entertainment, dùng cho mục đích fan, phi thương mại.</p>
     </div>
   </dialog>
 
-  <script src="assets/donate.js?v=202612162034"></script>
-  <script src="assets/app.js?v=202612162034"></script>
-  <script src="assets/wiki.js?v=202612162034"></script>
-  <script src="assets/weak.js?v=202612162034"></script>
-  <script src="assets/builds.js?v=202612162034"></script>
-  <script src="assets/armory.js?v=202612162034"></script>
-  <script src="assets/lore.js?v=202612162034"></script>
-  <script src="assets/online.js?v=202612162034"></script>
+  <script src="assets/donate.js?v=202612170339"></script>
+  <script src="assets/app.js?v=202612170339"></script>
+  <script src="assets/wiki.js?v=202612170339"></script>
+  <script src="assets/weak.js?v=202612170339"></script>
+  <script src="assets/builds.js?v=202612170339"></script>
+  <script src="assets/armory.js?v=202612170339"></script>
+  <script src="assets/lore.js?v=202612170339"></script>
+  <script src="assets/online.js?v=202612170339"></script>
 </body>
 </html>

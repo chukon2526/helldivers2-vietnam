@@ -1,0 +1,1233 @@
+{
+ "source": {
+  "name": "Helldivers Wiki",
+  "url": "https://helldivers.wiki.gg",
+  "license": "CC BY-NC-SA 4.0"
+ },
+ "weapons": {
+  "AR-23 Liberator": {
+   "cat": "primary",
+   "damage": 90,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 640,
+   "cap": 45,
+   "page": "AR-23 Liberator"
+  },
+  "MP-98 Knight": {
+   "cat": "primary",
+   "damage": 90,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 1380,
+   "cap": 50,
+   "page": "MP-98 Knight"
+  },
+  "R-63 Diligence": {
+   "cat": "primary",
+   "damage": 165,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 350,
+   "cap": 25,
+   "page": "R-63 Diligence"
+  },
+  "SMG-37 Defender": {
+   "cat": "primary",
+   "damage": 110,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 520,
+   "cap": 45,
+   "page": "SMG-37 Defender"
+  },
+  "SG-8 Punisher": {
+   "cat": "primary",
+   "damage": 486,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 80,
+   "cap": 16,
+   "page": "SG-8 Punisher"
+  },
+  "SG-225 Breaker": {
+   "cat": "primary",
+   "damage": 396,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 300,
+   "cap": 16,
+   "page": "SG-225 Breaker"
+  },
+  "LAS-5 Scythe": {
+   "cat": "primary",
+   "damage": 350,
+   "type": "laser",
+   "ap": 2,
+   "rpm": null,
+   "cap": 8,
+   "page": "LAS-5 Scythe"
+  },
+  "AR-23P Liberator Penetrator": {
+   "cat": "primary",
+   "damage": 65,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 640,
+   "cap": 45,
+   "page": "AR-23P Liberator Penetrator"
+  },
+  "R-63CS Diligence Counter Sniper": {
+   "cat": "primary",
+   "damage": 200,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 350,
+   "cap": 15,
+   "page": "R-63CS Diligence Counter Sniper"
+  },
+  "SG-8S Slugger": {
+   "cat": "primary",
+   "damage": 330,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 80,
+   "cap": 16,
+   "page": "SG-8S Slugger"
+  },
+  "SG-225SP Breaker Spray & Pray": {
+   "cat": "primary",
+   "damage": 288,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 330,
+   "cap": 26,
+   "page": "SG-225SP Breaker Spray&Pray"
+  },
+  "PLAS-1 Scorcher": {
+   "cat": "primary",
+   "damage": 100,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 350,
+   "cap": 20,
+   "page": "PLAS-1 Scorcher"
+  },
+  "AR-23C Liberator Concussive": {
+   "cat": "primary",
+   "damage": 75,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 400,
+   "cap": 60,
+   "page": "AR-23C Liberator Concussive"
+  },
+  "SG-225IE Breaker Incendiary": {
+   "cat": "primary",
+   "damage": 240,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 300,
+   "cap": 26,
+   "page": "SG-225IE Breaker Incendiary"
+  },
+  "JAR-5 Dominator": {
+   "cat": "primary",
+   "damage": 275,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 250,
+   "cap": 15,
+   "page": "JAR-5 Dominator"
+  },
+  "LAS-16 Sickle": {
+   "cat": "primary",
+   "damage": 60,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 750,
+   "cap": 106,
+   "page": "LAS-16 Sickle"
+  },
+  "SG-8P Punisher Plasma": {
+   "cat": "primary",
+   "damage": 225,
+   "type": "explosion",
+   "ap": 3,
+   "rpm": 80,
+   "cap": 10,
+   "page": "SG-8P Punisher Plasma"
+  },
+  "ARC-12 Blitzer": {
+   "cat": "primary",
+   "damage": 250,
+   "type": "arc",
+   "ap": 3,
+   "rpm": 45,
+   "cap": null,
+   "page": "ARC-12 Blitzer"
+  },
+  "BR-14 Adjudicator": {
+   "cat": "primary",
+   "damage": 95,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 550,
+   "cap": 30,
+   "page": "BR-14 Adjudicator"
+  },
+  "R-36 Eruptor": {
+   "cat": "primary",
+   "damage": 230,
+   "type": "ballistic",
+   "ap": 4,
+   "rpm": 32,
+   "cap": 5,
+   "page": "R-36 Eruptor"
+  },
+  "CB-9 Exploding Crossbow": {
+   "cat": "primary",
+   "damage": 270,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 50,
+   "cap": 5,
+   "page": "CB-9 Exploding Crossbow"
+  },
+  "AR-61 Tenderiser": {
+   "cat": "primary",
+   "damage": 105,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 600,
+   "cap": 35,
+   "page": "AR-61 Tenderizer"
+  },
+  "SMG-72 Pummeller": {
+   "cat": "primary",
+   "damage": 85,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 475,
+   "cap": 45,
+   "page": "SMG-72 Pummeler"
+  },
+  "PLAS-101 Purifier": {
+   "cat": "primary",
+   "damage": 100,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 1000,
+   "cap": 15,
+   "page": "PLAS-101 Purifier"
+  },
+  "AR-23A Liberator Carbine": {
+   "cat": "primary",
+   "damage": 90,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 920,
+   "cap": 45,
+   "page": "AR-23A Liberator Carbine"
+  },
+  "SG-451 Cookout": {
+   "cat": "primary",
+   "damage": 320,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 80,
+   "cap": 16,
+   "page": "SG-451 Cookout"
+  },
+  "FLAM-66 Torcher": {
+   "cat": "primary",
+   "damage": 150,
+   "type": "fire",
+   "ap": 4,
+   "rpm": null,
+   "cap": 100,
+   "page": "FLAM-66 Torcher"
+  },
+  "R-2124 Constitution": {
+   "cat": "primary",
+   "damage": 180,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 60,
+   "cap": 5,
+   "page": "R-2124 Constitution"
+  },
+  "SG-20 Halt": {
+   "cat": "primary",
+   "damage": 385,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 80,
+   "cap": 8,
+   "page": "SG-20 Halt"
+  },
+  "SMG-32 Reprimand": {
+   "cat": "primary",
+   "damage": 140,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 490,
+   "cap": 25,
+   "page": "SMG-32 Reprimand"
+  },
+  "LAS-17 Double-edge Sickle": {
+   "cat": "primary",
+   "damage": 55,
+   "type": "ballistic",
+   "ap": 4,
+   "rpm": 700,
+   "cap": 175,
+   "page": "LAS-17 Double-Edge Sickle"
+  },
+  "R-6 Deadeye": {
+   "cat": "primary",
+   "damage": 300,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 100,
+   "cap": 8,
+   "page": "R-6 Deadeye"
+  },
+  "R-2 Amendment": {
+   "cat": "primary",
+   "damage": 200,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 480,
+   "cap": 20,
+   "page": "R-2 Amendment"
+  },
+  "VG-70 Variable": {
+   "cat": "primary",
+   "damage": 85,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 300,
+   "cap": 49,
+   "page": "VG-70 Variable"
+  },
+  "MA5C Assault Rifle": {
+   "cat": "primary",
+   "damage": 90,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 640,
+   "cap": 32,
+   "page": "MA5C Assault Rifle"
+  },
+  "M7S SMG": {
+   "cat": "primary",
+   "damage": 90,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 872,
+   "cap": 48,
+   "page": "M7S SMG"
+  },
+  "M90A Shotgun": {
+   "cat": "primary",
+   "damage": 726,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 80,
+   "cap": 6,
+   "page": "M90A Shotgun"
+  },
+  "StA-52 Assault Rifle": {
+   "cat": "primary",
+   "damage": 90,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 790,
+   "cap": 56,
+   "page": "StA-52 Assault Rifle"
+  },
+  "StA-11 SMG": {
+   "cat": "primary",
+   "damage": 100,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 1050,
+   "cap": 48,
+   "page": "StA-11 SMG"
+  },
+  "PLAS-39 Accelerator Rifle": {
+   "cat": "primary",
+   "damage": 250,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 550,
+   "cap": 9,
+   "page": "PLAS-39 Accelerator Rifle"
+  },
+  "R-72 Censor": {
+   "cat": "primary",
+   "damage": 165,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 400,
+   "cap": 20,
+   "page": "R-72 Censor"
+  },
+  "AR-59 Suppressor": {
+   "cat": "primary",
+   "damage": 80,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 850,
+   "cap": 45,
+   "page": "AR-59 Suppressor"
+  },
+  "LAS-16 Trident": {
+   "cat": "primary",
+   "damage": 360,
+   "type": "beam",
+   "ap": 2,
+   "rpm": 300,
+   "cap": 10,
+   "page": "LAS-13 Trident"
+  },
+  "SMG/FLAM-34 Stoker": {
+   "cat": "primary",
+   "damage": 130,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 420,
+   "cap": 45,
+   "page": "SMG/FLAM-34 Stoker"
+  },
+  "SMG-203 Gallant": {
+   "cat": "primary",
+   "damage": 65,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 1380,
+   "cap": 50,
+   "page": "SMG-203 Gallant"
+  },
+  "R/40-K Hot-Shot Marksman Rifle": {
+   "cat": "primary",
+   "damage": 275,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 210,
+   "cap": 12,
+   "page": "R/40-K Hot-Shot Marksman Rifle"
+  },
+  "AR-11 Arbitrator": {
+   "cat": "primary",
+   "damage": 70,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 1200,
+   "cap": 45,
+   "page": "AR-11 Arbitrator"
+  },
+  "GL-15 Evictor": {
+   "cat": "primary",
+   "damage": 50,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 60,
+   "cap": 4,
+   "page": "GL-15 Evictor"
+  },
+  "LAS-12 Sai": {
+   "cat": "primary",
+   "damage": 80,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 800,
+   "cap": 53,
+   "page": "LAS-12 Sai"
+  },
+  "R-40 Sightliner": {
+   "cat": "primary",
+   "damage": 350,
+   "type": "ballistic",
+   "ap": 4,
+   "rpm": 40,
+   "cap": 10,
+   "page": "R-40 Sightliner"
+  },
+  "AR-23L Liberator Legacy": {
+   "cat": "primary",
+   "damage": 90,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 660,
+   "cap": 45,
+   "page": "AR-23L Liberator Legacy"
+  },
+  "SG-97 Sweeper": {
+   "cat": "primary",
+   "damage": 504,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 150,
+   "cap": 7,
+   "page": "SG-97 Sweeper"
+  },
+  "DBS-2 Double Freedom": {
+   "cat": "primary",
+   "damage": 840,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 650,
+   "cap": 2,
+   "page": "DBS-2 Double Freedom"
+  },
+  "R-4 Hyena": {
+   "cat": "primary",
+   "damage": 220,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 190,
+   "cap": 15,
+   "page": "R-4 Hyena"
+  },
+  "P-2 Peacemaker": {
+   "cat": "secondary",
+   "damage": 100,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 900,
+   "cap": 15,
+   "page": "P-2 Peacemaker"
+  },
+  "P-19 Redeemer": {
+   "cat": "secondary",
+   "damage": 70,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 1100,
+   "cap": 31,
+   "page": "P-19 Redeemer"
+  },
+  "P-4 Senator": {
+   "cat": "secondary",
+   "damage": 225,
+   "type": "ballistic",
+   "ap": 4,
+   "rpm": 200,
+   "cap": 6,
+   "page": "P-4 Senator"
+  },
+  "LAS-7 Dagger": {
+   "cat": "secondary",
+   "damage": 250,
+   "type": "laser",
+   "ap": 2,
+   "rpm": null,
+   "cap": 6.67,
+   "page": "LAS-7 Dagger"
+  },
+  "GP-31 Grenade Pistol": {
+   "cat": "secondary",
+   "damage": 250,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 900,
+   "cap": 1,
+   "page": "GP-31 Grenade Pistol"
+  },
+  "P-113 Verdict": {
+   "cat": "secondary",
+   "damage": 140,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 450,
+   "cap": 10,
+   "page": "P-113 Verdict"
+  },
+  "SG-22 Bushwhacker": {
+   "cat": "secondary",
+   "damage": 486,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 650,
+   "cap": 3,
+   "page": "SG-22 Bushwhacker"
+  },
+  "P-72 Crisper": {
+   "cat": "secondary",
+   "damage": 150,
+   "type": "fire",
+   "ap": 4,
+   "rpm": null,
+   "cap": 50,
+   "page": "P-72 Crisper"
+  },
+  "P-11 Stim Pistol": {
+   "cat": "secondary",
+   "damage": 0,
+   "type": "ballistic",
+   "ap": 1,
+   "rpm": 70,
+   "cap": 6,
+   "page": "P-11 Stim Pistol"
+  },
+  "PLAS-15 Loyalist": {
+   "cat": "secondary",
+   "damage": 75,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 1000,
+   "cap": 8,
+   "page": "PLAS-15 Loyalist"
+  },
+  "CQC-19 Stun Lance": {
+   "cat": "secondary",
+   "damage": 165,
+   "type": "melee",
+   "ap": 3,
+   "rpm": null,
+   "cap": null,
+   "page": "CQC-19 Stun Lance"
+  },
+  "Stun Baton": {
+   "cat": "secondary",
+   "damage": 120,
+   "type": "melee",
+   "ap": 3,
+   "rpm": null,
+   "cap": null,
+   "page": "CQC-30 Stun Baton"
+  },
+  "GP-31 Ultimatum": {
+   "cat": "secondary",
+   "damage": 1000,
+   "type": "ballistic",
+   "ap": 6,
+   "rpm": 900,
+   "cap": 1,
+   "page": "GP-20 Ultimatum"
+  },
+  "CQC-5 Combat Hatchet": {
+   "cat": "secondary",
+   "damage": 240,
+   "type": "melee",
+   "ap": 3,
+   "rpm": 100,
+   "cap": null,
+   "page": "CQC-5 Combat Hatchet"
+  },
+  "LAS-58 Talon": {
+   "cat": "secondary",
+   "damage": 200,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 750,
+   "cap": 7,
+   "page": "LAS-58 Talon"
+  },
+  "CQC-2 Saber": {
+   "cat": "secondary",
+   "damage": 188,
+   "type": "melee",
+   "ap": 3,
+   "rpm": 150,
+   "cap": null,
+   "page": "CQC-2 Saber"
+  },
+  "P-92 Warrant": {
+   "cat": "secondary",
+   "damage": 80,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 450,
+   "cap": 13,
+   "page": "P-92 Warrant"
+  },
+  "M6C/SOCOM Pistol": {
+   "cat": "secondary",
+   "damage": 125,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 900,
+   "cap": 12,
+   "page": "M6C/SOCOM Pistol"
+  },
+  "P-35 Re-Educator": {
+   "cat": "secondary",
+   "damage": 60,
+   "type": "gas",
+   "ap": 4,
+   "rpm": 110,
+   "cap": 6,
+   "page": "P-35 Re-Educator"
+  },
+  "CQC-73 Entrenchment Tool": {
+   "cat": "secondary",
+   "damage": 165,
+   "type": "melee",
+   "ap": 3,
+   "rpm": 150,
+   "cap": null,
+   "page": "CQC-73 Entrenchment Tool"
+  },
+  "P-69 Veto": {
+   "cat": "secondary",
+   "damage": 105,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 750,
+   "cap": 12,
+   "page": "P-69 Veto"
+  },
+  "P-33 Missile Pistol": {
+   "cat": "secondary",
+   "damage": 1000,
+   "type": "ballistic",
+   "ap": 5,
+   "rpm": 60,
+   "cap": 1,
+   "page": "P-33 Missile Pistol"
+  },
+  "P/40-K Bolt Pistol": {
+   "cat": "secondary",
+   "damage": 325,
+   "type": "ballistic",
+   "ap": 4,
+   "rpm": 150,
+   "cap": 6,
+   "page": "P/40-K Bolt Pistol"
+  },
+  "P-34 Breacher": {
+   "cat": "secondary",
+   "damage": 60,
+   "type": "ballistic",
+   "ap": 7,
+   "rpm": 20,
+   "cap": 1,
+   "page": "P-34 Breacher"
+  },
+  "P-44 Mist": {
+   "cat": "secondary",
+   "damage": 110,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 400,
+   "cap": 25,
+   "page": "P-44 Mist"
+  },
+  "CQC-42 Machete": {
+   "cat": "secondary",
+   "damage": 300,
+   "type": "melee",
+   "ap": 3,
+   "rpm": 72,
+   "cap": null,
+   "page": "CQC-42 Machete"
+  },
+  "G-12 High Explosive": {
+   "cat": "grenade",
+   "damage": 800,
+   "type": "explosion",
+   "ap": 4,
+   "rpm": null,
+   "cap": 5,
+   "page": "G-12 High Explosive"
+  },
+  "G-6 Frag": {
+   "cat": "grenade",
+   "damage": 500,
+   "type": "explosion",
+   "ap": 3,
+   "rpm": null,
+   "cap": 6,
+   "page": "G-6 Frag"
+  },
+  "G-16 Impact": {
+   "cat": "grenade",
+   "damage": 400,
+   "type": "explosion",
+   "ap": 4,
+   "rpm": null,
+   "cap": 5,
+   "page": "G-16 Impact"
+  },
+  "G-3 Smoke": {
+   "cat": "grenade",
+   "damage": 0,
+   "type": "explosion",
+   "ap": 1,
+   "rpm": null,
+   "cap": 5,
+   "page": "G-3 Smoke"
+  },
+  "G-10 Incendiary": {
+   "cat": "grenade",
+   "damage": 300,
+   "type": "explosion",
+   "ap": 3,
+   "rpm": null,
+   "cap": 5,
+   "page": "G-10 Incendiary"
+  },
+  "G-23 Stun": {
+   "cat": "grenade",
+   "damage": 0,
+   "type": "explosion",
+   "ap": 6,
+   "rpm": null,
+   "cap": 5,
+   "page": "G-23 Stun"
+  },
+  "G-123 Thermite": {
+   "cat": "grenade",
+   "damage": 150,
+   "type": "fire",
+   "ap": 7,
+   "rpm": null,
+   "cap": 3,
+   "page": "G-123 Thermite"
+  },
+  "G-13 Incendiary Impact": {
+   "cat": "grenade",
+   "damage": 150,
+   "type": "explosion",
+   "ap": 3,
+   "rpm": null,
+   "cap": 5,
+   "page": "G-13 Incendiary Impact"
+  },
+  "K-2 Throwing Knife": {
+   "cat": "grenade",
+   "damage": 300,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": null,
+   "cap": 20,
+   "page": "K-2 Throwing Knife"
+  },
+  "G-4 Gas": {
+   "cat": "grenade",
+   "damage": 3,
+   "type": "gas",
+   "ap": 6,
+   "rpm": null,
+   "cap": 4,
+   "page": "G-4 Gas"
+  },
+  "G-50 Seeker": {
+   "cat": "grenade",
+   "damage": 500,
+   "type": "explosion",
+   "ap": 4,
+   "rpm": null,
+   "cap": 5,
+   "page": "G-50 Seeker"
+  },
+  "TED-63 Dynamite": {
+   "cat": "grenade",
+   "damage": 1000,
+   "type": "explosion",
+   "ap": 4,
+   "rpm": null,
+   "cap": 4,
+   "page": "TED-63 Dynamite"
+  },
+  "G-142 Pyrotech": {
+   "cat": "grenade",
+   "damage": 20,
+   "type": "fire",
+   "ap": 7,
+   "rpm": null,
+   "cap": 6,
+   "page": "G-142 Pyrotech"
+  },
+  "G-109 Urchin": {
+   "cat": "grenade",
+   "damage": 0,
+   "type": "",
+   "ap": 6,
+   "rpm": null,
+   "cap": 5,
+   "page": "G-109 Urchin"
+  },
+  "G-31 Arc": {
+   "cat": "grenade",
+   "damage": 100,
+   "type": "arc",
+   "ap": 4,
+   "rpm": null,
+   "cap": 5,
+   "page": "G-31 Arc"
+  },
+  "G-7 Pineapple": {
+   "cat": "grenade",
+   "damage": 300,
+   "type": "explosion",
+   "ap": 3,
+   "rpm": null,
+   "cap": 5,
+   "page": "G-7 Pineapple"
+  },
+  "TM-1 Lure Mine": {
+   "cat": "grenade",
+   "damage": 1000,
+   "type": "explosion",
+   "ap": 5,
+   "rpm": null,
+   "cap": 4,
+   "page": "TM-1 Lure Mine"
+  },
+  "G/SH-39 Shield": {
+   "cat": "grenade",
+   "damage": 0,
+   "type": "explosion",
+   "ap": 1,
+   "rpm": null,
+   "cap": 4,
+   "page": "G/SH-39 Shield"
+  },
+  "G-48 Giga Grenade": {
+   "cat": "grenade",
+   "damage": 2000,
+   "type": "explosion",
+   "ap": 5,
+   "rpm": null,
+   "cap": 2,
+   "page": "G-48 Giga Grenade"
+  },
+  "G/40-K Melta Mine": {
+   "cat": "grenade",
+   "damage": 2000,
+   "type": "explosion",
+   "ap": 7,
+   "rpm": null,
+   "cap": 4,
+   "page": "G/40-K Melta Mine"
+  },
+  "G-8 Immolation": {
+   "cat": "grenade",
+   "damage": 20,
+   "type": "",
+   "ap": 0,
+   "rpm": null,
+   "cap": 6,
+   "page": "G-8 Immolation"
+  },
+  "G-60 Anti-Tank Seeker": {
+   "cat": "grenade",
+   "damage": 1800,
+   "type": "explosion",
+   "ap": 5,
+   "rpm": null,
+   "cap": 3,
+   "page": "G-60 Anti-Tank Seeker"
+  },
+  "G-11 Caltrops": {
+   "cat": "grenade",
+   "damage": 50,
+   "type": "",
+   "ap": 3,
+   "rpm": null,
+   "cap": null,
+   "page": "G-11 Caltrops"
+  },
+  "G-89 Smokescreen": {
+   "cat": "grenade",
+   "damage": 0,
+   "type": "",
+   "ap": 1,
+   "rpm": null,
+   "cap": 5,
+   "page": "G-89 Smokescreen"
+  },
+  "MG-43 Machine Gun": {
+   "cat": "support",
+   "damage": 90,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 630,
+   "cap": 175,
+   "page": "MG-43 Machine Gun"
+  },
+  "APW-1 Anti-Materiel Rifle": {
+   "cat": "support",
+   "damage": 450,
+   "type": "ballistic",
+   "ap": 4,
+   "rpm": 400,
+   "cap": 7,
+   "page": "APW-1 Anti-Materiel Rifle"
+  },
+  "M-105 Stalwart": {
+   "cat": "support",
+   "damage": 90,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 700,
+   "cap": 250,
+   "page": "M-105 Stalwart"
+  },
+  "EAT-17 Expendable Anti-tank": {
+   "cat": "support",
+   "damage": 2000,
+   "type": "ballistic",
+   "ap": 6,
+   "rpm": null,
+   "cap": 1,
+   "page": "EAT-17 Expendable Anti-Tank"
+  },
+  "GR-8 Recoilless Rifle": {
+   "cat": "support",
+   "damage": 3200,
+   "type": "ballistic",
+   "ap": 6,
+   "rpm": 600,
+   "cap": 1,
+   "page": "GR-8 Recoilless Rifle"
+  },
+  "FLAM-40 Flamethrower": {
+   "cat": "support",
+   "damage": 150,
+   "type": "fire",
+   "ap": 4,
+   "rpm": null,
+   "cap": 150,
+   "page": "FLAM-40 Flamethrower"
+  },
+  "AC-8 Autocannon": {
+   "cat": "support",
+   "damage": 325,
+   "type": "ballistic",
+   "ap": 4,
+   "rpm": 190,
+   "cap": 10,
+   "page": "AC-8 Autocannon"
+  },
+  "RS-422 Railgun": {
+   "cat": "support",
+   "damage": 600,
+   "type": "ballistic",
+   "ap": 5,
+   "rpm": 34,
+   "cap": 1,
+   "page": "RS-422 Railgun"
+  },
+  "FAF-14 SPEAR Launcher": {
+   "cat": "support",
+   "damage": 4000,
+   "type": "ballistic",
+   "ap": 7,
+   "rpm": 240,
+   "cap": 1,
+   "page": "FAF-14 Spear"
+  },
+  "GL-21 Grenade Launcher": {
+   "cat": "support",
+   "damage": 400,
+   "type": "explosion",
+   "ap": 3,
+   "rpm": 160,
+   "cap": 10,
+   "page": "GL-21 Grenade Launcher"
+  },
+  "LAS-98 Laser Cannon": {
+   "cat": "support",
+   "damage": 350,
+   "type": "laser",
+   "ap": 4,
+   "rpm": null,
+   "cap": 12.5,
+   "page": "LAS-98 Laser Cannon"
+  },
+  "ARC-3 Arc Thrower": {
+   "cat": "support",
+   "damage": 250,
+   "type": "arc",
+   "ap": 7,
+   "rpm": 60,
+   "cap": null,
+   "page": "ARC-3 Arc Thrower"
+  },
+  "MG-206 Heavy Machine Gun": {
+   "cat": "support",
+   "damage": 150,
+   "type": "ballistic",
+   "ap": 4,
+   "rpm": 450,
+   "cap": 100,
+   "page": "MG-206 Heavy Machine Gun"
+  },
+  "LAS-99 Quasar Cannon": {
+   "cat": "support",
+   "damage": 2000,
+   "type": "ballistic",
+   "ap": 6,
+   "rpm": 3.34,
+   "cap": null,
+   "page": "LAS-99 Quasar Cannon"
+  },
+  "RL-77 Airburst Rocket Launcher": {
+   "cat": "support",
+   "damage": 350,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 16,
+   "cap": 1,
+   "page": "RL-77 Airburst Rocket Launcher"
+  },
+  "MLS-4X Commando": {
+   "cat": "support",
+   "damage": 1100,
+   "type": "ballistic",
+   "ap": 6,
+   "rpm": 240,
+   "cap": 4,
+   "page": "MLS-4X Commando"
+  },
+  "TX-41 Sterilizer": {
+   "cat": "support",
+   "damage": 30,
+   "type": "gas",
+   "ap": 5,
+   "rpm": null,
+   "cap": 100,
+   "page": "TX-41 Sterilizer"
+  },
+  "CQC-1 One True Flag": {
+   "cat": "support",
+   "damage": 200,
+   "type": "melee",
+   "ap": 3,
+   "rpm": 117,
+   "cap": null,
+   "page": "CQC-1 One True Flag"
+  },
+  "GL-52 De-Escalator": {
+   "cat": "support",
+   "damage": 100,
+   "type": "arc",
+   "ap": 4,
+   "rpm": 200,
+   "cap": 6,
+   "page": "GL-52 De-Escalator"
+  },
+  "PLAS-45 Epoch": {
+   "cat": "support",
+   "damage": 400,
+   "type": "ballistic",
+   "ap": 5,
+   "rpm": 600,
+   "cap": 3,
+   "page": "PLAS-45 Epoch"
+  },
+  "S-11 Speargun": {
+   "cat": "support",
+   "damage": 650,
+   "type": "ballistic",
+   "ap": 5,
+   "rpm": 60,
+   "cap": 1,
+   "page": "S-11 Speargun"
+  },
+  "EAT-700 Expendable Napalm": {
+   "cat": "support",
+   "damage": 500,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 600,
+   "cap": 1,
+   "page": "EAT-700 Expendable Napalm"
+  },
+  "CQC-9 Defoliation Tool": {
+   "cat": "support",
+   "damage": 450,
+   "type": "melee",
+   "ap": 5,
+   "rpm": null,
+   "cap": null,
+   "page": "CQC-9 Defoliation Tool"
+  },
+  "M-1000 Maxigun": {
+   "cat": "support",
+   "damage": 80,
+   "type": "ballistic",
+   "ap": 3,
+   "rpm": 1500,
+   "cap": 1000,
+   "page": "M-1000 Maxigun"
+  },
+  "CQC-20 Breaching Hammer": {
+   "cat": "support",
+   "damage": 300,
+   "type": "melee",
+   "ap": 3,
+   "rpm": null,
+   "cap": 1,
+   "page": "CQC-20 Breaching Hammer"
+  },
+  "EAT-411 Leveller": {
+   "cat": "support",
+   "damage": 1000,
+   "type": "ballistic",
+   "ap": 6,
+   "rpm": 600,
+   "cap": 1,
+   "page": "EAT-411 Leveller"
+  },
+  "GL-28 Belt-Fed Grenade Launcher": {
+   "cat": "support",
+   "damage": 150,
+   "type": "explosion",
+   "ap": 4,
+   "rpm": 160,
+   "cap": 120,
+   "page": "GL-28 Belt-Fed Grenade Launcher"
+  },
+  "B/FLAM-80 Cremator": {
+   "cat": "support",
+   "damage": 225,
+   "type": "fire",
+   "ap": 4,
+   "rpm": null,
+   "cap": 500,
+   "page": "B/FLAM-80 Cremator"
+  },
+  "MGX-42 Bullet Storm": {
+   "cat": "support",
+   "damage": 100,
+   "type": "ballistic",
+   "ap": 2,
+   "rpm": 1300,
+   "cap": 300,
+   "page": "MGX-42 Bullet Storm"
+  },
+  "40-K Meltagun": {
+   "cat": "support",
+   "damage": 2600,
+   "type": "laser",
+   "ap": 7,
+   "rpm": 50,
+   "cap": 3,
+   "page": "40-K Meltagun"
+  },
+  "AMW-20 Apex": {
+   "cat": "support",
+   "damage": 1550,
+   "type": "ballistic",
+   "ap": 5,
+   "rpm": 50,
+   "cap": 5,
+   "page": "AMW-20 Apex"
+  },
+  "LAS-44 Nova": {
+   "cat": "support",
+   "damage": 880,
+   "type": "ballistic",
+   "ap": 5,
+   "rpm": 30,
+   "cap": null,
+   "page": "LAS-44 Nova"
+  }
+ }
+}

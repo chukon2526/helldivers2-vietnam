@@ -1,0 +1,2523 @@
+{
+ "source": {
+  "name": "Helldivers Wiki (bộ ảnh do Helldivers 2 Damage Calculator gom lại)",
+  "url": "https://helldivers.wiki.gg",
+  "license": "CC BY-NC-SA 4.0",
+  "via": "https://helldivers-calculator.netlify.app/"
+ },
+ "enemies": {
+  "Factory Strider": {
+   "Belly Panels (2)": {
+    "bottom": "armory/p/factory-strider/belly-panels-2-bottom.webp",
+    "front": "armory/p/factory-strider/belly-panels-2-front.webp",
+    "side": "armory/p/factory-strider/belly-panels-2-side.webp"
+   },
+   "Cannon Turret": {
+    "front": "armory/p/factory-strider/cannon-turret-front.webp",
+    "side": "armory/p/factory-strider/cannon-turret-side.webp"
+   },
+   "Front Armor": {
+    "front": "armory/p/factory-strider/front-armor-front.webp",
+    "side": "armory/p/factory-strider/front-armor-side.webp"
+   },
+   "Front Engine Weakspot": {
+    "front": "armory/p/factory-strider/front-engine-weakspot-front.webp",
+    "rear": "armory/p/factory-strider/front-engine-weakspot-rear.webp"
+   },
+   "Front Top Armor": {
+    "front": "armory/p/factory-strider/front-top-armor-front.webp",
+    "rear": "armory/p/factory-strider/front-top-armor-rear.webp",
+    "side": "armory/p/factory-strider/front-top-armor-side.webp"
+   },
+   "Fusion Gatling Guns (2)": {
+    "front": "armory/p/factory-strider/fusion-gatling-guns-2-front.webp",
+    "side": "armory/p/factory-strider/fusion-gatling-guns-2-side.webp"
+   },
+   "Head Armor": {
+    "front": "armory/p/factory-strider/head-armor-front.webp",
+    "side": "armory/p/factory-strider/head-armor-side.webp"
+   },
+   "Head Body": {
+    "front": "armory/p/factory-strider/head-body-front.webp",
+    "side": "armory/p/factory-strider/head-body-side.webp"
+   },
+   "Knee Armor (4)": {
+    "rear": "armory/p/factory-strider/knee-armor-4-rear.webp",
+    "side": "armory/p/factory-strider/knee-armor-4-side.webp"
+   },
+   "Leg Armor (8)": {
+    "front": "armory/p/factory-strider/leg-armor-8-front.webp",
+    "rear": "armory/p/factory-strider/leg-armor-8-rear.webp",
+    "side": "armory/p/factory-strider/leg-armor-8-side.webp"
+   },
+   "Leg Assembly (4)": {
+    "front": "armory/p/factory-strider/leg-assembly-4-front.webp",
+    "rear": "armory/p/factory-strider/leg-assembly-4-rear.webp",
+    "side": "armory/p/factory-strider/leg-assembly-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/factory-strider/main-front.webp"
+   },
+   "Neck": {
+    "front": "armory/p/factory-strider/neck-front.webp"
+   },
+   "Neck Armor": {
+    "front": "armory/p/factory-strider/neck-armor-front.webp",
+    "side": "armory/p/factory-strider/neck-armor-side.webp"
+   },
+   "Rear Armor": {
+    "rear": "armory/p/factory-strider/rear-armor-rear.webp",
+    "side": "armory/p/factory-strider/rear-armor-side.webp"
+   },
+   "Rear Engine Armor": {
+    "rear": "armory/p/factory-strider/rear-engine-armor-rear.webp",
+    "side": "armory/p/factory-strider/rear-engine-armor-side.webp"
+   },
+   "Rear Engine Weakspot": {
+    "rear": "armory/p/factory-strider/rear-engine-weakspot-rear.webp",
+    "side": "armory/p/factory-strider/rear-engine-weakspot-side.webp"
+   },
+   "Side Armor (2)": {
+    "front": "armory/p/factory-strider/side-armor-2-front.webp"
+   }
+  },
+  "Vox Engine": {
+   "Cannons (2)": {
+    "front": "armory/p/vox-engine/cannons-2-front.webp",
+    "rear": "armory/p/vox-engine/cannons-2-rear.webp",
+    "side": "armory/p/vox-engine/cannons-2-side.webp"
+   },
+   "Fog Lights (2)": {
+    "front": "armory/p/vox-engine/fog-lights-2-front.webp"
+   },
+   "Hatches (2)": {
+    "front": "armory/p/vox-engine/hatches-2-front.webp"
+   },
+   "Main": {
+    "front": "armory/p/vox-engine/main-front.webp",
+    "rear": "armory/p/vox-engine/main-rear.webp",
+    "side": "armory/p/vox-engine/main-side.webp"
+   },
+   "Missile Launchers (2)": {
+    "rear": "armory/p/vox-engine/missile-launchers-2-rear.webp",
+    "side": "armory/p/vox-engine/missile-launchers-2-side.webp"
+   },
+   "Sarcophagus": {
+    "front": "armory/p/vox-engine/sarcophagus-front.webp",
+    "side": "armory/p/vox-engine/sarcophagus-side.webp"
+   },
+   "Speakers (2)": {
+    "front": "armory/p/vox-engine/speakers-2-front.webp",
+    "rear": "armory/p/vox-engine/speakers-2-rear.webp",
+    "side": "armory/p/vox-engine/speakers-2-side.webp"
+   },
+   "Torso Flaps (2)": {
+    "front": "armory/p/vox-engine/torso-flaps-2-front.webp",
+    "rear": "armory/p/vox-engine/torso-flaps-2-rear.webp",
+    "side": "armory/p/vox-engine/torso-flaps-2-side.webp"
+   },
+   "Torso": {
+    "front": "armory/p/vox-engine/torso-front.webp",
+    "rear": "armory/p/vox-engine/torso-rear.webp",
+    "side": "armory/p/vox-engine/torso-side.webp"
+   },
+   "Trackpod Latches (4)": {
+    "front": "armory/p/vox-engine/trackpod-latches-4-front.webp",
+    "rear": "armory/p/vox-engine/trackpod-latches-4-rear.webp",
+    "side": "armory/p/vox-engine/trackpod-latches-4-side.webp"
+   },
+   "Tracks (4)": {
+    "front": "armory/p/vox-engine/tracks-4-front.webp",
+    "rear": "armory/p/vox-engine/tracks-4-rear.webp",
+    "side": "armory/p/vox-engine/tracks-4-side.webp"
+   },
+   "Undercarriage": {
+    "front": "armory/p/vox-engine/undercarriage-front.webp",
+    "rear": "armory/p/vox-engine/undercarriage-rear.webp",
+    "side": "armory/p/vox-engine/undercarriage-side.webp"
+   },
+   "Vents (6)": {
+    "front": "armory/p/vox-engine/vents-6-front.webp",
+    "rear": "armory/p/vox-engine/vents-6-rear.webp",
+    "side": "armory/p/vox-engine/vents-6-side.webp"
+   }
+  },
+  "Annihilator Tank": {
+   "Engine Bay": {
+    "rear": "armory/p/annihilator-tank/engine-bay-rear.webp",
+    "side": "armory/p/annihilator-tank/engine-bay-side.webp"
+   },
+   "Hull Main": {
+    "front": "armory/p/annihilator-tank/hull-main-front.webp"
+   },
+   "Main": {
+    "front": "armory/p/annihilator-tank/main-front.webp"
+   },
+   "Hull Sides (2)": {
+    "1": "armory/p/annihilator-tank/hull-sides-2-1.webp",
+    "2": "armory/p/annihilator-tank/hull-sides-2-2.webp",
+    "3": "armory/p/annihilator-tank/hull-sides-2-3.webp"
+   },
+   "Tracks (2)": {
+    "front": "armory/p/annihilator-tank/tracks-2-front.webp",
+    "rear": "armory/p/annihilator-tank/tracks-2-rear.webp",
+    "side": "armory/p/annihilator-tank/tracks-2-side.webp"
+   },
+   "Turret Main": {
+    "front": "armory/p/annihilator-tank/turret-main-front.webp",
+    "side": "armory/p/annihilator-tank/turret-main-side.webp"
+   },
+   "Turret Heatsink": {
+    "rear": "armory/p/annihilator-tank/turret-heatsink-rear.webp",
+    "side": "armory/p/annihilator-tank/turret-heatsink-side.webp"
+   }
+  },
+  "Shredder Tank": {
+   "Engine Bay": {
+    "rear": "armory/p/shredder-tank/engine-bay-rear.webp",
+    "side": "armory/p/shredder-tank/engine-bay-side.webp"
+   },
+   "Hull Main": {
+    "front": "armory/p/shredder-tank/hull-main-front.webp"
+   },
+   "Main": {
+    "front": "armory/p/shredder-tank/main-front.webp"
+   },
+   "Hull Side (2)": {
+    "1": "armory/p/shredder-tank/hull-side-2-1.webp",
+    "2": "armory/p/shredder-tank/hull-side-2-2.webp",
+    "3": "armory/p/shredder-tank/hull-side-2-3.webp"
+   },
+   "Tracks (2)": {
+    "front": "armory/p/shredder-tank/tracks-2-front.webp",
+    "rear": "armory/p/shredder-tank/tracks-2-rear.webp",
+    "side": "armory/p/shredder-tank/tracks-2-side.webp"
+   },
+   "Turret Main": {
+    "front": "armory/p/shredder-tank/turret-main-front.webp",
+    "side": "armory/p/shredder-tank/turret-main-side.webp"
+   },
+   "Turret Heatsink": {
+    "rear": "armory/p/shredder-tank/turret-heatsink-rear.webp",
+    "side": "armory/p/shredder-tank/turret-heatsink-side.webp"
+   }
+  },
+  "Barrager Tank": {
+   "Engine Bay": {
+    "rear": "armory/p/barrager-tank/engine-bay-rear.webp",
+    "side": "armory/p/barrager-tank/engine-bay-side.webp"
+   },
+   "Hull Main": {
+    "front-1": "armory/p/barrager-tank/hull-main-front-1.webp"
+   },
+   "Main": {
+    "front": "armory/p/barrager-tank/main-front.webp"
+   },
+   "Hull Sides (2)": {
+    "1": "armory/p/barrager-tank/hull-sides-2-1.webp",
+    "2": "armory/p/barrager-tank/hull-sides-2-2.webp",
+    "3": "armory/p/barrager-tank/hull-sides-2-3.webp"
+   },
+   "Tracks (2)": {
+    "front": "armory/p/barrager-tank/tracks-2-front.webp",
+    "rear": "armory/p/barrager-tank/tracks-2-rear.webp",
+    "side": "armory/p/barrager-tank/tracks-2-side.webp"
+   },
+   "Launch Tubes": {
+    "front": "armory/p/barrager-tank/launch-tubes-front.webp",
+    "rear": "armory/p/barrager-tank/launch-tubes-rear.webp"
+   },
+   "Turret Main": {
+    "front": "armory/p/barrager-tank/turret-main-front.webp",
+    "rear": "armory/p/barrager-tank/turret-main-rear.webp",
+    "side": "armory/p/barrager-tank/turret-main-side.webp"
+   }
+  },
+  "Dropship": {
+   "Fuselage": {
+    "front": "armory/p/dropship/fuselage-front.webp",
+    "side": "armory/p/dropship/fuselage-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/dropship/main-front.webp"
+   },
+   "Thruster (4)": {
+    "front": "armory/p/dropship/thruster-4-front.webp",
+    "side": "armory/p/dropship/thruster-4-side.webp"
+   }
+  },
+  "War Strider": {
+   "Fusion Cannons (2)": {
+    "front": "armory/p/war-strider/fusion-cannons-2-front.webp",
+    "rear": "armory/p/war-strider/fusion-cannons-2-rear.webp",
+    "side": "armory/p/war-strider/fusion-cannons-2-side.webp"
+   },
+   "Crotch": {
+    "front": "armory/p/war-strider/crotch-front.webp",
+    "rear": "armory/p/war-strider/crotch-rear.webp",
+    "side": "armory/p/war-strider/crotch-side.webp"
+   },
+   "Eyes (2)": {
+    "front": "armory/p/war-strider/eyes-2-front.webp"
+   },
+   "Greaves (2)": {
+    "rear": "armory/p/war-strider/greaves-2-rear.webp",
+    "side": "armory/p/war-strider/greaves-2-side.webp"
+   },
+   "Grenade Launchers (2)": {
+    "front": "armory/p/war-strider/grenade-launchers-2-front.webp",
+    "rear": "armory/p/war-strider/grenade-launchers-2-rear.webp",
+    "side": "armory/p/war-strider/grenade-launchers-2-side.webp"
+   },
+   "Hip Joints (2)": {
+    "rear": "armory/p/war-strider/hip-joints-2-rear.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/war-strider/legs-2-front.webp",
+    "rear": "armory/p/war-strider/legs-2-rear.webp",
+    "side": "armory/p/war-strider/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/war-strider/main-front.webp"
+   },
+   "Torso": {
+    "front": "armory/p/war-strider/torso-front.webp",
+    "rear": "armory/p/war-strider/torso-rear.webp",
+    "side": "armory/p/war-strider/torso-side.webp"
+   },
+   "Heatsink": {
+    "rear": "armory/p/war-strider/heatsink-rear.webp"
+   }
+  },
+  "Hulk Bruiser": {
+   "Heatsink": {
+    "front": "armory/p/hulk-bruiser/heatsink-front.webp"
+   },
+   "Arms (2)": {
+    "front": "armory/p/hulk-bruiser/arms-2-front.webp"
+   },
+   "Head": {
+    "front": "armory/p/hulk-bruiser/head-front.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/hulk-bruiser/legs-2-front.webp"
+   }
+  },
+  "Hulk Scorcher": {
+   "Heatsink": {
+    "front": "armory/p/hulk-scorcher/heatsink-front.webp"
+   },
+   "Arms (2)": {
+    "front": "armory/p/hulk-scorcher/arms-2-front.webp"
+   },
+   "Head": {
+    "front": "armory/p/hulk-scorcher/head-front.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/hulk-scorcher/legs-2-front.webp"
+   }
+  },
+  "Hulk Obliterator": {
+   "Arms (2)": {
+    "front": "armory/p/hulk-obliterator/arms-2-front.webp",
+    "rear": "armory/p/hulk-obliterator/arms-2-rear.webp",
+    "side": "armory/p/hulk-obliterator/arms-2-side.webp"
+   },
+   "Heatsink": {
+    "front": "armory/p/hulk-obliterator/heatsink-front.webp",
+    "side": "armory/p/hulk-obliterator/heatsink-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/hulk-obliterator/head-front.webp",
+    "side": "armory/p/hulk-obliterator/head-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/hulk-obliterator/legs-2-front.webp",
+    "rear": "armory/p/hulk-obliterator/legs-2-rear.webp",
+    "side": "armory/p/hulk-obliterator/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/hulk-obliterator/main-front.webp",
+    "rear": "armory/p/hulk-obliterator/main-rear.webp",
+    "side": "armory/p/hulk-obliterator/main-side.webp"
+   }
+  },
+  "Hulk Firebomber": {
+   "Arms (2)": {
+    "front": "armory/p/hulk-firebomber/arms-2-front.webp",
+    "rear": "armory/p/hulk-firebomber/arms-2-rear.webp",
+    "side": "armory/p/hulk-firebomber/arms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/hulk-firebomber/head-front.webp",
+    "side": "armory/p/hulk-firebomber/head-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/hulk-firebomber/legs-2-front.webp",
+    "rear": "armory/p/hulk-firebomber/legs-2-rear.webp",
+    "side": "armory/p/hulk-firebomber/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/hulk-firebomber/main-front.webp",
+    "rear": "armory/p/hulk-firebomber/main-rear.webp",
+    "side": "armory/p/hulk-firebomber/main-side.webp"
+   },
+   "Heatsink": {
+    "rear": "armory/p/hulk-firebomber/heatsink-rear.webp",
+    "side": "armory/p/hulk-firebomber/heatsink-side.webp"
+   }
+  },
+  "Jet Brigade Hulk Bruiser": {
+   "Arms (2)": {
+    "front": "armory/p/jet-brigade-hulk-bruiser/arms-2-front.webp",
+    "side": "armory/p/jet-brigade-hulk-bruiser/arms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/jet-brigade-hulk-bruiser/head-front.webp",
+    "side": "armory/p/jet-brigade-hulk-bruiser/head-side.webp"
+   },
+   "Jetpack": {
+    "front": "armory/p/jet-brigade-hulk-bruiser/jetpack-front.webp",
+    "rear": "armory/p/jet-brigade-hulk-bruiser/jetpack-rear.webp",
+    "side": "armory/p/jet-brigade-hulk-bruiser/jetpack-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/jet-brigade-hulk-bruiser/legs-2-front.webp",
+    "side": "armory/p/jet-brigade-hulk-bruiser/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/jet-brigade-hulk-bruiser/main-front.webp",
+    "side": "armory/p/jet-brigade-hulk-bruiser/main-side.webp"
+   }
+  },
+  "Jet Brigade Hulk Scorcher": {
+   "Arms (2)": {
+    "front": "armory/p/jet-brigade-hulk-scorcher/arms-2-front.webp",
+    "side": "armory/p/jet-brigade-hulk-scorcher/arms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/jet-brigade-hulk-scorcher/head-front.webp",
+    "side": "armory/p/jet-brigade-hulk-scorcher/head-side.webp"
+   },
+   "Jetpack": {
+    "front": "armory/p/jet-brigade-hulk-scorcher/jetpack-front.webp",
+    "rear": "armory/p/jet-brigade-hulk-scorcher/jetpack-rear.webp",
+    "side": "armory/p/jet-brigade-hulk-scorcher/jetpack-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/jet-brigade-hulk-scorcher/legs-2-front.webp",
+    "side": "armory/p/jet-brigade-hulk-scorcher/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/jet-brigade-hulk-scorcher/main-front.webp",
+    "side": "armory/p/jet-brigade-hulk-scorcher/main-side.webp"
+   }
+  },
+  "Autonomous Strafer": {
+   "Fuselage": {
+    "bottom": "armory/p/autonomous-strafer/fuselage-bottom.webp"
+   },
+   "Main": {
+    "front": "armory/p/autonomous-strafer/main-front.webp",
+    "side": "armory/p/autonomous-strafer/main-side.webp"
+   },
+   "Tail": {
+    "bottom": "armory/p/autonomous-strafer/tail-bottom.webp"
+   },
+   "Wings(2)": {
+    "bottom": "armory/p/autonomous-strafer/wings-2-bottom.webp"
+   }
+  },
+  "Gunship": {
+   "Front Thrusters (2)": {
+    "1": "armory/p/gunship/front-thrusters-2-1.webp",
+    "2": "armory/p/gunship/front-thrusters-2-2.webp"
+   },
+   "Fuselage": {
+    "front": "armory/p/gunship/fuselage-front.webp",
+    "side": "armory/p/gunship/fuselage-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/gunship/main-front.webp"
+   },
+   "Rear Thrusters (2)": {
+    "1": "armory/p/gunship/rear-thrusters-2-1.webp",
+    "2": "armory/p/gunship/rear-thrusters-2-2.webp"
+   }
+  },
+  "Devastator": {
+   "Arms (2)": {
+    "front": "armory/p/devastator/arms-2-front.webp",
+    "side": "armory/p/devastator/arms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/devastator/head-front.webp",
+    "side": "armory/p/devastator/head-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/devastator/legs-2-front.webp",
+    "side": "armory/p/devastator/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/devastator/main-front.webp"
+   },
+   "Pelvis": {
+    "front": "armory/p/devastator/pelvis-front.webp",
+    "side": "armory/p/devastator/pelvis-side.webp"
+   },
+   "Shoulders (2)": {
+    "front": "armory/p/devastator/shoulders-2-front.webp",
+    "side": "armory/p/devastator/shoulders-2-side.webp"
+   },
+   "Stomach": {
+    "front": "armory/p/devastator/stomach-front.webp",
+    "side": "armory/p/devastator/stomach-side.webp"
+   },
+   "Torso": {
+    "front": "armory/p/devastator/torso-front.webp",
+    "side": "armory/p/devastator/torso-side.webp"
+   }
+  },
+  "Berserker": {
+   "Arm (2)": {
+    "front": "armory/p/berserker/arm-2-front.webp",
+    "side": "armory/p/berserker/arm-2-side.webp"
+   },
+   "Chest": {
+    "front": "armory/p/berserker/chest-front.webp",
+    "side": "armory/p/berserker/chest-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/berserker/head-front.webp",
+    "side": "armory/p/berserker/head-side.webp"
+   },
+   "Leg (2)": {
+    "front": "armory/p/berserker/leg-2-front.webp",
+    "side": "armory/p/berserker/leg-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/berserker/main-front.webp"
+   },
+   "Pelvis": {
+    "front": "armory/p/berserker/pelvis-front.webp",
+    "side": "armory/p/berserker/pelvis-side.webp"
+   },
+   "Shoulder (2)": {
+    "front": "armory/p/berserker/shoulder-2-front.webp",
+    "side": "armory/p/berserker/shoulder-2-side.webp"
+   },
+   "Stomach": {
+    "rear": "armory/p/berserker/stomach-rear.webp"
+   }
+  },
+  "Rocket Devastator": {
+   "Arms (2)": {
+    "front": "armory/p/rocket-devastator/arms-2-front.webp",
+    "side": "armory/p/rocket-devastator/arms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/rocket-devastator/head-front.webp",
+    "side": "armory/p/rocket-devastator/head-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/rocket-devastator/legs-2-front.webp",
+    "side": "armory/p/rocket-devastator/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/rocket-devastator/main-front.webp"
+   },
+   "Pelvis": {
+    "front": "armory/p/rocket-devastator/pelvis-front.webp",
+    "side": "armory/p/rocket-devastator/pelvis-side.webp"
+   },
+   "Rockets": {
+    "front": "armory/p/rocket-devastator/rockets-front.webp",
+    "side": "armory/p/rocket-devastator/rockets-side.webp"
+   },
+   "Rocket Pods": {
+    "front": "armory/p/rocket-devastator/rocket-pods-front.webp",
+    "rear": "armory/p/rocket-devastator/rocket-pods-rear.webp",
+    "side": "armory/p/rocket-devastator/rocket-pods-side.webp"
+   },
+   "Shoulders (2)": {
+    "front": "armory/p/rocket-devastator/shoulders-2-front.webp",
+    "side": "armory/p/rocket-devastator/shoulders-2-side.webp"
+   },
+   "Stomach": {
+    "front": "armory/p/rocket-devastator/stomach-front.webp",
+    "side": "armory/p/rocket-devastator/stomach-side.webp"
+   },
+   "Torso": {
+    "front": "armory/p/rocket-devastator/torso-front.webp",
+    "side": "armory/p/rocket-devastator/torso-side.webp"
+   }
+  },
+  "Heavy Devastator": {
+   "Arms (2)": {
+    "front": "armory/p/heavy-devastator/arms-2-front.webp",
+    "rear": "armory/p/heavy-devastator/arms-2-rear.webp",
+    "side": "armory/p/heavy-devastator/arms-2-side.webp"
+   },
+   "Backpack": {
+    "front": "armory/p/heavy-devastator/backpack-front.webp",
+    "rear": "armory/p/heavy-devastator/backpack-rear.webp",
+    "side": "armory/p/heavy-devastator/backpack-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/heavy-devastator/head-front.webp",
+    "side": "armory/p/heavy-devastator/head-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/heavy-devastator/legs-2-front.webp",
+    "rear": "armory/p/heavy-devastator/legs-2-rear.webp",
+    "side": "armory/p/heavy-devastator/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/heavy-devastator/main-front.webp"
+   },
+   "Pelvis": {
+    "front": "armory/p/heavy-devastator/pelvis-front.webp",
+    "rear": "armory/p/heavy-devastator/pelvis-rear.webp",
+    "side": "armory/p/heavy-devastator/pelvis-side.webp"
+   },
+   "Shield": {
+    "front": "armory/p/heavy-devastator/shield-front.webp",
+    "side": "armory/p/heavy-devastator/shield-side.webp"
+   },
+   "Shoulders (2)": {
+    "front": "armory/p/heavy-devastator/shoulders-2-front.webp",
+    "rear": "armory/p/heavy-devastator/shoulders-2-rear.webp",
+    "side": "armory/p/heavy-devastator/shoulders-2-side.webp"
+   },
+   "Stomach": {
+    "front": "armory/p/heavy-devastator/stomach-front.webp",
+    "rear": "armory/p/heavy-devastator/stomach-rear.webp",
+    "side": "armory/p/heavy-devastator/stomach-side.webp"
+   },
+   "Torso": {
+    "front": "armory/p/heavy-devastator/torso-front.webp",
+    "side": "armory/p/heavy-devastator/torso-side.webp"
+   }
+  },
+  "Incendiary MG Devastator": {
+   "Arms (2)": {
+    "front": "armory/p/incendiary-mg-devastator/arms-2-front.webp",
+    "rear": "armory/p/incendiary-mg-devastator/arms-2-rear.webp",
+    "side": "armory/p/incendiary-mg-devastator/arms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/incendiary-mg-devastator/head-front.webp",
+    "side": "armory/p/incendiary-mg-devastator/head-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/incendiary-mg-devastator/legs-2-front.webp",
+    "rear": "armory/p/incendiary-mg-devastator/legs-2-rear.webp",
+    "side": "armory/p/incendiary-mg-devastator/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/incendiary-mg-devastator/main-front.webp"
+   },
+   "Pelvis": {
+    "front": "armory/p/incendiary-mg-devastator/pelvis-front.webp",
+    "rear": "armory/p/incendiary-mg-devastator/pelvis-rear.webp",
+    "side": "armory/p/incendiary-mg-devastator/pelvis-side.webp"
+   },
+   "Shield": {
+    "front": "armory/p/incendiary-mg-devastator/shield-front.webp",
+    "rear": "armory/p/incendiary-mg-devastator/shield-rear.webp",
+    "side": "armory/p/incendiary-mg-devastator/shield-side.webp"
+   },
+   "Shoulders (2)": {
+    "front": "armory/p/incendiary-mg-devastator/shoulders-2-front.webp",
+    "rear": "armory/p/incendiary-mg-devastator/shoulders-2-rear.webp",
+    "side": "armory/p/incendiary-mg-devastator/shoulders-2-side.webp"
+   },
+   "Stomach": {
+    "front": "armory/p/incendiary-mg-devastator/stomach-front.webp",
+    "rear": "armory/p/incendiary-mg-devastator/stomach-rear.webp",
+    "side": "armory/p/incendiary-mg-devastator/stomach-side.webp"
+   },
+   "Torso": {
+    "front": "armory/p/incendiary-mg-devastator/torso-front.webp",
+    "rear": "armory/p/incendiary-mg-devastator/torso-rear.webp",
+    "side": "armory/p/incendiary-mg-devastator/torso-side.webp"
+   }
+  },
+  "Conflagration Devastator": {
+   "Arms (2)": {
+    "front": "armory/p/conflagration-devastator/arms-2-front.webp",
+    "rear": "armory/p/conflagration-devastator/arms-2-rear.webp",
+    "side": "armory/p/conflagration-devastator/arms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/conflagration-devastator/head-front.webp",
+    "side": "armory/p/conflagration-devastator/head-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/conflagration-devastator/legs-2-front.webp",
+    "rear": "armory/p/conflagration-devastator/legs-2-rear.webp",
+    "side": "armory/p/conflagration-devastator/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/conflagration-devastator/main-front.webp"
+   },
+   "Pelvis": {
+    "front": "armory/p/conflagration-devastator/pelvis-front.webp",
+    "rear": "armory/p/conflagration-devastator/pelvis-rear.webp",
+    "side": "armory/p/conflagration-devastator/pelvis-side.webp"
+   },
+   "Shield": {
+    "front": "armory/p/conflagration-devastator/shield-front.webp",
+    "rear": "armory/p/conflagration-devastator/shield-rear.webp",
+    "side": "armory/p/conflagration-devastator/shield-side.webp"
+   },
+   "Shoulders (2)": {
+    "front": "armory/p/conflagration-devastator/shoulders-2-front.webp",
+    "rear": "armory/p/conflagration-devastator/shoulders-2-rear.webp",
+    "side": "armory/p/conflagration-devastator/shoulders-2-side.webp"
+   },
+   "Stomach": {
+    "front": "armory/p/conflagration-devastator/stomach-front.webp",
+    "rear": "armory/p/conflagration-devastator/stomach-rear.webp",
+    "side": "armory/p/conflagration-devastator/stomach-side.webp"
+   },
+   "Torso": {
+    "front": "armory/p/conflagration-devastator/torso-front.webp",
+    "rear": "armory/p/conflagration-devastator/torso-rear.webp",
+    "side": "armory/p/conflagration-devastator/torso-side.webp"
+   }
+  },
+  "Jet Brigade Devastator": {
+   "Arms (2)": {
+    "front": "armory/p/jet-brigade-devastator/arms-2-front.webp",
+    "side": "armory/p/jet-brigade-devastator/arms-2-side.webp"
+   },
+   "Torso": {
+    "front": "armory/p/jet-brigade-devastator/torso-front.webp",
+    "side": "armory/p/jet-brigade-devastator/torso-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/jet-brigade-devastator/head-front.webp",
+    "side": "armory/p/jet-brigade-devastator/head-side.webp"
+   },
+   "Jetpack": {
+    "front": "armory/p/jet-brigade-devastator/jetpack-front.webp",
+    "rear": "armory/p/jet-brigade-devastator/jetpack-rear.webp",
+    "side": "armory/p/jet-brigade-devastator/jetpack-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/jet-brigade-devastator/legs-2-front.webp",
+    "side": "armory/p/jet-brigade-devastator/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/jet-brigade-devastator/main-front.webp"
+   },
+   "Pelvis": {
+    "front": "armory/p/jet-brigade-devastator/pelvis-front.webp",
+    "side": "armory/p/jet-brigade-devastator/pelvis-side.webp"
+   },
+   "Shoulders (2)": {
+    "front": "armory/p/jet-brigade-devastator/shoulders-2-front.webp",
+    "side": "armory/p/jet-brigade-devastator/shoulders-2-side.webp"
+   },
+   "Stomach": {
+    "front": "armory/p/jet-brigade-devastator/stomach-front.webp",
+    "side": "armory/p/jet-brigade-devastator/stomach-side.webp"
+   }
+  },
+  "Radical": {
+   "Forearms (2)": {
+    "front": "armory/p/radical/forearms-2-front.webp",
+    "side": "armory/p/radical/forearms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/radical/head-front.webp",
+    "side": "armory/p/radical/head-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/radical/main-front.webp",
+    "side": "armory/p/radical/main-side.webp"
+   },
+   "Pauldron": {
+    "front": "armory/p/radical/pauldron-front.webp",
+    "side": "armory/p/radical/pauldron-side.webp"
+   },
+   "Pelvis and Left Leg": {
+    "front": "armory/p/radical/pelvis-and-left-leg-front.webp"
+   },
+   "Right Leg": {
+    "front": "armory/p/radical/right-leg-front.webp",
+    "side": "armory/p/radical/right-leg-side.webp"
+   },
+   "Torso Circuits": {
+    "front": "armory/p/radical/torso-circuits-front.webp",
+    "side": "armory/p/radical/torso-circuits-side.webp"
+   },
+   "Upper Arms (2)": {
+    "front": "armory/p/radical/upper-arms-2-front.webp",
+    "side": "armory/p/radical/upper-arms-2-side.webp"
+   }
+  },
+  "Agitator": {
+   "Forearms (2)": {
+    "front": "armory/p/agitator/forearms-2-front.webp",
+    "side": "armory/p/agitator/forearms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/agitator/head-front.webp",
+    "side": "armory/p/agitator/head-side.webp"
+   },
+   "Helmet": {
+    "front": "armory/p/agitator/helmet-front.webp",
+    "side": "armory/p/agitator/helmet-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/agitator/main-front.webp",
+    "side": "armory/p/agitator/main-side.webp"
+   },
+   "Pauldrons (2)": {
+    "front": "armory/p/agitator/pauldrons-2-front.webp",
+    "side": "armory/p/agitator/pauldrons-2-side.webp"
+   },
+   "Pelvis and Left Leg": {
+    "front": "armory/p/agitator/pelvis-and-left-leg-front.webp"
+   },
+   "Right Leg": {
+    "front": "armory/p/agitator/right-leg-front.webp",
+    "side": "armory/p/agitator/right-leg-side.webp"
+   },
+   "Torso Armor": {
+    "front": "armory/p/agitator/torso-armor-front.webp",
+    "side": "armory/p/agitator/torso-armor-side.webp"
+   },
+   "Torso": {
+    "front": "armory/p/agitator/torso-front.webp",
+    "side": "armory/p/agitator/torso-side.webp"
+   },
+   "Upper Arms (2)": {
+    "front": "armory/p/agitator/upper-arms-2-front.webp",
+    "side": "armory/p/agitator/upper-arms-2-side.webp"
+   }
+  },
+  "Scout Strider": {
+   "Front Plate": {
+    "front": "armory/p/scout-strider/front-plate-front.webp",
+    "rear": "armory/p/scout-strider/front-plate-rear.webp",
+    "side": "armory/p/scout-strider/front-plate-side.webp"
+   },
+   "HMG": {
+    "front": "armory/p/scout-strider/hmg-front.webp",
+    "side": "armory/p/scout-strider/hmg-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/scout-strider/legs-2-front.webp",
+    "rear": "armory/p/scout-strider/legs-2-rear.webp",
+    "side": "armory/p/scout-strider/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/scout-strider/main-front.webp"
+   },
+   "Pilot": {
+    "front": "armory/p/scout-strider/pilot-front.webp",
+    "rear": "armory/p/scout-strider/pilot-rear.webp",
+    "side": "armory/p/scout-strider/pilot-side.webp"
+   },
+   "Turret System": {
+    "front": "armory/p/scout-strider/turret-system-front.webp",
+    "rear": "armory/p/scout-strider/turret-system-rear.webp",
+    "side": "armory/p/scout-strider/turret-system-side.webp"
+   },
+   "Waist": {
+    "front": "armory/p/scout-strider/waist-front.webp",
+    "rear": "armory/p/scout-strider/waist-rear.webp",
+    "side": "armory/p/scout-strider/waist-side.webp"
+   }
+  },
+  "Reinforced Scout Strider": {
+   "HMG": {
+    "front": "armory/p/reinforced-scout-strider/hmg-front.webp",
+    "side": "armory/p/reinforced-scout-strider/hmg-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/reinforced-scout-strider/legs-2-front.webp",
+    "rear": "armory/p/reinforced-scout-strider/legs-2-rear.webp",
+    "side": "armory/p/reinforced-scout-strider/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/reinforced-scout-strider/main-front.webp"
+   },
+   "Rockets (4)": {
+    "front": "armory/p/reinforced-scout-strider/rockets-4-front.webp",
+    "rear": "armory/p/reinforced-scout-strider/rockets-4-rear.webp",
+    "side": "armory/p/reinforced-scout-strider/rockets-4-side.webp"
+   },
+   "Rocket Rails (2)": {
+    "front": "armory/p/reinforced-scout-strider/rocket-rails-2-front.webp",
+    "rear": "armory/p/reinforced-scout-strider/rocket-rails-2-rear.webp",
+    "side": "armory/p/reinforced-scout-strider/rocket-rails-2-side.webp"
+   },
+   "Turret System": {
+    "front": "armory/p/reinforced-scout-strider/turret-system-front.webp",
+    "rear": "armory/p/reinforced-scout-strider/turret-system-rear.webp",
+    "side": "armory/p/reinforced-scout-strider/turret-system-side.webp"
+   },
+   "Waist": {
+    "front": "armory/p/reinforced-scout-strider/waist-front.webp",
+    "rear": "armory/p/reinforced-scout-strider/waist-rear.webp",
+    "side": "armory/p/reinforced-scout-strider/waist-side.webp"
+   }
+  },
+  "Cyborg Hound": {
+   "Forelegs(2)": {
+    "front": "armory/p/cyborg-hound/forelegs-2-front.webp",
+    "side": "armory/p/cyborg-hound/forelegs-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/cyborg-hound/head-front.webp",
+    "side": "armory/p/cyborg-hound/head-side.webp"
+   },
+   "Hind Legs(2)": {
+    "rear": "armory/p/cyborg-hound/hind-legs-2-rear.webp",
+    "side": "armory/p/cyborg-hound/hind-legs-2-side.webp"
+   },
+   "Hips(2)": {
+    "rear": "armory/p/cyborg-hound/hips-2-rear.webp",
+    "side": "armory/p/cyborg-hound/hips-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/cyborg-hound/main-front.webp"
+   },
+   "Shoulders(2)": {
+    "front": "armory/p/cyborg-hound/shoulders-2-front.webp",
+    "side": "armory/p/cyborg-hound/shoulders-2-side.webp"
+   },
+   "Spine": {
+    "front": "armory/p/cyborg-hound/spine-front.webp",
+    "rear": "armory/p/cyborg-hound/spine-rear.webp",
+    "side": "armory/p/cyborg-hound/spine-side.webp"
+   },
+   "Tail": {
+    "rear": "armory/p/cyborg-hound/tail-rear.webp",
+    "side": "armory/p/cyborg-hound/tail-side.webp"
+   },
+   "Torso": {
+    "side": "armory/p/cyborg-hound/torso-side.webp"
+   }
+  },
+  "Trooper": {
+   "Arms (2)": {
+    "front": "armory/p/trooper/arms-2-front.webp"
+   },
+   "Head": {
+    "front": "armory/p/trooper/head-front.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/trooper/legs-2-front.webp"
+   },
+   "Torso": {
+    "front": "armory/p/trooper/torso-front.webp"
+   },
+   "Main": {
+    "front": "armory/p/trooper/main-front.webp"
+   }
+  },
+  "Brawler": {
+   "Left Arm": {
+    "front": "armory/p/brawler/left-arm-front.webp",
+    "side": "armory/p/brawler/left-arm-side.webp"
+   },
+   "Right Arm": {
+    "front": "armory/p/brawler/right-arm-front.webp"
+   },
+   "Head": {
+    "front": "armory/p/brawler/head-front.webp",
+    "side": "armory/p/brawler/head-side.webp"
+   },
+   "Leg (2)": {
+    "front": "armory/p/brawler/leg-2-front.webp",
+    "side": "armory/p/brawler/leg-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/brawler/main-front.webp"
+   },
+   "Torso": {
+    "front": "armory/p/brawler/torso-front.webp",
+    "side": "armory/p/brawler/torso-side.webp"
+   }
+  },
+  "MG Raider": {
+   "Arms (2)": {
+    "front": "armory/p/mg-raider/arms-2-front.webp",
+    "side": "armory/p/mg-raider/arms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/mg-raider/head-front.webp",
+    "side": "armory/p/mg-raider/head-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/mg-raider/legs-2-front.webp",
+    "side": "armory/p/mg-raider/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/mg-raider/main-front.webp"
+   },
+   "Backpack": {
+    "front": "armory/p/mg-raider/backpack-front.webp",
+    "rear": "armory/p/mg-raider/backpack-rear.webp",
+    "side": "armory/p/mg-raider/backpack-side.webp"
+   },
+   "Torso": {
+    "front": "armory/p/mg-raider/torso-front.webp",
+    "side": "armory/p/mg-raider/torso-side.webp"
+   }
+  },
+  "Rocket Raider": {
+   "Left Arm": {
+    "front": "armory/p/rocket-raider/left-arm-front.webp"
+   },
+   "Head": {
+    "front": "armory/p/rocket-raider/head-front.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/rocket-raider/legs-2-front.webp"
+   },
+   "Torso": {
+    "front": "armory/p/rocket-raider/torso-front.webp"
+   },
+   "Main": {
+    "front": "armory/p/rocket-raider/main-front.webp"
+   }
+  },
+  "Marauder": {
+   "Arms (2)": {
+    "front": "armory/p/marauder/arms-2-front.webp",
+    "side": "armory/p/marauder/arms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/marauder/head-front.webp",
+    "side": "armory/p/marauder/head-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/marauder/legs-2-front.webp",
+    "side": "armory/p/marauder/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/marauder/main-front.webp"
+   },
+   "Torso": {
+    "front": "armory/p/marauder/torso-front.webp",
+    "side": "armory/p/marauder/torso-side.webp"
+   }
+  },
+  "Assault Raider": {
+   "Arms (2)": {
+    "front": "armory/p/assault-raider/arms-2-front.webp"
+   },
+   "Head": {
+    "front": "armory/p/assault-raider/head-front.webp"
+   },
+   "Jetpack": {
+    "front": "armory/p/assault-raider/jetpack-front.webp",
+    "side": "armory/p/assault-raider/jetpack-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/assault-raider/legs-2-front.webp"
+   },
+   "Torso": {
+    "front": "armory/p/assault-raider/torso-front.webp"
+   },
+   "Main": {
+    "front": "armory/p/assault-raider/main-front.webp"
+   }
+  },
+  "Incendiary Rocket Raider": {
+   "Arms (2)": {
+    "front": "armory/p/incendiary-rocket-raider/arms-2-front.webp"
+   },
+   "Head": {
+    "front": "armory/p/incendiary-rocket-raider/head-front.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/incendiary-rocket-raider/legs-2-front.webp"
+   },
+   "Torso": {
+    "front": "armory/p/incendiary-rocket-raider/torso-front.webp"
+   },
+   "Main": {
+    "front": "armory/p/incendiary-rocket-raider/main-front.webp"
+   }
+  },
+  "Jet Brigade MG Raider": {
+   "Arms (2)": {
+    "front": "armory/p/jet-brigade-mg-raider/arms-2-front.webp",
+    "side": "armory/p/jet-brigade-mg-raider/arms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/jet-brigade-mg-raider/head-front.webp",
+    "side": "armory/p/jet-brigade-mg-raider/head-side.webp"
+   },
+   "Jetpack": {
+    "front": "armory/p/jet-brigade-mg-raider/jetpack-front.webp",
+    "rear": "armory/p/jet-brigade-mg-raider/jetpack-rear.webp",
+    "side": "armory/p/jet-brigade-mg-raider/jetpack-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/jet-brigade-mg-raider/legs-2-front.webp",
+    "side": "armory/p/jet-brigade-mg-raider/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/jet-brigade-mg-raider/main-front.webp"
+   },
+   "Torso": {
+    "front": "armory/p/jet-brigade-mg-raider/torso-front.webp",
+    "side": "armory/p/jet-brigade-mg-raider/torso-side.webp"
+   }
+  },
+  "Jet Brigade Trooper": {
+   "Arms (2)": {
+    "front": "armory/p/jet-brigade-trooper/arms-2-front.webp",
+    "side": "armory/p/jet-brigade-trooper/arms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/jet-brigade-trooper/head-front.webp",
+    "side": "armory/p/jet-brigade-trooper/head-side.webp"
+   },
+   "Jetpack": {
+    "front": "armory/p/jet-brigade-trooper/jetpack-front.webp",
+    "side": "armory/p/jet-brigade-trooper/jetpack-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/jet-brigade-trooper/legs-2-front.webp",
+    "side": "armory/p/jet-brigade-trooper/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/jet-brigade-trooper/main-front.webp"
+   },
+   "Torso": {
+    "front": "armory/p/jet-brigade-trooper/torso-front.webp",
+    "side": "armory/p/jet-brigade-trooper/torso-side.webp"
+   }
+  },
+  "Pyro Trooper": {
+   "Arms (2)": {
+    "front": "armory/p/pyro-trooper/arms-2-front.webp",
+    "side": "armory/p/pyro-trooper/arms-2-side.webp"
+   },
+   "Fuel Tanks": {
+    "front": "armory/p/pyro-trooper/fuel-tanks-front.webp",
+    "rear": "armory/p/pyro-trooper/fuel-tanks-rear.webp",
+    "side": "armory/p/pyro-trooper/fuel-tanks-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/pyro-trooper/head-front.webp",
+    "side": "armory/p/pyro-trooper/head-side.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/pyro-trooper/legs-2-front.webp",
+    "side": "armory/p/pyro-trooper/legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/pyro-trooper/main-front.webp"
+   },
+   "Torso": {
+    "front": "armory/p/pyro-trooper/torso-front.webp",
+    "side": "armory/p/pyro-trooper/torso-side.webp"
+   }
+  },
+  "Illuminate Overship": {
+   "Main": {
+    "front": "armory/p/illuminate-overship/main-front.webp"
+   },
+   "Port": {
+    "front": "armory/p/illuminate-overship/port-front.webp"
+   },
+   "Shield": {
+    "front": "armory/p/illuminate-overship/shield-front.webp"
+   }
+  },
+  "Leviathan": {
+   "Forward-Middle Fins (2)": {
+    "front": "armory/p/leviathan/forward-middle-fins-2-front.webp"
+   },
+   "Forward-Middle Vertebra": {
+    "front": "armory/p/leviathan/forward-middle-vertebra-front.webp"
+   },
+   "Front Fins (2)": {
+    "front": "armory/p/leviathan/front-fins-2-front.webp"
+   },
+   "Front Vertebra": {
+    "front": "armory/p/leviathan/front-vertebra-front.webp"
+   },
+   "Main": {
+    "front": "armory/p/leviathan/main-front.webp"
+   },
+   "Rearward-Middle Fins (2)": {
+    "front": "armory/p/leviathan/rearward-middle-fins-2-front.webp"
+   },
+   "Rearward-Middle Vertebra": {
+    "front": "armory/p/leviathan/rearward-middle-vertebra-front.webp"
+   },
+   "Rear Fins (2)": {
+    "front": "armory/p/leviathan/rear-fins-2-front.webp"
+   },
+   "Rear Vertebra": {
+    "front": "armory/p/leviathan/rear-vertebra-front.webp"
+   },
+   "Tail": {
+    "front": "armory/p/leviathan/tail-front.webp"
+   },
+   "Turrets (4)": {
+    "front": "armory/p/leviathan/turrets-4-front.webp"
+   },
+   "Warp Disc": {
+    "front": "armory/p/leviathan/warp-disc-front.webp"
+   }
+  },
+  "Fleshmob": {
+   "Arms (4)": {
+    "front": "armory/p/fleshmob/arms-4-front.webp",
+    "left": "armory/p/fleshmob/arms-4-left.webp",
+    "right": "armory/p/fleshmob/arms-4-right.webp"
+   },
+   "Head Chunks (6)": {
+    "front": "armory/p/fleshmob/head-chunks-6-front.webp",
+    "left": "armory/p/fleshmob/head-chunks-6-left.webp",
+    "rear": "armory/p/fleshmob/head-chunks-6-rear.webp",
+    "right": "armory/p/fleshmob/head-chunks-6-right.webp"
+   },
+   "Legs (2)": {
+    "front": "armory/p/fleshmob/legs-2-front.webp",
+    "left": "armory/p/fleshmob/legs-2-left.webp",
+    "right": "armory/p/fleshmob/legs-2-right.webp"
+   },
+   "Main": {
+    "front": "armory/p/fleshmob/main-front.webp",
+    "left": "armory/p/fleshmob/main-left.webp",
+    "rear": "armory/p/fleshmob/main-rear.webp",
+    "right": "armory/p/fleshmob/main-right.webp"
+   },
+   "Stomach Chunks (2)": {
+    "left": "armory/p/fleshmob/stomach-chunks-2-left.webp",
+    "right": "armory/p/fleshmob/stomach-chunks-2-right.webp",
+    "front": "armory/p/fleshmob/stomach-chunks-2-front.webp"
+   }
+  },
+  "Warp Ship": {
+   "Beamer": {
+    "bottom": "armory/p/warp-ship/beamer-bottom.webp",
+    "front": "armory/p/warp-ship/beamer-front.webp",
+    "side": "armory/p/warp-ship/beamer-side.webp"
+   },
+   "Bow": {
+    "bottom": "armory/p/warp-ship/bow-bottom.webp",
+    "front": "armory/p/warp-ship/bow-front.webp",
+    "side": "armory/p/warp-ship/bow-side.webp"
+   },
+   "Engine": {
+    "bottom": "armory/p/warp-ship/engine-bottom.webp",
+    "rear": "armory/p/warp-ship/engine-rear.webp",
+    "side": "armory/p/warp-ship/engine-side.webp"
+   },
+   "Frontal Fuselage (2)": {
+    "bottom": "armory/p/warp-ship/frontal-fuselage-2-bottom.webp",
+    "front": "armory/p/warp-ship/frontal-fuselage-2-front.webp",
+    "side": "armory/p/warp-ship/frontal-fuselage-2-side.webp"
+   },
+   "Rear Fuselage (2)": {
+    "bottom": "armory/p/warp-ship/rear-fuselage-2-bottom.webp",
+    "rear": "armory/p/warp-ship/rear-fuselage-2-rear.webp",
+    "side": "armory/p/warp-ship/rear-fuselage-2-side.webp"
+   },
+   "Stern (2)": {
+    "bottom": "armory/p/warp-ship/stern-2-bottom.webp",
+    "rear": "armory/p/warp-ship/stern-2-rear.webp",
+    "side": "armory/p/warp-ship/stern-2-side.webp"
+   }
+  },
+  "Harvester": {
+   "Carapace (2)": {
+    "front": "armory/p/harvester/carapace-2-front.webp",
+    "rear": "armory/p/harvester/carapace-2-rear.webp",
+    "side": "armory/p/harvester/carapace-2-side.webp"
+   },
+   "Carapace Weakspots (2)": {
+    "front": "armory/p/harvester/carapace-weakspots-2-front.webp"
+   },
+   "Chassis": {
+    "front": "armory/p/harvester/chassis-front.webp",
+    "rear": "armory/p/harvester/chassis-rear.webp",
+    "side": "armory/p/harvester/chassis-side.webp"
+   },
+   "Exposed Leg Internals": {
+    "front": "armory/p/harvester/exposed-leg-internals-front.webp",
+    "rear": "armory/p/harvester/exposed-leg-internals-rear.webp",
+    "side": "armory/p/harvester/exposed-leg-internals-side.webp"
+   },
+   "Eye": {
+    "front": "armory/p/harvester/eye-front.webp"
+   },
+   "Left Foot Armor": {
+    "front": "armory/p/harvester/left-foot-armor-front.webp",
+    "rear": "armory/p/harvester/left-foot-armor-rear.webp",
+    "side": "armory/p/harvester/left-foot-armor-side.webp"
+   },
+   "Left Hip Joint": {
+    "front": "armory/p/harvester/left-hip-joint-front.webp",
+    "rear": "armory/p/harvester/left-hip-joint-rear.webp",
+    "side": "armory/p/harvester/left-hip-joint-side.webp"
+   },
+   "Left Upper Thigh Armor": {
+    "front": "armory/p/harvester/left-upper-thigh-armor-front.webp",
+    "rear": "armory/p/harvester/left-upper-thigh-armor-rear.webp",
+    "side": "armory/p/harvester/left-upper-thigh-armor-side.webp"
+   },
+   "Lower Thigh Armor (3)": {
+    "front": "armory/p/harvester/lower-thigh-armor-3-front.webp",
+    "rear": "armory/p/harvester/lower-thigh-armor-3-rear.webp",
+    "side": "armory/p/harvester/lower-thigh-armor-3-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/harvester/main-front.webp",
+    "side": "armory/p/harvester/main-side.webp"
+   },
+   "Right & Middle Foot Armor (2)": {
+    "front": "armory/p/harvester/right-middle-foot-armor-2-front.webp",
+    "rear": "armory/p/harvester/right-middle-foot-armor-2-rear.webp",
+    "side": "armory/p/harvester/right-middle-foot-armor-2-side.webp"
+   },
+   "Right & Middle Hip Joints (2)": {
+    "front": "armory/p/harvester/right-middle-hip-joints-2-front.webp",
+    "rear": "armory/p/harvester/right-middle-hip-joints-2-rear.webp",
+    "side": "armory/p/harvester/right-middle-hip-joints-2-side.webp"
+   },
+   "Right & Middle Upper Thigh Armor (2)": {
+    "front": "armory/p/harvester/right-middle-upper-thigh-armor-2-front.webp",
+    "rear": "armory/p/harvester/right-middle-upper-thigh-armor-2-rear.webp",
+    "side": "armory/p/harvester/right-middle-upper-thigh-armor-2-side.webp"
+   },
+   "Shield": {
+    "front": "armory/p/harvester/shield-front.webp"
+   },
+   "Shield Generators (3)": {
+    "front": "armory/p/harvester/shield-generators-3-front.webp",
+    "rear": "armory/p/harvester/shield-generators-3-rear.webp",
+    "side": "armory/p/harvester/shield-generators-3-side.webp"
+   },
+   "Shin armor (3)": {
+    "front": "armory/p/harvester/shin-armor-3-front.webp",
+    "rear": "armory/p/harvester/shin-armor-3-rear.webp",
+    "side": "armory/p/harvester/shin-armor-3-side.webp"
+   }
+  },
+  "Veracitor": {
+   "Arm Weakspots (2)": {
+    "front": "armory/p/veracitor/arm-weakspots-2-front.webp"
+   },
+   "Carapace (2)": {
+    "front": "armory/p/veracitor/carapace-2-front.webp",
+    "rear": "armory/p/veracitor/carapace-2-rear.webp",
+    "side": "armory/p/veracitor/carapace-2-side.webp"
+   },
+   "Chassis": {
+    "front": "armory/p/veracitor/chassis-front.webp",
+    "rear": "armory/p/veracitor/chassis-rear.webp",
+    "side": "armory/p/veracitor/chassis-side.webp"
+   },
+   "Cockpit": {
+    "front": "armory/p/veracitor/cockpit-front.webp",
+    "rear": "armory/p/veracitor/cockpit-rear.webp",
+    "side": "armory/p/veracitor/cockpit-side.webp"
+   },
+   "Cockpit Weakspot": {
+    "front": "armory/p/veracitor/cockpit-weakspot-front.webp"
+   },
+   "Head": {
+    "front": "armory/p/veracitor/head-front.webp",
+    "side": "armory/p/veracitor/head-side.webp"
+   },
+   "Hips (2)": {
+    "front": "armory/p/veracitor/hips-2-front.webp",
+    "rear": "armory/p/veracitor/hips-2-rear.webp",
+    "side": "armory/p/veracitor/hips-2-side.webp"
+   },
+   "Internals (2)": {
+    "front": "armory/p/veracitor/internals-2-front.webp"
+   },
+   "Lower Arms (2)": {
+    "front": "armory/p/veracitor/lower-arms-2-front.webp",
+    "rear": "armory/p/veracitor/lower-arms-2-rear.webp",
+    "side": "armory/p/veracitor/lower-arms-2-side.webp"
+   },
+   "Lower Legs (2)": {
+    "front": "armory/p/veracitor/lower-legs-2-front.webp",
+    "rear": "armory/p/veracitor/lower-legs-2-rear.webp",
+    "side": "armory/p/veracitor/lower-legs-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/veracitor/main-front.webp"
+   },
+   "Pilot": {
+    "front": "armory/p/veracitor/pilot-front.webp"
+   },
+   "Rear Leg": {
+    "front": "armory/p/veracitor/rear-leg-front.webp",
+    "rear": "armory/p/veracitor/rear-leg-rear.webp",
+    "side": "armory/p/veracitor/rear-leg-side.webp"
+   },
+   "Shield": {
+    "front": "armory/p/veracitor/shield-front.webp",
+    "side": "armory/p/veracitor/shield-side.webp"
+   },
+   "Shoulders (2)": {
+    "front": "armory/p/veracitor/shoulders-2-front.webp",
+    "rear": "armory/p/veracitor/shoulders-2-rear.webp",
+    "side": "armory/p/veracitor/shoulders-2-side.webp"
+   },
+   "Upper Arms (2)": {
+    "front": "armory/p/veracitor/upper-arms-2-front.webp",
+    "rear": "armory/p/veracitor/upper-arms-2-rear.webp",
+    "side": "armory/p/veracitor/upper-arms-2-side.webp"
+   },
+   "Upper Legs (2)": {
+    "front": "armory/p/veracitor/upper-legs-2-front.webp",
+    "rear": "armory/p/veracitor/upper-legs-2-rear.webp",
+    "side": "armory/p/veracitor/upper-legs-2-side.webp"
+   }
+  },
+  "Gatekeeper": {
+   "Arm Armor (2)": {
+    "front": "armory/p/gatekeeper/arm-armor-2-front.webp",
+    "rear": "armory/p/gatekeeper/arm-armor-2-rear.webp",
+    "side": "armory/p/gatekeeper/arm-armor-2-side.webp"
+   },
+   "Arms (2)": {
+    "front": "armory/p/gatekeeper/arms-2-front.webp",
+    "rear": "armory/p/gatekeeper/arms-2-rear.webp",
+    "side": "armory/p/gatekeeper/arms-2-side.webp"
+   },
+   "Carapace (2)": {
+    "front": "armory/p/gatekeeper/carapace-2-front.webp",
+    "rear": "armory/p/gatekeeper/carapace-2-rear.webp",
+    "side": "armory/p/gatekeeper/carapace-2-side.webp"
+   },
+   "Chassis": {
+    "front": "armory/p/gatekeeper/chassis-front.webp",
+    "rear": "armory/p/gatekeeper/chassis-rear.webp",
+    "side": "armory/p/gatekeeper/chassis-side.webp"
+   },
+   "Cockpit": {
+    "front": "armory/p/gatekeeper/cockpit-front.webp",
+    "rear": "armory/p/gatekeeper/cockpit-rear.webp",
+    "side": "armory/p/gatekeeper/cockpit-side.webp"
+   },
+   "Cockpit Weakspot": {
+    "front": "armory/p/gatekeeper/cockpit-weakspot-front.webp"
+   },
+   "Guns (2)": {
+    "front": "armory/p/gatekeeper/guns-2-front.webp",
+    "rear": "armory/p/gatekeeper/guns-2-rear.webp",
+    "side": "armory/p/gatekeeper/guns-2-side.webp"
+   },
+   "Gun Weakspots (2)": {
+    "front": "armory/p/gatekeeper/gun-weakspots-2-front.webp",
+    "side": "armory/p/gatekeeper/gun-weakspots-2-side.webp"
+   },
+   "Hips (3)": {
+    "front": "armory/p/gatekeeper/hips-3-front.webp",
+    "rear": "armory/p/gatekeeper/hips-3-rear.webp",
+    "side": "armory/p/gatekeeper/hips-3-side.webp"
+   },
+   "Legs (3)": {
+    "front": "armory/p/gatekeeper/legs-3-front.webp",
+    "rear": "armory/p/gatekeeper/legs-3-rear.webp",
+    "side": "armory/p/gatekeeper/legs-3-side.webp"
+   },
+   "Leg Armor (6)": {
+    "front": "armory/p/gatekeeper/leg-armor-6-front.webp",
+    "rear": "armory/p/gatekeeper/leg-armor-6-rear.webp",
+    "side": "armory/p/gatekeeper/leg-armor-6-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/gatekeeper/main-front.webp"
+   },
+   "Pilot": {
+    "front": "armory/p/gatekeeper/pilot-front.webp"
+   },
+   "Rear Weakspot": {
+    "rear": "armory/p/gatekeeper/rear-weakspot-rear.webp",
+    "side": "armory/p/gatekeeper/rear-weakspot-side.webp"
+   },
+   "Shield": {
+    "front": "armory/p/gatekeeper/shield-front.webp",
+    "rear": "armory/p/gatekeeper/shield-rear.webp",
+    "side": "armory/p/gatekeeper/shield-side.webp"
+   },
+   "Shield Generator": {
+    "front": "armory/p/gatekeeper/shield-generator-front.webp",
+    "side": "armory/p/gatekeeper/shield-generator-side.webp"
+   },
+   "Shoulder Armor (2)": {
+    "front": "armory/p/gatekeeper/shoulder-armor-2-front.webp",
+    "rear": "armory/p/gatekeeper/shoulder-armor-2-rear.webp",
+    "side": "armory/p/gatekeeper/shoulder-armor-2-side.webp"
+   }
+  },
+  "Watcher": {
+   "Body": {
+    "front": "armory/p/watcher/body-front.webp",
+    "side": "armory/p/watcher/body-side.webp"
+   },
+   "Eye": {
+    "front": "armory/p/watcher/eye-front.webp",
+    "side": "armory/p/watcher/eye-side.webp"
+   },
+   "Lower Fin": {
+    "front": "armory/p/watcher/lower-fin-front.webp",
+    "side": "armory/p/watcher/lower-fin-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/watcher/main-front.webp",
+    "side": "armory/p/watcher/main-side.webp"
+   },
+   "Side Fins (2)": {
+    "front": "armory/p/watcher/side-fins-2-front.webp",
+    "side": "armory/p/watcher/side-fins-2-side.webp"
+   },
+   "Upper Fin": {
+    "front": "armory/p/watcher/upper-fin-front.webp",
+    "side": "armory/p/watcher/upper-fin-side.webp"
+   }
+  },
+  "Overseer": {
+   "Legs (2)": {
+    "side": "armory/p/overseer/legs-2-side.webp",
+    "front": "armory/p/overseer/legs-2-front.webp"
+   },
+   "Torso": {
+    "side": "armory/p/overseer/torso-side.webp",
+    "front": "armory/p/overseer/torso-front.webp"
+   },
+   "Chest Armor": {
+    "front": "armory/p/overseer/chest-armor-front.webp",
+    "side": "armory/p/overseer/chest-armor-side.webp"
+   },
+   "Crotch Armor": {
+    "front": "armory/p/overseer/crotch-armor-front.webp",
+    "side": "armory/p/overseer/crotch-armor-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/overseer/head-front.webp",
+    "side": "armory/p/overseer/head-side.webp"
+   },
+   "Left Arm": {
+    "front": "armory/p/overseer/left-arm-front.webp"
+   },
+   "Limb Armor (8)": {
+    "front": "armory/p/overseer/limb-armor-8-front.webp",
+    "side": "armory/p/overseer/limb-armor-8-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/overseer/main-front.webp"
+   },
+   "Right Arm": {
+    "front": "armory/p/overseer/right-arm-front.webp",
+    "side": "armory/p/overseer/right-arm-side.webp"
+   }
+  },
+  "Crescent Overseer": {
+   "Legs (2)": {
+    "side": "armory/p/crescent-overseer/legs-2-side.webp",
+    "front": "armory/p/crescent-overseer/legs-2-front.webp"
+   },
+   "Torso": {
+    "side": "armory/p/crescent-overseer/torso-side.webp",
+    "front": "armory/p/crescent-overseer/torso-front.webp"
+   },
+   "Chest Armor": {
+    "front": "armory/p/crescent-overseer/chest-armor-front.webp",
+    "side": "armory/p/crescent-overseer/chest-armor-side.webp"
+   },
+   "Crotch Armor": {
+    "front": "armory/p/crescent-overseer/crotch-armor-front.webp",
+    "side": "armory/p/crescent-overseer/crotch-armor-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/crescent-overseer/head-front.webp",
+    "side": "armory/p/crescent-overseer/head-side.webp"
+   },
+   "Left Arm": {
+    "front": "armory/p/crescent-overseer/left-arm-front.webp"
+   },
+   "Limb Armor": {
+    "front": "armory/p/crescent-overseer/limb-armor-front.webp",
+    "side": "armory/p/crescent-overseer/limb-armor-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/crescent-overseer/main-front.webp"
+   },
+   "Right Arm": {
+    "front": "armory/p/crescent-overseer/right-arm-front.webp",
+    "side": "armory/p/crescent-overseer/right-arm-side.webp"
+   }
+  },
+  "Elevated Overseer": {
+   "Crotch Armor": {
+    "front": "armory/p/elevated-overseer/crotch-armor-front.webp",
+    "side": "armory/p/elevated-overseer/crotch-armor-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/elevated-overseer/head-front.webp",
+    "side": "armory/p/elevated-overseer/head-side.webp"
+   },
+   "Jetpack": {
+    "rear": "armory/p/elevated-overseer/jetpack-rear.webp",
+    "side": "armory/p/elevated-overseer/jetpack-side.webp"
+   },
+   "Limb Armor": {
+    "front": "armory/p/elevated-overseer/limb-armor-front.webp",
+    "side": "armory/p/elevated-overseer/limb-armor-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/elevated-overseer/main-front.webp"
+   },
+   "Chest Armor": {
+    "front": "armory/p/elevated-overseer/chest-armor-front.webp",
+    "side": "armory/p/elevated-overseer/chest-armor-side.webp"
+   },
+   "Legs (2)": {
+    "side": "armory/p/elevated-overseer/legs-2-side.webp",
+    "front": "armory/p/elevated-overseer/legs-2-front.webp"
+   },
+   "Torso": {
+    "side": "armory/p/elevated-overseer/torso-side.webp",
+    "front": "armory/p/elevated-overseer/torso-front.webp"
+   },
+   "Left Arm": {
+    "front": "armory/p/elevated-overseer/left-arm-front.webp"
+   },
+   "Right Arm": {
+    "front": "armory/p/elevated-overseer/right-arm-front.webp",
+    "side": "armory/p/elevated-overseer/right-arm-side.webp"
+   }
+  },
+  "Obtruder": {
+   "Body": {
+    "front": "armory/p/obtruder/body-front.webp",
+    "rear": "armory/p/obtruder/body-rear.webp",
+    "side": "armory/p/obtruder/body-side.webp"
+   },
+   "Eye": {
+    "front": "armory/p/obtruder/eye-front.webp",
+    "side": "armory/p/obtruder/eye-side.webp"
+   },
+   "Lateral Fins (2)": {
+    "front": "armory/p/obtruder/lateral-fins-2-front.webp",
+    "rear": "armory/p/obtruder/lateral-fins-2-rear.webp",
+    "side": "armory/p/obtruder/lateral-fins-2-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/obtruder/main-front.webp",
+    "rear": "armory/p/obtruder/main-rear.webp",
+    "side": "armory/p/obtruder/main-side.webp"
+   },
+   "Vertical Fins (2)": {
+    "front": "armory/p/obtruder/vertical-fins-2-front.webp",
+    "rear": "armory/p/obtruder/vertical-fins-2-rear.webp",
+    "side": "armory/p/obtruder/vertical-fins-2-side.webp"
+   }
+  },
+  "Voteless": {
+   "Forearms (2)": {
+    "front": "armory/p/voteless/forearms-2-front.webp",
+    "side": "armory/p/voteless/forearms-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/voteless/head-front.webp",
+    "side": "armory/p/voteless/head-side.webp"
+   },
+   "Legs": {
+    "front": "armory/p/voteless/legs-front.webp",
+    "side": "armory/p/voteless/legs-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/voteless/main-front.webp",
+    "side": "armory/p/voteless/main-side.webp"
+   },
+   "Upper Arms (2)": {
+    "front": "armory/p/voteless/upper-arms-2-front.webp",
+    "side": "armory/p/voteless/upper-arms-2-side.webp"
+   }
+  },
+  "Hive Lord": {
+   "Crown": {
+    "side": "armory/p/hive-lord/crown-side.webp",
+    "top": "armory/p/hive-lord/crown-top.webp"
+   },
+   "Dorsal Plate Armor (6)": {
+    "side": "armory/p/hive-lord/dorsal-plate-armor-6-side.webp",
+    "top": "armory/p/hive-lord/dorsal-plate-armor-6-top.webp"
+   },
+   "Fins (14)": {
+    "side": "armory/p/hive-lord/fins-14-side.webp",
+    "top": "armory/p/hive-lord/fins-14-top.webp"
+   },
+   "Inner Flesh (6)": {
+    "side": "armory/p/hive-lord/inner-flesh-6-side.webp",
+    "top": "armory/p/hive-lord/inner-flesh-6-top.webp"
+   },
+   "Jaws": {
+    "side": "armory/p/hive-lord/jaws-side.webp",
+    "top": "armory/p/hive-lord/jaws-top.webp"
+   },
+   "Lower Sterna Plate Armor": {
+    "side": "armory/p/hive-lord/lower-sterna-plate-armor-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/hive-lord/main-front.webp"
+   },
+   "Mandibles (2)": {
+    "side": "armory/p/hive-lord/mandibles-2-side.webp",
+    "top": "armory/p/hive-lord/mandibles-2-top.webp"
+   },
+   "Mouth": {
+    "side": "armory/p/hive-lord/mouth-side.webp",
+    "top": "armory/p/hive-lord/mouth-top.webp"
+   },
+   "Sterna Plate Armor (6)": {
+    "side": "armory/p/hive-lord/sterna-plate-armor-6-side.webp"
+   }
+  },
+  "Spore Burst Bile Titan": {
+   "Butt Armor": {
+    "rear": "armory/p/spore-burst-bile-titan/butt-armor-rear.webp",
+    "side": "armory/p/spore-burst-bile-titan/butt-armor-side.webp"
+   },
+   "Claws (2)": {
+    "front": "armory/p/spore-burst-bile-titan/claws-2-front.webp",
+    "side": "armory/p/spore-burst-bile-titan/claws-2-side.webp"
+   },
+   "Front Left Leg Flesh": {
+    "front": "armory/p/spore-burst-bile-titan/front-left-leg-flesh-front.webp",
+    "left": "armory/p/spore-burst-bile-titan/front-left-leg-flesh-left.webp"
+   },
+   "Head": {
+    "front": "armory/p/spore-burst-bile-titan/head-front.webp",
+    "side": "armory/p/spore-burst-bile-titan/head-side.webp"
+   },
+   "Inner Flesh": {
+    "front": "armory/p/spore-burst-bile-titan/inner-flesh-front.webp",
+    "rear": "armory/p/spore-burst-bile-titan/inner-flesh-rear.webp",
+    "side": "armory/p/spore-burst-bile-titan/inner-flesh-side.webp"
+   },
+   "Leg Armor (12)": {
+    "front": "armory/p/spore-burst-bile-titan/leg-armor-12-front.webp",
+    "rear": "armory/p/spore-burst-bile-titan/leg-armor-12-rear.webp",
+    "side": "armory/p/spore-burst-bile-titan/leg-armor-12-side.webp"
+   },
+   "Leg Flesh (3)": {
+    "front": "armory/p/spore-burst-bile-titan/leg-flesh-3-front.webp",
+    "left": "armory/p/spore-burst-bile-titan/leg-flesh-3-left.webp",
+    "rear": "armory/p/spore-burst-bile-titan/leg-flesh-3-rear.webp",
+    "right": "armory/p/spore-burst-bile-titan/leg-flesh-3-right.webp"
+   },
+   "Lower Sac": {
+    "front": "armory/p/spore-burst-bile-titan/lower-sac-front.webp",
+    "rear": "armory/p/spore-burst-bile-titan/lower-sac-rear.webp",
+    "side": "armory/p/spore-burst-bile-titan/lower-sac-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/spore-burst-bile-titan/main-front.webp"
+   },
+   "Torso Armor (2)": {
+    "front": "armory/p/spore-burst-bile-titan/torso-armor-2-front.webp",
+    "rear": "armory/p/spore-burst-bile-titan/torso-armor-2-rear.webp",
+    "side": "armory/p/spore-burst-bile-titan/torso-armor-2-side.webp"
+   },
+   "Underside": {
+    "front": "armory/p/spore-burst-bile-titan/underside-front.webp",
+    "side": "armory/p/spore-burst-bile-titan/underside-side.webp"
+   },
+   "Upper Sac": {
+    "front": "armory/p/spore-burst-bile-titan/upper-sac-front.webp",
+    "side": "armory/p/spore-burst-bile-titan/upper-sac-side.webp"
+   }
+  },
+  "Bile Titan": {
+   "Butt Armor": {
+    "rear": "armory/p/bile-titan/butt-armor-rear.webp",
+    "side": "armory/p/bile-titan/butt-armor-side.webp"
+   },
+   "Claws (2)": {
+    "front": "armory/p/bile-titan/claws-2-front.webp",
+    "side": "armory/p/bile-titan/claws-2-side.webp"
+   },
+   "Front Left Leg Flesh": {
+    "front": "armory/p/bile-titan/front-left-leg-flesh-front.webp",
+    "left": "armory/p/bile-titan/front-left-leg-flesh-left.webp"
+   },
+   "Head": {
+    "front": "armory/p/bile-titan/head-front.webp",
+    "side": "armory/p/bile-titan/head-side.webp"
+   },
+   "Inner Flesh": {
+    "front": "armory/p/bile-titan/inner-flesh-front.webp",
+    "rear": "armory/p/bile-titan/inner-flesh-rear.webp",
+    "side": "armory/p/bile-titan/inner-flesh-side.webp"
+   },
+   "Leg Armor (12)": {
+    "front": "armory/p/bile-titan/leg-armor-12-front.webp",
+    "side": "armory/p/bile-titan/leg-armor-12-side.webp"
+   },
+   "Leg Flesh (3)": {
+    "front": "armory/p/bile-titan/leg-flesh-3-front.webp",
+    "left": "armory/p/bile-titan/leg-flesh-3-left.webp",
+    "rear": "armory/p/bile-titan/leg-flesh-3-rear.webp",
+    "right": "armory/p/bile-titan/leg-flesh-3-right.webp"
+   },
+   "Lower Sac": {
+    "front": "armory/p/bile-titan/lower-sac-front.webp",
+    "rear": "armory/p/bile-titan/lower-sac-rear.webp",
+    "side": "armory/p/bile-titan/lower-sac-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/bile-titan/main-front.webp"
+   },
+   "Torso Armor (2)": {
+    "front": "armory/p/bile-titan/torso-armor-2-front.webp",
+    "rear": "armory/p/bile-titan/torso-armor-2-rear.webp",
+    "side": "armory/p/bile-titan/torso-armor-2-side.webp"
+   },
+   "Underside": {
+    "front": "armory/p/bile-titan/underside-front.webp",
+    "side": "armory/p/bile-titan/underside-side.webp"
+   },
+   "Upper Sac": {
+    "front": "armory/p/bile-titan/upper-sac-front.webp",
+    "side": "armory/p/bile-titan/upper-sac-side.webp"
+   }
+  },
+  "Dragonroach": {
+   "Abdomen Sac": {
+    "front": "armory/p/dragonroach/abdomen-sac-front.webp",
+    "side": "armory/p/dragonroach/abdomen-sac-side.webp"
+   },
+   "Thorax Innards": {
+    "front": "armory/p/dragonroach/thorax-innards-front.webp",
+    "side": "armory/p/dragonroach/thorax-innards-side.webp"
+   },
+   "Thorax Sac": {
+    "front": "armory/p/dragonroach/thorax-sac-front.webp",
+    "side": "armory/p/dragonroach/thorax-sac-side.webp"
+   },
+   "Carapace (2)": {
+    "front": "armory/p/dragonroach/carapace-2-front.webp",
+    "rear": "armory/p/dragonroach/carapace-2-rear.webp",
+    "side": "armory/p/dragonroach/carapace-2-side.webp"
+   },
+   "Claws (2)": {
+    "front": "armory/p/dragonroach/claws-2-front.webp",
+    "side": "armory/p/dragonroach/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/dragonroach/head-front.webp",
+    "side": "armory/p/dragonroach/head-side.webp"
+   },
+   "Leg Armor (12)": {
+    "front": "armory/p/dragonroach/leg-armor-12-front.webp",
+    "side": "armory/p/dragonroach/leg-armor-12-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/dragonroach/main-front.webp"
+   },
+   "Wings (4)": {
+    "front": "armory/p/dragonroach/wings-4-front.webp",
+    "side": "armory/p/dragonroach/wings-4-side.webp"
+   }
+  },
+  "Impaler": {
+   "Butt": {
+    "rear": "armory/p/impaler/butt-rear.webp",
+    "side": "armory/p/impaler/butt-side.webp"
+   },
+   "Crest Armor": {
+    "front": "armory/p/impaler/crest-armor-front.webp",
+    "side": "armory/p/impaler/crest-armor-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/impaler/head-front.webp",
+    "side": "armory/p/impaler/head-side.webp"
+   },
+   "Inner Flesh": {
+    "front": "armory/p/impaler/inner-flesh-front.webp"
+   },
+   "Leg Armor (4)": {
+    "front": "armory/p/impaler/leg-armor-4-front.webp",
+    "side": "armory/p/impaler/leg-armor-4-side.webp"
+   },
+   "Leg Flesh (4)": {
+    "front": "armory/p/impaler/leg-flesh-4-front.webp",
+    "side": "armory/p/impaler/leg-flesh-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/impaler/main-front.webp"
+   },
+   "Rear Armor Plates": {
+    "rear": "armory/p/impaler/rear-armor-plates-rear.webp",
+    "side": "armory/p/impaler/rear-armor-plates-side.webp"
+   },
+   "Tentacle Armor (3)": {
+    "front": "armory/p/impaler/tentacle-armor-3-front.webp",
+    "side": "armory/p/impaler/tentacle-armor-3-side.webp"
+   },
+   "Torso Armor (2)": {
+    "rear": "armory/p/impaler/torso-armor-2-rear.webp",
+    "side": "armory/p/impaler/torso-armor-2-side.webp"
+   },
+   "Underside": {
+    "front": "armory/p/impaler/underside-front.webp"
+   }
+  },
+  "Charger Behemoth": {
+   "Butt": {
+    "rear": "armory/p/charger-behemoth/butt-rear.webp",
+    "side": "armory/p/charger-behemoth/butt-side.webp"
+   },
+   "Claws (2)": {
+    "front": "armory/p/charger-behemoth/claws-2-front.webp",
+    "side": "armory/p/charger-behemoth/claws-2-side.webp"
+   },
+   "Front Leg Armor (2)": {
+    "front": "armory/p/charger-behemoth/front-leg-armor-2-front.webp",
+    "side": "armory/p/charger-behemoth/front-leg-armor-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/charger-behemoth/head-front.webp",
+    "side": "armory/p/charger-behemoth/head-side.webp"
+   },
+   "Inner Flesh": {
+    "front": "armory/p/charger-behemoth/inner-flesh-front.webp"
+   },
+   "Leg Flesh (4)": {
+    "front": "armory/p/charger-behemoth/leg-flesh-4-front.webp",
+    "side": "armory/p/charger-behemoth/leg-flesh-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/charger-behemoth/main-front.webp"
+   },
+   "Rear Armor Plates": {
+    "front": "armory/p/charger-behemoth/rear-armor-plates-front.webp",
+    "rear": "armory/p/charger-behemoth/rear-armor-plates-rear.webp"
+   },
+   "Rear Leg Armor (2)": {
+    "front": "armory/p/charger-behemoth/rear-leg-armor-2-front.webp",
+    "side": "armory/p/charger-behemoth/rear-leg-armor-2-side.webp"
+   },
+   "Torso Armor (2)": {
+    "front": "armory/p/charger-behemoth/torso-armor-2-front.webp",
+    "side": "armory/p/charger-behemoth/torso-armor-2-side.webp"
+   },
+   "Underside": {
+    "front": "armory/p/charger-behemoth/underside-front.webp",
+    "side": "armory/p/charger-behemoth/underside-side.webp"
+   }
+  },
+  "Charger": {
+   "Butt": {
+    "rear": "armory/p/charger/butt-rear.webp",
+    "side": "armory/p/charger/butt-side.webp"
+   },
+   "Claws (2)": {
+    "front": "armory/p/charger/claws-2-front.webp",
+    "side": "armory/p/charger/claws-2-side.webp"
+   },
+   "Front Leg Armor (2)": {
+    "front": "armory/p/charger/front-leg-armor-2-front.webp",
+    "side": "armory/p/charger/front-leg-armor-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/charger/head-front.webp",
+    "side": "armory/p/charger/head-side.webp"
+   },
+   "Inner Flesh": {
+    "front": "armory/p/charger/inner-flesh-front.webp"
+   },
+   "Leg Flesh (4)": {
+    "front": "armory/p/charger/leg-flesh-4-front.webp",
+    "side": "armory/p/charger/leg-flesh-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/charger/main-front.webp"
+   },
+   "Rear Armor Plates": {
+    "rear": "armory/p/charger/rear-armor-plates-rear.webp",
+    "side": "armory/p/charger/rear-armor-plates-side.webp"
+   },
+   "Rear Leg Armor (2)": {
+    "front": "armory/p/charger/rear-leg-armor-2-front.webp",
+    "side": "armory/p/charger/rear-leg-armor-2-side.webp"
+   },
+   "Torso Armor (2)": {
+    "front": "armory/p/charger/torso-armor-2-front.webp",
+    "side": "armory/p/charger/torso-armor-2-side.webp"
+   },
+   "Underside": {
+    "front": "armory/p/charger/underside-front.webp",
+    "side": "armory/p/charger/underside-side.webp"
+   }
+  },
+  "Caustic Charger": {
+   "Butt": {
+    "rear": "armory/p/caustic-charger/butt-rear.webp",
+    "side": "armory/p/caustic-charger/butt-side.webp"
+   },
+   "Claws (2)": {
+    "front": "armory/p/caustic-charger/claws-2-front.webp",
+    "side": "armory/p/caustic-charger/claws-2-side.webp"
+   },
+   "Front Leg Armor (2)": {
+    "front": "armory/p/caustic-charger/front-leg-armor-2-front.webp",
+    "side": "armory/p/caustic-charger/front-leg-armor-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/caustic-charger/head-front.webp",
+    "side": "armory/p/caustic-charger/head-side.webp"
+   },
+   "Inner Flesh": {
+    "front": "armory/p/caustic-charger/inner-flesh-front.webp"
+   },
+   "Leg Flesh (4)": {
+    "front": "armory/p/caustic-charger/leg-flesh-4-front.webp",
+    "side": "armory/p/caustic-charger/leg-flesh-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/caustic-charger/main-front.webp"
+   },
+   "Rear Armor Plates": {
+    "rear": "armory/p/caustic-charger/rear-armor-plates-rear.webp",
+    "side": "armory/p/caustic-charger/rear-armor-plates-side.webp"
+   },
+   "Rear Leg Armor (2)": {
+    "front": "armory/p/caustic-charger/rear-leg-armor-2-front.webp",
+    "side": "armory/p/caustic-charger/rear-leg-armor-2-side.webp"
+   },
+   "Spore Flesh (6)": {
+    "front": "armory/p/caustic-charger/spore-flesh-6-front.webp",
+    "rear": "armory/p/caustic-charger/spore-flesh-6-rear.webp",
+    "side": "armory/p/caustic-charger/spore-flesh-6-side.webp"
+   },
+   "Torso Armor (2)": {
+    "front": "armory/p/caustic-charger/torso-armor-2-front.webp",
+    "side": "armory/p/caustic-charger/torso-armor-2-side.webp"
+   },
+   "Underside": {
+    "front": "armory/p/caustic-charger/underside-front.webp",
+    "side": "armory/p/caustic-charger/underside-side.webp"
+   }
+  },
+  "Rupture Charger": {
+   "Butt": {
+    "rear": "armory/p/rupture-charger/butt-rear.webp",
+    "side": "armory/p/rupture-charger/butt-side.webp"
+   },
+   "Claws (2)": {
+    "front": "armory/p/rupture-charger/claws-2-front.webp",
+    "side": "armory/p/rupture-charger/claws-2-side.webp"
+   },
+   "Front Leg Armor (2)": {
+    "front": "armory/p/rupture-charger/front-leg-armor-2-front.webp",
+    "side": "armory/p/rupture-charger/front-leg-armor-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/rupture-charger/head-front.webp",
+    "side": "armory/p/rupture-charger/head-side.webp"
+   },
+   "Inner Flesh": {
+    "front": "armory/p/rupture-charger/inner-flesh-front.webp"
+   },
+   "Leg Flesh (4)": {
+    "front": "armory/p/rupture-charger/leg-flesh-4-front.webp",
+    "side": "armory/p/rupture-charger/leg-flesh-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/rupture-charger/main-front.webp"
+   },
+   "Rear Armor Plates": {
+    "rear": "armory/p/rupture-charger/rear-armor-plates-rear.webp",
+    "side": "armory/p/rupture-charger/rear-armor-plates-side.webp"
+   },
+   "Rear Leg Armor (2)": {
+    "rear": "armory/p/rupture-charger/rear-leg-armor-2-rear.webp",
+    "side": "armory/p/rupture-charger/rear-leg-armor-2-side.webp"
+   },
+   "Torso Armor (2)": {
+    "rear": "armory/p/rupture-charger/torso-armor-2-rear.webp",
+    "side": "armory/p/rupture-charger/torso-armor-2-side.webp"
+   },
+   "Underside": {
+    "front": "armory/p/rupture-charger/underside-front.webp",
+    "side": "armory/p/rupture-charger/underside-side.webp"
+   }
+  },
+  "Alpha Commander": {
+   "Claws (2)": {
+    "front": "armory/p/alpha-commander/claws-2-front.webp",
+    "side": "armory/p/alpha-commander/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/alpha-commander/head-front.webp",
+    "side": "armory/p/alpha-commander/head-side.webp"
+   },
+   "Legs (4)": {
+    "front": "armory/p/alpha-commander/legs-4-front.webp",
+    "side": "armory/p/alpha-commander/legs-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/alpha-commander/main-front.webp",
+    "side": "armory/p/alpha-commander/main-side.webp"
+   }
+  },
+  "Brood Commander": {
+   "Claws (2)": {
+    "front": "armory/p/brood-commander/claws-2-front.webp",
+    "side": "armory/p/brood-commander/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/brood-commander/head-front.webp",
+    "side": "armory/p/brood-commander/head-side.webp"
+   },
+   "Legs (4)": {
+    "front": "armory/p/brood-commander/legs-4-front.webp",
+    "side": "armory/p/brood-commander/legs-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/brood-commander/main-front.webp",
+    "side": "armory/p/brood-commander/main-side.webp"
+   }
+  },
+  "Stalker": {
+   "Body Armor": {
+    "front": "armory/p/stalker/body-armor-front.webp",
+    "rear": "armory/p/stalker/body-armor-rear.webp",
+    "side": "armory/p/stalker/body-armor-side.webp"
+   },
+   "Claws (2)": {
+    "front": "armory/p/stalker/claws-2-front.webp",
+    "side": "armory/p/stalker/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/stalker/head-front.webp",
+    "side": "armory/p/stalker/head-side.webp"
+   },
+   "Legs (4)": {
+    "front": "armory/p/stalker/legs-4-front.webp",
+    "side": "armory/p/stalker/legs-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/stalker/main-front.webp",
+    "side": "armory/p/stalker/main-side.webp"
+   },
+   "Wings": {
+    "front": "armory/p/stalker/wings-front.webp"
+   }
+  },
+  "Caustic Spewer": {
+   "Butt": {
+    "front": "armory/p/caustic-spewer/butt-front.webp",
+    "rear": "armory/p/caustic-spewer/butt-rear.webp",
+    "side": "armory/p/caustic-spewer/butt-side.webp"
+   },
+   "Front Legs (2)": {
+    "front": "armory/p/caustic-spewer/front-legs-2-front.webp",
+    "side": "armory/p/caustic-spewer/front-legs-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/caustic-spewer/head-front.webp",
+    "side": "armory/p/caustic-spewer/head-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/caustic-spewer/main-front.webp",
+    "side": "armory/p/caustic-spewer/main-side.webp"
+   },
+   "Mouth": {
+    "front": "armory/p/caustic-spewer/mouth-front.webp"
+   },
+   "Spinal Plates": {
+    "front": "armory/p/caustic-spewer/spinal-plates-front.webp",
+    "rear": "armory/p/caustic-spewer/spinal-plates-rear.webp",
+    "side": "armory/p/caustic-spewer/spinal-plates-side.webp"
+   }
+  },
+  "Nursing Spewer": {
+   "Butt": {
+    "front": "armory/p/nursing-spewer/butt-front.webp",
+    "rear": "armory/p/nursing-spewer/butt-rear.webp",
+    "side": "armory/p/nursing-spewer/butt-side.webp"
+   },
+   "Front Legs (2)": {
+    "front": "armory/p/nursing-spewer/front-legs-2-front.webp",
+    "side": "armory/p/nursing-spewer/front-legs-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/nursing-spewer/head-front.webp",
+    "side": "armory/p/nursing-spewer/head-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/nursing-spewer/main-front.webp",
+    "side": "armory/p/nursing-spewer/main-side.webp"
+   },
+   "Mouth": {
+    "front": "armory/p/nursing-spewer/mouth-front.webp"
+   },
+   "Rear Legs (2)": {
+    "front": "armory/p/nursing-spewer/rear-legs-2-front.webp",
+    "side": "armory/p/nursing-spewer/rear-legs-2-side.webp"
+   },
+   "Spinal Plates": {
+    "front": "armory/p/nursing-spewer/spinal-plates-front.webp",
+    "rear": "armory/p/nursing-spewer/spinal-plates-rear.webp",
+    "side": "armory/p/nursing-spewer/spinal-plates-side.webp"
+   }
+  },
+  "Rupture Spewer": {
+   "Butt": {
+    "front": "armory/p/rupture-spewer/butt-front.webp",
+    "rear": "armory/p/rupture-spewer/butt-rear.webp",
+    "side": "armory/p/rupture-spewer/butt-side.webp"
+   },
+   "Front Legs (2)": {
+    "front": "armory/p/rupture-spewer/front-legs-2-front.webp",
+    "side": "armory/p/rupture-spewer/front-legs-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/rupture-spewer/head-front.webp",
+    "side": "armory/p/rupture-spewer/head-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/rupture-spewer/main-front.webp",
+    "side": "armory/p/rupture-spewer/main-side.webp"
+   },
+   "Mouth": {
+    "front": "armory/p/rupture-spewer/mouth-front.webp"
+   },
+   "Rear Legs (2)": {
+    "front": "armory/p/rupture-spewer/rear-legs-2-front.webp",
+    "side": "armory/p/rupture-spewer/rear-legs-2-side.webp"
+   },
+   "Spinal Plates": {
+    "front": "armory/p/rupture-spewer/spinal-plates-front.webp",
+    "rear": "armory/p/rupture-spewer/spinal-plates-rear.webp",
+    "side": "armory/p/rupture-spewer/spinal-plates-side.webp"
+   }
+  },
+  "Noxious Spewer": {
+   "Butt": {
+    "front": "armory/p/noxious-spewer/butt-front.webp",
+    "rear": "armory/p/noxious-spewer/butt-rear.webp",
+    "side": "armory/p/noxious-spewer/butt-side.webp"
+   },
+   "Front Legs (2)": {
+    "front": "armory/p/noxious-spewer/front-legs-2-front.webp",
+    "side": "armory/p/noxious-spewer/front-legs-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/noxious-spewer/head-front.webp",
+    "side": "armory/p/noxious-spewer/head-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/noxious-spewer/main-front.webp",
+    "side": "armory/p/noxious-spewer/main-side.webp"
+   },
+   "Mouth": {
+    "front": "armory/p/noxious-spewer/mouth-front.webp"
+   },
+   "Spinal Plates": {
+    "front": "armory/p/noxious-spewer/spinal-plates-front.webp",
+    "rear": "armory/p/noxious-spewer/spinal-plates-rear.webp",
+    "side": "armory/p/noxious-spewer/spinal-plates-side.webp"
+   }
+  },
+  "Predator Stalker": {
+   "Body Armor": {
+    "front": "armory/p/predator-stalker/body-armor-front.webp",
+    "side": "armory/p/predator-stalker/body-armor-side.webp"
+   },
+   "Claws (2)": {
+    "front": "armory/p/predator-stalker/claws-2-front.webp",
+    "side": "armory/p/predator-stalker/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/predator-stalker/head-front.webp",
+    "side": "armory/p/predator-stalker/head-side.webp"
+   },
+   "Left Legs (2)": {
+    "front": "armory/p/predator-stalker/left-legs-2-front.webp"
+   },
+   "Main": {
+    "front": "armory/p/predator-stalker/main-front.webp",
+    "side": "armory/p/predator-stalker/main-side.webp"
+   },
+   "Right Legs (2)": {
+    "front": "armory/p/predator-stalker/right-legs-2-front.webp",
+    "side": "armory/p/predator-stalker/right-legs-2-side.webp"
+   },
+   "Wings": {
+    "front": "armory/p/predator-stalker/wings-front.webp"
+   }
+  },
+  "Hive Guard": {
+   "Claws (2)": {
+    "front": "armory/p/hive-guard/claws-2-front.webp",
+    "side": "armory/p/hive-guard/claws-2-side.webp"
+   },
+   "Frontal Tarsal Plate Armor (2)": {
+    "front": "armory/p/hive-guard/frontal-tarsal-plate-armor-2-front.webp",
+    "side": "armory/p/hive-guard/frontal-tarsal-plate-armor-2-side.webp"
+   },
+   "Front Legs (2)": {
+    "front": "armory/p/hive-guard/front-legs-2-front.webp",
+    "side": "armory/p/hive-guard/front-legs-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/hive-guard/head-front.webp",
+    "side": "armory/p/hive-guard/head-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/hive-guard/main-front.webp",
+    "side": "armory/p/hive-guard/main-side.webp"
+   }
+  },
+  "Caustic Warrior": {
+   "Claws (2)": {
+    "front": "armory/p/caustic-warrior/claws-2-front.webp",
+    "side": "armory/p/caustic-warrior/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/caustic-warrior/head-front.webp",
+    "side": "armory/p/caustic-warrior/head-side.webp"
+   },
+   "Legs(4)": {
+    "front": "armory/p/caustic-warrior/legs-4-front.webp",
+    "side": "armory/p/caustic-warrior/legs-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/caustic-warrior/main-front.webp",
+    "side": "armory/p/caustic-warrior/main-side.webp"
+   }
+  },
+  "Alpha Warrior": {
+   "Claws (2)": {
+    "front": "armory/p/alpha-warrior/claws-2-front.webp",
+    "side": "armory/p/alpha-warrior/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/alpha-warrior/head-front.webp",
+    "side": "armory/p/alpha-warrior/head-side.webp"
+   },
+   "Legs (4)": {
+    "front": "armory/p/alpha-warrior/legs-4-front.webp",
+    "side": "armory/p/alpha-warrior/legs-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/alpha-warrior/main-front.webp",
+    "side": "armory/p/alpha-warrior/main-side.webp"
+   }
+  },
+  "Spore Burst Warrior": {
+   "Claws (2)": {
+    "front": "armory/p/spore-burst-warrior/claws-2-front.webp",
+    "side": "armory/p/spore-burst-warrior/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/spore-burst-warrior/head-front.webp",
+    "side": "armory/p/spore-burst-warrior/head-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/spore-burst-warrior/main-front.webp",
+    "side": "armory/p/spore-burst-warrior/main-side.webp"
+   }
+  },
+  "Warrior": {
+   "Claws (2)": {
+    "front": "armory/p/warrior/claws-2-front.webp",
+    "side": "armory/p/warrior/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/warrior/head-front.webp",
+    "side": "armory/p/warrior/head-side.webp"
+   },
+   "Legs (4)": {
+    "front": "armory/p/warrior/legs-4-front.webp",
+    "side": "armory/p/warrior/legs-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/warrior/main-front.webp",
+    "side": "armory/p/warrior/main-side.webp"
+   }
+  },
+  "Rupture Warrior": {
+   "Claws (2)": {
+    "front": "armory/p/rupture-warrior/claws-2-front.webp",
+    "side": "armory/p/rupture-warrior/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/rupture-warrior/head-front.webp",
+    "side": "armory/p/rupture-warrior/head-side.webp"
+   },
+   "Legs (4)": {
+    "front": "armory/p/rupture-warrior/legs-4-front.webp",
+    "side": "armory/p/rupture-warrior/legs-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/rupture-warrior/main-front.webp",
+    "side": "armory/p/rupture-warrior/main-side.webp"
+   }
+  },
+  "Predator Hunter": {
+   "Claws (2)": {
+    "front": "armory/p/predator-hunter/claws-2-front.webp",
+    "side": "armory/p/predator-hunter/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/predator-hunter/head-front.webp",
+    "side": "armory/p/predator-hunter/head-side.webp"
+   },
+   "Legs (4)": {
+    "front": "armory/p/predator-hunter/legs-4-front.webp",
+    "side": "armory/p/predator-hunter/legs-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/predator-hunter/main-front.webp",
+    "side": "armory/p/predator-hunter/main-side.webp"
+   },
+   "Wings (2)": {
+    "front": "armory/p/predator-hunter/wings-2-front.webp"
+   }
+  },
+  "Spore Burst Hunter": {
+   "Claws (2)": {
+    "front": "armory/p/spore-burst-hunter/claws-2-front.webp",
+    "side": "armory/p/spore-burst-hunter/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/spore-burst-hunter/head-front.webp",
+    "side": "armory/p/spore-burst-hunter/head-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/spore-burst-hunter/main-front.webp",
+    "side": "armory/p/spore-burst-hunter/main-side.webp"
+   },
+   "Wings (2)": {
+    "front": "armory/p/spore-burst-hunter/wings-2-front.webp"
+   }
+  },
+  "Hunter": {
+   "Claws (2)": {
+    "front": "armory/p/hunter/claws-2-front.webp",
+    "side": "armory/p/hunter/claws-2-side.webp"
+   },
+   "Head": {
+    "front": "armory/p/hunter/head-front.webp",
+    "side": "armory/p/hunter/head-side.webp"
+   },
+   "Legs (4)": {
+    "front": "armory/p/hunter/legs-4-front.webp",
+    "side": "armory/p/hunter/legs-4-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/hunter/main-front.webp",
+    "side": "armory/p/hunter/main-side.webp"
+   },
+   "Wings (2)": {
+    "front": "armory/p/hunter/wings-2-front.webp"
+   }
+  },
+  "Scavenger": {
+   "Head": {
+    "front": "armory/p/scavenger/head-front.webp",
+    "side": "armory/p/scavenger/head-side.webp"
+   },
+   "Limbs (6)": {
+    "front": "armory/p/scavenger/limbs-6-front.webp",
+    "side": "armory/p/scavenger/limbs-6-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/scavenger/main-front.webp",
+    "side": "armory/p/scavenger/main-side.webp"
+   }
+  },
+  "Caustic Spitter": {
+   "Head": {
+    "front": "armory/p/caustic-spitter/head-front.webp",
+    "side": "armory/p/caustic-spitter/head-side.webp"
+   },
+   "Limbs (6)": {
+    "front": "armory/p/caustic-spitter/limbs-6-front.webp",
+    "side": "armory/p/caustic-spitter/limbs-6-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/caustic-spitter/main-front.webp",
+    "side": "armory/p/caustic-spitter/main-side.webp"
+   }
+  },
+  "Pouncer": {
+   "Head": {
+    "front": "armory/p/pouncer/head-front.webp",
+    "side": "armory/p/pouncer/head-side.webp"
+   },
+   "Limbs (6)": {
+    "front": "armory/p/pouncer/limbs-6-front.webp",
+    "side": "armory/p/pouncer/limbs-6-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/pouncer/main-front.webp",
+    "side": "armory/p/pouncer/main-side.webp"
+   }
+  },
+  "Spore Burst Scavenger": {
+   "Head": {
+    "front": "armory/p/spore-burst-scavenger/head-front.webp",
+    "side": "armory/p/spore-burst-scavenger/head-side.webp"
+   },
+   "Limbs (6)": {
+    "front": "armory/p/spore-burst-scavenger/limbs-6-front.webp",
+    "side": "armory/p/spore-burst-scavenger/limbs-6-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/spore-burst-scavenger/main-front.webp",
+    "side": "armory/p/spore-burst-scavenger/main-side.webp"
+   }
+  },
+  "Shrieker": {
+   "Head": {
+    "front": "armory/p/shrieker/head-front.webp",
+    "side": "armory/p/shrieker/head-side.webp"
+   },
+   "Limbs": {
+    "front": "armory/p/shrieker/limbs-front.webp",
+    "side": "armory/p/shrieker/limbs-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/shrieker/main-front.webp",
+    "side": "armory/p/shrieker/main-side.webp"
+   },
+   "Wings (2)": {
+    "front": "armory/p/shrieker/wings-2-front.webp",
+    "side": "armory/p/shrieker/wings-2-side.webp"
+   }
+  },
+  "Noxious Scavenger": {
+   "Head": {
+    "front": "armory/p/noxious-scavenger/head-front.webp",
+    "side": "armory/p/noxious-scavenger/head-side.webp"
+   },
+   "Limbs (6)": {
+    "front": "armory/p/noxious-scavenger/limbs-6-front.webp",
+    "side": "armory/p/noxious-scavenger/limbs-6-side.webp"
+   },
+   "Main": {
+    "front": "armory/p/noxious-scavenger/main-front.webp",
+    "side": "armory/p/noxious-scavenger/main-side.webp"
+   }
+  }
+ }
+}

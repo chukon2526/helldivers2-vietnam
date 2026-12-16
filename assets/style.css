@@ -1365,3 +1365,76 @@ html.zoomed body.fit { height: calc(100vh / var(--z)); height: calc(100dvh / var
 .online-eye { font-size: 11px; opacity: .8; }
 .online-short { display: none; }
 @media (max-width: 720px) { .online-full { display: none; } .online-short { display: inline; } }
+
+/* ===== Điểm Yếu kiểu mới (17/12): lưới quái + trang chi tiết có ảnh tô sáng bộ phận và bảng sát thương ===== */
+.dy-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; margin-bottom: 26px; }
+.dy-tile { display: flex; flex-direction: column; text-decoration: none; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--fc); transition: transform .15s, border-color .15s, box-shadow .15s; }
+.dy-tile:hover, .dy-tile:focus-visible { transform: translateY(-2px); border-color: var(--fc); box-shadow: 0 6px 18px rgba(0,0,0,.4); outline: none; }
+.dy-tile-img { position: relative; aspect-ratio: 1; background: radial-gradient(circle at 50% 55%, color-mix(in srgb, var(--fc) 14%, #0c0f12), #080a0c 70%); }
+.dy-tile-img img { position: absolute; inset: 6%; width: 88%; height: 88%; object-fit: contain; }
+.dy-av { position: absolute; left: 6px; top: 6px; font: 700 11px "Chakra Petch", sans-serif; background: rgba(0,0,0,.7); border: 1px solid var(--line); padding: 1px 6px; color: #cfd6de; }
+.dy-has { position: absolute; right: 6px; top: 6px; font: 700 10px "Chakra Petch", sans-serif; background: rgba(255,225,0,.14); color: var(--accent); border: 1px solid rgba(255,225,0,.4); padding: 1px 6px; text-transform: uppercase; letter-spacing: .04em; }
+.dy-tile-body { padding: 8px 10px 10px; display: flex; flex-direction: column; gap: 3px; }
+.dy-tile-name { font: 700 15px "Chakra Petch", sans-serif; text-transform: uppercase; color: var(--fc); line-height: 1.2; }
+.dy-tile-meta { color: var(--muted); font-size: 12px; }
+.dy-tile-weak { font-size: 12px; color: #dfe4ea; line-height: 1.35; }
+.dy-tile-weak span { color: var(--accent); font-weight: 700; }
+.view.enter .dy-tile { animation: itemIn .45s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(.04s + var(--i, 0) * .02s); }
+
+.dy-back { display: inline-block; margin: 2px 0 12px; color: var(--accent); text-decoration: none; font: 700 13px "Chakra Petch", sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+.dy-back:hover { text-decoration: underline; }
+.dy-d-head { border-left: 4px solid var(--fc); padding-left: 14px; margin-bottom: 16px; }
+.dy-d-name { margin: 0 0 6px; font: 800 clamp(24px, 3vw, 34px)/1.1 "Montserrat", sans-serif; text-transform: uppercase; color: var(--fc); }
+.dy-d-meta { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--muted); font-size: 13px; }
+.dy-fac-chip { color: var(--fc); font-weight: 700; }
+.dy-d-grid { display: grid; grid-template-columns: minmax(300px, 440px) 1fr; gap: 20px; align-items: start; }
+.dy-viewer { position: sticky; top: calc(var(--hdr-h, 110px) + 10px); background: var(--panel); border: 1px solid var(--line); padding: 10px; }
+.dy-stage { position: relative; aspect-ratio: 1; display: grid; place-items: center; background: radial-gradient(circle at 50% 55%, color-mix(in srgb, var(--fc) 12%, #0c0f12), #080a0c 72%); overflow: hidden; }
+.dy-stage > .qt-weak-fig { width: 100%; max-width: none; border: 0; background: none; }
+.dy-stage > img { width: 92%; height: 92%; object-fit: contain; }
+.dy-part-img { width: 100%; height: 100%; object-fit: contain; animation: dyFade .2s ease-out; }
+@keyframes dyFade { from { opacity: .3; } to { opacity: 1; } }
+.dy-noimg { color: var(--muted); font-size: 13px; padding: 20px; text-align: center; }
+.dy-cap { margin-top: 8px; font: 700 13px "Chakra Petch", sans-serif; color: #fff; letter-spacing: .04em; min-height: 1.4em; }
+.dy-views { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.dy-vbtn { all: unset; cursor: pointer; padding: 4px 10px; border: 1px solid var(--line); font: 700 12px "Chakra Petch", sans-serif; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.dy-vbtn:hover, .dy-vbtn:focus-visible { color: var(--text); border-color: #556; }
+.dy-vbtn.active { color: #0a0c0f; background: var(--accent); border-color: var(--accent); }
+.dy-summary { background: rgba(63,182,255,.07); border-left: 3px solid #3fb6ff; padding: 10px 14px; margin-bottom: 12px; }
+.dy-summary b { display: block; font: 700 12px "Chakra Petch", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #3fb6ff; margin-bottom: 4px; }
+.dy-summary p { margin: 0; line-height: 1.6; font-size: 14px; }
+.dy-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.dy-pick-l { font: 700 12px "Chakra Petch", sans-serif; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.dy-wsel { min-width: 240px; }
+.dy-winfo { flex-basis: 100%; color: var(--muted); font-size: 12px; }
+.dy-table-wrap { overflow-x: auto; border: 1px solid var(--line); }
+.dy-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.dy-table th { text-align: left; font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 8px 10px; background: #101419; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.dy-table td { padding: 8px 10px; border-bottom: 1px solid #1d232b; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dy-table tbody tr:not(.dy-note) { cursor: pointer; transition: background .12s; }
+.dy-table tbody tr:not(.dy-note):hover { background: rgba(255,255,255,.04); }
+.dy-table tr.on { background: rgba(255,225,0,.08) !important; box-shadow: inset 3px 0 0 var(--accent); }
+.dy-table tr.weak td:first-child { color: #fff; }
+.dy-table tr.weak { background: rgba(255,225,0,.035); }
+.dy-pn { display: flex; align-items: center; gap: 6px; white-space: normal !important; min-width: 170px; }
+.dy-num { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: #e8322b; color: #fff; font: 700 10px "Chakra Petch", sans-serif; flex: none; }
+.dy-skull { color: #ff8a80; }
+.dy-weak-tag { font: 700 10px "Chakra Petch", sans-serif; letter-spacing: .06em; color: #0a0c0f; background: var(--accent); padding: 1px 5px; }
+.dy-camera { color: var(--muted); font-size: 11px; margin-left: auto; }
+.dy-table tr.st-full td:nth-child(n+4) { color: #6fdc8c; }
+.dy-table tr.st-half td:nth-child(n+4) { color: var(--accent); }
+.dy-bounce { color: #ff6b6b !important; font-weight: 700; }
+.dy-note td { white-space: normal; color: #b9c3ce; font-size: 13px; padding-top: 0; line-height: 1.5; cursor: default; }
+.dy-legend { font-size: 12px; color: var(--muted); margin: 8px 0 4px; }
+.dy-legend .lg-full { color: #6fdc8c; } .dy-legend .lg-half { color: var(--accent); } .dy-legend .lg-bounce { color: #ff6b6b; }
+.dy-est { font-size: 12px; color: var(--muted); margin: 0 0 12px; }
+.dy-calc { display: inline-block; text-decoration: none; }
+@media (max-width: 900px) {
+  .dy-d-grid { grid-template-columns: 1fr; }
+  .dy-viewer { position: static; max-width: 440px; width: 100%; margin: 0 auto; }
+  .dy-tiles { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+  .dy-wsel { min-width: 0; flex: 1; }
+}
+.dy-d-grid > * { min-width: 0; }
+.dy-pick select { max-width: 100%; }
+@media (max-width: 900px) { .dy-pick .wk-sel { flex: 1 1 140px; } }

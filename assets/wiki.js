@@ -543,7 +543,7 @@
   }
 
   // Cho tab Quân Trang / Điểm Yếu dùng chung thẻ điểm yếu địch
-  window.HD2Wiki = { load, enemies: () => D.enemies, enemyCard: (name) => { const e = D.enemies.find((x) => x.name === name); return e ? enemyDetail(e, true) : null; } };
+  window.HD2Wiki = { load, data: () => D, partVi, AV, enemies: () => D.enemies, enemyCard: (name) => { const e = D.enemies.find((x) => x.name === name); return e ? enemyDetail(e, true) : null; } };
   // Cho tab khác mở thẳng một mục Wiki
   window.openWiki = (cat, filter) => { const c = OLD[cat] || cat; if (filter) Object.assign(ls(c), { f: filter, sub: "all", q: "" }); location.hash = "#wiki/" + c; };
 

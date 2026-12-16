@@ -39,6 +39,10 @@ jobs:
         continue-on-error: true
         run: node scripts/armor.mjs
 
+      - name: Chỉ số sát thương súng (máy tính tab Điểm Yếu)
+        continue-on-error: true
+        run: node scripts/weapon-stats.mjs
+
       - name: Dịch mô tả và điểm yếu địch (Gemini)
         continue-on-error: true
         env:
