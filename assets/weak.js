@@ -382,14 +382,17 @@
 
     const right = el("div", "dm-right");
     // Cột phải dành trọn cho máy tính sát thương: chọn súng + bảng mọi bộ phận. Thẻ "Nên bắn vào đâu" nằm dưới ảnh bên trái.
-    right.append(pick, legend, allWrap);
+    // 3 cột: [ảnh + tổng quan] [Nên bắn vào đâu] [Tính sát thương]; bảng mọi bộ phận nằm dưới, trải hết bề ngang
+    right.append(pick);
     const left = el("div", "dm-left");
-    left.append(viewer, weakWrap);
+    left.append(viewer);
+    const mid = el("div", "dm-mid");
+    mid.append(weakWrap);
     const grid = el("div", "dm-grid");
-    grid.append(left, right);
+    grid.append(left, mid, right);
     box.append(head);
     if (summary) box.append(summary);
-    box.append(grid, foot);
+    box.append(grid, legend, allWrap, foot);
     cur = { e };
     draw();
     overview();

@@ -1597,3 +1597,30 @@ body.dm-lock { overflow: hidden; }
   .dm-grid { grid-template-columns: 1fr; }
   .dm-left .dm-viewer { max-width: 420px; width: 100%; margin: 0 auto; }
 }
+/* Pop up v4: 3 cột bằng nhau theo hình mẫu của người dùng */
+.dy-modal { width: min(1400px, calc(100vw - 32px)); }
+.dm-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; height: min(680px, calc(100dvh - 230px)); min-height: 520px; }
+.dm-left, .dm-mid, .dm-right { min-height: 0; height: 100%; }
+.dm-left { overflow-y: auto; scrollbar-width: thin; }
+.dm-left .dm-viewer { position: static; max-width: none; }
+.dm-mid { display: flex; flex-direction: column; overflow: hidden; background: #0d1116; border: 1px solid var(--line); }
+.dm-mid .dm-weak { flex: 1; min-height: 0; overflow-y: auto; padding: 12px; scrollbar-width: thin; scrollbar-color: #3a434e transparent; }
+.dm-right { display: flex; flex-direction: column; overflow: hidden; }
+.dm-right .dm-pick { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.dm-right .dm-wgrid { flex: 1; min-height: 0; max-height: none; }
+.dm-weak .dm-wcard { flex-direction: row; }
+.dm-weak .dm-wthumb { width: 96px; height: 64px; aspect-ratio: auto; }
+.dm-wrow { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
+.dm-legend { margin: 14px 0 0; }
+@media (max-width: 1100px) {
+  .dm-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); height: auto; min-height: 0; }
+  .dm-left { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr); max-width: 520px; width: 100%; margin: 0 auto; height: auto; overflow: visible; }
+  .dm-mid, .dm-right { height: 560px; }
+}
+@media (max-width: 760px) {
+  .dm-grid { grid-template-columns: 1fr; }
+  .dm-mid { height: auto; overflow: visible; }
+  .dm-mid .dm-weak { overflow: visible; }
+  .dm-right { height: auto; overflow: visible; }
+  .dm-right .dm-wgrid { max-height: 340px; }
+}
