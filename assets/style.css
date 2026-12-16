@@ -1343,15 +1343,10 @@ body.lore-red .tab-ink { background: #ff3b30 !important; }
 /* Màn rộng: Strohmann News chỉ cao vừa nội dung, phần dưới dành cho Mệnh Lệnh và Chiến dịch */
 @media (min-width: 1560px) { body.fit .ov-right { grid-template-rows: auto minmax(0, 1fr); } }
 /* Màn 2K/4K (không phóng to trong máy): phóng cả trang cho chữ và khung không bé tí */
-@media (min-width: 2300px) { html { --z: 1.2; } }
-@media (min-width: 2700px) { html { --z: 1.4; } }
-@media (min-width: 3200px) { html { --z: 1.65; } }
-@media (min-width: 3600px) { html { --z: 1.9; } }
-@media (min-width: 2300px) {
-  html { zoom: var(--z); }
-  /* khi phóng, 100vh bị nhân theo; chia lại để Tổng Quan vẫn vừa khít một màn */
-  body.fit { height: calc(100vh / var(--z)); height: calc(100dvh / var(--z)); }
-}
+/* Mức phóng do script đầu trang tính (chỉ khi màn thật sự to và người xem không tự zoom trình duyệt) */
+html.zoomed { zoom: var(--z); }
+/* khi phóng, 100vh bị nhân theo; chia lại để Tổng Quan vẫn vừa khít một màn */
+html.zoomed body.fit { height: calc(100vh / var(--z)); height: calc(100dvh / var(--z)); }
 
 /* ===== Chấm điểm yếu kiểu chú thích (15/12): vòng rỗng + đường mảnh + số ở mép ảnh, không che mặt địch ===== */
 .qt-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 1; }

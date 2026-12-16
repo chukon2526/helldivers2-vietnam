@@ -950,8 +950,11 @@
     let ink = nav && nav.querySelector(".tab-ink");
     if (!nav || !a) return;
     if (!ink) { ink = el("span", "tab-ink"); nav.append(ink); }
-    ink.style.width = a.offsetWidth + "px";
-    ink.style.transform = `translateX(${a.offsetLeft - nav.offsetLeft}px)`;
+    // Đo theo khung thật rồi chia cho mức phóng to (màn 2K/4K dùng CSS zoom), kẻo vạch lệch sang tab khác
+    const z = parseFloat(getComputedStyle(document.documentElement).zoom) || 1;
+    const ra = a.getBoundingClientRect(), rn = nav.getBoundingClientRect();
+    ink.style.width = ra.width / z + "px";
+    ink.style.transform = `translateX(${(ra.left - rn.left) / z}px)`;
   }
   function playEnter(view) {
     if (!view || REDUCED.matches) return;
@@ -959,6 +962,8 @@
     clearTimeout(view._enterT); view._enterT = setTimeout(() => view.classList.remove("enter"), 1400);
   }
   window.addEventListener("resize", () => moveTabInk());
+  // Zoom trình duyệt, đổi cỡ chữ, tải xong phông… làm thanh tab đổi kích thước: đo lại vạch vàng
+  if (window.ResizeObserver && $(".tabs")) new ResizeObserver(() => moveTabInk()).observe($(".tabs"));
   document.fonts?.ready.then(moveTabInk);
   const FIT_MQ = window.matchMedia("(min-width: 1181px) and (min-height: 620px)");
   FIT_MQ.addEventListener?.("change", route);
