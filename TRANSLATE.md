@@ -59,7 +59,7 @@ Bản dịch người dùng tự sửa (`"manual": true` trong `data/translation
 
 ## Bảng thuật ngữ
 
-Bảng đầy đủ nằm ở `GLOSSARY.md` (máy dịch đọc kèm mỗi lượt). Bảng dưới chỉ là bản tóm tắt; khác nhau thì làm theo `GLOSSARY.md`.
+Lời nhắc chính của máy dịch nằm ở `PROMPT-DICH.md` (người dùng duyệt, ưu tiên cao nhất). Bảng đầy đủ ở `GLOSSARY.md`. Bảng dưới chỉ là tóm tắt; khác nhau thì làm theo PROMPT-DICH → GLOSSARY.
 
 | Tiếng Anh | Tiếng Việt |
 |---|---|
@@ -70,7 +70,7 @@ Bảng đầy đủ nằm ở `GLOSSARY.md` (máy dịch đọc kèm mỗi lư�
 | Strategic Advisory | Tư Vấn Chiến Thuật |
 | Helldivers / Helldiver | "các Helldivers", "lực lượng Helldivers"; một người: "một Helldiver" |
 | Super Earth | Siêu Trái Đất |
-| Managed Democracy | Dân Chủ Có Quản Lý |
+| Managed Democracy | Dân Chủ Được Quản Lý |
 | Liberty / Freedom / Democracy | Tự Do / Tự Do / Dân Chủ |
 | High Command | Bộ Tư Lệnh Tối Cao |
 | Ministry of Truth / Defense / Science / Humanity | Bộ Chân Lý / Bộ Quốc Phòng / Bộ Khoa Học / Bộ Nhân Đạo |
@@ -80,8 +80,8 @@ Bảng đầy đủ nằm ở `GLOSSARY.md` (máy dịch đọc kèm mỗi lư�
 | liberate / liberation | giải phóng |
 | defend / hold | bảo vệ / giữ vững |
 | Stratagem | giữ nguyên; "Eagle Napalm Airstrike Stratagem" → "Stratagem Eagle Napalm Airstrike" |
-| Automaton, Terminid, Illuminate, Voteless, Fleshmob, Cyborg | giữ nguyên (không thêm "s" số nhiều) |
-| socialist / tyranny / dissident | xã hội chủ nghĩa / chuyên chế / phần tử bất đồng |
+| Automaton, Terminids, Illuminate, Fleshmob, Cyborg | giữ nguyên như bản gốc. Voteless → Lũ Phi Dân Chủ |
+| socialist / tyranny / dissident | đám xã hội chủ nghĩa / ách chuyên chế / phần tử bất đồng |
 | Medals | Huân Chương |
 | Requisition Slips | Phiếu Trưng Dụng |
 | Liber-tea | Trà Tự Do |

@@ -4,7 +4,7 @@ Bảng này dùng chung cho **máy dịch** (Gemini đọc kèm `TRANSLATE.md` m
 
 Cách dùng:
 - Cột **Tiếng Việt** là cách viết bắt buộc. Ghi "giữ nguyên" nghĩa là để tiếng Anh, đúng hoa thường.
-- Nếu bảng này khác với bảng ngắn trong `TRANSLATE.md` thì **làm theo bảng này**.
+- Thứ tự ưu tiên khi máy dịch: `PROMPT-DICH.md` (lời nhắc chính do người dùng duyệt) → bảng này → `TRANSLATE.md`.
 - Muốn sửa hay thêm từ: sửa thẳng vào bảng (hoặc nhắn Claude). Lượt dịch kế tiếp sẽ dùng bản mới.
 
 ---
@@ -16,7 +16,7 @@ Cách dùng:
 | Super Earth | Siêu Trái Đất | Vừa là quê nhà, vừa là tên gọi chính quyền |
 | Federation / Federation of Super Earth | Liên Bang / Liên Bang Siêu Trái Đất | |
 | Earth (trước khi thành Super Earth) | Trái Đất | |
-| Managed Democracy | Dân Chủ Có Quản Lý | |
+| Managed Democracy | Dân Chủ Được Quản Lý | |
 | High Command | Bộ Tư Lệnh Tối Cao | Lần sau trong cùng đoạn có thể gọi gọn "Bộ Tư Lệnh" |
 | Ministry of Truth | Bộ Chân Lý | |
 | Ministry of Defense | Bộ Quốc Phòng | |
@@ -72,7 +72,7 @@ Cách dùng:
 | Stratagem | Stratagem | "Eagle Napalm Airstrike Stratagem" → "Stratagem Eagle Napalm Airstrike" |
 | Reinforce / reinforcements | tiếp viện | |
 | Reinforcement Budget | quỹ tiếp viện | |
-| Democracy Space Station (DSS) | Trạm Không Gian Dân Chủ (DSS) | Lần sau gọi "DSS" |
+| Democracy Space Station (DSS) | Trạm Vũ Trụ Dân Chủ (DSS) | Lần sau gọi "DSS" |
 | Star of Peace | Ngôi Sao Hòa Bình (Star of Peace) | Lần đầu ghi cả hai, sau đó "Ngôi Sao Hòa Bình" |
 | megacity / Mega City | siêu đô thị | Tên thành phố giữ nguyên |
 | Maximum Security City | Thành Phố An Ninh Tối Đa | |
@@ -110,24 +110,26 @@ Cách dùng:
 | Database One | Database One | Giữ nguyên |
 | Vessel 00 | Vessel 00 | Giữ nguyên |
 | mind control | khống chế tâm trí | |
-| conversion (Voteless) | biến đổi | "bị biến thành Voteless" |
+| conversion (Voteless) | biến đổi | "bị biến thành Lũ Phi Dân Chủ" |
 
 ## 4. Phe địch và cách gọi
 
 | Tiếng Anh | Tiếng Việt | Ghi chú |
 |---|---|---|
-| Terminid / Terminids | Terminid | Không thêm "s" |
+| Terminid / Terminids | giữ nguyên như bản gốc | Gọi giọng khinh miệt: "lũ bọ" |
 | Bugs (thời Helldivers 1, hoặc tiếng lóng) | Bugs / lũ bọ | Văn tuyên truyền dùng "lũ bọ" |
 | Automaton / Automatons | Automaton | Không thêm "s" |
 | bots | quân máy / bọn máy | Không dùng "bot" trong văn bản tin |
 | Cyborg / Cyborgs | Cyborg | Không thêm "s". Người cải biến cơ thể, khác Automaton |
 | Illuminate | Illuminate | |
 | squids (tiếng lóng) | lũ mực | Chỉ dùng trong giọng tuyên truyền |
-| Voteless | Voteless | Không dịch. Cần giải thích: "người bị biến thành Voteless" |
+| Voteless | Lũ Phi Dân Chủ (hoặc Kẻ Phi Dân Chủ) | |
 | Fleshmob | Fleshmob | |
 | Overseer | Overseer | |
 | The Great Host | The Great Host | Tên hạm đội Illuminate, giữ nguyên |
-| Jet Brigade / Incineration Corps / Predator Strain / Spore Burst Strain / Rupture Strain | giữ nguyên | Tên các nhánh quân địch. Cần thì thêm "nhánh" phía trước |
+| Jet Brigade | Lữ đoàn Phản lực | |
+| Incineration Corps | Quân đoàn Hỏa thiêu | |
+| Predator Strain / Spore Burst Strain / Rupture Strain | giữ nguyên | Tên các nhánh Terminid. Cần thì thêm "nhánh" phía trước |
 | fleet | hạm đội | |
 | warship / cruiser | chiến hạm / tàu tuần dương | |
 | Factory Strider, Bile Spewer, Hive Lord… | giữ nguyên | Mọi tên loại địch giữ tiếng Anh, không thêm "s" |
@@ -140,14 +142,15 @@ Cách dùng:
 | Freedom / Liberty | Tự Do | Viết hoa khi là khẩu hiệu |
 | Democracy | Dân Chủ | Viết hoa khi là khẩu hiệu |
 | democratic / undemocratic | dân chủ / phi dân chủ | |
+| Anti-Democratic / Tyrannical | phản dân chủ / lũ mọi rợ | |
 | patriotic | yêu nước | |
-| socialist (nói về Automaton) | xã hội chủ nghĩa | |
-| collectivist | theo chủ nghĩa tập thể | "các đơn vị theo chủ nghĩa tập thể của chúng" |
+| socialist (nói về Automaton) | đám xã hội chủ nghĩa | |
+| collectivist | phe tập thể chủ nghĩa | "các đơn vị phe tập thể chủ nghĩa của chúng" |
 | Automaton forces / the bots (giọng mỉa) | binh đoàn Automaton / lũ máy móc | |
-| tyranny | chuyên chế | |
+| tyranny | ách chuyên chế | |
 | heroic sacrifice | hy sinh anh dũng | |
 | For Super Earth! | Vì Siêu Trái Đất! | |
-| Spread Managed Democracy | Lan tỏa Dân Chủ Có Quản Lý | |
+| Spread Managed Democracy | Lan tỏa Dân Chủ Được Quản Lý | |
 | glorious | vẻ vang | |
 | threat to Liberty | mối đe dọa với Tự Do | |
 | bittersweet victory | chiến thắng nhiều cay đắng | |
