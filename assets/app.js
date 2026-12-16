@@ -942,7 +942,8 @@
     if (!prev || prev.id !== target) playEnter(document.getElementById(target));
     // Máy tính đủ rộng: Tổng Quan vừa khít một màn hình, từng cột tự cuộn bên trong.
     document.body.classList.toggle("fit", target === "tong-quan" && FIT_MQ.matches);
-    window.scrollTo({ top: 0 });
+    // Mở/đóng pop up chi tiết trong tab Điểm Yếu (#diem-yeu/<tên>) thì giữ nguyên chỗ đang cuộn
+    if (!(prev && prev.id === target && target === "diem-yeu")) window.scrollTo({ top: 0 });
   }
   // Hiệu ứng: vạch chân tab trượt theo tab đang chọn, trang mới hiện dần lên
   function moveTabInk() {

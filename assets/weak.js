@@ -97,8 +97,7 @@
     if (e.health) meta.push("Máu " + nf.format(e.health));
     if (e.minDifficulty) meta.push("Cấp " + e.minDifficulty + "+");
     body.append(el("small", "dy-tile-meta", meta.join(" · ")));
-    const wl = weakLabels(e);
-    if (wl.length) { const w = el("small", "dy-tile-weak"); w.append(el("span", null, "Điểm yếu: "), document.createTextNode(wl.join(", "))); body.append(w); }
+    body.append(el("small", "dy-tile-go", "Bấm để xem chi tiết ›"));
     if (query) body.prepend(el("span", "dy-fac", f.vi));
     a.append(fig, body);
     return a;
@@ -139,8 +138,13 @@
     return { state: mult === 1 ? "full" : "half", dmg, hits, time };
   }
 
-  // ---------- chi tiết ----------
+  // ---------- chi tiết (pop up) ----------
+  // Bố cục: đầu pop up (tên, máu, giáp) → "Cách hạ nhanh" → [ảnh lớn | chọn súng + thẻ "Nên bắn vào đâu"] → bảng mọi bộ phận.
+  // Rê chuột lên thẻ/dòng: xem trước ảnh bộ phận; bấm: giữ ảnh đó. Nút "Tổng quan" về ảnh có vòng tròn điểm yếu.
   let cur = null; // { e, part, view }
+  const ORDER = ["front", "side", "rear", "top", "bottom", "left", "right", "under", "underside"];
+  const viewKeys = (set) => Object.keys(set).sort((a, b) => ((ORDER.indexOf(a) + 1) || 99) - ((ORDER.indexOf(b) + 1) || 99));
+
   function renderDetail(e) {
     const D = window.HD2Wiki.data();
     const v = D.vi.enemies[e.name] || {};
@@ -151,89 +155,144 @@
     const weakParts = new Set((v.weak || []).map((w) => w.part).filter(Boolean));
     for (const p of e.parts || []) if (p.name !== "Main" && main && p.av != null && p.av < main.av && p.health !== 0) weakParts.add(p.name);
     const how = new Map((v.weak || []).map((w) => [w.part, w]));
-    // Số thứ tự trùng với số ở mép ảnh tổng quan (thứ tự danh sách điểm yếu viết tay)
     const num = new Map((v.weak || []).map((w, k) => [w.part, k + 1]));
-    const partName = (n) => (v.parts && v.parts[n]) || how.get(n)?.label || window.HD2Wiki.partVi(n);
+    const partName = (n) => n === "Main" ? "Thân chính" : (v.parts && v.parts[n]) || how.get(n)?.label || window.HD2Wiki.partVi(n);
+    const partsByName = new Map((e.parts || []).map((p) => [p.name, p]));
 
-    const box = $("#dy-detail"); box.replaceChildren();
-    box.style.setProperty("--fc", f.color);
-    const back = el("a", "dy-back", "‹ Danh sách địch"); back.href = "#diem-yeu";
-    const head = el("div", "dy-d-head");
-    const title = el("h3", "dy-d-name", e.name);
-    const meta = el("div", "dy-d-meta");
-    meta.append(el("span", "dy-fac-chip", f.vi));
-    if (e.health) meta.append(el("span", null, "Máu " + nf.format(e.health)));
-    if (main?.av != null) meta.append(el("span", null, "Giáp thân " + main.av + " (" + window.HD2Wiki.AV[main.av] + ")"));
-    if (e.minDifficulty) meta.append(el("span", null, "Xuất hiện từ cấp " + e.minDifficulty + "+"));
-    head.append(title, meta);
+    const modal = $("#dy-modal");
+    const box = $("#dy-modal-body"); box.replaceChildren();
+    modal.style.setProperty("--fc", f.color);
 
-    // Khung ảnh
-    const viewer = el("div", "dy-viewer");
-    const stage = el("div", "dy-stage");
-    const cap = el("div", "dy-cap");
-    const views = el("div", "dy-views", null);
-    viewer.append(stage, cap, views);
+    // Đầu pop up
+    const head = el("div", "dm-head");
+    const hi = el("div", "dm-head-img"); if (e.img) { const im = el("img"); im.src = src(e.img); im.alt = ""; hi.append(im); }
+    const ht = el("div", "dm-head-txt");
+    ht.append(el("span", "dm-fac", f.vi), el("h3", "dm-name", e.name));
+    const stats = el("div", "dm-stats");
+    const stat = (k, val) => { const d = el("div", "dm-stat"); d.append(el("small", null, k), el("b", null, val)); stats.append(d); };
+    if (e.health) stat("Máu", nf.format(e.health));
+    if (main?.av != null) stat("Giáp thân", main.av + " · " + window.HD2Wiki.AV[main.av]);
+    if (e.minDifficulty) stat("Xuất hiện", "Cấp " + e.minDifficulty + "+");
+    stat("Điểm yếu", String(weakParts.size));
+    ht.append(stats);
+    const x = el("button", "dm-x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Đóng"); x.onclick = closeModal;
+    head.append(hi, ht, x);
+
+    const summary = v.summary ? (() => { const s = el("div", "dm-summary"); s.append(el("b", null, "Cách hạ nhanh"), el("p", null, v.summary)); return s; })() : null;
+
+    // Khung ảnh lớn
+    const viewer = el("div", "dm-viewer");
+    const stage = el("div", "dm-stage");
+    const capBar = el("div", "dm-capbar");
+    const cap = el("div", "dm-cap");
+    const views = el("div", "dm-views");
+    capBar.append(cap, views);
+    viewer.append(stage, capBar);
+    let locked = null; // bộ phận đang được bấm giữ
     const overview = () => {
-      cur.part = null; cur.view = null;
       stage.replaceChildren();
       const card = window.HD2Wiki.enemyCard(e.name);
       if (card) stage.append(card[0]); else if (e.img) { const im = el("img"); im.src = src(e.img); im.alt = e.name; stage.append(im); }
-      cap.textContent = weakParts.size ? "Tổng quan · vòng tròn đỏ là điểm yếu. Bấm vào một bộ phận trong bảng để xem ảnh tô sáng." : "Tổng quan";
+      stage.classList.remove("part");
+      cap.replaceChildren(el("b", null, "Tổng quan"), el("span", null, weakParts.size ? " · vòng tròn đỏ là điểm yếu" : ""));
       views.replaceChildren();
-      table.querySelectorAll("tr.on").forEach((r) => r.classList.remove("on"));
+      mark(null);
     };
-    const showPart = (p, view) => {
-      const set = imgs[p.name];
-      cur.part = p.name;
-      table.querySelectorAll("tr").forEach((r) => r.classList.toggle("on", r.dataset.part === p.name));
+    const mark = (name) => box.querySelectorAll("[data-part]").forEach((n) => n.classList.toggle("on", n.dataset.part === name));
+    const showPart = (name, view) => {
+      const set = imgs[name];
+      mark(name);
       views.replaceChildren();
-      const ov = el("button", "dy-vbtn", "Tổng quan"); ov.type = "button"; ov.onclick = overview; views.append(ov);
-      if (!set) {
-        stage.replaceChildren(el("p", "dy-noimg", "Chưa có ảnh tô sáng cho bộ phận này."));
-        cap.textContent = partName(p.name);
-        return;
-      }
-      const order = ["front", "side", "rear", "top", "bottom", "left", "right", "under", "underside"];
-      const keys = Object.keys(set).sort((a, b) => (order.indexOf(a) + 99 * (order.indexOf(a) < 0)) - (order.indexOf(b) + 99 * (order.indexOf(b) < 0)));
+      const ov = el("button", "dm-vbtn", "Tổng quan"); ov.type = "button"; ov.onclick = () => { locked = null; overview(); }; views.append(ov);
+      cap.replaceChildren(el("b", null, partName(name)), weakParts.has(name) ? el("span", "dm-tag", "ĐIỂM YẾU") : document.createTextNode(""));
+      if (!set) { stage.classList.add("part"); stage.replaceChildren(el("p", "dm-noimg", "Chưa có ảnh tô sáng cho bộ phận này.")); return; }
+      const keys = viewKeys(set);
       const vw = view && set[view] ? view : keys[0];
-      cur.view = vw;
-      stage.replaceChildren();
-      const im = el("img", "dy-part-img"); im.src = src(set[vw]); im.alt = `${e.name}: ${partName(p.name)}`; stage.append(im);
-      cap.textContent = partName(p.name) + (weakParts.has(p.name) ? " · ĐIỂM YẾU" : "");
-      for (const k of keys) {
-        const b = el("button", "dy-vbtn" + (k === vw ? " active" : ""), VIEW_VI[k] || (/^\d+$/.test(k) ? "Góc " + k : k));
-        b.type = "button"; b.onclick = () => showPart(p, k); views.append(b);
+      stage.classList.add("part");
+      const im = el("img", "dm-part-img"); im.src = src(set[vw]); im.alt = `${e.name}: ${partName(name)}`;
+      stage.replaceChildren(im);
+      if (keys.length > 1) for (const k of keys) {
+        const b = el("button", "dm-vbtn" + (k === vw ? " active" : ""), VIEW_VI[k] || (/^\d+$/.test(k) ? "Góc " + k : k));
+        b.type = "button"; b.onclick = () => { locked = { name, view: k }; showPart(name, k); }; views.append(b);
       }
+    };
+    const restore = () => (locked ? showPart(locked.name, locked.view) : overview());
+    const bindPart = (node, name) => {
+      node.dataset.part = name;
+      node.tabIndex = 0;
+      node.addEventListener("mouseenter", () => { if (matchMedia("(hover: hover)").matches) showPart(name); });
+      node.addEventListener("mouseleave", () => { if (matchMedia("(hover: hover)").matches) restore(); });
+      node.addEventListener("click", () => { locked = { name }; showPart(name); if (!matchMedia("(min-width: 901px)").matches) viewer.scrollIntoView({ behavior: "smooth", block: "nearest" }); });
+      node.addEventListener("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); node.click(); } });
     };
 
     // Chọn súng
-    const pick = el("div", "dy-pick");
+    const pick = el("div", "dm-pick");
     const selCat = el("select", "wk-sel"); selCat.setAttribute("aria-label", "Loại vũ khí");
-    const selW = el("select", "wk-sel dy-wsel"); selW.setAttribute("aria-label", "Chọn súng");
-    selCat.append(new Option("Chọn loại vũ khí…", ""));
+    const selW = el("select", "wk-sel dm-wsel"); selW.setAttribute("aria-label", "Chọn súng");
+    selCat.append(new Option("Loại vũ khí…", ""));
     for (const [k, t] of Object.entries(extra.CAT)) selCat.append(new Option(t, k));
-    const savedW = localStorage.getItem("dy-weapon") || "";
-    const savedObj = extra.weapons.find((w) => w.name === savedW);
+    const savedObj = extra.weapons.find((w) => w.name === (localStorage.getItem("dy-weapon") || ""));
     if (savedObj) selCat.value = savedObj.cat;
     const fillW = () => {
       selW.replaceChildren(new Option(selCat.value ? "Chọn súng…" : "—", ""));
-      for (const w of extra.weapons.filter((w) => w.cat === selCat.value).sort((a, b) => a.name.localeCompare(b.name))) selW.append(new Option(`${w.name} (xuyên ${w.ap})`, w.name));
+      for (const w of extra.weapons.filter((w) => w.cat === selCat.value).sort((a, b) => a.name.localeCompare(b.name))) selW.append(new Option(`${w.name} · xuyên ${w.ap}`, w.name));
       selW.disabled = !selCat.value;
     };
     fillW();
     if (savedObj) selW.value = savedObj.name;
-    selCat.onchange = () => { fillW(); localStorage.removeItem("dy-weapon"); drawTable(); };
-    selW.onchange = () => { localStorage.setItem("dy-weapon", selW.value); drawTable(); };
-    const wInfo = el("small", "dy-winfo");
-    pick.append(el("span", "dy-pick-l", "Súng của bạn:"), selCat, selW, wInfo);
+    const wInfo = el("small", "dm-winfo");
+    const pickRow = el("div", "dm-pick-row"); pickRow.append(selCat, selW);
+    pick.append(el("b", "dm-h", "🔫 Súng của bạn"), pickRow, wInfo);
 
-    // Bảng bộ phận
-    const tableWrap = el("div", "dy-table-wrap");
-    const table = el("table", "dy-table");
-    tableWrap.append(table);
-    const drawTable = () => {
+    const resLine = (c) => {
+      if (!c) return null;
+      if (c.state === "bounce") return el("span", "dm-res bounce", "Nảy đạn, không xuyên");
+      const t = c.time != null ? (c.time < 0.05 ? "tức thì" : c.time.toFixed(1).replace(".", ",") + " giây") : "";
+      return el("span", "dm-res " + c.state, `${c.hits ?? "–"} phát${t ? " · " + t : ""}${c.state === "half" ? " · bị giảm" : ""}`);
+    };
+
+    // Thẻ "Nên bắn vào đâu"
+    const weakWrap = el("div", "dm-weak");
+    const weakList = el("div", "dm-weak-list");
+    weakWrap.append(el("b", "dm-h", "🎯 Nên bắn vào đâu"), weakList);
+    // Bảng mọi bộ phận
+    const allWrap = el("details", "dm-all");
+    allWrap.open = matchMedia("(min-width: 901px)").matches;
+    const sumEl = el("summary", null, "Tất cả bộ phận");
+    const tableWrap = el("div", "dm-table-wrap");
+    const table = el("table", "dm-table");
+    tableWrap.append(table); allWrap.append(sumEl, tableWrap);
+
+    const draw = () => {
       const w = extra.weapons.find((x) => x.name === selW.value) || null;
-      wInfo.textContent = w ? `Sát thương ${nf.format(w.damage)} · xuyên giáp ${w.ap}` + (w.rpm ? ` · ${nf.format(w.rpm)} phát/phút` : "") : "Chọn súng để xem cần mấy phát cho từng bộ phận.";
+      wInfo.textContent = w ? `Sát thương ${nf.format(w.damage)} · xuyên giáp ${w.ap}` + (w.rpm ? ` · ${nf.format(w.rpm)} phát/phút` : "") : "Chọn súng để xem cần mấy phát cho từng chỗ.";
+      // thẻ điểm yếu
+      weakList.replaceChildren();
+      const order = [...(v.weak || []).map((x) => x.part).filter((n) => partsByName.has(n)), ...[...weakParts].filter((n) => !how.has(n))];
+      const uniq = [...new Set(order)];
+      if (!uniq.length) weakList.append(el("p", "muted", "Con này không có chỗ nào yếu hơn thân. Bắn thẳng vào thân hoặc dùng súng xuyên giáp cao hơn."));
+      for (const name of uniq) {
+        const p = partsByName.get(name);
+        const c = calc(w, p, mainHealth);
+        const card = el("div", "dm-wcard" + (c ? " st-" + c.state : ""));
+        const th = el("div", "dm-wthumb");
+        const set = imgs[name];
+        if (set) { const im = el("img"); im.src = src(set[viewKeys(set)[0]]); im.alt = ""; im.loading = "lazy"; th.append(im); }
+        else th.append(el("span", "dm-wnum", String(num.get(name) || "•")));
+        const tx = el("div", "dm-wtxt");
+        const tt = el("div", "dm-wtitle");
+        if (num.has(name)) tt.append(el("span", "dm-num", String(num.get(name))));
+        tt.append(el("b", null, partName(name)));
+        if (p.fatal) tt.append(el("span", "dm-skull", "☠ phá là chết"));
+        tx.append(tt, el("small", "dm-wmeta", `${p.health === "main" || p.health == null ? "Dùng chung máu thân" : "Máu " + nf.format(p.health)} · Giáp ${p.av ?? "–"}`));
+        const note = how.get(name)?.how; if (note) tx.append(el("p", "dm-wnote", note));
+        const r = resLine(c); if (r) tx.append(r);
+        card.append(th, tx);
+        bindPart(card, name);
+        weakList.append(card);
+      }
+      // bảng
       table.replaceChildren();
       const thead = el("thead"), tr = el("tr");
       for (const h of ["Bộ phận", "Máu", "Giáp", ...(w ? ["Sát thương", "Số phát", "Thời gian"] : [])]) tr.append(el("th", null, h));
@@ -242,49 +301,64 @@
       const rows = [...(e.parts || [])].sort((a, b) => (a.name === "Main" ? -2 : weakParts.has(a.name) ? -1 : 0) - (b.name === "Main" ? -2 : weakParts.has(b.name) ? -1 : 0));
       for (const p of rows) {
         const r = el("tr");
-        r.dataset.part = p.name;
         if (weakParts.has(p.name)) r.classList.add("weak");
-        if (cur.part === p.name) r.classList.add("on");
         const c = calc(w, p, mainHealth);
         if (c) r.classList.add("st-" + c.state);
-        const n = el("td", "dy-pn");
-        if (num.has(p.name)) n.append(el("span", "dy-num", String(num.get(p.name))));
-        if (p.fatal) n.append(el("span", "dy-skull", "☠"));
-        n.append(el("span", null, p.name === "Main" ? "Thân chính" : partName(p.name)));
-        if (weakParts.has(p.name)) n.append(el("span", "dy-weak-tag", "ĐIỂM YẾU"));
-        if (imgs[p.name]) n.append(el("span", "dy-camera", "◉"));
-        const hp = p.health === "main" || p.health == null ? "Dùng máu thân" : nf.format(p.health);
-        r.append(n, el("td", null, hp), el("td", null, p.av != null ? String(p.av) : "–"));
+        const n = el("td", "dm-pn");
+        if (num.has(p.name)) n.append(el("span", "dm-num", String(num.get(p.name))));
+        if (p.fatal) n.append(el("span", "dm-skull", "☠"));
+        n.append(el("span", null, partName(p.name)));
+        if (imgs[p.name]) n.append(el("span", "dm-cam", "◉"));
+        r.append(n, el("td", null, p.health === "main" || p.health == null ? "dùng thân" : nf.format(p.health)), el("td", null, p.av != null ? String(p.av) : "–"));
         if (w) {
-          if (c.state === "bounce") { const td = el("td", "dy-bounce", "Nảy đạn"); td.colSpan = 3; r.append(td); }
-          else r.append(el("td", null, nf.format(c.dmg) + (c.state === "half" ? " (giảm)" : "")), el("td", null, c.hits != null ? String(c.hits) : "–"), el("td", null, c.time != null ? (c.time < 0.05 ? "tức thì" : c.time.toFixed(1).replace(".", ",") + " giây") : "–"));
+          if (c.state === "bounce") { const td = el("td", "dm-bounce", "Nảy đạn"); td.colSpan = 3; r.append(td); }
+          else r.append(el("td", null, nf.format(c.dmg)), el("td", null, c.hits != null ? String(c.hits) : "–"), el("td", null, c.time != null ? (c.time < 0.05 ? "tức thì" : c.time.toFixed(1).replace(".", ",") + "s") : "–"));
         }
-        r.tabIndex = 0;
-        r.onclick = () => showPart(p);
-        r.onkeydown = (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); showPart(p); } };
+        bindPart(r, p.name);
         tb.append(r);
-        const note = how.get(p.name);
-        if (note?.how && weakParts.has(p.name)) { const nr = el("tr", "dy-note"); const td = el("td", null, note.how); td.colSpan = w ? 6 : 3; nr.append(td); tb.append(nr); }
       }
       table.append(tb);
+      mark(locked?.name ?? null);
     };
+    selCat.onchange = () => { fillW(); localStorage.removeItem("dy-weapon"); draw(); };
+    selW.onchange = () => { localStorage.setItem("dy-weapon", selW.value); draw(); };
 
-    const legend = el("p", "dy-legend");
-    legend.innerHTML = '<span class="lg-full">■</span> xuyên đủ sát thương &nbsp; <span class="lg-half">■</span> bằng giáp, giảm còn khoảng 65% &nbsp; <span class="lg-bounce">■</span> nảy đạn &nbsp; ☠ phá là chết &nbsp; ◉ có ảnh tô sáng';
-    const est = el("p", "dy-est", "Số liệu là ước tính từ sát thương phát chính và độ xuyên giáp của súng. Chưa tính nổ lan, cháy, độc, độ bền bộ phận và giảm theo khoảng cách.");
-    const calcLink = el("a", "btn dy-calc", "🧮 Máy tính sát thương chi tiết (tiếng Anh)");
+    const legend = el("p", "dm-legend");
+    legend.innerHTML = '<span class="g">●</span> xuyên đủ &nbsp; <span class="y">●</span> bằng giáp, giảm còn ~65% &nbsp; <span class="r">●</span> nảy đạn &nbsp; ☠ phá là chết &nbsp; ◉ có ảnh tô sáng · Rê chuột hoặc bấm vào bộ phận để xem ảnh';
+    const foot = el("div", "dm-foot");
+    const calcLink = el("a", "btn", "🧮 Máy tính sát thương chi tiết (tiếng Anh)");
     calcLink.href = "https://helldivers-calculator.netlify.app/"; calcLink.target = "_blank"; calcLink.rel = "noopener";
+    foot.append(el("p", "dm-est", "Số liệu ước tính từ sát thương phát chính và độ xuyên giáp. Chưa tính nổ lan, cháy, độc, độ bền bộ phận, khoảng cách."), calcLink);
 
-    const side = el("div", "dy-side");
-    if (v.summary) { const s = el("div", "dy-summary"); s.append(el("b", null, "Cách hạ nhanh"), el("p", null, v.summary)); side.append(s); }
-    side.append(pick, tableWrap, legend, est, calcLink);
-
-    const grid = el("div", "dy-d-grid");
-    grid.append(viewer, side);
-    box.append(back, head, grid);
-    cur = { e, part: null, view: null };
-    drawTable();
+    const right = el("div", "dm-right");
+    right.append(pick, weakWrap);
+    const grid = el("div", "dm-grid");
+    grid.append(viewer, right);
+    box.append(head);
+    if (summary) box.append(summary);
+    box.append(grid, legend, allWrap, foot);
+    cur = { e };
+    draw();
     overview();
+  }
+
+  function openModal(e) {
+    const modal = $("#dy-modal");
+    if (!cur || cur.e !== e || !modal.open) renderDetail(e);
+    if (!modal.open) { modal.showModal ? modal.showModal() : modal.setAttribute("open", ""); document.body.classList.add("dm-lock"); }
+    $("#dy-modal-body").scrollTop = 0;
+  }
+  function closeModal() {
+    const modal = $("#dy-modal");
+    if (modal.open) modal.close ? modal.close() : modal.removeAttribute("open");
+    document.body.classList.remove("dm-lock");
+    cur = null;
+    if ((location.hash || "").startsWith("#diem-yeu/")) history.replaceState(null, "", "#diem-yeu");
+  }
+  {
+    const modal = $("#dy-modal");
+    modal?.addEventListener("click", (ev) => { if (ev.target === modal) closeModal(); });
+    modal?.addEventListener("cancel", (ev) => { ev.preventDefault(); closeModal(); });
   }
 
   // ---------- điều hướng ----------
@@ -298,18 +372,8 @@
     try {
       await Promise.all([window.HD2Wiki.load(), loadExtra()]);
       if (!enemies) enemies = window.HD2Wiki.enemies();
-      const listEls = [$("#dy-factions"), $(".dy-bar"), $("#dy-hint"), $("#dy-body")];
-      const det = $("#dy-detail");
       const e = sub ? enemies.find((x) => slug(x.name) === sub) : null;
-      if (e) {
-        listEls.forEach((n) => n && (n.hidden = true));
-        det.hidden = false;
-        if (!cur || cur.e !== e) renderDetail(e);
-        window.scrollTo({ top: 0 });
-        return;
-      }
-      listEls.forEach((n) => n && (n.hidden = false));
-      det.hidden = true;
+      if (!e && $("#dy-modal")?.open) closeModal();
       const saved = localStorage.getItem("qt-faction");
       if (shown && saved && (saved !== faction || jump) && (!query || jump)) { faction = saved; query = ""; $("#dy-search").value = ""; renderTabs(); renderBody(); }
       jump = false;
@@ -319,6 +383,7 @@
         s.oninput = () => { query = s.value.trim(); renderTabs(); renderBody(); };
         renderTabs(); renderBody();
       }
+      if (e) openModal(e);
     } catch (err) {
       console.error(err);
       $("#dy-body").replaceChildren(el("p", "muted", "Không tải được dữ liệu địch. Thử tải lại trang."));
