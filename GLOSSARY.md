@@ -28,8 +28,10 @@ Cách dùng:
 | President | Tổng Thống | |
 | Democracy Officer | Sĩ Quan Dân Chủ | Sĩ quan trên Tàu Khu Trục |
 | SEAF (Super Earth Armed Forces) | SEAF | Giữ nguyên. Cần giải thích thì "lực lượng vũ trang Siêu Trái Đất" |
-| Helldiver / Helldivers | Helldiver | **Không thêm "s"**. Số nhiều: "các Helldiver" |
+| Helldiver / Helldivers | Helldivers (số nhiều) / Helldiver (một người) | Theo bản người dùng duyệt: "các Helldivers", "lực lượng Helldivers"; một người thì "một Helldiver" |
 | Helldiver Corps | Quân Đoàn Helldiver | |
+| 77th SEAF Mobile Infantry / 77th Mobile Infantry Corps | Sư đoàn Bộ binh Cơ giới SEAF số 77 | Lần sau gọi gọn "Sư đoàn 77" |
+| garrison | quân đồn trú | |
 | citizen / citizens | công dân | |
 | Class A / B / C citizen | công dân hạng A / B / C | |
 | colonist / colony | dân thuộc địa / thuộc địa | |
@@ -140,6 +142,8 @@ Cách dùng:
 | democratic / undemocratic | dân chủ / phi dân chủ | |
 | patriotic | yêu nước | |
 | socialist (nói về Automaton) | xã hội chủ nghĩa | |
+| collectivist | theo chủ nghĩa tập thể | "các đơn vị theo chủ nghĩa tập thể của chúng" |
+| Automaton forces / the bots (giọng mỉa) | binh đoàn Automaton / lũ máy móc | |
 | tyranny | chuyên chế | |
 | heroic sacrifice | hy sinh anh dũng | |
 | For Super Earth! | Vì Siêu Trái Đất! | |
@@ -160,7 +164,6 @@ Cách dùng:
 | Đừng viết | Nên viết |
 |---|---|
 | lực lượng kẻ thù | quân địch |
-| các Helldivers | các Helldiver |
 | những Automatons / Terminids | quân Automaton / đàn Terminid |
 | việc giải phóng … của chúng ta | giải phóng … |
 | một cách anh dũng | anh dũng |

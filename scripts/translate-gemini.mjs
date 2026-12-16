@@ -58,7 +58,10 @@ const guide = (await readFile(join(root, "TRANSLATE.md"), "utf8")) + (glossary ?
 // Bản dịch mẫu (đã được duyệt) để Gemini bắt chước giọng văn.
 const tr = JSON.parse(await readFile(join(root, "data/translations.json"), "utf8"));
 const GOLD = ["dispatch:4007", "dispatch:4006", "dispatch:4005", "dispatch:4008", "dispatch:4003", "mo:1718331013:briefing"];
-const examples = GOLD.map((k) => tr.entries?.[k]).filter((e) => e && e.en && e.vi)
+// Bản người dùng tự sửa tay (manual: true) đứng đầu, mới nhất trước; sau đó tới danh sách GOLD. Tối đa 10 bài.
+const manualKeys = Object.keys(tr.entries || {}).filter((k) => tr.entries[k].manual).reverse();
+const exampleKeys = [...new Set([...manualKeys, ...GOLD])].slice(0, 10);
+const examples = exampleKeys.map((k) => tr.entries?.[k]).filter((e) => e && e.en && e.vi)
   .map((e, i) => `--- Ví dụ ${i + 1} ---\nEN:\n${e.en}\nVI:\n${e.vi}`).join("\n\n");
 
 const system = `Bạn là biên tập viên tin tức người Việt, đang chuyển ngữ bản tin của game Helldivers 2 cho trang fan tiếng Việt.

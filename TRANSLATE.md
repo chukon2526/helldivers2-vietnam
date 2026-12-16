@@ -47,6 +47,16 @@ Ví dụ:
 
 Tên chiến dịch, tên giai đoạn: dịch thành cụm ngắn, có lực, như tên một chiến dịch quân sự thật (2–4 chữ), không dịch từng chữ. Ví dụ: RESOLUTE SHIELD → LÁ CHẮN THÉP, STEEL SIEGE → VÒNG VÂY THÉP, ACQUISITION DENIAL → CHẶN ĐƯỜNG CƯỚP ĐOẠT, PLANETFALL → ĐỔ BỘ HÀNH TINH.
 
+## Bài mẫu người duyệt (giọng chuẩn)
+
+Bản dịch người dùng tự sửa (`"manual": true` trong `data/translations.json`) được đưa lên đầu phần bài mẫu mỗi lượt dịch. Những điểm rút ra từ bản sửa đầu tiên (tin Curia, dispatch:4020):
+
+- Gọi rõ tên đơn vị đầy đủ, đúng cấp quân sự: "77th SEAF Mobile Infantry" → **Sư đoàn Bộ binh Cơ giới SEAF số 77**, lần sau "Sư đoàn 77".
+- Nói rõ chủ thể, đừng để câu trống: "các đơn vị theo chủ nghĩa tập thể **của chúng**", "binh đoàn Automaton".
+- Dùng thành ngữ, hình ảnh tiếng Việt khi hợp: "predicament" → "cái thế **ngàn cân treo sợi tóc**".
+- Câu mỉa cuối bài viết thành câu đối lập trọn vẹn, có chủ ngữ rõ: "chỉ khác là cuộc vây hãm năm đó mang đầy tính anh hùng, còn cái kết cục này **của lũ máy móc** thì hoàn toàn xứng đáng".
+- "Helldivers" số nhiều giữ nguyên chữ "s": "các Helldivers", "lực lượng Helldivers".
+
 ## Bảng thuật ngữ
 
 Bảng đầy đủ nằm ở `GLOSSARY.md` (máy dịch đọc kèm mỗi lượt). Bảng dưới chỉ là bản tóm tắt; khác nhau thì làm theo `GLOSSARY.md`.
@@ -58,7 +68,7 @@ Bảng đầy đủ nằm ở `GLOSSARY.md` (máy dịch đọc kèm mỗi lư�
 | Major Order Won / Failed | Mệnh Lệnh Tối Cao Hoàn Thành / Thất Bại |
 | Personal Order | Mệnh Lệnh Cá Nhân |
 | Strategic Advisory | Tư Vấn Chiến Thuật |
-| Helldivers / Helldiver | Helldiver (không thêm "s"; số nhiều: "các Helldiver") |
+| Helldivers / Helldiver | "các Helldivers", "lực lượng Helldivers"; một người: "một Helldiver" |
 | Super Earth | Siêu Trái Đất |
 | Managed Democracy | Dân Chủ Có Quản Lý |
 | Liberty / Freedom / Democracy | Tự Do / Tự Do / Dân Chủ |
