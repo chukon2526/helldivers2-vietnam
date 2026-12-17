@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:54:02.924Z",
+  "updated": "2026-12-17T06:12:27.533Z",
   "entries": {
     "ph:3705693027:title": {
       "en": "STEEL SIEGE",
@@ -116,6 +116,10 @@
     "ep:1323445768:desc": {
       "en": "Surging Voteless populations on key planets have triggered an emergency joint Helldiver and SEAF campaign. The Ministry of Truth views it as an opportunity to support SEAF with preemptive mental health treatments to prevent Illuminate mind control. Fight the Illuminate and their baseless propaganda.",
       "vi": "Số lượng Lũ Phi Dân Chủ tăng đột biến trên các hành tinh then chốt buộc Helldivers và SEAF phải mở chiến dịch phối hợp khẩn cấp. Bộ Chân Lý xem đây là thời cơ hỗ trợ SEAF bằng các liệu pháp tinh thần đón đầu nhằm ngăn chặn thuật thao túng tâm trí của Illuminate. Hãy chiến đấu, đập tan Illuminate cùng luận điệu tuyên truyền vô căn cứ của chúng!"
+    },
+    "dispatch:4022": {
+      "en": "<i=3>FRONTLINE UPDATE</i>\n\nThe encircled <i=1>Automaton</i> garrison on <i=1>Borea</i> has been annihilated, ending the attempted breakout toward <i=1>Emeria</i>. Fighting side by side, Helldivers and the <i=1>77th SEAF Mobile Infantry</i> closed the pocket - repaying the 77th's debt from <i=1>Cyberstan</i> in full.\n\nThough the Automaton offensive continues, High Command marks the liberation of Borea as a vital turning point in the campaign.",
+      "vi": "<i=3>CẬP NHẬT TIỀN TUYẾN</i>\n\nQuân đồn trú <i=1>Automaton</i> bị bao vây trên <i=1>Borea</i> đã bị xóa sổ hoàn toàn, đập tan mưu toan phá vây hướng về <i=1>Emeria</i>. Sát cánh tác chiến, các Helldivers cùng <i=1>Sư đoàn Bộ binh Cơ giới SEAF số 77</i> đã khép chặt gọng kìm, thanh toán sòng phẳng món nợ năm xưa tại <i=1>Cyberstan</i> cho Sư đoàn 77.\n\nDù đợt tiến công của Automaton vẫn tiếp diễn, Bộ Tư Lệnh Tối Cao đánh giá giải phóng Borea là bước ngoặt sống còn của toàn bộ chiến dịch."
     },
     "dispatch:4021": {
       "en": "<i=3>PRIORITY ALERT</i>\n\nThe trapped Automaton garrison on <i=1>Borea</i> has launched a desperate breakout toward <i=1>Emeria</i>. Helldivers must hold <i=1>New Aspiration City</i> at all costs, or crush the garrison on Borea to end the assault at its source. The <i=1>77th SEAF Mobile Infantry</i> stands ready to assist.\n\nAll security cameras in New Aspiration City remain fully operational, so every act of heroism will be recorded for posterity. And review.",
