@@ -126,9 +126,12 @@
   // ---------- Bảng chung ----------
   const board = { faction: "", sort: "new", page: 0 };
   function renderChips() {
-    const fac = $("#qb-fac"); fac.replaceChildren();
-    for (const [k, label] of [["", "Tất cả"], ...Object.entries(FAC).map(([k, v]) => [k, v[0]])]) {
-      const ch = el("button", "chip" + (board.faction === k ? " active" : ""), label); ch.type = "button";
+    const fac = $("#qb-fac"); fac.replaceChildren(); fac.className = "qb-facs";
+    for (const [k, v] of [["", ["Tất cả", "var(--accent)", null]], ...Object.entries(FAC)]) {
+      const ch = el("button", "qb-fac" + (board.faction === k ? " active" : "")); ch.type = "button";
+      ch.style.setProperty("--fc", v[1]);
+      if (v[2]) { const ic = el("span", "ico"); ic.style.setProperty("--ico", `url("icons/${v[2]}.svg")`); ch.append(ic); }
+      ch.append(el("span", null, v[0]));
       ch.onclick = () => { board.faction = k; renderChips(); loadBoard(true); }; fac.append(ch);
     }
     const so = $("#qb-sort"); so.replaceChildren();
