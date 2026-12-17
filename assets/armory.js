@@ -176,7 +176,7 @@
 
   let shown = false;
   async function onRoute() {
-    if ((location.hash || "").slice(1) !== "quan-trang") return;
+    if ((location.hash || "").slice(1).split("/")[0] !== "quan-trang") return;
     try {
       await load();
       if (!shown) { shown = true; renderPatch(); renderTabs(); renderBody(false); }

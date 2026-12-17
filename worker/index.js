@@ -105,14 +105,21 @@ async function api(req, env, url) {
     return json({ n });
   }
 
+  // Số bộ đang hiện + số bộ mới trong tuần (cho nút chuyển và ô ở Tổng Quan)
+  if (path === "/api/builds/stats" && m === "GET") {
+    const r = await db.prepare(`SELECT COUNT(*) AS total, SUM(CASE WHEN created > ? THEN 1 ELSE 0 END) AS week FROM builds WHERE hidden = 0`).bind(now - WEEK).first();
+    return json({ total: r?.total || 0, week: r?.week || 0 });
+  }
+
   // Danh sách
   if (path === "/api/builds" && m === "GET") {
-    const fac = url.searchParams.get("faction"), sort = url.searchParams.get("sort") === "top" ? "top" : "new";
+    const fac = url.searchParams.get("faction"), sort = ["top", "all"].includes(url.searchParams.get("sort")) ? url.searchParams.get("sort") : "new";
     const page = Math.max(0, Math.min(50, +url.searchParams.get("page") || 0)), size = 12;
     const where = ["hidden = 0"], args = [];
     if (FACTIONS.includes(fac)) { where.push("faction = ?"); args.push(fac); }
     const sql = sort === "top"
       ? `SELECT b.*, (SELECT COUNT(*) FROM likes l WHERE l.build_id = b.id AND l.created > ?) AS week FROM builds b WHERE ${where.join(" AND ")} ORDER BY week DESC, likes DESC, created DESC LIMIT ? OFFSET ?`
+      : sort === "all" ? `SELECT * FROM builds WHERE ${where.join(" AND ")} ORDER BY likes DESC, created DESC LIMIT ? OFFSET ?`
       : `SELECT * FROM builds WHERE ${where.join(" AND ")} ORDER BY created DESC LIMIT ? OFFSET ?`;
     const params = sort === "top" ? [now - WEEK, ...args, size + 1, page * size] : [...args, size + 1, page * size];
     const { results } = await db.prepare(sql).bind(...params).all();

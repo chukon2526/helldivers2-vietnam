@@ -132,7 +132,7 @@
       ch.onclick = () => { board.faction = k; renderChips(); loadBoard(true); }; fac.append(ch);
     }
     const so = $("#qb-sort"); so.replaceChildren();
-    for (const [k, label] of [["new", "Mới nhất"], ["top", "Thích nhiều trong tuần"]]) {
+    for (const [k, label] of [["new", "Mới nhất"], ["top", "Thích nhiều trong tuần"], ["all", "Thích nhiều mọi lúc"]]) {
       const ch = el("button", "chip" + (board.sort === k ? " active" : ""), label); ch.type = "button";
       ch.onclick = () => { board.sort = k; renderChips(); loadBoard(true); }; so.append(ch);
     }
@@ -146,7 +146,12 @@
       const r = await api("/builds?" + q);
       if (reset) list.replaceChildren();
       r.items.forEach((b, i) => { const c = card(b); c.style.setProperty("--i", i); list.append(c); });
-      if (reset && !r.items.length) list.append(el("p", "muted qb-empty", "Chưa có bộ nào. Ráp bộ đầu tiên đi!"));
+      if (reset && !r.items.length) {
+        const empty = el("div", "qb-empty");
+        empty.append(el("p", "muted", board.faction ? "Chưa có bộ nào cho phe này. Ráp bộ đầu tiên đi!" : "Chưa có bộ nào. Ráp bộ đầu tiên đi!"));
+        const b = el("button", "btn qb-new", "+ Tự ráp quân trang"); b.type = "button"; b.onclick = () => openEditor();
+        empty.append(b); list.append(empty);
+      }
       more.hidden = !r.more;
     } catch (e) {
       list.replaceChildren(el("p", "muted qb-empty", e.status === 404 || e.status == null ? "Bảng quân trang chưa sẵn sàng (máy chủ chưa chạy). Thử lại sau nhé." : e.message));
@@ -267,7 +272,7 @@
       const r = await api("/builds", { method: "POST", body: JSON.stringify({ ...draft, opened, website: $("#qb-hp").value }) });
       $("#qb-edit").close();
       toast("Đăng xong! Bộ quân trang đã lên bảng.");
-      board.sort = "new"; board.faction = ""; renderChips(); await loadBoard(true);
+      board.sort = "new"; board.faction = ""; renderChips(); await loadBoard(true); loadStats(true);
       copyLinkLater(r.id);
     } catch (e) { msg.className = "qb-msg err"; msg.textContent = e.message; }
     finally { post.disabled = false; }
@@ -308,16 +313,83 @@
     if (pw.value) run();
   }
 
+  // ---------- Số bộ: nút chuyển + ô ở Tổng Quan ----------
+  let statsP = null;
+  function loadStats(force) {
+    if (!statsP || force) statsP = api("/builds/stats").then((r) => {
+      const n = $("#qm-n"), nw = $("#qm-new");
+      if (n) n.textContent = "· " + r.total + " bộ";
+      if (nw) { nw.hidden = !r.week; nw.textContent = "+" + r.week + " mới"; }
+      const ov = $("#ov-qb");
+      if (ov) { $("#ov-qb-n").textContent = r.total; $("#ov-qb-week").textContent = r.week ? ` · +${r.week} bộ mới tuần này` : ""; ov.hidden = false; }
+      return r;
+    }).catch(() => null);
+    return statsP;
+  }
+
+  // ---------- Dải "được thích nhất tuần" ở cuối mục Gợi ý ----------
+  let hotDone = false;
+  async function loadHot() {
+    if (hotDone) return; hotDone = true;
+    try {
+      await load();
+      const r = await api("/builds?sort=top&page=0");
+      const items = r.items.slice(0, 3);
+      if (!items.length) return;
+      const list = $("#qt-hot-list"); list.replaceChildren();
+      for (const b of items) {
+        const a = el("a", "qt-hot-card"); a.href = "#quan-trang/cong-dong";
+        const ar = b.items?.armor ? item("armor", b.items.armor) : null;
+        const pic = el("span", "qt-hot-img"); pic.append(img(ar?.img, ar?.name));
+        const t = el("span", "qt-hot-txt");
+        const fac = FAC[b.faction];
+        const tag = el("small", null, (fac ? fac[0] : "") + (b.diff ? " · " + (DIFF[b.diff] || "") : ""));
+        if (fac) tag.style.color = fac[1];
+        const strats = el("span", "qt-hot-strats");
+        for (const sn of (b.items?.strat || []).filter(Boolean)) { const it = item("strat", sn); strats.append(img(it.img, it.name)); }
+        t.append(tag, el("b", null, b.name || "Bộ không tên"), strats);
+        a.append(pic, t, el("span", "qt-hot-like", "👍 " + (b.likes || 0)));
+        a.onclick = (ev) => { ev.preventDefault(); go("cong-dong"); openShared(b.id); };
+        list.append(a);
+      }
+      $("#qt-hot").hidden = false;
+    } catch { /* bảng chưa chạy thì thôi */ }
+  }
+
+  // ---------- Chia 2 mục: Gợi ý / Quân trang cộng đồng ----------
+  let boardStarted = false;
+  function setMode(mode) {
+    mode = mode === "cong-dong" ? "cong-dong" : "goi-y";
+    try { localStorage.setItem("qt-mode", mode); } catch {}
+    $("#qt-goi-y").hidden = mode !== "goi-y";
+    $("#qb").hidden = mode !== "cong-dong";
+    for (const b of document.querySelectorAll("#qt-mode button")) { const on = b.dataset.mode === mode; b.classList.toggle("active", on); b.setAttribute("aria-selected", on); }
+    if (mode === "cong-dong" && !boardStarted) {
+      boardStarted = true;
+      renderChips(); loadBoard(true);
+      $("#qb-new").onclick = () => openEditor();
+      $("#qb-more").onclick = () => { board.page++; loadBoard(false); };
+    }
+    if (mode === "goi-y") loadHot();
+  }
+  function go(mode) {
+    history.replaceState(null, "", "#quan-trang/" + mode);
+    setMode(mode);
+    const t = $("#qt-mode"); if (t && t.getBoundingClientRect().top < 0) t.scrollIntoView({ block: "start" });
+  }
+  for (const b of document.querySelectorAll("#qt-mode button")) b.onclick = () => go(b.dataset.mode);
+
   // ---------- Khởi động ----------
-  let started = false;
+  let adminDone = false;
   function onRoute() {
-    if ((location.hash || "").slice(1) !== "quan-trang" || started) return;
-    started = true;
-    renderChips(); loadBoard(true);
-    $("#qb-new").onclick = () => openEditor();
-    $("#qb-more").onclick = () => { board.page++; loadBoard(false); };
+    const [view, sub] = (location.hash || "").slice(1).split("/");
+    if (view !== "quan-trang") return;
+    let saved = "goi-y"; try { saved = localStorage.getItem("qt-mode") || "goi-y"; } catch {}
     const p = new URLSearchParams(location.search);
-    if (p.has("quanly")) admin();
+    const mode = p.has("quanly") || p.get("b") ? "cong-dong" : sub === "cong-dong" || sub === "goi-y" ? sub : saved;
+    setMode(mode);
+    loadStats();
+    if (p.has("quanly") && !adminDone) { adminDone = true; admin(); }
   }
   $(".qb-post").onclick = submit;
   for (const id of ["qb-edit", "qb-view"]) {
@@ -329,4 +401,5 @@
   if (shared && /^[a-z0-9]{6,12}$/.test(shared)) { if (!location.hash) location.hash = "#quan-trang"; openShared(shared); }
   window.addEventListener("hashchange", onRoute);
   onRoute();
+  loadStats();
 })();

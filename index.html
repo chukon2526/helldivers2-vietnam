@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&family=Montserrat:wght@500;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=202612170400">
+  <link rel="stylesheet" href="assets/style.css?v=202612171046">
   <script>
     // Màn 2K/4K để 100%: phóng cả trang cho chữ không bé tí. Người xem tự zoom trình duyệt (Ctrl +/−) thì để nguyên.
     (function () {
@@ -97,6 +97,11 @@
             <h2 class="panel-title">Thống Kê Toàn Cuộc Chiến</h2>
             <dl id="ov-stats" class="stats"></dl>
           </div>
+          <a id="ov-qb" class="panel ov-qb" href="#quan-trang/cong-dong" hidden>
+            <span class="ov-qb-ico" aria-hidden="true">👥</span>
+            <span class="ov-qb-txt"><b id="ov-qb-n">0</b> bộ quân trang cộng đồng<small id="ov-qb-week"></small></span>
+            <span class="ov-qb-go">Xem ›</span>
+          </a>
         </div>
         <div class="ov-mid">
           <div class="panel">
@@ -135,12 +140,22 @@
     <!-- ============ QUÂN TRANG ============ -->
     <section id="quan-trang" class="view" hidden>
       <h2 class="section-title">Quân Trang <small>Mang gì ra trận cho từng mặt trận</small></h2>
-      <div id="qt-patch"></div>
-      <div id="qt-factions" class="qt-factions" role="tablist" aria-label="Chọn phe"></div>
-      <div id="qt-body"><div class="skeleton"></div></div>
-      <section id="qb" class="qb">
+      <div id="qt-mode" class="qt-mode" role="tablist" aria-label="Chọn mục">
+        <button type="button" role="tab" data-mode="goi-y"><span class="qm-ico" aria-hidden="true">🎖</span><span>Gợi ý</span></button>
+        <button type="button" role="tab" data-mode="cong-dong"><span class="qm-ico" aria-hidden="true">👥</span><span class="qm-full">Quân trang cộng đồng</span><span class="qm-short">Cộng đồng</span><span class="qm-n" id="qm-n"></span><span class="qm-new" id="qm-new" hidden></span></button>
+      </div>
+      <div id="qt-goi-y" class="qt-pane">
+        <div id="qt-patch"></div>
+        <div id="qt-factions" class="qt-factions" role="tablist" aria-label="Chọn phe"></div>
+        <div id="qt-body"><div class="skeleton"></div></div>
+        <section id="qt-hot" class="qt-hot" hidden>
+          <div class="qt-hot-head"><h3 class="qt-h">🔥 Quân trang cộng đồng được thích nhất tuần</h3><a href="#quan-trang/cong-dong" class="qt-hot-all">Xem tất cả ›</a></div>
+          <div id="qt-hot-list" class="qt-hot-list"></div>
+        </section>
+      </div>
+      <section id="qb" class="qb qt-pane" hidden>
         <div class="qb-head">
-          <h3 class="qt-h">Anh em đang mang gì <small>Bộ quân trang do cộng đồng tự ráp</small></h3>
+          <h3 class="qt-h">Quân trang cộng đồng <small>Bộ quân trang do anh em tự ráp và chia sẻ</small></h3>
           <button id="qb-new" class="btn qb-new" type="button">+ Tự ráp quân trang</button>
         </div>
         <div class="qb-bar"><div id="qb-fac" class="chips" role="group" aria-label="Lọc phe"></div><div id="qb-sort" class="chips" role="group" aria-label="Sắp xếp"></div></div>
@@ -216,13 +231,13 @@
     </div>
   </dialog>
 
-  <script src="assets/donate.js?v=202612170400"></script>
-  <script src="assets/app.js?v=202612170400"></script>
-  <script src="assets/wiki.js?v=202612170400"></script>
-  <script src="assets/weak.js?v=202612170400"></script>
-  <script src="assets/builds.js?v=202612170400"></script>
-  <script src="assets/armory.js?v=202612170400"></script>
-  <script src="assets/lore.js?v=202612170400"></script>
-  <script src="assets/online.js?v=202612170400"></script>
+  <script src="assets/donate.js?v=202612171046"></script>
+  <script src="assets/app.js?v=202612171046"></script>
+  <script src="assets/wiki.js?v=202612171046"></script>
+  <script src="assets/weak.js?v=202612171046"></script>
+  <script src="assets/builds.js?v=202612171046"></script>
+  <script src="assets/armory.js?v=202612171046"></script>
+  <script src="assets/lore.js?v=202612171046"></script>
+  <script src="assets/online.js?v=202612171046"></script>
 </body>
 </html>

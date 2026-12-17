@@ -1624,3 +1624,45 @@ body.dm-lock { overflow: hidden; }
   .dm-right { height: auto; overflow: visible; }
   .dm-right .dm-wgrid { max-height: 340px; }
 }
+/* Quân Trang chia 2 mục: Gợi ý / Quân trang cộng đồng */
+.qt-mode { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+.qt-mode button { all: unset; box-sizing: border-box; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; padding: 13px 12px; background: var(--panel); border: 2px solid var(--line); color: var(--muted); font: 700 16px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; text-align: center; transition: border-color .2s, color .2s, background .2s; position: relative; }
+.qt-mode button:hover { color: var(--text); border-color: #5a6470; }
+.qt-mode button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.qt-mode button.active { color: #111; background: var(--accent); border-color: var(--accent); box-shadow: 0 0 18px rgba(255,225,0,.25); }
+.qt-mode .qm-ico { font-size: 18px; letter-spacing: 0; }
+.qt-mode .qm-n { opacity: .8; letter-spacing: .04em; }
+.qt-mode .qm-short { display: none; }
+.qt-mode .qm-new { font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .04em; text-transform: none; color: #fff; background: #d8343a; padding: 2px 7px; border-radius: 10px; animation: qmPulse 2s ease-in-out infinite; }
+@keyframes qmPulse { 50% { box-shadow: 0 0 0 4px rgba(216,52,58,.25); } }
+@media (prefers-reduced-motion: reduce) { .qt-mode .qm-new { animation: none; } }
+@media (max-width: 640px) {
+  .qt-mode button { font-size: 14px; padding: 11px 8px; gap: 6px; }
+  .qt-mode .qm-full { display: none; } .qt-mode .qm-short { display: inline; }
+  .qt-mode .qm-n { font-size: 13px; }
+}
+.qt-hot { margin-top: 26px; }
+.qt-hot-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+.qt-hot-head .qt-h { margin: 0; }
+.qt-hot-all { color: var(--accent); font: 700 14px "Chakra Petch", sans-serif; text-decoration: none; white-space: nowrap; }
+.qt-hot-all:hover { text-decoration: underline; }
+.qt-hot-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.qt-hot-card { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: var(--panel); border: 1px solid var(--line); color: var(--text); text-decoration: none; transition: border-color .15s, background .15s; min-width: 0; }
+.qt-hot-card:hover { border-color: var(--accent); background: #141a22; }
+.qt-hot-img { width: 56px; height: 72px; flex: none; display: grid; place-items: center; background: #0a0d11; }
+.qt-hot-img img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.qt-hot-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.qt-hot-txt small { font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.qt-hot-txt b { font: 700 15px "Chakra Petch", sans-serif; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qt-hot-strats { display: flex; gap: 4px; }
+.qt-hot-strats img { width: 26px; height: 26px; object-fit: contain; }
+.qt-hot-like { flex: none; font: 700 14px "Chakra Petch", sans-serif; color: var(--accent); }
+@media (max-width: 900px) { .qt-hot-list { grid-template-columns: 1fr; } }
+.qb-empty { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 26px 10px; text-align: center; grid-column: 1 / -1; }
+.ov-qb { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); transition: border-color .15s, background .15s; }
+.ov-qb:hover { border-color: var(--accent); background: #141a22; }
+.ov-qb-ico { font-size: 26px; }
+.ov-qb-txt { flex: 1; min-width: 0; font: 600 15px "Chakra Petch", sans-serif; }
+.ov-qb-txt b { color: var(--accent); font-size: 20px; margin-right: 4px; }
+.ov-qb-txt small { display: block; color: var(--muted); font: 500 12.5px "Be Vietnam Pro", sans-serif; }
+.ov-qb-go { color: var(--accent); font: 700 14px "Chakra Petch", sans-serif; white-space: nowrap; }
