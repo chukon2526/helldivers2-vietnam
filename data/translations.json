@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:03:13.174Z",
+  "updated": "2026-12-21T14:58:11.002Z",
   "entries": {
     "ph:3705693027:title": {
       "en": "STEEL SIEGE",
@@ -65,6 +65,10 @@
       "en": "UNYIELDING STAND",
       "vi": "CHIẾN LŨY KIÊN CƯỜNG"
     },
+    "ph:2913960947:outro": {
+      "en": "The Helldivers have triumphed, protecting <i=1>Emeria</i>, crushing the remaining <i=1>Automaton</i> fleets, and dismantling the enemy’s inhuman activities across the sector.\n\nMaximum Security City <i=1>New Aspiration</i> stands proud and unbroken, its ironclad surveillance networks capturing historical footage of total machine eradication, set to be this season’s premier pay-per-view viewing experience.\n\nHowever, High Command will not tolerate the audacity of this invasion. The Federation will go to any length, expend any resource, and unleash unyielding retributive fury to exact total vengeance upon the attempted Automaton intrusion, and the heavy cost it has inflicted.",
+      "vi": "Lực lượng Helldivers đã giành thắng lợi vang dội: bảo vệ thành công <i=1>Emeria</i>, đập tan tàn quân hạm đội <i=1>Automaton</i> và triệt phá mọi hoạt động vô nhân tính của quân địch trên toàn khu vực.\n\nThành Phố An Ninh Tối Đa <i=1>New Aspiration</i> vẫn sừng sững, hiên ngang không hề suy suyển. Mạng lưới giám sát thép nơi đây đã ghi lại trọn vẹn những thước phim lịch sử về cảnh lũ máy móc bị xóa sổ hoàn toàn, hứa hẹn sẽ là chương trình trả phí ăn khách nhất mùa này.\n\nDẫu vậy, Bộ Tư Lệnh Tối Cao tuyệt đối không tha thứ cho hành vi xâm lược trơ trẽn này. Liên Bang sẵn sàng làm tất cả, dốc kiệt mọi nguồn lực và trút cơn thịnh nộ báo thù sấm sét để bắt lũ Automaton phải trả giá đắt cho dã tâm xâm nhập cùng những tổn thất nặng nề mà chúng đã gây ra."
+    },
     "ph:2913960947:intro": {
       "en": "Though Helldiver defenses crippled enemy logistics, surviving <i=1>Automaton</i> war fleets have gathered for a damaged, frantic assault against <i=1>Emeria</i>.\n\nThe enemy seeks to dismantle the Maximum Security City, <i=1>New Aspiration</i>, to shatter the Federation's resolve, and gain a stronghold perilously close to Super Earth. There may have been strategic losses, but the Federation will yield no further ground. The bleeding stops today.\n\nHelldivers are ordered to both <i=1>hold Emeria</i> as an unyielding fortress of Liberty, and to <i=1>complete 9,000,000 Missions</i> on worlds unlawfully stolen by the socialist machine menace, to destroy the enemy armada and decisively end their biomass harvesting operations.",
       "vi": "Dù phòng tuyến của Helldivers đã bẻ gãy tuyến hậu cần địch, tàn dư hạm đội chiến tranh của <i=1>Automaton</i> vẫn điên cuồng gom quân mở đợt tổng lực tấn công liều mạng vào <i=1>Emeria</i>.\n\nĐịch mưu toan san phẳng Thành Phố An Ninh Tối Đa mang tên <i=1>New Aspiration</i> hòng bẻ gãy ý chí của Liên Bang và chiếm lấy một căn cứ hiểm yếu sát nách Siêu Trái Đất. Dù vừa qua có vài tổn thất chiến lược, Liên Bang quyết không lùi thêm một bước. Mọi mất mát phải dừng lại ngay hôm nay.\n\nHelldivers được lệnh vừa phải <i=1>giữ vững Emeria</i> như một pháo đài Tự Do kiên cường, vừa phải <i=1>hoàn thành 9.000.000 Nhiệm Vụ</i> trên các thế giới bị hiểm họa máy móc xã hội chủ nghĩa chiếm đoạt bất hợp pháp, nhằm đập tan hạm đội địch và chấm dứt dứt điểm chiến dịch thu hoạch sinh khối của chúng."
@@ -106,8 +110,8 @@
       "vi": "LÁ CHẮN THÉP"
     },
     "ep:3915187141:desc": {
-      "en": "In a shocking widespread assault, Automaton fleets are pushing toward central Federation space. Helldivers must defend core planetary sectors, rescue voters from being harvested and bioprocessed into Cyborg appendages, and prevent the Automatons from achieving their ultimate objective.",
-      "vi": "Automaton bất ngờ tổng tấn công trên diện rộng, các hạm đội của chúng đang thọc sâu vào không gian trung tâm Liên Bang. Helldivers phải bảo vệ các khu vực hành tinh cốt lõi, giải cứu cử tri trước nguy cơ bị thu hoạch và chế biến sinh học thành chi thể Cyborg, đồng thời ngăn chặn Automaton đạt được mục tiêu tối hậu."
+      "en": "The Helldivers halted the sudden Automaton conquest, protecting Emeria's Maximum Security City, New Aspiration. Faced with challenging decisions, the Helldivers succeeded in dismantling Automaton operations and rescuing millions of voters, proving that underhanded tactics are no match for Managed Democracy.",
+      "vi": "Lực lượng Helldivers đã chặn đứng cuộc tiến công bất ngờ của Automaton, bảo vệ vững chắc Thành Phố An Ninh Tối Đa New Aspiration trên Emeria. Đứng trước muôn vàn quyết định cam go, các Helldivers đã xuất sắc triệt hạ mọi hoạt động của quân Automaton và giải cứu hàng triệu cử tri, một lần nữa chứng minh rằng những mưu hèn kế bẩn không bao giờ là đối thủ của Dân Chủ Được Quản Lý."
     },
     "ep:1323445768:title": {
       "en": "MENTAL FORTITUDE",
@@ -116,6 +120,10 @@
     "ep:1323445768:desc": {
       "en": "Surging Voteless populations on key planets have triggered an emergency joint Helldiver and SEAF campaign. The Ministry of Truth views it as an opportunity to support SEAF with preemptive mental health treatments to prevent Illuminate mind control. Fight the Illuminate and their baseless propaganda.",
       "vi": "Số lượng Lũ Phi Dân Chủ tăng đột biến trên các hành tinh then chốt buộc Helldivers và SEAF phải mở chiến dịch phối hợp khẩn cấp. Bộ Chân Lý xem đây là thời cơ hỗ trợ SEAF bằng các liệu pháp tinh thần đón đầu nhằm ngăn chặn thuật thao túng tâm trí của Illuminate. Hãy chiến đấu, đập tan Illuminate cùng luận điệu tuyên truyền vô căn cứ của chúng!"
+    },
+    "dispatch:4024": {
+      "en": "<i=3>MAJOR ORDER WON</i>\n\nThe Helldivers have triumphed, protecting <i=1>Emeria</i>, crushing the remaining <i=1>Automaton</i> fleets, and dismantling the enemy’s inhuman activities across the sector.\n\nHowever, High Command will not tolerate the audacity of this invasion. The Federation will go to any length, expend any resource, and unleash unyielding retributive fury to exact total vengeance upon the attempted Automaton intrusion, and the heavy cost it has inflicted.",
+      "vi": "<i=3>MỆNH LỆNH TỐI CAO HOÀN THÀNH</i>\n\nLực lượng Helldivers đã giành thắng lợi vang dội: bảo vệ thành công <i=1>Emeria</i>, đập tan tàn quân hạm đội <i=1>Automaton</i> và triệt phá mọi hoạt động vô nhân tính của quân địch trên toàn khu vực.\n\nDẫu vậy, Bộ Tư Lệnh Tối Cao tuyệt đối không tha thứ cho hành vi xâm lược trơ trẽn này. Liên Bang sẵn sàng làm tất cả, dốc kiệt mọi nguồn lực và trút cơn thịnh nộ báo thù sấm sét để bắt lũ Automaton phải trả giá đắt cho dã tâm xâm nhập cùng những tổn thất nặng nề mà chúng đã gây ra."
     },
     "dispatch:4023": {
       "en": "<i=3>BATTLEFIELD REPORT</i>\n<i=1>Vernen Wells</i> stands. With the defense seemingly lost, Helldivers liberated <i=1>Anne's Vigil</i>, the town named for the hospital where 4,311 very sick children were once saved from the rubble. Its liberation broke the Automaton assault outright. Once again, Helldivers arrived just in time. High Command's prepared casualty report has been withdrawn, and its authors reassigned to drafting thank-you cards.",
