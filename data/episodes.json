@@ -56,9 +56,9 @@
       "title": "RESOLUTE SHIELD",
       "description": "The Helldivers halted the sudden Automaton conquest, protecting Emeria's Maximum Security City, New Aspiration. Faced with challenging decisions, the Helldivers succeeded in dismantling Automaton operations and rescuing millions of voters, proving that underhanded tactics are no match for Managed Democracy.",
       "race": 3,
-      "status": 0,
+      "status": 2,
       "startWarTime": 88783300,
-      "endWarTime": null,
+      "endWarTime": 89912650,
       "phases": [
         {
           "id": 3705693027,
