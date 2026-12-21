@@ -54,7 +54,7 @@
     {
       "id": 3915187141,
       "title": "RESOLUTE SHIELD",
-      "description": "In a shocking widespread assault, Automaton fleets are pushing toward central Federation space. Helldivers must defend core planetary sectors, rescue voters from being harvested and bioprocessed into Cyborg appendages, and prevent the Automatons from achieving their ultimate objective.",
+      "description": "The Helldivers halted the sudden Automaton conquest, protecting Emeria's Maximum Security City, New Aspiration. Faced with challenging decisions, the Helldivers succeeded in dismantling Automaton operations and rescuing millions of voters, proving that underhanded tactics are no match for Managed Democracy.",
       "race": 3,
       "status": 0,
       "startWarTime": 88783300,
@@ -80,9 +80,9 @@
           "id": 2913960947,
           "title": "UNYIELDING STAND",
           "intro": "Though Helldiver defenses crippled enemy logistics, surviving <i=1>Automaton</i> war fleets have gathered for a damaged, frantic assault against <i=1>Emeria</i>.\n\nThe enemy seeks to dismantle the Maximum Security City, <i=1>New Aspiration</i>, to shatter the Federation's resolve, and gain a stronghold perilously close to Super Earth. There may have been strategic losses, but the Federation will yield no further ground. The bleeding stops today.\n\nHelldivers are ordered to both <i=1>hold Emeria</i> as an unyielding fortress of Liberty, and to <i=1>complete 9,000,000 Missions</i> on worlds unlawfully stolen by the socialist machine menace, to destroy the enemy armada and decisively end their biomass harvesting operations.",
-          "outroTitle": "",
-          "outro": "",
-          "status": 0
+          "outroTitle": "SUCCESS",
+          "outro": "The Helldivers have triumphed, protecting <i=1>Emeria</i>, crushing the remaining <i=1>Automaton</i> fleets, and dismantling the enemy’s inhuman activities across the sector.\n\nMaximum Security City <i=1>New Aspiration</i> stands proud and unbroken, its ironclad surveillance networks capturing historical footage of total machine eradication, set to be this season’s premier pay-per-view viewing experience.\n\nHowever, High Command will not tolerate the audacity of this invasion. The Federation will go to any length, expend any resource, and unleash unyielding retributive fury to exact total vengeance upon the attempted Automaton intrusion, and the heavy cost it has inflicted.",
+          "status": 2
         }
       ]
     }
