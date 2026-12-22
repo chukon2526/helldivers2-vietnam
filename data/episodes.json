@@ -1,57 +1,6 @@
 {
   "episodes": [
     {
-      "id": 1323445768,
-      "title": "MENTAL FORTITUDE",
-      "description": "Surging Voteless populations on key planets have triggered an emergency joint Helldiver and SEAF campaign. The Ministry of Truth views it as an opportunity to support SEAF with preemptive mental health treatments to prevent Illuminate mind control. Fight the Illuminate and their baseless propaganda.",
-      "race": 4,
-      "status": 2,
-      "startWarTime": 86981000,
-      "endWarTime": 88660070,
-      "phases": [
-        {
-          "id": 1309527454,
-          "title": "MENTAL CLARITY",
-          "intro": "Voteless populations on <i=1>ALAMAK VII</i> and <i=1>ALAIRT III</i> are increasing unexpectedly. Frontline SEAF exposed to their vile dogma report an inability to resume optimal performance.\n\nTo combat this scourge, the <i=1>Center for Mental Clarity (CMC)</i> is to be built on <i=1>ZEA RUGOSIA</i>, where innovative mental health treatments spearheaded by the <i=1>Ministry of Truth</i> will preemptively protect SEAF personnel from Illuminate mind control, and all forms of Tyrannical brainwashing.\n\nHelldivers are ordered to <i=1>kill 215,000,000 Voteless</i> to aid this valuable study, and to <i=1>hold ZEA RUGOSIA</i> to establish the CMC ahead of the fight against the Voteless.",
-          "outroTitle": "SUCCESS",
-          "outro": "Helldivers successfully held <i=1>ZEA RUGOSIA</i> against Illuminate hostiles, enabling construction of the CMC to begin on schedule. Early reports from the mental health initiatives show promise, with SEAF personnel especially appreciating therapeutic activities such as the Illuminate live-fire range.\n\nThe elimination of 215,000,000 Voteless provided valuable data for the development of a neural implant that prevents short-term memories from becoming long-term ones, defending SEAF minds from lasting exposure to Illuminate propaganda. \n\nVolunteers fitted with prototype implants described Voteless combat footage recorded by Helldivers in vivid detail. By the following morning, none could recall having seen it. Stakeholders were thrilled by the military and commercial potential of the technology. Full production will begin immediately.",
-          "status": 2
-        },
-        {
-          "id": 3367256822,
-          "title": "FIELD SALVAGE",
-          "intro": "With <i=1>ZEA RUGOSIA</i> secured, construction of the CMC is underway with construction forces composed of SEAF on an outdoor wellness retreat. \n\nSuper Earth continues to monitor the Voteless population spikes on <i=1>ALAMAK VII</i> and <i=1>ALAIRT III</i>. The continuing enemy surge requires far greater SEAF presence to support the Helldivers, increasing demand for the production of the neural implants. While expensive, each implant costs several Super Credits less than training new SEAF, and is considerably more affordable than implementing radical work-life balance countermeasures.\n\nTo further lower the project's economic impact, Helldivers are ordered to <i=1>eliminate 135,000,000 Troopers, 2,000,000 Factory Striders, 250,000,000 of Terminids and 25,000,000 Bile Spewers</i>.",
-          "outroTitle": "SUCCESS",
-          "outro": "Helldivers successfully eliminated the specified targets with Democratic vigor. A percentage of the cost savings will be forwarded to the Helldivers in the form of a free <i=1>Orbital Napalm Barrage</i>, available for the next 48 hours. The Ministry of Truth specifically thanks the Helldivers' unwavering commitment to maximizing taxpayer savings by willingly forgoing the exorbitant hazard pay that commercial channels would have necessitated.",
-          "status": 2
-        },
-        {
-          "id": 3407156884,
-          "title": "BATTLE STAGING",
-          "intro": "Materials salvaged by the Helldivers have kept neural implant production exceeding demand.\n\nThe first SEAF personnel have reported to the newly completed CMC for their mandatory wellness leave with complementary neural implant surgery. The implant works by hampering the ability to form memories of events that take place while the implant is active. SEAF will no longer need to be troubled by involuntarily witnessing insidious Illuminate propaganda, therefore freeing Super Earth's first defenders from the inconvenience of fallible memory, and any resulting unlawful desire to question Truth.\n\nHelldivers must <i=1>defend ZEA RUGOSIA and the CMC</i> as SEAF undergo the medical procedure and legally mandated minimum recovery time. Helldivers are ordered to <i=1>liberate HERTHON SECUNDUS and HEZE BAY</i> to stage the impending SEAF planetary assault on ALAMAK VII and ALAIRT III.",
-          "outroTitle": "FAILURE",
-          "outro": "Helldivers fought with undisputed valor, but the Illuminate dedication to undermining the mental wellness of SEAF personnel exceeded strategic expectations. As Helldivers fought on multiple fronts, Illuminate forces took advantage of the chaos and undermined key locations. Recovery time has been deferred until evacuated SEAF have been accounted for. \n\nSEAF losses will impact the total forces available for the final push on <i=1>ALAMAK VII</i> and <i=1>ALAIRT III</i>.",
-          "status": 3
-        },
-        {
-          "id": 3570371038,
-          "title": "PLANETFALL",
-          "intro": "SEAF losses to Illuminate sabotage mean a reduced force will lead the assault.\n\nThe SEAF planetary assault has finally begun on <i=1>ALAMAK VII</i> and <i=1>ALAIRT III</i>, where the booming Voteless populations triggered the joint Helldiver and SEAF tactical action. As the first SEAF battalions with the neural implants join combat, field reports state that their individual enthusiasm for battle makes up for the slight impediments to their coordination. However, early reports suggest the Voteless are quickly swarming key SEAF tactical points. \n\nHelldivers are ordered to join the battle immediately and support SEAF to <i=1>liberate ALAMAK VII and ALAIRT III</i> from the horrors of the Voteless.",
-          "outroTitle": "FAILURE",
-          "outro": "<i=3>MAJOR ORDER FAILED</i> \n\nDespite the valiant efforts of the Helldivers and SEAF, <i=1>ALAMAK VII</i> and <i=1>ALAIRT III</i> remain under Voteless control. Even so, SEAF present on the planets could not recall their concerns from the field, and so morale remains exceptional. \n\nHowever, it was discovered that the active implants emit a signal the Voteless use as a “telepathic homing beacon.” Now the Illuminate have turned the signal against us and are directing Voteless toward the SEAF battalions.",
-          "status": 3
-        },
-        {
-          "id": 1358360646,
-          "title": "RETURN SIGNAL",
-          "intro": "High Command made the hard but necessary call to postpone the liberation of the Voteless-dominated planets. \n\nFollowing the battles of <i=1>ALAMAK VII</i> and <i=1>ALAIRT III</i>, the Illuminate continue to unlawfully exploit the implant signal to direct Voteless toward SEAF battalions. Implant removal can only be performed at the CMC, and SEAF cannot be withdrawn until the front is stabilized. \n\nTo sustain the SEAF advance, Helldivers are ordered to <i=1>kill 112,500,000 Voteless and 10,000,000 Fleshmobs</i>.",
-          "outroTitle": "SUCCESS",
-          "outro": "The joint Helldiver and SEAF campaign against the Voteless is a resounding victory for Super Earth. Due to the unintended side effect of attracting Illuminate ire, the neural implants will be removed from all SEAF personnel. The Ministry of Truth will retain all implant data and continue development of neural implant technology.\n\nSEAF morale is at an all-time high after the Helldivers fought so bravely to defend them. The CMC will remain a SEAF wellness facility in perpetuity. The Helldivers’ sacrifices will be honored with a mandatory bi-weekly Appreciation Vigil, where SEAF personnel are reminded that the Helldivers have it much harder than they do, and the Helldivers don’t complain.",
-          "status": 2
-        }
-      ]
-    },
-    {
       "id": 3915187141,
       "title": "RESOLUTE SHIELD",
       "description": "The Helldivers halted the sudden Automaton conquest, protecting Emeria's Maximum Security City, New Aspiration. Faced with challenging decisions, the Helldivers succeeded in dismantling Automaton operations and rescuing millions of voters, proving that underhanded tactics are no match for Managed Democracy.",
@@ -83,6 +32,25 @@
           "outroTitle": "SUCCESS",
           "outro": "The Helldivers have triumphed, protecting <i=1>Emeria</i>, crushing the remaining <i=1>Automaton</i> fleets, and dismantling the enemy’s inhuman activities across the sector.\n\nMaximum Security City <i=1>New Aspiration</i> stands proud and unbroken, its ironclad surveillance networks capturing historical footage of total machine eradication, set to be this season’s premier pay-per-view viewing experience.\n\nHowever, High Command will not tolerate the audacity of this invasion. The Federation will go to any length, expend any resource, and unleash unyielding retributive fury to exact total vengeance upon the attempted Automaton intrusion, and the heavy cost it has inflicted.",
           "status": 2
+        }
+      ]
+    },
+    {
+      "id": 2684458316,
+      "title": "INCANDESCENT WRATH",
+      "description": "Automaton atrocities demand retribution. With the Festival of Reckoning underway, Helldivers must postpone use of traditional Reckoning Gifts to deploy the new Buzzard Bomber, obliterate enemy industry, reclaim stolen skies, and repay every drop of spilled citizen blood with lawful Federal destruction.",
+      "race": 1,
+      "status": 0,
+      "startWarTime": 90020840,
+      "endWarTime": null,
+      "phases": [
+        {
+          "id": 1632679815,
+          "title": "SCHEDULED VENGEANCE",
+          "intro": "Recent <i=1>Automaton</i> assaults on Super Earth Mega Cities sought to disrupt the run-up to the sacred <i=1>Festival of Reckoning</i>, attempting to steal joy from loyal children. While citizens begin their season of commercial goodwill, Helldivers will deliver a true Reckoning against the Automatons.\n\nTo extract that lawful retribution, High Command has authorized rollout of the <i=1>Buzzard Bomber</i>. Forward bays built in enemy space will fabricate specialized Napalm and Mini-Nuke payloads, granting immediate prototype access across adjacent planets.\n\nHelldivers: <i=1>hold BEKVAM III and X-45</i> to secure construction of both bays. Remind the galaxy of the true meaning of the Festival of Reckoning: not gifts under the tree, not enlistment bonuses, nor reporting disloyal relatives—but deliverance of swift, righteous vengeance against Democracy’s enemies.",
+          "outroTitle": "",
+          "outro": "",
+          "status": 0
         }
       ]
     }

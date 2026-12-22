@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:58:11.002Z",
+  "updated": "2026-12-22T18:20:25.812Z",
   "entries": {
     "ph:3705693027:title": {
       "en": "STEEL SIEGE",
@@ -73,6 +73,14 @@
       "en": "Though Helldiver defenses crippled enemy logistics, surviving <i=1>Automaton</i> war fleets have gathered for a damaged, frantic assault against <i=1>Emeria</i>.\n\nThe enemy seeks to dismantle the Maximum Security City, <i=1>New Aspiration</i>, to shatter the Federation's resolve, and gain a stronghold perilously close to Super Earth. There may have been strategic losses, but the Federation will yield no further ground. The bleeding stops today.\n\nHelldivers are ordered to both <i=1>hold Emeria</i> as an unyielding fortress of Liberty, and to <i=1>complete 9,000,000 Missions</i> on worlds unlawfully stolen by the socialist machine menace, to destroy the enemy armada and decisively end their biomass harvesting operations.",
       "vi": "Dù phòng tuyến của Helldivers đã bẻ gãy tuyến hậu cần địch, tàn dư hạm đội chiến tranh của <i=1>Automaton</i> vẫn điên cuồng gom quân mở đợt tổng lực tấn công liều mạng vào <i=1>Emeria</i>.\n\nĐịch mưu toan san phẳng Thành Phố An Ninh Tối Đa mang tên <i=1>New Aspiration</i> hòng bẻ gãy ý chí của Liên Bang và chiếm lấy một căn cứ hiểm yếu sát nách Siêu Trái Đất. Dù vừa qua có vài tổn thất chiến lược, Liên Bang quyết không lùi thêm một bước. Mọi mất mát phải dừng lại ngay hôm nay.\n\nHelldivers được lệnh vừa phải <i=1>giữ vững Emeria</i> như một pháo đài Tự Do kiên cường, vừa phải <i=1>hoàn thành 9.000.000 Nhiệm Vụ</i> trên các thế giới bị hiểm họa máy móc xã hội chủ nghĩa chiếm đoạt bất hợp pháp, nhằm đập tan hạm đội địch và chấm dứt dứt điểm chiến dịch thu hoạch sinh khối của chúng."
     },
+    "ph:1632679815:title": {
+      "en": "SCHEDULED VENGEANCE",
+      "vi": "BÁO THÙ THEO KẾ HOẠCH"
+    },
+    "ph:1632679815:intro": {
+      "en": "Recent <i=1>Automaton</i> assaults on Super Earth Mega Cities sought to disrupt the run-up to the sacred <i=1>Festival of Reckoning</i>, attempting to steal joy from loyal children. While citizens begin their season of commercial goodwill, Helldivers will deliver a true Reckoning against the Automatons.\n\nTo extract that lawful retribution, High Command has authorized rollout of the <i=1>Buzzard Bomber</i>. Forward bays built in enemy space will fabricate specialized Napalm and Mini-Nuke payloads, granting immediate prototype access across adjacent planets.\n\nHelldivers: <i=1>hold BEKVAM III and X-45</i> to secure construction of both bays. Remind the galaxy of the true meaning of the Festival of Reckoning: not gifts under the tree, not enlistment bonuses, nor reporting disloyal relatives—but deliverance of swift, righteous vengeance against Democracy’s enemies.",
+      "vi": "Những đợt tấn công vừa qua của <i=1>Automaton</i> vào các Siêu Đô Thị Siêu Trái Đất nhằm phá hoại bầu không khí chuẩn bị cho <i=1>Lễ Hội Phán Quyết</i> thiêng liêng, hòng tước đoạt niềm vui của những đứa trẻ trung thành. Trong khi các công dân bước vào mùa mua sắm thiện chí, lực lượng Helldivers sẽ mang một Phán Quyết đích thực giáng xuống đầu quân Automaton.\n\nĐể thực thi sự trừng phạt hợp pháp đó, Bộ Tư Lệnh Tối Cao đã phê chuẩn triển khai oanh tạc cơ <i=1>Buzzard Bomber</i>. Các xưởng tiền phương dựng ngay trong không gian địch sẽ chế tạo đầu đạn Napalm và Mini-Nuke chuyên dụng, cho phép sử dụng ngay bản thử nghiệm trên các hành tinh lân cận.\n\nHelldivers: hãy <i=1>giữ vững BEKVAM III và X-45</i> để bảo đảm tiến độ xây dựng cả hai xưởng. Hãy nhắc cho cả ngân hà nhớ ý nghĩa đích thực của Lễ Hội Phán Quyết: không phải quà dưới gốc cây, không phải tiền thưởng nhập ngũ, cũng chẳng phải việc tố giác người thân thiếu trung thành, mà chính là giáng đòn báo thù chớp nhoáng và chính nghĩa trừng trị kẻ thù của Dân Chủ."
+    },
     "ph:1358360646:title": {
       "en": "RETURN SIGNAL",
       "vi": "TÍN HIỆU PHẢN HỒI"
@@ -105,6 +113,10 @@
       "en": "Hold one of two designated planets in order to impede the Automaton Armada’s route to Emeria, or liberate a recently-fallen world in order to save innocent citizens from biomass harvesting.",
       "vi": "Giữ vững một trong hai hành tinh được chỉ định để cản bước Hạm Đội Automaton tiến về Emeria, hoặc giải phóng một thế giới vừa thất thủ để cứu những công dân vô tội khỏi bị thu hoạch sinh khối."
     },
+    "mo:157359738:briefing": {
+      "en": "Reach and hold the designated planets in order to secure construction of production bays for the new Buzzard Bomber and its specialized anti-Tyranny payloads.",
+      "vi": "Tiến tới và giữ vững các hành tinh được chỉ định nhằm bảo đảm xây dựng các xưởng sản xuất oanh tạc cơ Buzzard Bomber mới cùng các đầu đạn chống bạo quyền chuyên dụng."
+    },
     "ep:3915187141:title": {
       "en": "RESOLUTE SHIELD",
       "vi": "LÁ CHẮN THÉP"
@@ -113,6 +125,14 @@
       "en": "The Helldivers halted the sudden Automaton conquest, protecting Emeria's Maximum Security City, New Aspiration. Faced with challenging decisions, the Helldivers succeeded in dismantling Automaton operations and rescuing millions of voters, proving that underhanded tactics are no match for Managed Democracy.",
       "vi": "Lực lượng Helldivers đã chặn đứng cuộc tiến công bất ngờ của Automaton, bảo vệ vững chắc Thành Phố An Ninh Tối Đa New Aspiration trên Emeria. Đứng trước muôn vàn quyết định cam go, các Helldivers đã xuất sắc triệt hạ mọi hoạt động của quân Automaton và giải cứu hàng triệu cử tri, một lần nữa chứng minh rằng những mưu hèn kế bẩn không bao giờ là đối thủ của Dân Chủ Được Quản Lý."
     },
+    "ep:2684458316:title": {
+      "en": "INCANDESCENT WRATH",
+      "vi": "CƠN THỊNH NỘ RỰC LỬA"
+    },
+    "ep:2684458316:desc": {
+      "en": "Automaton atrocities demand retribution. With the Festival of Reckoning underway, Helldivers must postpone use of traditional Reckoning Gifts to deploy the new Buzzard Bomber, obliterate enemy industry, reclaim stolen skies, and repay every drop of spilled citizen blood with lawful Federal destruction.",
+      "vi": "Tội ác man rợ của binh đoàn Automaton đòi hỏi phải trả giá. Trong khi Lễ Hội Phán Quyết đang diễn ra, các Helldivers hãy tạm gác lại những Món Quà Phán Quyết truyền thống để triển khai oanh tạc cơ Buzzard Bomber mới, nghiền nát nền công nghiệp quân địch, giành lại bầu trời bị cướp đoạt, và bắt lũ máy móc đền từng giọt máu công dân đã đổ bằng sự hủy diệt hợp pháp của Liên Bang."
+    },
     "ep:1323445768:title": {
       "en": "MENTAL FORTITUDE",
       "vi": "BẢN LĨNH TINH THẦN"
@@ -120,6 +140,10 @@
     "ep:1323445768:desc": {
       "en": "Surging Voteless populations on key planets have triggered an emergency joint Helldiver and SEAF campaign. The Ministry of Truth views it as an opportunity to support SEAF with preemptive mental health treatments to prevent Illuminate mind control. Fight the Illuminate and their baseless propaganda.",
       "vi": "Số lượng Lũ Phi Dân Chủ tăng đột biến trên các hành tinh then chốt buộc Helldivers và SEAF phải mở chiến dịch phối hợp khẩn cấp. Bộ Chân Lý xem đây là thời cơ hỗ trợ SEAF bằng các liệu pháp tinh thần đón đầu nhằm ngăn chặn thuật thao túng tâm trí của Illuminate. Hãy chiến đấu, đập tan Illuminate cùng luận điệu tuyên truyền vô căn cứ của chúng!"
+    },
+    "dispatch:4025": {
+      "en": "<i=3>NEW MAJOR ORDER</i>\n\nTo extract lawful retribution for recent <i=1>Automaton</i> assaults on Super Earth Mega Cities, High Command has authorized rollout of the <i=1>Buzzard Bomber</i>. Forward bays are to be built in enemy space to fabricate specialized Napalm and Mini-Nuke payloads.\n\nHelldivers: <i=1>Hold BEKVAM III and X-45</i> to secure construction of both bays, and remind the galaxy of the true meaning of the Festival of Reckoning: swift, righteous vengeance against Democracy’s enemies.",
+      "vi": "<i=3>MỆNH LỆNH TỐI CAO MỚI</i>\n\nĐể thực thi đòn trừng phạt hợp pháp cho những vụ tập kích vừa qua của <i=1>Automaton</i> vào các Siêu Đô Thị Siêu Trái Đất, Bộ Tư Lệnh Tối Cao đã phê duyệt xuất kích oanh tạc cơ <i=1>Buzzard Bomber</i>. Các xưởng tiền phương sẽ được dựng ngay trong không gian địch để sản xuất các đầu đạn Napalm và Mini-Nuke chuyên dụng.\n\nHelldivers: hãy <i=1>giữ vững BEKVAM III và X-45</i> nhằm bảo đảm việc xây dựng cả hai xưởng, đồng thời nhắc cho cả ngân hà nhớ ý nghĩa đích thực của Lễ Hội Phán Quyết: đòn báo thù chớp nhoáng, chính nghĩa giáng thẳng đầu kẻ thù của Dân Chủ."
     },
     "dispatch:4024": {
       "en": "<i=3>MAJOR ORDER WON</i>\n\nThe Helldivers have triumphed, protecting <i=1>Emeria</i>, crushing the remaining <i=1>Automaton</i> fleets, and dismantling the enemy’s inhuman activities across the sector.\n\nHowever, High Command will not tolerate the audacity of this invasion. The Federation will go to any length, expend any resource, and unleash unyielding retributive fury to exact total vengeance upon the attempted Automaton intrusion, and the heavy cost it has inflicted.",
