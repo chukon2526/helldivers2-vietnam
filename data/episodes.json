@@ -48,9 +48,9 @@
           "id": 1632679815,
           "title": "SCHEDULED VENGEANCE",
           "intro": "Recent <i=1>Automaton</i> assaults on Super Earth Mega Cities sought to disrupt the run-up to the sacred <i=1>Festival of Reckoning</i>, attempting to steal joy from loyal children. While citizens begin their season of commercial goodwill, Helldivers will deliver a true Reckoning against the Automatons.\n\nTo extract that lawful retribution, High Command has authorized rollout of the <i=1>Buzzard Bomber</i>. Forward bays built in enemy space will fabricate specialized Napalm and Mini-Nuke payloads, granting immediate prototype access across adjacent planets.\n\nHelldivers: <i=1>hold BEKVAM III and X-45</i> to secure construction of both bays. Remind the galaxy of the true meaning of the Festival of Reckoning: not gifts under the tree, not enlistment bonuses, nor reporting disloyal relatives—but deliverance of swift, righteous vengeance against Democracy’s enemies.",
-          "outroTitle": "",
-          "outro": "",
-          "status": 0
+          "outroTitle": "SUCCESS",
+          "outro": "Through peerless discipline, Helldivers secured both <i=1>X-45</i> and <i=1>BEKVAM III</i>, shattering Automaton counterattacks and enabling the completion of forward production bays for the <i=1>Buzzard Bomber</i> deep within the Automaton front.\n\nFabrication of specialized Napalm and Mini-Nuke bays proceeds on schedule. Initial Buzzard Bomber squadrons are already deploying to adjacent planets to accelerate offensive operations.\n\nWith forward strongholds secured deep in enemy space, the route to total retaliatory peace has been paved. Across the Federation, this triumph has stimulated domestic markets, driving record-breaking consumer enthusiasm and patriotic stock-clearing discounts across ongoing Festival of Reckoning sales events.",
+          "status": 2
         }
       ]
     }
