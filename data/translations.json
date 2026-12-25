@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:35:51.128Z",
+  "updated": "2026-12-25T13:15:14.127Z",
   "entries": {
     "ph:3705693027:title": {
       "en": "STEEL SIEGE",
@@ -140,6 +140,10 @@
     "ep:1323445768:desc": {
       "en": "Surging Voteless populations on key planets have triggered an emergency joint Helldiver and SEAF campaign. The Ministry of Truth views it as an opportunity to support SEAF with preemptive mental health treatments to prevent Illuminate mind control. Fight the Illuminate and their baseless propaganda.",
       "vi": "Số lượng Lũ Phi Dân Chủ tăng đột biến trên các hành tinh then chốt buộc Helldivers và SEAF phải mở chiến dịch phối hợp khẩn cấp. Bộ Chân Lý xem đây là thời cơ hỗ trợ SEAF bằng các liệu pháp tinh thần đón đầu nhằm ngăn chặn thuật thao túng tâm trí của Illuminate. Hãy chiến đấu, đập tan Illuminate cùng luận điệu tuyên truyền vô căn cứ của chúng!"
+    },
+    "dispatch:4027": {
+      "en": "<i=3>SEAF MOBILIZATION</i>\n\nSuper Earth Armed Forces have deployed heavy units along a defensive line from <i=1>Vandalon IV</i> through <i=1>Ingmar</i>, <i=1>Pöpli IX</i> and <i=1>Dolph</i>, where the Automaton assault is now striking. SEAF troops will hold the line and fight alongside Helldivers to drive the machines back. Citizens are reminded that SEAF enlistment remains open, and that the recruitment office on <i=1>Dolph</i> is currently offering an expedited, hands-on training program.",
+      "vi": "<i=3>TỔNG ĐỘNG VIÊN SEAF</i>\n\nLực lượng SEAF đã triển khai các đơn vị hạng nặng dọc theo phòng tuyến trải từ <i=1>Vandalon IV</i> qua <i=1>Ingmar</i>, <i=1>Pöpli IX</i> tới <i=1>Dolph</i>, nơi những mũi tấn công của Automaton đang ập tới. Toàn quân SEAF sẽ bám trụ trận địa, sát cánh cùng lực lượng Helldivers đánh bật lũ máy móc. Xin nhắc nhở các công dân: SEAF vẫn liên tục tiếp nhận đơn tòng quân, và văn phòng tuyển mộ tại <i=1>Dolph</i> hiện đang mở chương trình huấn luyện thực chiến cấp tốc."
     },
     "dispatch:4026": {
       "en": "<i=3>DOMESTIC UPDATE</i>\n\nTo keep deployed Helldivers connected to homefront traditions, the Ministry of Unity reports that the annual <i=1>New Year’s Dissident Execution Backlog</i> has been cleared ahead of schedule. \n\nCheering crowds observed 1,947 apprehended traitors processed in a five-hour civic ceremony—accounting for all fugitives who failed to report for scheduled December executions—closed by the Hydrofall Prime Children’s Choir.",
