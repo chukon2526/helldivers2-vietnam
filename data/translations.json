@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:59:05.863Z",
+  "updated": "2026-12-26T18:29:36.545Z",
   "entries": {
     "ph:3705693027:title": {
       "en": "STEEL SIEGE",
@@ -61,6 +61,14 @@
       "en": "With <i=1>ZEA RUGOSIA</i> secured, construction of the CMC is underway with construction forces composed of SEAF on an outdoor wellness retreat. \n\nSuper Earth continues to monitor the Voteless population spikes on <i=1>ALAMAK VII</i> and <i=1>ALAIRT III</i>. The continuing enemy surge requires far greater SEAF presence to support the Helldivers, increasing demand for the production of the neural implants. While expensive, each implant costs several Super Credits less than training new SEAF, and is considerably more affordable than implementing radical work-life balance countermeasures.\n\nTo further lower the project's economic impact, Helldivers are ordered to <i=1>eliminate 135,000,000 Troopers, 2,000,000 Factory Striders, 250,000,000 of Terminids and 25,000,000 Bile Spewers</i>.",
       "vi": "Sau khi <i=1>ZEA RUGOSIA</i> được bảo đảm an toàn, dự án CMC đang được triển khai với lực lượng thi công gồm các quân nhân SEAF trong kỳ nghỉ dưỡng dã ngoại phục hồi sức khỏe.\n\nSiêu Trái Đất tiếp tục theo dõi sát đà tăng đột biến của Lũ Phi Dân Chủ trên <i=1>ALAMAK VII</i> và <i=1>ALAIRT III</i>. Địch dồn dập tấn công đòi hỏi SEAF phải tăng cường hiện diện để yểm trợ Helldivers, kéo theo nhu cầu sản xuất chip cấy thần kinh tăng vọt. Dù đắt đỏ, mỗi con chip vẫn rẻ hơn vài Super Credit so với chi phí huấn luyện tân binh SEAF, và kinh tế hơn nhiều so với việc áp dụng các biện pháp cực đoan nhằm cân bằng giữa công việc với cuộc sống.\n\nĐể giảm bớt gánh nặng kinh tế của dự án, Helldivers nhận lệnh <i=1>tiêu diệt 135.000.000 Trooper, 2.000.000 Factory Strider, 250.000.000 Terminid và 25.000.000 Bile Spewer</i>."
     },
+    "ph:3309392033:title": {
+      "en": "SUPPLY SEVERANCE",
+      "vi": "CẮT ĐỨT TIẾP TẾ"
+    },
+    "ph:3309392033:intro": {
+      "en": "Declassified intel reveals recent Automaton assaults were a smokescreen: the soulless machines have constructed new <i=1>Mega Factories</i> beyond Cyberstan. Echoing the campaign to pacify that world and shatter its foundries, Helldivers must strike these fortified complexes.\n\nThese facilities mass-produce Armada fleets and synthesize fresh legions of <i=1>Cyborgs</i> to command the machine ranks. Permitting this industrial nexus to stand will flood the galaxy with formidable socialist hordes.\n\nHelldivers are ordered to <i=1>complete 1,225,000 Missions on CHARON PRIME</i>—sabotaging Armada logistics to <i=1>immediately enable faster Buzzard cooldowns</i>—and <i=1>liberate CHARBAL-VII</i> to eradicate its Mega Factories. Break their supply lines. Extinguish their foundries. Remove the enemy’s ability to prevent the retribution they are owed.",
+      "vi": "Tin tình báo vừa giải mật cho thấy các đợt tấn công gần đây của Automaton chỉ là màn hỏa mù. Lũ máy móc vô hồn đã bí mật dựng nên các <i=1>Mega Factory</i> mới bên ngoài Cyberstan. Nối tiếp chiến dịch bình định hành tinh đó và đập tan các lò đúc của địch, các Helldivers phải tập kích thẳng vào những tổ hợp kiên cố này.\n\nNhững cơ sở này liên tục sản xuất hàng loạt hạm đội Armada và nhào nặn các quân đoàn <i=1>Cyborg</i> mới nhằm chỉ huy hàng ngũ máy móc. Nếu để trung tâm công nghiệp này tồn tại, dải ngân hà sẽ ngập chìm trong những bầy lũ xã hội chủ nghĩa hung hãn.\n\nCác Helldivers nhận lệnh <i=1>hoàn thành 1.225.000 Nhiệm vụ tại CHARON PRIME</i> nhằm phá hoại hậu cần Armada để <i=1>lập tức giảm thời gian hồi chiêu Buzzard</i>, đồng thời <i=1>giải phóng CHARBAL-VII</i> nhằm xóa sổ hoàn toàn các Mega Factory tại đây. Hãy cắt đứt tuyến tiếp tế của chúng. Dập tắt mọi lò đúc. Tước bỏ mọi khả năng chống đỡ bản án trừng phạt thích đáng mà quân địch đáng phải nhận."
+    },
     "ph:2913960947:title": {
       "en": "UNYIELDING STAND",
       "vi": "CHIẾN LŨY KIÊN CƯỜNG"
@@ -108,6 +116,10 @@
     "ph:1309527454:intro": {
       "en": "Voteless populations on <i=1>ALAMAK VII</i> and <i=1>ALAIRT III</i> are increasing unexpectedly. Frontline SEAF exposed to their vile dogma report an inability to resume optimal performance.\n\nTo combat this scourge, the <i=1>Center for Mental Clarity (CMC)</i> is to be built on <i=1>ZEA RUGOSIA</i>, where innovative mental health treatments spearheaded by the <i=1>Ministry of Truth</i> will preemptively protect SEAF personnel from Illuminate mind control, and all forms of Tyrannical brainwashing.\n\nHelldivers are ordered to <i=1>kill 215,000,000 Voteless</i> to aid this valuable study, and to <i=1>hold ZEA RUGOSIA</i> to establish the CMC ahead of the fight against the Voteless.",
       "vi": "Số lượng Lũ Phi Dân Chủ trên <i=1>ALAMAK VII</i> và <i=1>ALAIRT III</i> đang gia tăng bất thường. Binh sĩ SEAF nơi tiền tuyến khi nhiễm phải giáo điều ghê tởm của chúng báo cáo không thể lấy lại phong độ tác chiến tối ưu.\n\nĐể diệt trừ hiểm họa này, <i=1>Center for Mental Clarity (CMC)</i> sẽ được xây dựng trên <i=1>ZEA RUGOSIA</i>. Tại đây, các liệu pháp tinh thần đột phá do <i=1>Bộ Chân Lý</i> dẫn đầu sẽ chủ động bảo vệ quân nhân SEAF khỏi thuật thao túng tâm trí của Illuminate cùng mọi trò tẩy não của lũ mọi rợ.\n\nHelldivers nhận lệnh <i=1>tiêu diệt 215.000.000 Kẻ Phi Dân Chủ</i> để phục vụ nghiên cứu quý giá này, đồng thời phải <i=1>giữ vững ZEA RUGOSIA</i> nhằm thiết lập CMC trước thềm chiến dịch diệt trừ Lũ Phi Dân Chủ."
+    },
+    "mo:3805499761:briefing": {
+      "en": "Complete Missions on the designated planet in order to sabotage Automaton Armada logistics and immediately reduce Buzzard cooldowns, and liberate the specified planet to destroy enemy Mega Factories.",
+      "vi": "Hoàn thành các nhiệm vụ trên hành tinh chỉ định nhằm phá hoại khâu hậu cần của Hạm đội Automaton và lập tức giảm thời gian hồi chiêu Buzzard, đồng thời giải phóng hành tinh mục tiêu để phá hủy các Mega Factory của địch."
     },
     "mo:2806738706:briefing": {
       "en": "Hold Emeria and complete the required number of missions on worlds unlawfully stolen by Automatons in order to destroy the enemy armada and decisively end their biomass harvesting operations.",
