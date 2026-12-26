@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:27:45.915Z",
+  "updated": "2026-12-26T17:59:05.863Z",
   "entries": {
     "ph:3705693027:title": {
       "en": "STEEL SIEGE",
@@ -144,6 +144,10 @@
     "ep:1323445768:desc": {
       "en": "Surging Voteless populations on key planets have triggered an emergency joint Helldiver and SEAF campaign. The Ministry of Truth views it as an opportunity to support SEAF with preemptive mental health treatments to prevent Illuminate mind control. Fight the Illuminate and their baseless propaganda.",
       "vi": "Số lượng Lũ Phi Dân Chủ tăng đột biến trên các hành tinh then chốt buộc Helldivers và SEAF phải mở chiến dịch phối hợp khẩn cấp. Bộ Chân Lý xem đây là thời cơ hỗ trợ SEAF bằng các liệu pháp tinh thần đón đầu nhằm ngăn chặn thuật thao túng tâm trí của Illuminate. Hãy chiến đấu, đập tan Illuminate cùng luận điệu tuyên truyền vô căn cứ của chúng!"
+    },
+    "dispatch:4030": {
+      "en": "<i=3>BATTLEFIELD REPORT</i>\n\nThanks to the successful defense of <i=1>Dolph</i>, SEAF forces along the western line are free to go on the offensive. Units from <i=1>Vandalon IV</i>, <i=1>Ingmar</i>, <i=1>Pöpli IX</i> and <i=1>Dolph</i> are now moving into position to support Helldivers in pushing the Automatons back. \n\nGraduates of the <i=1>Dolph</i> recruitment office's expedited, hands-on training program will be among the first to advance. Their certificates will be issued posthumously, if necessary.",
+      "vi": "<i=3>BÁO CÁO CHIẾN TRƯỜNG</i>\n\nNhờ bảo vệ thành công <i=1>Dolph</i>, lực lượng SEAF dọc phòng tuyến phía tây đã có thể rảnh tay chuyển sang thế tiến công. Các đơn vị từ <i=1>Vandalon IV</i>, <i=1>Ingmar</i>, <i=1>Pöpli IX</i> và <i=1>Dolph</i> đang khẩn trương vào vị trí để yểm trợ các Helldivers đánh bật binh đoàn Automaton.\n\nNhững tân binh vừa tốt nghiệp khóa huấn luyện thực chiến cấp tốc tại văn phòng tuyển quân <i=1>Dolph</i> sẽ nằm trong lực lượng đầu tiên xung kích. Bằng tốt nghiệp của họ sẽ được truy tặng sau, nếu cần thiết."
     },
     "dispatch:4029": {
       "en": "<i=3>A NEW YEAR’S STORY</i>\n\nCitizen Clara resolved to raise her <i=1>Citizenship Classification</i> before February. Spotting a coworker wearing an unauthorized scarf—a textbook indicator of dissident sympathies—Clara filed a report with the Ministry of Unity before lunch.\n\nHer coworker was swiftly relocated for re-education, and Clara received a priority C-01 permit voucher, proving virtue is its own reward.",
