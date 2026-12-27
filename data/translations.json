@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:43:32.666Z",
+  "updated": "2026-12-27T21:28:05.892Z",
   "entries": {
     "ph:3705693027:title": {
       "en": "STEEL SIEGE",
@@ -156,6 +156,10 @@
     "ep:1323445768:desc": {
       "en": "Surging Voteless populations on key planets have triggered an emergency joint Helldiver and SEAF campaign. The Ministry of Truth views it as an opportunity to support SEAF with preemptive mental health treatments to prevent Illuminate mind control. Fight the Illuminate and their baseless propaganda.",
       "vi": "Số lượng Lũ Phi Dân Chủ tăng đột biến trên các hành tinh then chốt buộc Helldivers và SEAF phải mở chiến dịch phối hợp khẩn cấp. Bộ Chân Lý xem đây là thời cơ hỗ trợ SEAF bằng các liệu pháp tinh thần đón đầu nhằm ngăn chặn thuật thao túng tâm trí của Illuminate. Hãy chiến đấu, đập tan Illuminate cùng luận điệu tuyên truyền vô căn cứ của chúng!"
+    },
+    "dispatch:4033": {
+      "en": "<i=3>OBJECTIVE COMPLETE</i>\n\nWith Armada supply convoys on <i=1>Charon Prime</i> crippled, the machines can no longer raid Super Earth's forward munitions depots in the sector. Ordnance now reaches Buzzard bays uninterrupted, and Buzzard Bombers are <i=1>re-arming faster</i> as a result. Analysts expect the Armada to restore its convoys in time, so Helldivers are encouraged to make the most of the window. The Mega Factories on <i=1>Charbal-VII</i> remain the priority.",
+      "vi": "<i=3>MỤC TIÊU HOÀN THÀNH</i>\n\nCác đoàn tiếp tế của Hạm Đội trên <i=1>Charon Prime</i> đã bị đánh tê liệt, lũ máy móc không còn cơ hội tập kích các kho đạn tiền phương của Siêu Trái Đất trong khu vực. Đạn dược giờ được chuyển thẳng tới khoang chứa không hề gián đoạn, giúp oanh tạc cơ Buzzard <i=1>tái nạp đạn nhanh hơn</i>. Giới phân tích nhận định Hạm Đội địch rồi sẽ khôi phục lại các đoàn xe vận tải, do đó các Helldivers cần tận dụng triệt để thời cơ này. Trọng tâm tác chiến vẫn là các Siêu Nhà Máy trên <i=1>Charbal-VII</i>."
     },
     "dispatch:4031": {
       "en": "<i=3>NEW MAJOR ORDER</i>\n\nDeclassified intel reveals the soulless machines have constructed new <i=1>Mega Factories</i> beyond Cyberstan—facilities that mass-produce Armada fleets and synthesize fresh legions of <i=1>Cyborgs</i> to command the machine ranks.\n\nHelldivers are ordered to <i=1>complete 1,225,000 Missions on CHARON PRIME</i>—sabotaging Armada logistics to <i=1>enable faster Buzzard re-armaments</i>—and <i=1>liberate CHARBAL-VII</i> to eradicate its Mega Factories.",
