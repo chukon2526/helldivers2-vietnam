@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:14:47.312Z",
+  "updated": "2026-12-31T11:43:32.814Z",
   "entries": {
     "ph:3705693027:title": {
       "en": "STEEL SIEGE",
@@ -172,6 +172,10 @@
     "ep:1323445768:desc": {
       "en": "Surging Voteless populations on key planets have triggered an emergency joint Helldiver and SEAF campaign. The Ministry of Truth views it as an opportunity to support SEAF with preemptive mental health treatments to prevent Illuminate mind control. Fight the Illuminate and their baseless propaganda.",
       "vi": "Số lượng Lũ Phi Dân Chủ tăng đột biến trên các hành tinh then chốt buộc Helldivers và SEAF phải mở chiến dịch phối hợp khẩn cấp. Bộ Chân Lý xem đây là thời cơ hỗ trợ SEAF bằng các liệu pháp tinh thần đón đầu nhằm ngăn chặn thuật thao túng tâm trí của Illuminate. Hãy chiến đấu, đập tan Illuminate cùng luận điệu tuyên truyền vô căn cứ của chúng!"
+    },
+    "dispatch:4038": {
+      "en": "<i=3>BATTLEFIELD REPORT</i>\n\n<i=1>Vega Bay</i> has been liberated, along with all three of its cities. The route to <i=1>Wasat</i> is now open. Its badlands hold uranium deposits vital to establishing full production of the Buzzard Mini-Nuke Strike. Helldivers are reminded that the deposits are to be secured, not detonated. That comes later.",
+      "vi": "<i=3>BÁO CÁO CHIẾN TRƯỜNG</i>\n\n<i=1>Vega Bay</i> đã được giải phóng cùng toàn bộ ba thành phố. Tuyến đường tới <i=1>Wasat</i> giờ đã rộng mở. Vùng hoang mạc nơi đây chứa các mỏ uranium sống còn để đưa Buzzard Mini-Nuke Strike vào sản xuất toàn diện. Xin nhắc các Helldivers: nhiệm vụ là bảo vệ các mỏ quặng, không phải kích nổ. Chuyện đó tính sau."
     },
     "dispatch:4037": {
       "en": "<i=3>NEW MAJOR ORDER</i> \n\nWith Super Earth controlling sector fleet production, full rollout of the <i=1>Buzzard Bomber</i> nears completion. \n\nHelldivers are ordered to <i=1>liberate MATAR BAY or WASAT</i> to secure critical payload reserves: <i=1>MATAR BAY</i> holds vital <i=1>Napalm</i> materials, while <i=1>WASAT</i> possesses enriched Uranium for <i=1>Mini-Nuke</i> munitions. <i=1>Whichever stronghold is secured will determine the specialized Buzzard payload manufactured for the fleet</i>.",
